@@ -1,0 +1,68 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//AFC Champions League Elite · West//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AFC Champions League Elite · West · Al Nassr
+X-WR-TIMEZONE:Asia/Riyadh
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:AFC Champions League Elite · West fixtures with standings\,
+  updated after each matchday. Add once: it keeps working every season.\nP
+ review: https://sultan-gaming.github.io/football-calendars/aclw/
+BEGIN:VEVENT
+UID:aclw-2026-27-NSR-WAS@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20261227T170000Z
+DTEND:20261227T190000Z
+SUMMARY:💛💙 NSR vs WAS 💛🖤 - ACLE (MD 6)
+LOCATION:Riyadh
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  5  WAS     5  3  0  2   +4    9\n  6  NSR     4  3  0  1   +3 
+    9\n\nStandings as of 8 Dec 2026\, after Matchday 6 (some West matches 
+ still to be played).
+END:VEVENT
+BEGIN:VEVENT
+UID:aclw-2026-27-NSR-SHM@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270208T191500Z
+DTEND:20270208T211500Z
+SUMMARY:💛💙 NSR vs SHM 🤍💙 - ACLE (MD 7)
+LOCATION:Riyadh
+END:VEVENT
+BEGIN:VEVENT
+UID:aclw-2026-27-SAH-NSR@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270215T191500Z
+DTEND:20270215T211500Z
+SUMMARY:❤️🖤 SAH vs NSR 💛💙 - ACLE (MD 8)
+LOCATION:Dubai
+END:VEVENT
+BEGIN:VEVENT
+UID:aclw-2026-27-ko-2027-03-02@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270302T191500Z
+DTEND:20270302T211500Z
+SUMMARY:🏆 ACLE Round of 16 · 1st legs (dates TBC)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:aclw-2026-27-ko-2027-03-09@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270309T191500Z
+DTEND:20270309T211500Z
+SUMMARY:🏆 ACLE Round of 16 · 2nd legs (dates TBC)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:aclw-2026-27-ko-2027-05-01@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270501T170000Z
+DTEND:20270501T190000Z
+SUMMARY:🏆 ACLE FINAL (Finals stage\, Saudi Arabia · details TBC)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+END:VCALENDAR

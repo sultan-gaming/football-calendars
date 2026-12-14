@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Europa League//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Europa League · Celta de Vigo
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Europa League fixtures with standings\, updated after each m
+ atchday. Add once: it keeps working every season.\nPreview: https://sulta
+ n-gaming.github.io/football-calendars/uel/
+BEGIN:VEVENT
+UID:uel-2026-27-HBS-CEV@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270121T200000Z
+DTEND:20270121T220000Z
+SUMMARY:❤️🤍 HBS vs CEV 🩵🩵 - UEL (MD 7)
+LOCATION:Be'er Sheva
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n 32  CEV     6  1  1  4   -3    4\n 35  HBS     6  0  1  5  -12 
+    1\n\nStandings as of 14 Dec 2026\, after Matchday 6.
+END:VEVENT
+BEGIN:VEVENT
+UID:uel-2026-27-CEV-LSK@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270128T200000Z
+DTEND:20270128T220000Z
+SUMMARY:🩵🩵 CEV vs LSK 💛🖤 - UEL (MD 8)
+LOCATION:Vigo
+END:VEVENT
+BEGIN:VEVENT
+UID:uel-2026-27-ko-2027-02-18@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270218T200000Z
+DTEND:20270218T220000Z
+SUMMARY:🏆 UEL Knockout play-offs · 1st legs
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:uel-2026-27-ko-2027-02-25@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270225T200000Z
+DTEND:20270225T220000Z
+SUMMARY:🏆 UEL Knockout play-offs · 2nd legs
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:uel-2026-27-ko-2027-03-11@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270311T200000Z
+DTEND:20270311T220000Z
+SUMMARY:🏆 UEL Round of 16 · 1st legs
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:uel-2026-27-ko-2027-03-18@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270318T200000Z
+DTEND:20270318T220000Z
+SUMMARY:🏆 UEL Round of 16 · 2nd legs
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:uel-2026-27-ko-2027-04-08@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270408T190000Z
+DTEND:20270408T210000Z
+SUMMARY:🏆 UEL Quarter-finals · 1st legs
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:uel-2026-27-ko-2027-04-15@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270415T190000Z
+DTEND:20270415T210000Z
+SUMMARY:🏆 UEL Quarter-finals · 2nd legs
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:uel-2026-27-ko-2027-04-29@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270429T190000Z
+DTEND:20270429T210000Z
+SUMMARY:🏆 UEL Semi-finals · 1st legs
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:uel-2026-27-ko-2027-05-06@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270506T190000Z
+DTEND:20270506T210000Z
+SUMMARY:🏆 UEL Semi-finals · 2nd legs
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:uel-2026-27-ko-2027-05-26@claude
+DTSTAMP:20261214T200433Z
+DTSTART:20270526T190000Z
+DTEND:20270526T210000Z
+SUMMARY:🏆 UEL FINAL · Frankfurt Stadium\, Frankfurt
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+END:VCALENDAR

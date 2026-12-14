@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saudi Pro League 2026-27 calendar</title>
+<style>
+:root{--bg:#f4f4f2;--card:#fff;--tx:#1a1a1a;--mu:#666;--bd:#e2e2de;--ac:#006c35;--pre:#f1f1ee}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--card:#1e1e1e;--tx:#eee;--mu:#9a9a9a;--bd:#2c2c2c;--ac:#3ccf7f;--pre:#262626}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+main{max-width:600px;margin:auto;padding:20px 14px 40px}h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:24px 0 4px}
+.sub{color:var(--mu);font-size:13px;margin:0 0 12px}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin:12px 0}
+.q{font-weight:700;margin:0 0 8px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ck{display:flex;gap:8px;align-items:center;font-size:14px;padding:6px 8px;border:1px solid var(--bd);border-radius:8px;cursor:pointer}
+.ck input{width:18px;height:18px;accent-color:var(--ac)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{display:inline-block;padding:8px 12px;border-radius:10px;background:var(--ac);color:#fff;text-decoration:none;font-weight:600;font-size:13px;border:0;font-family:inherit;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.subrow{border-top:1px solid var(--bd);padding:10px 0 2px;margin-top:10px}.subrow b{display:block;margin-bottom:6px}
+.once{border-color:var(--ac);font-size:14px}
+.day{font-size:12px;color:var(--mu);font-weight:600;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.ev{display:flex;gap:12px;background:var(--card);border:1px solid var(--bd);border-left:4px solid var(--bd);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.ev.hl{border-left-color:var(--ac)}.t{font-size:13px;font-weight:600;min-width:44px}.t span{color:var(--mu);font-weight:400}
+.b{flex:1;min-width:0}.n{font-weight:600}.v{font-size:13px;color:var(--mu)}
+.tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;display:inline-block;margin-bottom:4px}
+.tag.next{background:#d9f3e4;color:#006c35}.tag.done{background:#e6e6e3;color:#444}
+summary{cursor:pointer;font-size:13px;color:var(--ac);margin-top:6px}
+pre{font:11.5px/1.5 ui-monospace,Menlo,monospace;background:var(--pre);padding:10px;border-radius:8px;overflow-x:auto;margin:6px 0 0}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:4px 3px;text-align:right;border-bottom:1px solid var(--bd)}td:nth-child(2),th:nth-child(2){text-align:left}
+.hide{display:none}.ev .nxt,.ev .nxd{display:none}.ev.on .nxt{display:inline-block}.ev.on .nxd{display:block}.ev.on{border-left-color:var(--ac)}footer{color:var(--mu);font-size:12px;margin-top:28px}
+.lg{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}.lg a,.lg span{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--bd);color:var(--tx);background:var(--card)}.lg .cur{background:var(--ac);border-color:var(--ac);color:#fff}
+.srch{width:100%;padding:10px 12px;font:inherit;font-size:15px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);margin:0 0 8px}.ck.off{display:none}
+</style></head><body><main>
+<nav class="lg"><a href="https://sultan-gaming.github.io/isl-calendar/">🇮🇳 ISL</a><a href="https://sultan-gaming.github.io/laliga-calendar/">🇪🇸 LaLiga</a><a href="https://sultan-gaming.github.io/epl-calendar/">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</a><a href="https://sultan-gaming.github.io/football-calendars/seriea/">🇮🇹 Serie A</a><a href="https://sultan-gaming.github.io/football-calendars/bundesliga/">🇩🇪 Bundesliga</a><a href="https://sultan-gaming.github.io/football-calendars/ligue1/">🇫🇷 Ligue 1</a><a href="https://sultan-gaming.github.io/ucl-calendar/">⭐ Champions League</a><a href="https://sultan-gaming.github.io/football-calendars/uel/">🟠 Europa League</a><a href="https://sultan-gaming.github.io/football-calendars/uecl/">🟢 Conference League</a><span class="cur">🇸🇦 Saudi Pro League</span><a href="https://sultan-gaming.github.io/football-calendars/aclw/">🌏 ACL Elite West</a><a href="https://sultan-gaming.github.io/football-calendars/acle/">🌏 ACL Elite East</a><a href="https://sultan-gaming.github.io/ucl-calendar/clubs/">🔍 Clubs</a></nav>
+<h1>🇸🇦 Saudi Pro League 2026-27 calendar</h1>
+<p class="sub">All times Saudi time (AST, UTC+3) · Updated 14 Dec 2026, 23:04 +03</p>
+
+<div class="box">
+<p class="q">Which team's calendar do you want?</p>
+<input id="q" class="srch" type="search" placeholder="🔍 Search clubs…" autocomplete="off">
+<div class="grid"><label class="ck"><input type="checkbox" value="ABH"><span>💚🤍 Abha</span></label><label class="ck"><input type="checkbox" value="AHL"><span>💚🤍 Al Ahli</span></label><label class="ck"><input type="checkbox" value="DIR"><span>🤍💛 Al Diriyah</span></label><label class="ck"><input type="checkbox" value="ETT"><span>💚❤️ Al Ettifaq</span></label><label class="ck"><input type="checkbox" value="FAI"><span>🤎💛 Al Faisaly</span></label><label class="ck"><input type="checkbox" value="FAT"><span>💙🤍 Al Fateh</span></label><label class="ck"><input type="checkbox" value="FAY"><span>🧡💙 Al Fayha</span></label><label class="ck"><input type="checkbox" value="HAZ"><span>🧡🖤 Al Hazem</span></label><label class="ck"><input type="checkbox" value="HIL"><span>💙🤍 Al Hilal</span></label><label class="ck"><input type="checkbox" value="ITT"><span>💛🖤 Al Ittihad</span></label><label class="ck"><input type="checkbox" value="KHA"><span>💚💛 Al Khaleej</span></label><label class="ck"><input type="checkbox" value="KHO"><span>❤️🖤 Al Kholood</span></label><label class="ck"><input type="checkbox" value="NSR"><span>💛💙 Al Nassr</span></label><label class="ck"><input type="checkbox" value="QAD"><span>❤️💛 Al Qadsiah</span></label><label class="ck"><input type="checkbox" value="RIY"><span>🤍❤️ Al Riyadh</span></label><label class="ck"><input type="checkbox" value="SHB"><span>🤍🖤 Al Shabab</span></label><label class="ck"><input type="checkbox" value="TAA"><span>💛💙 Al Taawoun</span></label><label class="ck"><input type="checkbox" value="NEO"><span>💙🖤 Neom SC</span></label></div>
+<div class="row"><button class="btn alt" type="button" id="all">Show all matches</button></div>
+<div id="subs"></div>
+</div>
+
+<div class="box once">✅ <b>Add it once, and that's it.</b> The same link keeps working every season. Kick-off times and next season's fixtures appear automatically.</div>
+<div class="row"><button class="btn alt" id="share" type="button">📤 Share</button>
+<a class="btn alt" href="https://wa.me/?text=%E2%9A%BD%20Saudi%20Pro%20League%20calendar%20for%20your%20phone%3A%20pick%20your%20team%28s%29%2C%20kit%20colours%2C%20standings%20and%20head%20to%20head%2C%20updated%20automatically%20after%20every%20matchday.%20Add%20it%20once%20%F0%9F%91%89%20https%3A//sultan-gaming.github.io/football-calendars/spl/">WhatsApp</a></div>
+<p class="sub" id="copied" style="display:none;margin-top:8px">✅ Link copied</p>
+
+<h2 id="fxh">Fixtures</h2>
+<h2 class="mo" data-month="December 2026">December 2026</h2><div class="day" data-day="2026-12-15">Tue 15 Dec</div><div class="ev" data-t="HAZ QAD" data-when="2026-12-15 15:50" data-next="QAD HAZ ALL"><div class="t">18:50<br><span>20:50</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🧡🖤 HAZ vs QAD ❤️💛 - SPL (MD 16)</div><div class="v">📍 Al Hazem Club Stadium, Ar Rass</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  QAD    15 11  1  3  +22   34
+ 14  HAZ    15  3  4  8   -4   13
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="AHL ETT" data-when="2026-12-15 18:30" data-next="AHL ETT"><div class="t">21:30<br><span>23:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💚🤍 AHL vs ETT 💚❤️ - SPL (MD 16)</div><div class="v">📍 King Abdullah Sports City, Jeddah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  AHL    15 10  1  4  +14   31
+  7  ETT    15  6  4  5   -1   22
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2026-12-16">Wed 16 Dec</div><div class="ev" data-t="FAT KHO" data-when="2026-12-16 15:30" data-next="KHO FAT"><div class="t">18:30<br><span>20:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙🤍 FAT vs KHO ❤️🖤 - SPL (MD 16)</div><div class="v">📍 Prince Abdullah bin Jalawi Stadium, Al-Hasa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  KHO    15  5  5  5   -6   20
+ 17  FAT    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="SHB NEO" data-when="2026-12-16 15:45" data-next="NEO SHB"><div class="t">18:45<br><span>20:45</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🤍🖤 SHB vs NEO 💙🖤 - SPL (MD 16)</div><div class="v">📍 Al Shabab Club Stadium, Riyadh</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  NEO    15  7  2  6   +5   23
+  9  SHB    14  5  5  4   +6   20
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="FAY NSR" data-when="2026-12-16 18:30" data-next="NSR FAY"><div class="t">21:30<br><span>23:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🧡💙 FAY vs NSR 💛💙 - SPL (MD 16)</div><div class="v">📍 Al Majma&#x27;ah Sports City, Al Majma&#x27;ah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  NSR    15 12  1  2  +18   37
+ 12  FAY    15  3  6  6   -4   15
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2026-12-17">Thu 17 Dec</div><div class="ev" data-t="RIY ITT" data-when="2026-12-17 15:45" data-next="ITT RIY"><div class="t">18:45<br><span>20:45</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🤍❤️ RIY vs ITT 💛🖤 - SPL (MD 16)</div><div class="v">📍 Prince Faisal bin Fahd Stadium, Riyadh</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  ITT    14  8  5  1  +11   29
+ 15  RIY    14  3  4  7  -19   13
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="HIL ABH" data-when="2026-12-17 18:30" data-next="HIL ABH"><div class="t">21:30<br><span>23:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙🤍 HIL vs ABH 💚🤍 - SPL (MD 16)</div><div class="v">📍 Kingdom Arena, Riyadh</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  HIL    14 12  1  1  +28   37
+ 18  ABH    15  0  5 10  -14    5
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2026-12-18">Fri 18 Dec</div><div class="ev" data-t="KHA DIR" data-when="2026-12-18 14:00" data-next="DIR KHA"><div class="t">17:00<br><span>19:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💚💛 KHA vs DIR 🤍💛 - SPL (MD 16)</div><div class="v">📍 Prince Mohamed bin Fahd Stadium, Dammam</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  DIR    15  4  5  6   -6   17
+ 11  KHA    15  3  7  5   -8   16
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="TAA FAI" data-when="2026-12-18 18:30" data-next="FAI TAA"><div class="t">21:30<br><span>23:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💛💙 TAA vs FAI 🤎💛 - SPL (MD 16)</div><div class="v">📍 King Abdullah Sport City, Buraidah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  FAI    15  3  5  7  -10   14
+ 16  TAA    15  1  6  8  -15    9
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2026-12-21">Mon 21 Dec</div><div class="ev" data-t="RIY HIL" data-when="2026-12-21 15:45" data-next=""><div class="t">18:45<br><span>20:45</span></div><div class="b"><div class="n">🤍❤️ RIY vs HIL 💙🤍 - SPL (MD 15)</div><div class="v">📍 Prince Faisal bin Fahd Stadium, Riyadh</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  HIL    14 12  1  1  +28   37
+ 15  RIY    14  3  4  7  -19   13
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="ITT SHB" data-when="2026-12-21 18:30" data-next=""><div class="t">21:30<br><span>23:30</span></div><div class="b"><div class="n">💛🖤 ITT vs SHB 🤍🖤 - SPL (MD 15)</div><div class="v">📍 King Abdullah Sports City, Jeddah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  ITT    14  8  5  1  +11   29
+  9  SHB    14  5  5  4   +6   20
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2026-12-31">Thu 31 Dec</div><div class="ev" data-t="ETT FAY" data-when="2026-12-31 14:10" data-next=""><div class="t">17:10<br><span>19:10</span></div><div class="b"><div class="n">💚❤️ ETT vs FAY 🧡💙 - SPL (MD 17)</div><div class="v">📍 EGO Stadium, Dammam</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ETT    15  6  4  5   -1   22
+ 12  FAY    15  3  6  6   -4   15
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="KHO HAZ" data-when="2026-12-31 16:10" data-next=""><div class="t">19:10<br><span>21:10</span></div><div class="b"><div class="n">❤️🖤 KHO vs HAZ 🧡🖤 - SPL (MD 17)</div><div class="v">📍 Al Hazem Club Stadium, Ar Rass</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  KHO    15  5  5  5   -6   20
+ 14  HAZ    15  3  4  8   -4   13
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="ITT TAA" data-when="2026-12-31 18:30" data-next=""><div class="t">21:30<br><span>23:30</span></div><div class="b"><div class="n">💛🖤 ITT vs TAA 💛💙 - SPL (MD 17)</div><div class="v">📍 King Abdullah Sports City, Jeddah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  ITT    14  8  5  1  +11   29
+ 16  TAA    15  1  6  8  -15    9
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><h2 class="mo" data-month="January 2027">January 2027</h2><div class="day" data-day="2027-01-01">Fri 01 Jan</div><div class="ev" data-t="ABH FAT" data-when="2027-01-01 13:50" data-next=""><div class="t">16:50<br><span>18:50</span></div><div class="b"><div class="n">💚🤍 ABH vs FAT 💙🤍 - SPL (MD 17)</div><div class="v">📍 Prince Sultan bin Abdul Aziz Stadium, Abha</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 17  FAT    15  2  3 10  -17    9
+ 18  ABH    15  0  5 10  -14    5
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="NEO AHL" data-when="2027-01-01 15:00" data-next=""><div class="t">18:00<br><span>20:00</span></div><div class="b"><div class="n">💙🖤 NEO vs AHL 💚🤍 - SPL (MD 17)</div><div class="v">📍 Neom</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  AHL    15 10  1  4  +14   31
+  6  NEO    15  7  2  6   +5   23
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="NSR HIL" data-when="2027-01-01 18:30" data-next=""><div class="t">21:30<br><span>23:30</span></div><div class="b"><div class="n">💛💙 NSR vs HIL 💙🤍 - SPL (MD 17)</div><div class="v">📍 Al-Awwal Park, Riyadh</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  HIL    14 12  1  1  +28   37
+  2  NSR    15 12  1  2  +18   37
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2027-01-02">Sat 02 Jan</div><div class="ev" data-t="FAI RIY" data-when="2027-01-02 14:30" data-next=""><div class="t">17:30<br><span>19:30</span></div><div class="b"><div class="n">🤎💛 FAI vs RIY 🤍❤️ - SPL (MD 17)</div><div class="v">📍 Al Majma&#x27;ah Sports City, Harmah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  FAI    15  3  5  7  -10   14
+ 15  RIY    14  3  4  7  -19   13
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="DIR SHB" data-when="2027-01-02 15:55" data-next=""><div class="t">18:55<br><span>20:55</span></div><div class="b"><div class="n">🤍💛 DIR vs SHB 🤍🖤 - SPL (MD 17)</div><div class="v">📍 Diriyah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  SHB    14  5  5  4   +6   20
+ 10  DIR    15  4  5  6   -6   17
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="QAD KHA" data-when="2027-01-02 18:30" data-next=""><div class="t">21:30<br><span>23:30</span></div><div class="b"><div class="n">❤️💛 QAD vs KHA 💚💛 - SPL (MD 17)</div><div class="v">📍 Prince Saud bin Jalawi Stadium, Khobar</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  QAD    15 11  1  3  +22   34
+ 11  KHA    15  3  7  5   -8   16
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2027-01-07">Thu 07 Jan</div><div class="ev" data-t="FAY NEO" data-when="2027-01-07 14:35" data-next=""><div class="t">17:35<br><span>19:35</span></div><div class="b"><div class="n">🧡💙 FAY vs NEO 💙🖤 - SPL (MD 18)</div><div class="v">📍 Al Majma&#x27;ah Sports City, Al Majma&#x27;ah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  NEO    15  7  2  6   +5   23
+ 12  FAY    15  3  6  6   -4   15
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="KHO ITT" data-when="2027-01-07 16:10" data-next=""><div class="t">19:10<br><span>21:10</span></div><div class="b"><div class="n">❤️🖤 KHO vs ITT 💛🖤 - SPL (MD 18)</div><div class="v">📍 Al Hazem Club Stadium, Ar Rass</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  ITT    14  8  5  1  +11   29
+  8  KHO    15  5  5  5   -6   20
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="FAT NSR" data-when="2027-01-07 18:30" data-next=""><div class="t">21:30<br><span>23:30</span></div><div class="b"><div class="n">💙🤍 FAT vs NSR 💛💙 - SPL (MD 18)</div><div class="v">📍 Prince Abdullah bin Jalawi Stadium, Al-Hasa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  NSR    15 12  1  2  +18   37
+ 17  FAT    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2027-01-08">Fri 08 Jan</div><div class="ev" data-t="FAI HIL" data-when="2027-01-08 14:35" data-next=""><div class="t">17:35<br><span>19:35</span></div><div class="b"><div class="n">🤎💛 FAI vs HIL 💙🤍 - SPL (MD 18)</div><div class="v">📍 Al Majma&#x27;ah Sports City, Harmah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  HIL    14 12  1  1  +28   37
+ 13  FAI    15  3  5  7  -10   14
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="KHA TAA" data-when="2027-01-08 15:45" data-next=""><div class="t">18:45<br><span>20:45</span></div><div class="b"><div class="n">💚💛 KHA vs TAA 💛💙 - SPL (MD 18)</div><div class="v">📍 Prince Mohamed bin Fahd Stadium, Dammam</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  KHA    15  3  7  5   -8   16
+ 16  TAA    15  1  6  8  -15    9
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="AHL DIR" data-when="2027-01-08 18:30" data-next=""><div class="t">21:30<br><span>23:30</span></div><div class="b"><div class="n">💚🤍 AHL vs DIR 🤍💛 - SPL (MD 18)</div><div class="v">📍 King Abdullah Sports City, Jeddah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  AHL    15 10  1  4  +14   31
+ 10  DIR    15  4  5  6   -6   17
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2027-01-09">Sat 09 Jan</div><div class="ev" data-t="HAZ ABH" data-when="2027-01-09 13:30" data-next=""><div class="t">16:30<br><span>18:30</span></div><div class="b"><div class="n">🧡🖤 HAZ vs ABH 💚🤍 - SPL (MD 18)</div><div class="v">📍 Al Hazem Club Stadium, Ar Rass</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  HAZ    15  3  4  8   -4   13
+ 18  ABH    15  0  5 10  -14    5
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="RIY ETT" data-when="2027-01-09 16:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🤍❤️ RIY vs ETT 💚❤️ - SPL (MD 18)</div><div class="v">📍 Prince Faisal bin Fahd Stadium, Riyadh</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ETT    15  6  4  5   -1   22
+ 15  RIY    14  3  4  7  -19   13
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="QAD SHB" data-when="2027-01-09 18:30" data-next=""><div class="t">21:30<br><span>23:30</span></div><div class="b"><div class="n">❤️💛 QAD vs SHB 🤍🖤 - SPL (MD 18)</div><div class="v">📍 Prince Saud bin Jalawi Stadium, Khobar</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  QAD    15 11  1  3  +22   34
+  9  SHB    14  5  5  4   +6   20
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2027-01-14">Thu 14 Jan</div><div class="ev" data-t="ABH AHL" data-when="2027-01-14 14:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💚🤍 ABH vs AHL 💚🤍 - SPL (MD 19)</div><div class="v">📍 Prince Sultan bin Abdul Aziz Stadium, Abha</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  AHL    15 10  1  4  +14   31
+ 18  ABH    15  0  5 10  -14    5
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="SHB KHA" data-when="2027-01-14 16:05" data-next=""><div class="t">19:05<br><span>21:05</span></div><div class="b"><div class="n">🤍🖤 SHB vs KHA 💚💛 - SPL (MD 19)</div><div class="v">📍 Al Shabab Club Stadium, Riyadh</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  SHB    14  5  5  4   +6   20
+ 11  KHA    15  3  7  5   -8   16
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="ETT FAT" data-when="2027-01-14 18:30" data-next=""><div class="t">21:30<br><span>23:30</span></div><div class="b"><div class="n">💚❤️ ETT vs FAT 💙🤍 - SPL (MD 19)</div><div class="v">📍 EGO Stadium, Dammam</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ETT    15  6  4  5   -1   22
+ 17  FAT    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2027-01-15">Fri 15 Jan</div><div class="ev" data-t="TAA KHO" data-when="2027-01-15 13:40" data-next=""><div class="t">16:40<br><span>18:40</span></div><div class="b"><div class="n">💛💙 TAA vs KHO ❤️🖤 - SPL (MD 19)</div><div class="v">📍 King Abdullah Sport City, Buraidah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  KHO    15  5  5  5   -6   20
+ 16  TAA    15  1  6  8  -15    9
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="NSR RIY" data-when="2027-01-15 16:05" data-next=""><div class="t">19:05<br><span>21:05</span></div><div class="b"><div class="n">💛💙 NSR vs RIY 🤍❤️ - SPL (MD 19)</div><div class="v">📍 Al-Awwal Park, Riyadh</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  NSR    15 12  1  2  +18   37
+ 15  RIY    14  3  4  7  -19   13
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="ITT QAD" data-when="2027-01-15 18:30" data-next=""><div class="t">21:30<br><span>23:30</span></div><div class="b"><div class="n">💛🖤 ITT vs QAD ❤️💛 - SPL (MD 19)</div><div class="v">📍 King Abdullah Sports City, Jeddah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  QAD    15 11  1  3  +22   34
+  5  ITT    14  8  5  1  +11   29
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2027-01-16">Sat 16 Jan</div><div class="ev" data-t="NEO FAI" data-when="2027-01-16 14:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💙🖤 NEO vs FAI 🤎💛 - SPL (MD 19)</div><div class="v">📍 Neom</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  NEO    15  7  2  6   +5   23
+ 13  FAI    15  3  5  7  -10   14
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="DIR HAZ" data-when="2027-01-16 16:05" data-next=""><div class="t">19:05<br><span>21:05</span></div><div class="b"><div class="n">🤍💛 DIR vs HAZ 🧡🖤 - SPL (MD 19)</div><div class="v">📍 Diriyah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  DIR    15  4  5  6   -6   17
+ 14  HAZ    15  3  4  8   -4   13
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="HIL FAY" data-when="2027-01-16 18:30" data-next=""><div class="t">21:30<br><span>23:30</span></div><div class="b"><div class="n">💙🤍 HIL vs FAY 🧡💙 - SPL (MD 19)</div><div class="v">📍 Kingdom Arena, Riyadh</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  HIL    14 12  1  1  +28   37
+ 12  FAY    15  3  6  6   -4   15
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2027-01-21">Thu 21 Jan</div><div class="ev" data-t="AHL HIL" data-when="2027-01-21 15:55" data-next=""><div class="t">18:55<br><span>20:55</span></div><div class="b"><div class="n">💚🤍 AHL vs HIL 💙🤍 - SPL (MD 20)</div><div class="v">📍 King Abdullah Sports City, Jeddah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  HIL    14 12  1  1  +28   37
+  4  AHL    15 10  1  4  +14   31
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="KHA ABH" data-when="2027-01-21 15:55" data-next=""><div class="t">18:55<br><span>20:55</span></div><div class="b"><div class="n">💚💛 KHA vs ABH 💚🤍 - SPL (MD 20)</div><div class="v">📍 Prince Mohamed bin Fahd Stadium, Dammam</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  KHA    15  3  7  5   -8   16
+ 18  ABH    15  0  5 10  -14    5
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="FAT FAI" data-when="2027-01-21 16:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💙🤍 FAT vs FAI 🤎💛 - SPL (MD 20)</div><div class="v">📍 Prince Abdullah bin Jalawi Stadium, Al-Hasa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  FAI    15  3  5  7  -10   14
+ 17  FAT    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="NSR ETT" data-when="2027-01-21 18:30" data-next=""><div class="t">21:30<br><span>23:30</span></div><div class="b"><div class="n">💛💙 NSR vs ETT 💚❤️ - SPL (MD 20)</div><div class="v">📍 Al-Awwal Park, Riyadh</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  NSR    15 12  1  2  +18   37
+  7  ETT    15  6  4  5   -1   22
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2027-01-22">Fri 22 Jan</div><div class="ev" data-t="FAY TAA" data-when="2027-01-22 13:40" data-next=""><div class="t">16:40<br><span>18:40</span></div><div class="b"><div class="n">🧡💙 FAY vs TAA 💛💙 - SPL (MD 20)</div><div class="v">📍 Al Majma&#x27;ah Sports City, Al Majma&#x27;ah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  FAY    15  3  6  6   -4   15
+ 16  TAA    15  1  6  8  -15    9
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="HAZ ITT" data-when="2027-01-22 16:20" data-next=""><div class="t">19:20<br><span>21:20</span></div><div class="b"><div class="n">🧡🖤 HAZ vs ITT 💛🖤 - SPL (MD 20)</div><div class="v">📍 Al Hazem Club Stadium, Ar Rass</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  ITT    14  8  5  1  +11   29
+ 14  HAZ    15  3  4  8   -4   13
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2027-01-23">Sat 23 Jan</div><div class="ev" data-t="KHO DIR" data-when="2027-01-23 13:40" data-next=""><div class="t">16:40<br><span>18:40</span></div><div class="b"><div class="n">❤️🖤 KHO vs DIR 🤍💛 - SPL (MD 20)</div><div class="v">📍 Al Hazem Club Stadium, Ar Rass</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  KHO    15  5  5  5   -6   20
+ 10  DIR    15  4  5  6   -6   17
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="RIY SHB" data-when="2027-01-23 16:10" data-next=""><div class="t">19:10<br><span>21:10</span></div><div class="b"><div class="n">🤍❤️ RIY vs SHB 🤍🖤 - SPL (MD 20)</div><div class="v">📍 Prince Faisal bin Fahd Stadium, Riyadh</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  SHB    14  5  5  4   +6   20
+ 15  RIY    14  3  4  7  -19   13
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="QAD NEO" data-when="2027-01-23 18:30" data-next=""><div class="t">21:30<br><span>23:30</span></div><div class="b"><div class="n">❤️💛 QAD vs NEO 💙🖤 - SPL (MD 20)</div><div class="v">📍 Prince Saud bin Jalawi Stadium, Khobar</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  QAD    15 11  1  3  +22   34
+  6  NEO    15  7  2  6   +5   23
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="day" data-day="2027-01-28">Thu 28 Jan</div><div class="ev" data-t="FAI QAD" data-when="2027-01-28 13:40" data-next=""><div class="t">16:40<br><span>18:40</span></div><div class="b"><div class="n">🤎💛 FAI vs QAD ❤️💛 - SPL (MD 21)</div><div class="v">📍 Al Majma&#x27;ah Sports City, Harmah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  QAD    15 11  1  3  +22   34
+ 13  FAI    15  3  5  7  -10   14
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="HIL KHA" data-when="2027-01-28 16:15" data-next=""><div class="t">19:15<br><span>21:15</span></div><div class="b"><div class="n">💙🤍 HIL vs KHA 💚💛 - SPL (MD 21)</div><div class="v">📍 Kingdom Arena, Riyadh</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  HIL    14 12  1  1  +28   37
+ 11  KHA    15  3  7  5   -8   16
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div><div class="ev" data-t="AHL KHO" data-when="2027-01-28 18:30" data-next=""><div class="t">21:30<br><span>23:30</span></div><div class="b"><div class="n">💚🤍 AHL vs KHO ❤️🖤 - SPL (MD 21)</div><div class="v">📍 King Abdullah Sports City, Jeddah</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  AHL    15 10  1  4  +14   31
+  8  KHO    15  5  5  5   -6   20
+
+Standings as of 14 Dec 2026, after Matchday 15.</pre></details></div></div>
+<h2>Saudi Pro League table</h2>
+<div class="box"><table><tr><th>#</th><th>Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>Pts</th></tr><tr><td>1</td><td>💙🤍 HIL</td><td>14</td><td>12</td><td>1</td><td>1</td><td>+28</td><td><b>37</b></td></tr><tr><td>2</td><td>💛💙 NSR</td><td>15</td><td>12</td><td>1</td><td>2</td><td>+18</td><td><b>37</b></td></tr><tr><td>3</td><td>❤️💛 QAD</td><td>15</td><td>11</td><td>1</td><td>3</td><td>+22</td><td><b>34</b></td></tr><tr><td>4</td><td>💚🤍 AHL</td><td>15</td><td>10</td><td>1</td><td>4</td><td>+14</td><td><b>31</b></td></tr><tr><td>5</td><td>💛🖤 ITT</td><td>14</td><td>8</td><td>5</td><td>1</td><td>+11</td><td><b>29</b></td></tr><tr><td>6</td><td>💙🖤 NEO</td><td>15</td><td>7</td><td>2</td><td>6</td><td>+5</td><td><b>23</b></td></tr><tr><td>7</td><td>💚❤️ ETT</td><td>15</td><td>6</td><td>4</td><td>5</td><td>-1</td><td><b>22</b></td></tr><tr><td>8</td><td>❤️🖤 KHO</td><td>15</td><td>5</td><td>5</td><td>5</td><td>-6</td><td><b>20</b></td></tr><tr><td>9</td><td>🤍🖤 SHB</td><td>14</td><td>5</td><td>5</td><td>4</td><td>+6</td><td><b>20</b></td></tr><tr><td>10</td><td>🤍💛 DIR</td><td>15</td><td>4</td><td>5</td><td>6</td><td>-6</td><td><b>17</b></td></tr><tr><td>11</td><td>💚💛 KHA</td><td>15</td><td>3</td><td>7</td><td>5</td><td>-8</td><td><b>16</b></td></tr><tr><td>12</td><td>🧡💙 FAY</td><td>15</td><td>3</td><td>6</td><td>6</td><td>-4</td><td><b>15</b></td></tr><tr><td>13</td><td>🤎💛 FAI</td><td>15</td><td>3</td><td>5</td><td>7</td><td>-10</td><td><b>14</b></td></tr><tr><td>14</td><td>🧡🖤 HAZ</td><td>15</td><td>3</td><td>4</td><td>8</td><td>-4</td><td><b>13</b></td></tr><tr><td>15</td><td>🤍❤️ RIY</td><td>14</td><td>3</td><td>4</td><td>7</td><td>-19</td><td><b>13</b></td></tr><tr><td>16</td><td>💛💙 TAA</td><td>15</td><td>1</td><td>6</td><td>8</td><td>-15</td><td><b>9</b></td></tr><tr><td>17</td><td>💙🤍 FAT</td><td>15</td><td>2</td><td>3</td><td>10</td><td>-17</td><td><b>9</b></td></tr><tr><td>18</td><td>💚🤍 ABH</td><td>15</td><td>0</td><td>5</td><td>10</td><td>-14</td><td><b>5</b></td></tr></table>
+<p class="sub" style="margin:8px 0 0">As of 14 Dec 2026, after Matchday 15.</p></div>
+<footer>Finished matches show the before-match table, then the match report and full table · "TBC" means the kick-off time hasn't been set for TV yet, and the date can still move.<br>Unofficial fan-made calendar, not affiliated with the Saudi Pro League or any club.</footer>
+</main>
+<script>
+const norm = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+document.getElementById('q').addEventListener('input', e => {
+  const q = norm(e.target.value.trim());
+  document.querySelectorAll('.ck').forEach(l => {
+    const inp = l.querySelector('input');
+    const hit = !q || norm(l.textContent + ' ' + inp.value).includes(q) || inp.checked;
+    l.classList.toggle('off', !hit);
+  });
+});
+const CLUBS = {"HIL": "💙🤍 Al Hilal", "NSR": "💛💙 Al Nassr", "QAD": "❤️💛 Al Qadsiah", "AHL": "💚🤍 Al Ahli", "ITT": "💛🖤 Al Ittihad", "NEO": "💙🖤 Neom SC", "ETT": "💚❤️ Al Ettifaq", "KHO": "❤️🖤 Al Kholood", "SHB": "🤍🖤 Al Shabab", "DIR": "🤍💛 Al Diriyah", "KHA": "💚💛 Al Khaleej", "FAY": "🧡💙 Al Fayha", "FAI": "🤎💛 Al Faisaly", "HAZ": "🧡🖤 Al Hazem", "RIY": "🤍❤️ Al Riyadh", "TAA": "💛💙 Al Taawoun", "FAT": "💙🤍 Al Fateh", "ABH": "💚🤍 Abha"};
+const SITE = "sultan-gaming.github.io/football-calendars/spl";
+const boxes = [...document.querySelectorAll('.ck input')];
+function feedUrls(path, label) {
+  const https = "https://" + SITE + "/" + path;
+  return '<div class="subrow"><b>' + label + '</b><div class="row">'
+    + '<a class="btn" href="webcal://' + SITE + '/' + path + '">Subscribe (iPhone / Mac)</a>'
+    + '<a class="btn alt" href="https://calendar.google.com/calendar/r?cid=' + encodeURIComponent('webcal://' + SITE + '/' + path) + '">Google</a>'
+    + '<a class="btn alt" href="https://outlook.live.com/calendar/0/addfromweb?url=' + encodeURIComponent(https) + '&name=' + encodeURIComponent('SPL ' + label) + '">Outlook</a>'
+    + '</div></div>';
+}
+// Only the soonest of the picked clubs' next matches is "Next match" (several only if they kick off at the same time).
+function markNext(sel, showAll) {
+  const evs = [...document.querySelectorAll('.ev')];
+  const cand = evs.filter(e => {
+    const nx = (e.dataset.next || '').split(' ').filter(Boolean);
+    return showAll ? nx.includes('ALL') : nx.some(x => sel.includes(x));
+  });
+  const first = cand.map(e => e.dataset.when).sort()[0];
+  evs.forEach(e => {
+    const on = cand.includes(e) && e.dataset.when === first;
+    e.classList.toggle('on', on);
+    const d = e.querySelector('details.nxd'); if (d && d.tagName === 'DETAILS' && !d.classList.contains('keep')) d.open = on;
+  });
+}
+function render() {
+  const sel = boxes.filter(b => b.checked).map(b => b.value);
+  const showAll = sel.length === 0;
+  document.querySelectorAll('.ev').forEach(e => {
+    const t = e.dataset.t.split(' ');
+    e.classList.toggle('hide', !showAll && !t.some(x => sel.includes(x)));
+  });
+  markNext(sel, showAll);
+  document.querySelectorAll('.day').forEach(d => {
+    let n = d.nextElementSibling, any = false;
+    while (n && n.classList.contains('ev')) { if (!n.classList.contains('hide')) any = true; n = n.nextElementSibling; }
+    d.classList.toggle('hide', !any);
+  });
+  document.querySelectorAll('.mo').forEach(m => {
+    let n = m.nextElementSibling, any = false;
+    while (n && !n.classList.contains('mo') && n.id !== 'end') { if (n.classList.contains('ev') && !n.classList.contains('hide')) any = true; n = n.nextElementSibling; }
+    m.classList.toggle('hide', !any);
+  });
+  document.getElementById('fxh').textContent = showAll ? 'Fixtures (all teams)' : 'Fixtures: ' + sel.join(', ');
+  let html = showAll ? feedUrls('spl.ics', 'All Saudi Pro League matches')
+    : sel.map(c => feedUrls('teams/' + c + '.ics', CLUBS[c])).join('');
+  if (sel.length > 1) html += '<p class="sub" style="margin-top:8px">Add each team you picked. Matches between your teams appear in both.</p>';
+  document.getElementById('subs').innerHTML = html;
+  try { localStorage.setItem('spl_teams', sel.join(',')); } catch (e) {}
+  history.replaceState(null, '', sel.length ? '#' + sel.join(',') : location.pathname);
+}
+let start = (location.hash.slice(1) || '').split(',').filter(Boolean);
+if (!start.length) { try { start = (localStorage.getItem('spl_teams') || '').split(',').filter(Boolean); } catch (e) {} }
+boxes.forEach(b => { b.checked = start.includes(b.value); b.addEventListener('change', render); });
+document.getElementById('all').onclick = () => { boxes.forEach(b => b.checked = false); render(); };
+render();
+document.getElementById('share').addEventListener('click', async () => {
+  const url = location.href;
+  if (navigator.share) { try { await navigator.share({title: 'Saudi Pro League Calendar', text: 'Saudi Pro League calendar for your phone', url}); } catch (e) {} return; }
+  try { await navigator.clipboard.writeText(url); } catch (e) {}
+  const c = document.getElementById('copied'); c.style.display = 'block'; setTimeout(() => c.style.display = 'none', 2500);
+});
+</script>
+</body></html>

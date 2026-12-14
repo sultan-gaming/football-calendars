@@ -448,7 +448,7 @@ table{{width:100%;border-collapse:collapse;font-size:13px}}td,th{{padding:4px 3p
 .lg{{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}}.lg a,.lg span{{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--bd);color:var(--tx);background:var(--card)}}.lg .cur{{background:var(--ac);border-color:var(--ac);color:#fff}}
 .srch{{width:100%;padding:10px 12px;font:inherit;font-size:15px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);margin:0 0 8px}}.ck.off{{display:none}}
 </style></head><body><main>
-<nav class="lg"><a href="https://sultan-gaming.github.io/isl-calendar/">🇮🇳 ISL</a><a href="https://sultan-gaming.github.io/laliga-calendar/">🇪🇸 LaLiga</a><a href="https://sultan-gaming.github.io/epl-calendar/">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</a><a href="https://sultan-gaming.github.io/football-calendars/seriea/">🇮🇹 Serie A</a><span class="cur">🇩🇪 Bundesliga</span><a href="https://sultan-gaming.github.io/football-calendars/ligue1/">🇫🇷 Ligue 1</a><a href="https://sultan-gaming.github.io/ucl-calendar/">⭐ Champions League</a><a href="https://sultan-gaming.github.io/ucl-calendar/clubs/">🔍 Clubs</a></nav>
+<nav class="lg"><a href="https://sultan-gaming.github.io/isl-calendar/">🇮🇳 ISL</a><a href="https://sultan-gaming.github.io/laliga-calendar/">🇪🇸 LaLiga</a><a href="https://sultan-gaming.github.io/epl-calendar/">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</a><a href="https://sultan-gaming.github.io/football-calendars/seriea/">🇮🇹 Serie A</a><span class="cur">🇩🇪 Bundesliga</span><a href="https://sultan-gaming.github.io/football-calendars/ligue1/">🇫🇷 Ligue 1</a><a href="https://sultan-gaming.github.io/ucl-calendar/">⭐ Champions League</a><a href="https://sultan-gaming.github.io/football-calendars/uel/">🟠 Europa League</a><a href="https://sultan-gaming.github.io/football-calendars/uecl/">🟢 Conference League</a><a href="https://sultan-gaming.github.io/football-calendars/spl/">🇸🇦 Saudi Pro League</a><a href="https://sultan-gaming.github.io/football-calendars/aclw/">🌏 ACL Elite West</a><a href="https://sultan-gaming.github.io/football-calendars/acle/">🌏 ACL Elite East</a><a href="https://sultan-gaming.github.io/ucl-calendar/clubs/">🔍 Clubs</a></nav>
 <h1>🇩🇪 Bundesliga {SEASON} calendar</h1>
 <p class="sub">All times German time (CET/CEST) · Updated {updated}</p>
 
@@ -470,7 +470,7 @@ table{{width:100%;border-collapse:collapse;font-size:13px}}td,th{{padding:4px 3p
 <h2>Bundesliga table</h2>
 <div class="box"><table><tr><th>#</th><th>Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>Pts</th></tr>{full_rows}</table>
 <p class="sub" style="margin:8px 0 0">As of {AS_OF}.</p></div>
-<footer>Finished matches show the before-match table, then the match report and full table · "TBC" means the kick-off time hasn't been set for TV yet, and the date can still move.<br>Unofficial fan-made calendar, not affiliated with Bundesliga or any club.</footer>
+<footer>Finished matches show the before-match table, then the match report and full table · "TBC" means the kick-off time hasn't been set for TV yet, and the date can still move.<br>Unofficial fan-made calendar, not affiliated with the Bundesliga or any club.</footer>
 </main>
 <script>
 const norm = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
