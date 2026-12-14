@@ -461,7 +461,7 @@ table{{width:100%;border-collapse:collapse;font-size:13px}}td,th{{padding:4px 3p
 <h2>Ligue 1 table</h2>
 <div class="box"><table><tr><th>#</th><th>Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>Pts</th></tr>{full_rows}</table>
 <p class="sub" style="margin:8px 0 0">As of {AS_OF}.</p></div>
-<footer>Finished matches show the before-match table, then the match report and full table · "TBC" means the kick-off time hasn't been set for TV yet, and the date can still move.<br>Unofficial fan-made calendar, not affiliated with the Ligue 1 or any club.</footer>
+<footer>Finished matches show the before-match table, then the match report and full table · "TBC" means the kick-off time hasn't been set for TV yet, and the date can still move.<br>Unofficial fan-made calendar, not affiliated with Ligue 1 or any club.</footer>
 </main>
 <script>
 const norm = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
