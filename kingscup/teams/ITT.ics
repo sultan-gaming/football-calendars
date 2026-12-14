@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//King's Cup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:King's Cup · Al Ittihad
+X-WR-TIMEZONE:Asia/Riyadh
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:King's Cup fixtures with standings\, updated after each matc
+ hday. Add once: it keeps working every season.\nPreview: https://sultan-g
+ aming.github.io/football-calendars/kingscup/
+BEGIN:VEVENT
+UID:kingscup-2026-27-JAB-ITT@claude
+DTSTAMP:20261214T201933Z
+DTSTART:20270111T135000Z
+DTEND:20270111T155000Z
+SUMMARY:❤️💛 JAB vs ITT 💛🖤 - KC (Round of 16)
+LOCATION:Ha'il
+END:VEVENT
+BEGIN:VEVENT
+UID:kingscup-2026-27-ko0-2027-02-01@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+TRANSP:TRANSPARENT
+SUMMARY:👑 KC Quarter-finals · day 1 (ties drawn after the round of 16
+ )
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:kingscup-2026-27-ko1-2027-02-02@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+TRANSP:TRANSPARENT
+SUMMARY:👑 KC Quarter-finals · day 2
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:kingscup-2026-27-ko2-2027-05-04@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+TRANSP:TRANSPARENT
+SUMMARY:👑 KC Semi-finals · day 1
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:kingscup-2026-27-ko3-2027-05-05@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+TRANSP:TRANSPARENT
+SUMMARY:👑 KC Semi-finals · day 2
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+END:VCALENDAR

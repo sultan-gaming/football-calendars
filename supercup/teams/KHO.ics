@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Saudi Super Cup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Saudi Super Cup · Al Kholood
+X-WR-TIMEZONE:Asia/Riyadh
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Saudi Super Cup fixtures with standings\, updated after each
+  matchday. Add once: it keeps working every season.\nPreview: https://sul
+ tan-gaming.github.io/football-calendars/supercup/
+BEGIN:VEVENT
+UID:supercup-2026-27-NSR-KHO@claude
+DTSTAMP:20261214T201933Z
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+SUMMARY:💛💙 NSR vs KHO ❤️🖤 - SSC (Semi-final)
+LOCATION:Jaber Al-Ahmad International Stadium\, Kuwait City
+END:VEVENT
+BEGIN:VEVENT
+UID:supercup-2026-27-ko0-2026-12-23@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:🏆 SSC FINAL · winners of the two semi-finals (kick-off TBC)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+END:VCALENDAR

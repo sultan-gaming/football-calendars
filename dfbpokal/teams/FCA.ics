@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//DFB-Pokal//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DFB-Pokal · FC Augsburg
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:DFB-Pokal fixtures with standings\, updated after each match
+ day. Add once: it keeps working every season.\nPreview: https://sultan-ga
+ ming.github.io/football-calendars/dfbpokal/
+BEGIN:VEVENT
+UID:dfbpokal-2026-27-FCA-FCB@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+TRANSP:TRANSPARENT
+SUMMARY:❤️💚 FCA vs FCB ❤️🤍 - DFB (QF)
+LOCATION:WWK Arena\, Augsburg
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-2026-27-ko0-2027-04-20@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+TRANSP:TRANSPARENT
+SUMMARY:🇩🇪 DFB Semi-finals (20/21 Apr)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:dfbpokal-2026-27-ko1-2027-05-29@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+TRANSP:TRANSPARENT
+SUMMARY:🇩🇪 DFB FINAL · Olympiastadion\, Berlin
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+END:VCALENDAR

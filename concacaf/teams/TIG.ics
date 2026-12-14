@@ -1,0 +1,123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Concacaf Champions Cup//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Concacaf Champions Cup · Tigres UANL
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Concacaf Champions Cup fixtures with standings\, updated aft
+ er each matchday. Add once: it keeps working every season.\nPreview: http
+ s://sultan-gaming.github.io/football-calendars/concacaf/
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko0-2027-02-02@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+TRANSP:TRANSPARENT
+SUMMARY:🌎 CCC Round One · week 1 (2–4 Feb\; draw on 21 Dec)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko1-2027-02-09@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+TRANSP:TRANSPARENT
+SUMMARY:🌎 CCC Round One · week 2 (9–11 Feb)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko2-2027-02-16@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+TRANSP:TRANSPARENT
+SUMMARY:🌎 CCC Round One · week 3 (16–18 Feb)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko3-2027-02-23@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+TRANSP:TRANSPARENT
+SUMMARY:🌎 CCC Round One · week 4 (23–25 Feb)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko4-2027-03-09@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:🌎 CCC Round of 16 · 1st legs (9–11 Mar)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko5-2027-03-16@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+TRANSP:TRANSPARENT
+SUMMARY:🌎 CCC Round of 16 · 2nd legs (16–18 Mar)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko6-2027-04-06@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+TRANSP:TRANSPARENT
+SUMMARY:🌎 CCC Quarter-finals · 1st legs (6–8 Apr)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko7-2027-04-13@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+TRANSP:TRANSPARENT
+SUMMARY:🌎 CCC Quarter-finals · 2nd legs (13–15 Apr)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko8-2027-04-27@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+TRANSP:TRANSPARENT
+SUMMARY:🌎 CCC Semi-finals · 1st legs (27–29 Apr)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko9-2027-05-04@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+TRANSP:TRANSPARENT
+SUMMARY:🌎 CCC Semi-finals · 2nd legs (4–6 May)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko10-2027-06-05@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+TRANSP:TRANSPARENT
+SUMMARY:🌎 CCC FINAL (single match)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+END:VCALENDAR

@@ -28,3 +28,17 @@ for promoted clubs, reset TABLE, change SEASON.
 
 ## 4. Publish
 `git add -A && git commit -m "<summary>" && git push origin main`, then check the pages.
+
+## Cup pages (facup, copadelrey, coppaitalia, dfbpokal, coupedefrance, kingscup, supercup, concacaf)
+
+These scripts are "cup mode": no league table (TABLE is all zeros and is never shown), titles use the round name
+(e.g. `- FAC (Round 3)`), and `KNOCKOUT` holds all-day placeholders for later rounds (time `None`).
+Every day:
+1. Add results of finished ties to RESULTS (score string) and a short report in DETAILS. Leave the TABLE alone.
+2. After each draw, add the new ties to FIX as `("YYYY-MM-DD", "HH:MM" UTC or None, HOME, AWAY, "Round name")`,
+   add any new clubs to CLUBS/CITY/COLOUR (reuse the league page's full name and code so the Clubs search merges them),
+   and remove the placeholder line for that round from KNOCKOUT.
+3. When an exact date/time is published for a tie shown as all-day (None), set it (UTC).
+4. Head to head for every club's next match (same as the leagues).
+Known upcoming: Concacaf Champions Cup draw on 21 Dec 2026 (Round One 2–25 Feb); MLS Cup winner and one Caribbean club still to be added.
+Coppa Italia round of 16 already played before this page existed: Inter 1-0 Genoa; Como v Cremonese and Juventus v Sassuolo (1–3 Dec) — add those results.

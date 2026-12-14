@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Coppa Italia//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coppa Italia · Palermo
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Coppa Italia fixtures with standings\, updated after each ma
+ tchday. Add once: it keeps working every season.\nPreview: https://sultan
+ -gaming.github.io/football-calendars/coppaitalia/
+BEGIN:VEVENT
+UID:coppaitalia-2026-27-BOL-PAL@claude
+DTSTAMP:20261214T201933Z
+DTSTART:20261215T200000Z
+DTEND:20261215T220000Z
+SUMMARY:❤️💙 BOL vs PAL 🩷🖤 - CI (R16)
+LOCATION:Stadio Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitalia-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:🇮🇹 CI Quarter-finals (3–10 Feb · Inter v Bologna/Palermo
+ \, Milan/Monza v Como/Cremonese\, Roma/Verona v Juventus/Sassuolo\, Atala
+ nta/Udinese v Napoli/Fiorentina)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitalia-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:🇮🇹 CI Semi-finals · 1st legs
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitalia-2026-27-ko2-2027-03-24@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+TRANSP:TRANSPARENT
+SUMMARY:🇮🇹 CI Semi-finals · 2nd legs
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coppaitalia-2026-27-ko3-2027-05-19@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+TRANSP:TRANSPARENT
+SUMMARY:🇮🇹 CI FINAL · Stadio Olimpico\, Rome
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+END:VCALENDAR

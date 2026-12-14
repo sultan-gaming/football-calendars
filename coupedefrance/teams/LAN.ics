@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Coupe de France//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Coupe de France · Lannion
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
+  matchday. Add once: it keeps working every season.\nPreview: https://sul
+ tan-gaming.github.io/football-calendars/coupedefrance/
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-LAN-LMA@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:🤍🤍 LAN vs LMA 💛❤️ - CDF (R64)
+LOCATION:Lannion
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-ko0-2027-01-09@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-ko1-2027-02-03@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+TRANSP:TRANSPARENT
+SUMMARY:🇫🇷 CDF Round of 16
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-ko2-2027-03-03@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:🇫🇷 CDF Quarter-finals
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-ko3-2027-04-21@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+TRANSP:TRANSPARENT
+SUMMARY:🇫🇷 CDF Semi-finals
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-ko4-2027-05-15@claude
+DTSTAMP:20261214T201933Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+TRANSP:TRANSPARENT
+SUMMARY:🇫🇷 CDF FINAL
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+END:VCALENDAR
