@@ -4,9 +4,7 @@ Every competition lives here: `scripts/make_<comp>.py` writes `<comp>/<comp>.ics
 and `<comp>/index.html`. Competition-specific notes: `docs/isl/`, `docs/laliga/`, `docs/epl/`, `docs/ucl/`.
 The Clubs search page is `scripts/make_clubs.py` -> `clubs/index.html`.
 
-**After every rebuild, run `sh scripts/mirror_old_links.sh`.** ISL, LaLiga, Premier League and Champions League
-used to live in their own repositories; people subscribed to those old links, so the script copies the fresh
-feeds there. Never edit those old repositories by hand and never delete them.
+ISL, LaLiga, Premier League and Champions League used to have their own repositories; those were deleted (Dec 2026). Everything is here now.
 
 # Daily update routine (all competitions in this repository)
 

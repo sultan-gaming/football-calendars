@@ -27,4 +27,4 @@ Rebuild a league with `python3 scripts/make_<league>.py`. Keep folder and file n
 
 <sub>Unofficial fan-made calendars, not affiliated with any league or club.</sub>
 
-ISL, LaLiga, Premier League and Champions League moved here from their own repositories (Dec 2026). Their old links still work: pages redirect, and calendar feeds are mirrored by `scripts/mirror_old_links.sh`.
+ISL, LaLiga, Premier League and Champions League moved here from their own repositories (Dec 2026). The old repositories were deleted; use the links in this repository.
