@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Ligue 1//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ligue 1 · Le Havre AC
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Ligue 1 fixtures with standings\, updated after each matchda
+ y. Add once: it keeps working every season.\nPreview: https://sultan-gami
+ ng.github.io/football-calendars/ligue1/
+BEGIN:VEVENT
+UID:ligue1-2026-27-PFC-HAC@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270103T161500Z
+DTEND:20270103T181500Z
+SUMMARY:💙🩵 PFC vs HAC 🩵💙 - L1 (MD 15)
+LOCATION:Stade Jean-Bouin\, Paris
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  3  PFC    14  7  3  4   +8   24\n 18  HAC    14  2  2 10  -14 
+    8\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 14 games 
+ (Sunday's results added in tonight's update).
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-NIC-HAC@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270116T194500Z
+DTEND:20270116T214500Z
+SUMMARY:🖤❤️ NIC vs HAC 🩵💙 - L1 (MD 16)
+LOCATION:Allianz Riviera\, Nice
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-HAC-REN@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:🩵💙 HAC vs REN ❤️🖤 - L1 (MD 17)
+LOCATION:Stade Océane\, Le Havre
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-ANG-HAC@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270130T194500Z
+DTEND:20270130T214500Z
+SUMMARY:🖤🤍 ANG vs HAC 🩵💙 - L1 (MD 18)
+LOCATION:Stade Raymond-Kopa\, Angers
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-HAC-TFC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:🩵💙 HAC vs TFC 💜🤍 - L1 (MD 19)
+LOCATION:Stade Océane\, Le Havre
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LOR-HAC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 LOR vs HAC 🩵💙 - L1 (MD 20)
+LOCATION:Stade du Moustoir\, Lorient
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-HAC-OL@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:🩵💙 HAC vs OL 🤍❤️ - L1 (MD 21)
+LOCATION:Stade Océane\, Le Havre
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-STR-HAC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:💙💙 STR vs HAC 🩵💙 - L1 (MD 22)
+LOCATION:Stade de la Meinau\, Strasbourg
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-HAC-NIC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:🩵💙 HAC vs NIC 🖤❤️ - L1 (MD 23)
+LOCATION:Stade Océane\, Le Havre
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-HAC-RCL@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+SUMMARY:🩵💙 HAC vs RCL ❤️💛 - L1 (MD 24)
+LOCATION:Stade Océane\, Le Havre
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-ASM-HAC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:❤️🤍 ASM vs HAC 🩵💙 - L1 (MD 25)
+LOCATION:Stade Louis II\, Monaco
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-HAC-TRO@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+TRANSP:TRANSPARENT
+SUMMARY:🩵💙 HAC vs TRO 💙🤍 - L1 (MD 26)
+LOCATION:Stade Océane\, Le Havre
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-PSG-HAC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:💙❤️ PSG vs HAC 🩵💙 - L1 (MD 27)
+LOCATION:Parc des Princes\, Paris
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-HAC-OM@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+SUMMARY:🩵💙 HAC vs OM 🤍🩵 - L1 (MD 28)
+LOCATION:Stade Océane\, Le Havre
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LMA-HAC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+TRANSP:TRANSPARENT
+SUMMARY:💛❤️ LMA vs HAC 🩵💙 - L1 (MD 29)
+LOCATION:MMArena\, Le Mans
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-HAC-PFC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+TRANSP:TRANSPARENT
+SUMMARY:🩵💙 HAC vs PFC 💙🩵 - L1 (MD 30)
+LOCATION:Stade Océane\, Le Havre
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-REN-HAC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+TRANSP:TRANSPARENT
+SUMMARY:❤️🖤 REN vs HAC 🩵💙 - L1 (MD 31)
+LOCATION:Roazhon Park\, Rennes
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-BRE-HAC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:❤️❤️ BRE vs HAC 🩵💙 - L1 (MD 32)
+LOCATION:Stade Francis-Le Blé\, Brest
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-HAC-LIL@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+TRANSP:TRANSPARENT
+SUMMARY:🩵💙 HAC vs LIL ❤️💙 - L1 (MD 33)
+LOCATION:Stade Océane\, Le Havre
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-AUX-HAC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+TRANSP:TRANSPARENT
+SUMMARY:🤍💙 AUX vs HAC 🩵💙 - L1 (MD 34)
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+END:VCALENDAR

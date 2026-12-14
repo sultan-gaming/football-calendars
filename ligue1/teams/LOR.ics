@@ -1,0 +1,249 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Ligue 1//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ligue 1 · FC Lorient
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Ligue 1 fixtures with standings\, updated after each matchda
+ y. Add once: it keeps working every season.\nPreview: https://sultan-gami
+ ng.github.io/football-calendars/ligue1/
+BEGIN:VEVENT
+UID:ligue1-2026-27-LOR-LIL@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20261213T140000Z
+DTEND:20261213T160000Z
+SUMMARY:🧡🖤 LOR vs LIL ❤️💙 - L1 (MD 14)
+LOCATION:Stade du Moustoir\, Lorient
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  6  LIL    13  6  4  3   +5   22\n 11  LOR    13  5  4  4   +1 
+   19\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 14 games 
+ (Sunday's results added in tonight's update).
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LOR-AUX@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:🧡🖤 LOR vs AUX 🤍💙 - L1 (MD 15)
+LOCATION:Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-OL-LOR@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270117T194500Z
+DTEND:20270117T214500Z
+SUMMARY:🤍❤️ OL vs LOR 🧡🖤 - L1 (MD 16)
+LOCATION:Groupama Stadium\, Lyon
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LOR-OM@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270124T161500Z
+DTEND:20270124T181500Z
+SUMMARY:🧡🖤 LOR vs OM 🤍🩵 - L1 (MD 17)
+LOCATION:Stade du Moustoir\, Lorient
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-REN-LOR@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270131T140000Z
+DTEND:20270131T160000Z
+SUMMARY:❤️🖤 REN vs LOR 🧡🖤 - L1 (MD 18)
+LOCATION:Roazhon Park\, Rennes
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LOR-LMA@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 LOR vs LMA 💛❤️ - L1 (MD 19)
+LOCATION:Stade du Moustoir\, Lorient
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LOR-HAC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 LOR vs HAC 🩵💙 - L1 (MD 20)
+LOCATION:Stade du Moustoir\, Lorient
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LIL-LOR@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:❤️💙 LIL vs LOR 🧡🖤 - L1 (MD 21)
+LOCATION:Stade Pierre-Mauroy\, Lille
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LOR-ANG@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 LOR vs ANG 🖤🤍 - L1 (MD 22)
+LOCATION:Stade du Moustoir\, Lorient
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-TRO-LOR@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 TRO vs LOR 🧡🖤 - L1 (MD 23)
+LOCATION:Stade de l'Aube\, Troyes
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-PFC-LOR@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+SUMMARY:💙🩵 PFC vs LOR 🧡🖤 - L1 (MD 24)
+LOCATION:Stade Jean-Bouin\, Paris
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LOR-NIC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 LOR vs NIC 🖤❤️ - L1 (MD 25)
+LOCATION:Stade du Moustoir\, Lorient
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-BRE-LOR@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+TRANSP:TRANSPARENT
+SUMMARY:❤️❤️ BRE vs LOR 🧡🖤 - L1 (MD 26)
+LOCATION:Stade Francis-Le Blé\, Brest
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LOR-RCL@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 LOR vs RCL ❤️💛 - L1 (MD 27)
+LOCATION:Stade du Moustoir\, Lorient
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-AUX-LOR@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+SUMMARY:🤍💙 AUX vs LOR 🧡🖤 - L1 (MD 28)
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LOR-PSG@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 LOR vs PSG 💙❤️ - L1 (MD 29)
+LOCATION:Stade du Moustoir\, Lorient
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-ASM-LOR@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+TRANSP:TRANSPARENT
+SUMMARY:❤️🤍 ASM vs LOR 🧡🖤 - L1 (MD 30)
+LOCATION:Stade Louis II\, Monaco
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LOR-STR@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 LOR vs STR 💙💙 - L1 (MD 31)
+LOCATION:Stade du Moustoir\, Lorient
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-TFC-LOR@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:💜🤍 TFC vs LOR 🧡🖤 - L1 (MD 32)
+LOCATION:Stadium de Toulouse\, Toulouse
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LOR-OL@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 LOR vs OL 🤍❤️ - L1 (MD 33)
+LOCATION:Stade du Moustoir\, Lorient
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-OM-LOR@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+TRANSP:TRANSPARENT
+SUMMARY:🤍🩵 OM vs LOR 🧡🖤 - L1 (MD 34)
+LOCATION:Vélodrome\, Marseille
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+END:VCALENDAR

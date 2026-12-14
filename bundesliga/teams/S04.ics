@@ -1,0 +1,249 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Bundesliga//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bundesliga · Schalke 04
+X-WR-TIMEZONE:Europe/Berlin
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Bundesliga fixtures with standings\, updated after each matc
+ hday. Add once: it keeps working every season.\nPreview: https://sultan-g
+ aming.github.io/football-calendars/bundesliga/
+BEGIN:VEVENT
+UID:bundesliga-2026-27-S04-BMG@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20261220T183000Z
+DTEND:20261220T203000Z
+SUMMARY:💙💙 S04 vs BMG 🤍💚 - BL (MD 14)
+LOCATION:Veltins-Arena\, Gelsenkirchen
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n 16  S04    13  2  4  7  -12   10\n 18  BMG    13  1  3  9  -16 
+    6\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 13 games 
+ (Sunday's results added in tonight's update).
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-SGE-S04@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270109T143000Z
+DTEND:20270109T163000Z
+SUMMARY:🖤🤍 SGE vs S04 💙💙 - BL (MD 15)
+LOCATION:Deutsche Bank Park\, Frankfurt
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-S04-SVW@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270114T193000Z
+DTEND:20270114T213000Z
+SUMMARY:💙💙 S04 vs SVW 💚🤍 - BL (MD 16)
+LOCATION:Veltins-Arena\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-B04-S04@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270117T163000Z
+DTEND:20270117T183000Z
+SUMMARY:❤️🖤 B04 vs S04 💙💙 - BL (MD 17)
+LOCATION:BayArena\, Leverkusen
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-S04-FCA@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270123T143000Z
+DTEND:20270123T163000Z
+SUMMARY:💙💙 S04 vs FCA ❤️💚 - BL (MD 18)
+LOCATION:Veltins-Arena\, Gelsenkirchen
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-FCB-S04@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+TRANSP:TRANSPARENT
+SUMMARY:❤️🤍 FCB vs S04 💙💙 - BL (MD 19)
+LOCATION:Allianz Arena\, Munich
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-S04-FCU@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:💙💙 S04 vs FCU ❤️💛 - BL (MD 20)
+LOCATION:Veltins-Arena\, Gelsenkirchen
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-SVE-S04@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:🤍🖤 SVE vs S04 💙💙 - BL (MD 21)
+LOCATION:Ursapharm-Arena\, Spiesen-Elversberg
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-S04-SCF@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:💙💙 S04 vs SCF 🖤❤️ - BL (MD 22)
+LOCATION:Veltins-Arena\, Gelsenkirchen
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-M05-S04@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:❤️❤️ M05 vs S04 💙💙 - BL (MD 23)
+LOCATION:Mewa Arena\, Mainz
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-S04-KOE@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+TRANSP:TRANSPARENT
+SUMMARY:💙💙 S04 vs KOE ❤️🤍 - BL (MD 24)
+LOCATION:Veltins-Arena\, Gelsenkirchen
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-RBL-S04@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:🤍❤️ RBL vs S04 💙💙 - BL (MD 25)
+LOCATION:Red Bull Arena\, Leipzig
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-S04-TSG@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+SUMMARY:💙💙 S04 vs TSG 💙🤍 - BL (MD 26)
+LOCATION:Veltins-Arena\, Gelsenkirchen
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-VFB-S04@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:🤍❤️ VFB vs S04 💙💙 - BL (MD 27)
+LOCATION:MHPArena\, Stuttgart
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-S04-SCP@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+TRANSP:TRANSPARENT
+SUMMARY:💙💙 S04 vs SCP 💙🖤 - BL (MD 28)
+LOCATION:Veltins-Arena\, Gelsenkirchen
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-BVB-S04@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:💛🖤 BVB vs S04 💙💙 - BL (MD 29)
+LOCATION:Signal Iduna Park\, Dortmund
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-S04-HSV@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+SUMMARY:💙💙 S04 vs HSV 🤍💙 - BL (MD 30)
+LOCATION:Veltins-Arena\, Gelsenkirchen
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-BMG-S04@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+TRANSP:TRANSPARENT
+SUMMARY:🤍💚 BMG vs S04 💙💙 - BL (MD 31)
+LOCATION:Borussia-Park\, Mönchengladbach
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-S04-SGE@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+TRANSP:TRANSPARENT
+SUMMARY:💙💙 S04 vs SGE 🖤🤍 - BL (MD 32)
+LOCATION:Veltins-Arena\, Gelsenkirchen
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-SVW-S04@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+TRANSP:TRANSPARENT
+SUMMARY:💚🤍 SVW vs S04 💙💙 - BL (MD 33)
+LOCATION:Weserstadion\, Bremen
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:bundesliga-2026-27-S04-B04@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+TRANSP:TRANSPARENT
+SUMMARY:💙💙 S04 vs B04 ❤️🖤 - BL (MD 34)
+LOCATION:Veltins-Arena\, Gelsenkirchen
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+END:VCALENDAR

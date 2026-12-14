@@ -1,0 +1,277 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Serie A//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Serie A · Sassuolo
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Serie A fixtures with standings\, updated after each matchda
+ y. Add once: it keeps working every season.\nPreview: https://sultan-gami
+ ng.github.io/football-calendars/seriea/
+BEGIN:VEVENT
+UID:seriea-2026-27-SAS-PAR@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20261219T140000Z
+DTEND:20261219T160000Z
+SUMMARY:💚🖤 SAS vs PAR 💛💙 - SA (MD 16)
+LOCATION:Mapei Stadium\, Reggio Emilia
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n 17  SAS    15  3  3  9  -15   12\n 20  PAR    14  2  2 10  -16 
+    8\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 15 games 
+ (Sunday's results added in tonight's update).
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-INT-SAS@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270103T113000Z
+DTEND:20270103T133000Z
+SUMMARY:💙🖤 INT vs SAS 💚🖤 - SA (MD 17)
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-SAS-UDI@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270107T173000Z
+DTEND:20270107T193000Z
+SUMMARY:💚🖤 SAS vs UDI 🖤🤍 - SA (MD 18)
+LOCATION:Mapei Stadium\, Reggio Emilia
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-CAG-SAS@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270111T173000Z
+DTEND:20270111T193000Z
+SUMMARY:❤️💙 CAG vs SAS 💚🖤 - SA (MD 19)
+LOCATION:Unipol Domus\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-SAS-MON@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:💚🖤 SAS vs MON ❤️🤍 - SA (MD 20)
+LOCATION:Mapei Stadium\, Reggio Emilia
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-FIO-SAS@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:💜🤍 FIO vs SAS 💚🖤 - SA (MD 21)
+LOCATION:Stadio Franchi\, Florence
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-SAS-COM@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:💚🖤 SAS vs COM 💙🤍 - SA (MD 22)
+LOCATION:Mapei Stadium\, Reggio Emilia
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-JUV-SAS@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+TRANSP:TRANSPARENT
+SUMMARY:🤍🖤 JUV vs SAS 💚🖤 - SA (MD 23)
+LOCATION:Allianz Stadium\, Turin
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-TOR-SAS@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:🤎🤍 TOR vs SAS 💚🖤 - SA (MD 24)
+LOCATION:Stadio Olimpico Grande Torino\, Turin
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-SAS-ROM@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:💚🖤 SAS vs ROM ❤️🧡 - SA (MD 25)
+LOCATION:Mapei Stadium\, Reggio Emilia
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-PAR-SAS@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:💛💙 PAR vs SAS 💚🖤 - SA (MD 26)
+LOCATION:Stadio Tardini\, Parma
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-SAS-BOL@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:💚🖤 SAS vs BOL ❤️💙 - SA (MD 27)
+LOCATION:Mapei Stadium\, Reggio Emilia
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-MIL-SAS@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:❤️🖤 MIL vs SAS 💚🖤 - SA (MD 28)
+LOCATION:San Siro\, Milan
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-SAS-CAG@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:💚🖤 SAS vs CAG ❤️💙 - SA (MD 29)
+LOCATION:Mapei Stadium\, Reggio Emilia
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-SAS-ATA@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:💚🖤 SAS vs ATA 🖤💙 - SA (MD 30)
+LOCATION:Mapei Stadium\, Reggio Emilia
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-NAP-SAS@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:🩵🩵 NAP vs SAS 💚🖤 - SA (MD 31)
+LOCATION:Stadio Maradona\, Naples
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-SAS-LEC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:💚🖤 SAS vs LEC 💛❤️ - SA (MD 32)
+LOCATION:Mapei Stadium\, Reggio Emilia
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-GEN-SAS@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:💙❤️ GEN vs SAS 💚🖤 - SA (MD 33)
+LOCATION:Stadio Ferraris\, Genoa
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-SAS-FRO@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:💚🖤 SAS vs FRO 💛💙 - SA (MD 34)
+LOCATION:Mapei Stadium\, Reggio Emilia
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-LAZ-SAS@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+TRANSP:TRANSPARENT
+SUMMARY:🩵🤍 LAZ vs SAS 💚🖤 - SA (MD 35)
+LOCATION:Stadio Olimpico\, Rome
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-SAS-VEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:💚🖤 SAS vs VEN 🖤🧡 - SA (MD 36)
+LOCATION:Mapei Stadium\, Reggio Emilia
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-UDI-SAS@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:🖤🤍 UDI vs SAS 💚🖤 - SA (MD 37)
+LOCATION:Bluenergy Stadium\, Udine
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-SAS-INT@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:💚🖤 SAS vs INT 💙🖤 - SA (MD 38)
+LOCATION:Mapei Stadium\, Reggio Emilia
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+END:VCALENDAR

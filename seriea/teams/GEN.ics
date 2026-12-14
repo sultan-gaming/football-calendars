@@ -1,0 +1,285 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Serie A//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Serie A · Genoa
+X-WR-TIMEZONE:Europe/Rome
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Serie A fixtures with standings\, updated after each matchda
+ y. Add once: it keeps working every season.\nPreview: https://sultan-gami
+ ng.github.io/football-calendars/seriea/
+BEGIN:VEVENT
+UID:seriea-2026-27-ATA-GEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20261214T173000Z
+DTEND:20261214T193000Z
+SUMMARY:🖤💙 ATA vs GEN 💙❤️ - SA (MD 15)
+LOCATION:Gewiss Stadium\, Bergamo
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n 10  ATA    14  5  4  5   -2   19\n 11  GEN    14  5  2  7   -7 
+   17\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 15 games 
+ (Sunday's results added in tonight's update).
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-GEN-UDI@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+SUMMARY:💙❤️ GEN vs UDI 🖤🤍 - SA (MD 16)
+LOCATION:Stadio Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-CAG-GEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270102T113000Z
+DTEND:20270102T133000Z
+SUMMARY:❤️💙 CAG vs GEN 💙❤️ - SA (MD 17)
+LOCATION:Unipol Domus\, Cagliari
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-GEN-MON@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270105T173000Z
+DTEND:20270105T193000Z
+SUMMARY:💙❤️ GEN vs MON ❤️🤍 - SA (MD 18)
+LOCATION:Stadio Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-BOL-GEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270109T194500Z
+DTEND:20270109T214500Z
+SUMMARY:❤️💙 BOL vs GEN 💙❤️ - SA (MD 19)
+LOCATION:Stadio Dall'Ara\, Bologna
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-JUV-GEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+TRANSP:TRANSPARENT
+SUMMARY:🤍🖤 JUV vs GEN 💙❤️ - SA (MD 20)
+LOCATION:Allianz Stadium\, Turin
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-GEN-PAR@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+TRANSP:TRANSPARENT
+SUMMARY:💙❤️ GEN vs PAR 💛💙 - SA (MD 21)
+LOCATION:Stadio Ferraris\, Genoa
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-GEN-LEC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+TRANSP:TRANSPARENT
+SUMMARY:💙❤️ GEN vs LEC 💛❤️ - SA (MD 22)
+LOCATION:Stadio Ferraris\, Genoa
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-VEN-GEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+TRANSP:TRANSPARENT
+SUMMARY:🖤🧡 VEN vs GEN 💙❤️ - SA (MD 23)
+LOCATION:Stadio Penzo\, Venice
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-GEN-ATA@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+TRANSP:TRANSPARENT
+SUMMARY:💙❤️ GEN vs ATA 🖤💙 - SA (MD 24)
+LOCATION:Stadio Ferraris\, Genoa
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-MIL-GEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+TRANSP:TRANSPARENT
+SUMMARY:❤️🖤 MIL vs GEN 💙❤️ - SA (MD 25)
+LOCATION:San Siro\, Milan
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-GEN-LAZ@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+TRANSP:TRANSPARENT
+SUMMARY:💙❤️ GEN vs LAZ 🩵🤍 - SA (MD 26)
+LOCATION:Stadio Ferraris\, Genoa
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-MON-GEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+TRANSP:TRANSPARENT
+SUMMARY:❤️🤍 MON vs GEN 💙❤️ - SA (MD 27)
+LOCATION:U-Power Stadium\, Monza
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-GEN-ROM@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+TRANSP:TRANSPARENT
+SUMMARY:💙❤️ GEN vs ROM ❤️🧡 - SA (MD 28)
+LOCATION:Stadio Ferraris\, Genoa
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-FIO-GEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+TRANSP:TRANSPARENT
+SUMMARY:💜🤍 FIO vs GEN 💙❤️ - SA (MD 29)
+LOCATION:Stadio Franchi\, Florence
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-GEN-INT@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+TRANSP:TRANSPARENT
+SUMMARY:💙❤️ GEN vs INT 💙🖤 - SA (MD 30)
+LOCATION:Stadio Ferraris\, Genoa
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-FRO-GEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+TRANSP:TRANSPARENT
+SUMMARY:💛💙 FRO vs GEN 💙❤️ - SA (MD 31)
+LOCATION:Stadio Stirpe\, Frosinone
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-TOR-GEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+TRANSP:TRANSPARENT
+SUMMARY:🤎🤍 TOR vs GEN 💙❤️ - SA (MD 32)
+LOCATION:Stadio Olimpico Grande Torino\, Turin
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-GEN-SAS@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+TRANSP:TRANSPARENT
+SUMMARY:💙❤️ GEN vs SAS 💚🖤 - SA (MD 33)
+LOCATION:Stadio Ferraris\, Genoa
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-UDI-GEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+TRANSP:TRANSPARENT
+SUMMARY:🖤🤍 UDI vs GEN 💙❤️ - SA (MD 34)
+LOCATION:Bluenergy Stadium\, Udine
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-GEN-CAG@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+TRANSP:TRANSPARENT
+SUMMARY:💙❤️ GEN vs CAG ❤️💙 - SA (MD 35)
+LOCATION:Stadio Ferraris\, Genoa
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-NAP-GEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:🩵🩵 NAP vs GEN 💙❤️ - SA (MD 36)
+LOCATION:Stadio Maradona\, Naples
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-GEN-BOL@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:💙❤️ GEN vs BOL ❤️💙 - SA (MD 37)
+LOCATION:Stadio Ferraris\, Genoa
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-COM-GEN@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 COM vs GEN 💙❤️ - SA (MD 38)
+LOCATION:Stadio Sinigaglia\, Como
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+END:VCALENDAR

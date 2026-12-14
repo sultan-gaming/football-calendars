@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Serie A 2026-27 calendar</title>
+<style>
+:root{--bg:#f4f4f2;--card:#fff;--tx:#1a1a1a;--mu:#666;--bd:#e2e2de;--ac:#0a3c8c;--pre:#f1f1ee}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--card:#1e1e1e;--tx:#eee;--mu:#9a9a9a;--bd:#2c2c2c;--ac:#6fa0ff;--pre:#262626}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+main{max-width:600px;margin:auto;padding:20px 14px 40px}h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:24px 0 4px}
+.sub{color:var(--mu);font-size:13px;margin:0 0 12px}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin:12px 0}
+.q{font-weight:700;margin:0 0 8px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ck{display:flex;gap:8px;align-items:center;font-size:14px;padding:6px 8px;border:1px solid var(--bd);border-radius:8px;cursor:pointer}
+.ck input{width:18px;height:18px;accent-color:var(--ac)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{display:inline-block;padding:8px 12px;border-radius:10px;background:var(--ac);color:#fff;text-decoration:none;font-weight:600;font-size:13px;border:0;font-family:inherit;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.subrow{border-top:1px solid var(--bd);padding:10px 0 2px;margin-top:10px}.subrow b{display:block;margin-bottom:6px}
+.once{border-color:var(--ac);font-size:14px}
+.day{font-size:12px;color:var(--mu);font-weight:600;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.ev{display:flex;gap:12px;background:var(--card);border:1px solid var(--bd);border-left:4px solid var(--bd);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.ev.hl{border-left-color:var(--ac)}.t{font-size:13px;font-weight:600;min-width:44px}.t span{color:var(--mu);font-weight:400}
+.b{flex:1;min-width:0}.n{font-weight:600}.v{font-size:13px;color:var(--mu)}
+.tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;display:inline-block;margin-bottom:4px}
+.tag.next{background:#e1e9f8;color:#0a3c8c}.tag.done{background:#e6e6e3;color:#444}
+summary{cursor:pointer;font-size:13px;color:var(--ac);margin-top:6px}
+pre{font:11.5px/1.5 ui-monospace,Menlo,monospace;background:var(--pre);padding:10px;border-radius:8px;overflow-x:auto;margin:6px 0 0}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:4px 3px;text-align:right;border-bottom:1px solid var(--bd)}td:nth-child(2),th:nth-child(2){text-align:left}
+.hide{display:none}.ev .nxt,.ev .nxd{display:none}.ev.on .nxt{display:inline-block}.ev.on .nxd{display:block}.ev.on{border-left-color:var(--ac)}footer{color:var(--mu);font-size:12px;margin-top:28px}
+.lg{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}.lg a,.lg span{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--bd);color:var(--tx);background:var(--card)}.lg .cur{background:var(--ac);border-color:var(--ac);color:#fff}
+.srch{width:100%;padding:10px 12px;font:inherit;font-size:15px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);margin:0 0 8px}.ck.off{display:none}
+</style></head><body><main>
+<nav class="lg"><a href="https://sultan-gaming.github.io/isl-calendar/">🇮🇳 ISL</a><a href="https://sultan-gaming.github.io/laliga-calendar/">🇪🇸 LaLiga</a><a href="https://sultan-gaming.github.io/epl-calendar/">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</a><span class="cur">🇮🇹 Serie A</span><a href="https://sultan-gaming.github.io/football-calendars/bundesliga/">🇩🇪 Bundesliga</a><a href="https://sultan-gaming.github.io/football-calendars/ligue1/">🇫🇷 Ligue 1</a><a href="https://sultan-gaming.github.io/ucl-calendar/">⭐ Champions League</a><a href="https://sultan-gaming.github.io/ucl-calendar/clubs/">🔍 Clubs</a></nav>
+<h1>🇮🇹 Serie A 2026-27 calendar</h1>
+<p class="sub">All times Italy time (CET/CEST) · Updated 14 Dec 2026, 20:52 CET</p>
+
+<div class="box">
+<p class="q">Which team's calendar do you want?</p>
+<input id="q" class="srch" type="search" placeholder="🔍 Search clubs…" autocomplete="off">
+<div class="grid"><label class="ck"><input type="checkbox" value="MIL"><span>❤️🖤 AC Milan</span></label><label class="ck"><input type="checkbox" value="ROM"><span>❤️🧡 AS Roma</span></label><label class="ck"><input type="checkbox" value="ATA"><span>🖤💙 Atalanta</span></label><label class="ck"><input type="checkbox" value="BOL"><span>❤️💙 Bologna</span></label><label class="ck"><input type="checkbox" value="CAG"><span>❤️💙 Cagliari</span></label><label class="ck"><input type="checkbox" value="COM"><span>💙🤍 Como</span></label><label class="ck"><input type="checkbox" value="FIO"><span>💜🤍 Fiorentina</span></label><label class="ck"><input type="checkbox" value="FRO"><span>💛💙 Frosinone</span></label><label class="ck"><input type="checkbox" value="GEN"><span>💙❤️ Genoa</span></label><label class="ck"><input type="checkbox" value="INT"><span>💙🖤 Inter</span></label><label class="ck"><input type="checkbox" value="JUV"><span>🤍🖤 Juventus</span></label><label class="ck"><input type="checkbox" value="LAZ"><span>🩵🤍 Lazio</span></label><label class="ck"><input type="checkbox" value="LEC"><span>💛❤️ Lecce</span></label><label class="ck"><input type="checkbox" value="MON"><span>❤️🤍 Monza</span></label><label class="ck"><input type="checkbox" value="NAP"><span>🩵🩵 Napoli</span></label><label class="ck"><input type="checkbox" value="PAR"><span>💛💙 Parma</span></label><label class="ck"><input type="checkbox" value="SAS"><span>💚🖤 Sassuolo</span></label><label class="ck"><input type="checkbox" value="TOR"><span>🤎🤍 Torino</span></label><label class="ck"><input type="checkbox" value="UDI"><span>🖤🤍 Udinese</span></label><label class="ck"><input type="checkbox" value="VEN"><span>🖤🧡 Venezia</span></label></div>
+<div class="row"><button class="btn alt" type="button" id="all">Show all matches</button></div>
+<div id="subs"></div>
+</div>
+
+<div class="box once">✅ <b>Add it once, and that's it.</b> The same link keeps working every season. Kick-off times and next season's fixtures appear automatically.</div>
+<div class="row"><button class="btn alt" id="share" type="button">📤 Share</button>
+<a class="btn alt" href="https://wa.me/?text=%E2%9A%BD%20Serie%20A%20calendar%20for%20your%20phone%3A%20pick%20your%20team%28s%29%2C%20kit%20colours%2C%20standings%20and%20head%20to%20head%2C%20updated%20automatically%20after%20every%20matchday.%20Add%20it%20once%20%F0%9F%91%89%20https%3A//sultan-gaming.github.io/football-calendars/seriea/">WhatsApp</a></div>
+<p class="sub" id="copied" style="display:none;margin-top:8px">✅ Link copied</p>
+
+<h2 id="fxh">Fixtures</h2>
+<h2 class="mo" data-month="December 2026">December 2026</h2><div class="day" data-day="2026-12-13">Sun 13 Dec</div><div class="ev" data-t="LAZ ROM" data-when="2026-12-13 11:30" data-next="LAZ ROM ALL"><div class="t">12:30<br><span>14:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🩵🤍 LAZ vs ROM ❤️🧡 - SA (MD 15)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+  2  ROM    14 10  3  1  +28   33
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="INT TOR" data-when="2026-12-13 14:00" data-next="INT TOR"><div class="t">15:00<br><span>17:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙🖤 INT vs TOR 🤎🤍 - SA (MD 15)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="PAR FIO" data-when="2026-12-13 17:00" data-next="FIO PAR"><div class="t">18:00<br><span>20:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💛💙 PAR vs FIO 💜🤍 - SA (MD 15)</div><div class="v">📍 Stadio Tardini, Parma</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 16  FIO    14  3  3  8  -10   12
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="NAP MIL" data-when="2026-12-13 19:45" data-next="MIL NAP"><div class="t">20:45<br><span>22:45</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🩵🩵 NAP vs MIL ❤️🖤 - SA (MD 15)</div><div class="v">📍 Stadio Maradona, Naples</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+  9  NAP    14  5  4  5   +4   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2026-12-14">Mon 14 Dec</div><div class="ev" data-t="ATA GEN" data-when="2026-12-14 17:30" data-next="ATA GEN"><div class="t">18:30<br><span>20:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🖤💙 ATA vs GEN 💙❤️ - SA (MD 15)</div><div class="v">📍 Gewiss Stadium, Bergamo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  ATA    14  5  4  5   -2   19
+ 11  GEN    14  5  2  7   -7   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="JUV MON" data-when="2026-12-14 19:45" data-next="JUV MON"><div class="t">20:45<br><span>22:45</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🤍🖤 JUV vs MON ❤️🤍 - SA (MD 15)</div><div class="v">📍 Allianz Stadium, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2026-12-18">Fri 18 Dec</div><div class="ev" data-t="FRO LAZ" data-when="2026-12-18 17:30" data-next="FRO"><div class="t">18:30<br><span>20:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💛💙 FRO vs LAZ 🩵🤍 - SA (MD 16)</div><div class="v">📍 Stadio Stirpe, Frosinone</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+  6  FRO    15  8  3  4   +9   27
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LEC INT" data-when="2026-12-18 19:45" data-next="LEC"><div class="t">20:45<br><span>22:45</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💛❤️ LEC vs INT 💙🖤 - SA (MD 16)</div><div class="v">📍 Stadio Via del Mare, Lecce</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2026-12-19">Sat 19 Dec</div><div class="ev" data-t="SAS PAR" data-when="2026-12-19 14:00" data-next="SAS"><div class="t">15:00<br><span>17:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💚🖤 SAS vs PAR 💛💙 - SA (MD 16)</div><div class="v">📍 Mapei Stadium, Reggio Emilia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 17  SAS    15  3  3  9  -15   12
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MIL COM" data-when="2026-12-19 17:00" data-next="COM"><div class="t">18:00<br><span>20:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">❤️🖤 MIL vs COM 💙🤍 - SA (MD 16)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+  5  COM    15 10  2  3  +12   32
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ROM JUV" data-when="2026-12-19 19:45" data-next=""><div class="t">20:45<br><span>22:45</span></div><div class="b"><div class="n">❤️🧡 ROM vs JUV 🤍🖤 - SA (MD 16)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+  7  JUV    14  7  3  4   +8   24
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2026-12-20">Sun 20 Dec</div><div class="ev" data-t="FIO BOL" data-when="2026-12-20 11:30" data-next="BOL"><div class="t">12:30<br><span>14:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💜🤍 FIO vs BOL ❤️💙 - SA (MD 16)</div><div class="v">📍 Stadio Franchi, Florence</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TOR CAG" data-when="2026-12-20 14:00" data-next="CAG"><div class="t">15:00<br><span>17:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🤎🤍 TOR vs CAG ❤️💙 - SA (MD 16)</div><div class="v">📍 Stadio Olimpico Grande Torino, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  CAG    15  5  2  8  -10   17
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VEN MON" data-when="2026-12-20 14:00" data-next="VEN"><div class="t">15:00<br><span>17:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🖤🧡 VEN vs MON ❤️🤍 - SA (MD 16)</div><div class="v">📍 Stadio Penzo, Venice</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  MON    14  4  1  9   -7   13
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="GEN UDI" data-when="2026-12-20 17:00" data-next="UDI"><div class="t">18:00<br><span>20:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙❤️ GEN vs UDI 🖤🤍 - SA (MD 16)</div><div class="v">📍 Stadio Ferraris, Genoa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  GEN    14  5  2  7   -7   17
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ATA NAP" data-when="2026-12-20 19:45" data-next=""><div class="t">20:45<br><span>22:45</span></div><div class="b"><div class="n">🖤💙 ATA vs NAP 🩵🩵 - SA (MD 16)</div><div class="v">📍 Gewiss Stadium, Bergamo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 10  ATA    14  5  4  5   -2   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><h2 class="mo" data-month="January 2027">January 2027</h2><div class="day" data-day="2027-01-02">Sat 02 Jan</div><div class="ev" data-t="CAG GEN" data-when="2027-01-02 11:30" data-next=""><div class="t">12:30<br><span>14:30</span></div><div class="b"><div class="n">❤️💙 CAG vs GEN 💙❤️ - SA (MD 17)</div><div class="v">📍 Unipol Domus, Cagliari</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  GEN    14  5  2  7   -7   17
+ 12  CAG    15  5  2  8  -10   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FIO LAZ" data-when="2027-01-02 14:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">💜🤍 FIO vs LAZ 🩵🤍 - SA (MD 17)</div><div class="v">📍 Stadio Franchi, Florence</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TOR VEN" data-when="2027-01-02 14:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">🤎🤍 TOR vs VEN 🖤🧡 - SA (MD 17)</div><div class="v">📍 Stadio Olimpico Grande Torino, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  TOR    14  4  3  7   -4   15
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ROM FRO" data-when="2027-01-02 17:00" data-next=""><div class="t">18:00<br><span>20:00</span></div><div class="b"><div class="n">❤️🧡 ROM vs FRO 💛💙 - SA (MD 17)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+  6  FRO    15  8  3  4   +9   27
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MON MIL" data-when="2027-01-02 19:45" data-next=""><div class="t">20:45<br><span>22:45</span></div><div class="b"><div class="n">❤️🤍 MON vs MIL ❤️🖤 - SA (MD 17)</div><div class="v">📍 U-Power Stadium, Monza</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-03">Sun 03 Jan</div><div class="ev" data-t="INT SAS" data-when="2027-01-03 11:30" data-next=""><div class="t">12:30<br><span>14:30</span></div><div class="b"><div class="n">💙🖤 INT vs SAS 💚🖤 - SA (MD 17)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="COM LEC" data-when="2027-01-03 14:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">💙🤍 COM vs LEC 💛❤️ - SA (MD 17)</div><div class="v">📍 Stadio Sinigaglia, Como</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="UDI ATA" data-when="2027-01-03 14:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">🖤🤍 UDI vs ATA 🖤💙 - SA (MD 17)</div><div class="v">📍 Bluenergy Stadium, Udine</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  ATA    14  5  4  5   -2   19
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="PAR NAP" data-when="2027-01-03 17:00" data-next=""><div class="t">18:00<br><span>20:00</span></div><div class="b"><div class="n">💛💙 PAR vs NAP 🩵🩵 - SA (MD 17)</div><div class="v">📍 Stadio Tardini, Parma</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BOL JUV" data-when="2027-01-03 19:45" data-next=""><div class="t">20:45<br><span>22:45</span></div><div class="b"><div class="n">❤️💙 BOL vs JUV 🤍🖤 - SA (MD 17)</div><div class="v">📍 Stadio Dall&#x27;Ara, Bologna</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+  8  BOL    15  6  4  5   +2   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-05">Tue 05 Jan</div><div class="ev" data-t="GEN MON" data-when="2027-01-05 17:30" data-next=""><div class="t">18:30<br><span>20:30</span></div><div class="b"><div class="n">💙❤️ GEN vs MON ❤️🤍 - SA (MD 18)</div><div class="v">📍 Stadio Ferraris, Genoa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  GEN    14  5  2  7   -7   17
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VEN ROM" data-when="2027-01-05 17:30" data-next=""><div class="t">18:30<br><span>20:30</span></div><div class="b"><div class="n">🖤🧡 VEN vs ROM ❤️🧡 - SA (MD 18)</div><div class="v">📍 Stadio Penzo, Venice</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MIL FIO" data-when="2027-01-05 19:45" data-next=""><div class="t">20:45<br><span>22:45</span></div><div class="b"><div class="n">❤️🖤 MIL vs FIO 💜🤍 - SA (MD 18)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-06">Wed 06 Jan</div><div class="ev" data-t="JUV TOR" data-when="2027-01-06 11:30" data-next=""><div class="t">12:30<br><span>14:30</span></div><div class="b"><div class="n">🤍🖤 JUV vs TOR 🤎🤍 - SA (MD 18)</div><div class="v">📍 Allianz Stadium, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FRO BOL" data-when="2027-01-06 14:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">💛💙 FRO vs BOL ❤️💙 - SA (MD 18)</div><div class="v">📍 Stadio Stirpe, Frosinone</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+  8  BOL    15  6  4  5   +2   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LEC PAR" data-when="2027-01-06 14:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">💛❤️ LEC vs PAR 💛💙 - SA (MD 18)</div><div class="v">📍 Stadio Via del Mare, Lecce</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  LEC    15  4  1 10  -14   13
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ATA COM" data-when="2027-01-06 17:00" data-next=""><div class="t">18:00<br><span>20:00</span></div><div class="b"><div class="n">🖤💙 ATA vs COM 💙🤍 - SA (MD 18)</div><div class="v">📍 Gewiss Stadium, Bergamo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+ 10  ATA    14  5  4  5   -2   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LAZ INT" data-when="2027-01-06 19:45" data-next=""><div class="t">20:45<br><span>22:45</span></div><div class="b"><div class="n">🩵🤍 LAZ vs INT 💙🖤 - SA (MD 18)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+  3  INT    14 10  3  1  +19   33
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-07">Thu 07 Jan</div><div class="ev" data-t="SAS UDI" data-when="2027-01-07 17:30" data-next=""><div class="t">18:30<br><span>20:30</span></div><div class="b"><div class="n">💚🖤 SAS vs UDI 🖤🤍 - SA (MD 18)</div><div class="v">📍 Mapei Stadium, Reggio Emilia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 17  SAS    15  3  3  9  -15   12
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="NAP CAG" data-when="2027-01-07 19:45" data-next=""><div class="t">20:45<br><span>22:45</span></div><div class="b"><div class="n">🩵🩵 NAP vs CAG ❤️💙 - SA (MD 18)</div><div class="v">📍 Stadio Maradona, Naples</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 12  CAG    15  5  2  8  -10   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-09">Sat 09 Jan</div><div class="ev" data-t="MON FRO" data-when="2027-01-09 14:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">❤️🤍 MON vs FRO 💛💙 - SA (MD 19)</div><div class="v">📍 U-Power Stadium, Monza</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ROM MIL" data-when="2027-01-09 17:00" data-next=""><div class="t">18:00<br><span>20:00</span></div><div class="b"><div class="n">❤️🧡 ROM vs MIL ❤️🖤 - SA (MD 19)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+  4  MIL    14 10  3  1  +16   33
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BOL GEN" data-when="2027-01-09 19:45" data-next=""><div class="t">20:45<br><span>22:45</span></div><div class="b"><div class="n">❤️💙 BOL vs GEN 💙❤️ - SA (MD 19)</div><div class="v">📍 Stadio Dall&#x27;Ara, Bologna</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+ 11  GEN    14  5  2  7   -7   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-10">Sun 10 Jan</div><div class="ev" data-t="COM LAZ" data-when="2027-01-10 11:30" data-next=""><div class="t">12:30<br><span>14:30</span></div><div class="b"><div class="n">💙🤍 COM vs LAZ 🩵🤍 - SA (MD 19)</div><div class="v">📍 Stadio Sinigaglia, Como</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+  5  COM    15 10  2  3  +12   32
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FIO LEC" data-when="2027-01-10 14:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">💜🤍 FIO vs LEC 💛❤️ - SA (MD 19)</div><div class="v">📍 Stadio Franchi, Florence</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  LEC    15  4  1 10  -14   13
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="PAR VEN" data-when="2027-01-10 14:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">💛💙 PAR vs VEN 🖤🧡 - SA (MD 19)</div><div class="v">📍 Stadio Tardini, Parma</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 18  VEN    15  3  2 10  -16   11
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TOR ATA" data-when="2027-01-10 17:00" data-next=""><div class="t">18:00<br><span>20:00</span></div><div class="b"><div class="n">🤎🤍 TOR vs ATA 🖤💙 - SA (MD 19)</div><div class="v">📍 Stadio Olimpico Grande Torino, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  ATA    14  5  4  5   -2   19
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="INT JUV" data-when="2027-01-10 19:45" data-next=""><div class="t">20:45<br><span>22:45</span></div><div class="b"><div class="n">💙🖤 INT vs JUV 🤍🖤 - SA (MD 19)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+  7  JUV    14  7  3  4   +8   24
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-11">Mon 11 Jan</div><div class="ev" data-t="CAG SAS" data-when="2027-01-11 17:30" data-next=""><div class="t">18:30<br><span>20:30</span></div><div class="b"><div class="n">❤️💙 CAG vs SAS 💚🖤 - SA (MD 19)</div><div class="v">📍 Unipol Domus, Cagliari</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  CAG    15  5  2  8  -10   17
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="UDI NAP" data-when="2027-01-11 19:45" data-next=""><div class="t">20:45<br><span>22:45</span></div><div class="b"><div class="n">🖤🤍 UDI vs NAP 🩵🩵 - SA (MD 19)</div><div class="v">📍 Bluenergy Stadium, Udine</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-17">Sun 17 Jan</div><div class="ev" data-t="ATA ROM" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤💙 ATA vs ROM ❤️🧡 - SA (MD 20)</div><div class="v">📍 Gewiss Stadium, Bergamo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+ 10  ATA    14  5  4  5   -2   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="CAG COM" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 CAG vs COM 💙🤍 - SA (MD 20)</div><div class="v">📍 Unipol Domus, Cagliari</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+ 12  CAG    15  5  2  8  -10   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="JUV GEN" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 JUV vs GEN 💙❤️ - SA (MD 20)</div><div class="v">📍 Allianz Stadium, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+ 11  GEN    14  5  2  7   -7   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LAZ BOL" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 LAZ vs BOL ❤️💙 - SA (MD 20)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+  8  BOL    15  6  4  5   +2   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LEC UDI" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛❤️ LEC vs UDI 🖤🤍 - SA (MD 20)</div><div class="v">📍 Stadio Via del Mare, Lecce</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  LEC    15  4  1 10  -14   13
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MIL TOR" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 MIL vs TOR 🤎🤍 - SA (MD 20)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="NAP FIO" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 NAP vs FIO 💜🤍 - SA (MD 20)</div><div class="v">📍 Stadio Maradona, Naples</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="PAR INT" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 PAR vs INT 💙🖤 - SA (MD 20)</div><div class="v">📍 Stadio Tardini, Parma</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SAS MON" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🖤 SAS vs MON ❤️🤍 - SA (MD 20)</div><div class="v">📍 Mapei Stadium, Reggio Emilia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  MON    14  4  1  9   -7   13
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VEN FRO" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🧡 VEN vs FRO 💛💙 - SA (MD 20)</div><div class="v">📍 Stadio Penzo, Venice</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-24">Sun 24 Jan</div><div class="ev" data-t="BOL ATA" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BOL vs ATA 🖤💙 - SA (MD 21)</div><div class="v">📍 Stadio Dall&#x27;Ara, Bologna</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+ 10  ATA    14  5  4  5   -2   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="COM NAP" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 COM vs NAP 🩵🩵 - SA (MD 21)</div><div class="v">📍 Stadio Sinigaglia, Como</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+  9  NAP    14  5  4  5   +4   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FIO SAS" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💜🤍 FIO vs SAS 💚🖤 - SA (MD 21)</div><div class="v">📍 Stadio Franchi, Florence</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 16  FIO    14  3  3  8  -10   12
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FRO MIL" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 FRO vs MIL ❤️🖤 - SA (MD 21)</div><div class="v">📍 Stadio Stirpe, Frosinone</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+  6  FRO    15  8  3  4   +9   27
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="GEN PAR" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ GEN vs PAR 💛💙 - SA (MD 21)</div><div class="v">📍 Stadio Ferraris, Genoa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  GEN    14  5  2  7   -7   17
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="INT VEN" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 INT vs VEN 🖤🧡 - SA (MD 21)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="JUV CAG" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 JUV vs CAG ❤️💙 - SA (MD 21)</div><div class="v">📍 Allianz Stadium, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+ 12  CAG    15  5  2  8  -10   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LEC TOR" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛❤️ LEC vs TOR 🤎🤍 - SA (MD 21)</div><div class="v">📍 Stadio Via del Mare, Lecce</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  TOR    14  4  3  7   -4   15
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MON LAZ" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 MON vs LAZ 🩵🤍 - SA (MD 21)</div><div class="v">📍 U-Power Stadium, Monza</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ROM UDI" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🧡 ROM vs UDI 🖤🤍 - SA (MD 21)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-31">Sun 31 Jan</div><div class="ev" data-t="ATA FIO" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤💙 ATA vs FIO 💜🤍 - SA (MD 22)</div><div class="v">📍 Gewiss Stadium, Bergamo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  ATA    14  5  4  5   -2   19
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="CAG PAR" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 CAG vs PAR 💛💙 - SA (MD 22)</div><div class="v">📍 Unipol Domus, Cagliari</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  CAG    15  5  2  8  -10   17
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="GEN LEC" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ GEN vs LEC 💛❤️ - SA (MD 22)</div><div class="v">📍 Stadio Ferraris, Genoa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  GEN    14  5  2  7   -7   17
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LAZ VEN" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 LAZ vs VEN 🖤🧡 - SA (MD 22)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MIL JUV" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 MIL vs JUV 🤍🖤 - SA (MD 22)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+  7  JUV    14  7  3  4   +8   24
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MON ROM" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 MON vs ROM ❤️🧡 - SA (MD 22)</div><div class="v">📍 U-Power Stadium, Monza</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="NAP INT" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 NAP vs INT 💙🖤 - SA (MD 22)</div><div class="v">📍 Stadio Maradona, Naples</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+  9  NAP    14  5  4  5   +4   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SAS COM" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🖤 SAS vs COM 💙🤍 - SA (MD 22)</div><div class="v">📍 Mapei Stadium, Reggio Emilia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TOR FRO" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤎🤍 TOR vs FRO 💛💙 - SA (MD 22)</div><div class="v">📍 Stadio Olimpico Grande Torino, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="UDI BOL" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 UDI vs BOL ❤️💙 - SA (MD 22)</div><div class="v">📍 Bluenergy Stadium, Udine</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><h2 class="mo" data-month="February 2027">February 2027</h2><div class="day" data-day="2027-02-07">Sun 07 Feb</div><div class="ev" data-t="ATA LAZ" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤💙 ATA vs LAZ 🩵🤍 - SA (MD 23)</div><div class="v">📍 Gewiss Stadium, Bergamo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+ 10  ATA    14  5  4  5   -2   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BOL MIL" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BOL vs MIL ❤️🖤 - SA (MD 23)</div><div class="v">📍 Stadio Dall&#x27;Ara, Bologna</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+  8  BOL    15  6  4  5   +2   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="COM MON" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 COM vs MON ❤️🤍 - SA (MD 23)</div><div class="v">📍 Stadio Sinigaglia, Como</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FIO UDI" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💜🤍 FIO vs UDI 🖤🤍 - SA (MD 23)</div><div class="v">📍 Stadio Franchi, Florence</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 16  FIO    14  3  3  8  -10   12
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="INT CAG" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 INT vs CAG ❤️💙 - SA (MD 23)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 12  CAG    15  5  2  8  -10   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="JUV SAS" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 JUV vs SAS 💚🖤 - SA (MD 23)</div><div class="v">📍 Allianz Stadium, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LEC NAP" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛❤️ LEC vs NAP 🩵🩵 - SA (MD 23)</div><div class="v">📍 Stadio Via del Mare, Lecce</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="PAR FRO" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 PAR vs FRO 💛💙 - SA (MD 23)</div><div class="v">📍 Stadio Tardini, Parma</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ROM TOR" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🧡 ROM vs TOR 🤎🤍 - SA (MD 23)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VEN GEN" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🧡 VEN vs GEN 💙❤️ - SA (MD 23)</div><div class="v">📍 Stadio Penzo, Venice</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  GEN    14  5  2  7   -7   17
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-02-14">Sun 14 Feb</div><div class="ev" data-t="BOL COM" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BOL vs COM 💙🤍 - SA (MD 24)</div><div class="v">📍 Stadio Dall&#x27;Ara, Bologna</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+  8  BOL    15  6  4  5   +2   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="CAG LAZ" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 CAG vs LAZ 🩵🤍 - SA (MD 24)</div><div class="v">📍 Unipol Domus, Cagliari</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+ 12  CAG    15  5  2  8  -10   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FRO FIO" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 FRO vs FIO 💜🤍 - SA (MD 24)</div><div class="v">📍 Stadio Stirpe, Frosinone</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="GEN ATA" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ GEN vs ATA 🖤💙 - SA (MD 24)</div><div class="v">📍 Stadio Ferraris, Genoa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  ATA    14  5  4  5   -2   19
+ 11  GEN    14  5  2  7   -7   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="INT MIL" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 INT vs MIL ❤️🖤 - SA (MD 24)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+  4  MIL    14 10  3  1  +16   33
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MON LEC" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 MON vs LEC 💛❤️ - SA (MD 24)</div><div class="v">📍 U-Power Stadium, Monza</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  MON    14  4  1  9   -7   13
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="NAP JUV" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 NAP vs JUV 🤍🖤 - SA (MD 24)</div><div class="v">📍 Stadio Maradona, Naples</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+  9  NAP    14  5  4  5   +4   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ROM PAR" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🧡 ROM vs PAR 💛💙 - SA (MD 24)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TOR SAS" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤎🤍 TOR vs SAS 💚🖤 - SA (MD 24)</div><div class="v">📍 Stadio Olimpico Grande Torino, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  TOR    14  4  3  7   -4   15
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="UDI VEN" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 UDI vs VEN 🖤🧡 - SA (MD 24)</div><div class="v">📍 Bluenergy Stadium, Udine</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 18  VEN    15  3  2 10  -16   11
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-02-21">Sun 21 Feb</div><div class="ev" data-t="ATA MON" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤💙 ATA vs MON ❤️🤍 - SA (MD 25)</div><div class="v">📍 Gewiss Stadium, Bergamo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  ATA    14  5  4  5   -2   19
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="COM TOR" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 COM vs TOR 🤎🤍 - SA (MD 25)</div><div class="v">📍 Stadio Sinigaglia, Como</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FIO INT" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💜🤍 FIO vs INT 💙🖤 - SA (MD 25)</div><div class="v">📍 Stadio Franchi, Florence</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="JUV BOL" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 JUV vs BOL ❤️💙 - SA (MD 25)</div><div class="v">📍 Allianz Stadium, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+  8  BOL    15  6  4  5   +2   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LAZ NAP" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 LAZ vs NAP 🩵🩵 - SA (MD 25)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+  9  NAP    14  5  4  5   +4   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LEC FRO" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛❤️ LEC vs FRO 💛💙 - SA (MD 25)</div><div class="v">📍 Stadio Via del Mare, Lecce</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MIL GEN" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 MIL vs GEN 💙❤️ - SA (MD 25)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+ 11  GEN    14  5  2  7   -7   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SAS ROM" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🖤 SAS vs ROM ❤️🧡 - SA (MD 25)</div><div class="v">📍 Mapei Stadium, Reggio Emilia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="UDI PAR" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 UDI vs PAR 💛💙 - SA (MD 25)</div><div class="v">📍 Bluenergy Stadium, Udine</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 19  UDI    15  2  3 10  -17    9
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VEN CAG" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🧡 VEN vs CAG ❤️💙 - SA (MD 25)</div><div class="v">📍 Stadio Penzo, Venice</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  CAG    15  5  2  8  -10   17
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-02-28">Sun 28 Feb</div><div class="ev" data-t="BOL LEC" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BOL vs LEC 💛❤️ - SA (MD 26)</div><div class="v">📍 Stadio Dall&#x27;Ara, Bologna</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="CAG UDI" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 CAG vs UDI 🖤🤍 - SA (MD 26)</div><div class="v">📍 Unipol Domus, Cagliari</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  CAG    15  5  2  8  -10   17
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="COM MIL" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 COM vs MIL ❤️🖤 - SA (MD 26)</div><div class="v">📍 Stadio Sinigaglia, Como</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+  5  COM    15 10  2  3  +12   32
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FRO NAP" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 FRO vs NAP 🩵🩵 - SA (MD 26)</div><div class="v">📍 Stadio Stirpe, Frosinone</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+  9  NAP    14  5  4  5   +4   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="GEN LAZ" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ GEN vs LAZ 🩵🤍 - SA (MD 26)</div><div class="v">📍 Stadio Ferraris, Genoa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+ 11  GEN    14  5  2  7   -7   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="INT ATA" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 INT vs ATA 🖤💙 - SA (MD 26)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 10  ATA    14  5  4  5   -2   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MON JUV" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 MON vs JUV 🤍🖤 - SA (MD 26)</div><div class="v">📍 U-Power Stadium, Monza</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="PAR SAS" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 PAR vs SAS 💚🖤 - SA (MD 26)</div><div class="v">📍 Stadio Tardini, Parma</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 17  SAS    15  3  3  9  -15   12
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ROM VEN" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🧡 ROM vs VEN 🖤🧡 - SA (MD 26)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TOR FIO" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤎🤍 TOR vs FIO 💜🤍 - SA (MD 26)</div><div class="v">📍 Stadio Olimpico Grande Torino, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  TOR    14  4  3  7   -4   15
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><h2 class="mo" data-month="March 2027">March 2027</h2><div class="day" data-day="2027-03-07">Sun 07 Mar</div><div class="ev" data-t="ATA TOR" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤💙 ATA vs TOR 🤎🤍 - SA (MD 27)</div><div class="v">📍 Gewiss Stadium, Bergamo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  ATA    14  5  4  5   -2   19
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FIO VEN" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💜🤍 FIO vs VEN 🖤🧡 - SA (MD 27)</div><div class="v">📍 Stadio Franchi, Florence</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 16  FIO    14  3  3  8  -10   12
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="JUV ROM" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 JUV vs ROM ❤️🧡 - SA (MD 27)</div><div class="v">📍 Allianz Stadium, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+  7  JUV    14  7  3  4   +8   24
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LAZ FRO" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 LAZ vs FRO 💛💙 - SA (MD 27)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+  6  FRO    15  8  3  4   +9   27
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LEC COM" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛❤️ LEC vs COM 💙🤍 - SA (MD 27)</div><div class="v">📍 Stadio Via del Mare, Lecce</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MIL CAG" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 MIL vs CAG ❤️💙 - SA (MD 27)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+ 12  CAG    15  5  2  8  -10   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MON GEN" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 MON vs GEN 💙❤️ - SA (MD 27)</div><div class="v">📍 U-Power Stadium, Monza</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  GEN    14  5  2  7   -7   17
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="NAP PAR" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 NAP vs PAR 💛💙 - SA (MD 27)</div><div class="v">📍 Stadio Maradona, Naples</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SAS BOL" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🖤 SAS vs BOL ❤️💙 - SA (MD 27)</div><div class="v">📍 Mapei Stadium, Reggio Emilia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="UDI INT" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 UDI vs INT 💙🖤 - SA (MD 27)</div><div class="v">📍 Bluenergy Stadium, Udine</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-03-14">Sun 14 Mar</div><div class="ev" data-t="BOL NAP" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BOL vs NAP 🩵🩵 - SA (MD 28)</div><div class="v">📍 Stadio Dall&#x27;Ara, Bologna</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+  9  NAP    14  5  4  5   +4   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="CAG FIO" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 CAG vs FIO 💜🤍 - SA (MD 28)</div><div class="v">📍 Unipol Domus, Cagliari</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  CAG    15  5  2  8  -10   17
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="COM UDI" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 COM vs UDI 🖤🤍 - SA (MD 28)</div><div class="v">📍 Stadio Sinigaglia, Como</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FRO MON" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 FRO vs MON ❤️🤍 - SA (MD 28)</div><div class="v">📍 Stadio Stirpe, Frosinone</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="GEN ROM" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ GEN vs ROM ❤️🧡 - SA (MD 28)</div><div class="v">📍 Stadio Ferraris, Genoa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+ 11  GEN    14  5  2  7   -7   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LAZ JUV" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 LAZ vs JUV 🤍🖤 - SA (MD 28)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+  7  JUV    14  7  3  4   +8   24
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MIL SAS" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 MIL vs SAS 💚🖤 - SA (MD 28)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="PAR LEC" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 PAR vs LEC 💛❤️ - SA (MD 28)</div><div class="v">📍 Stadio Tardini, Parma</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  LEC    15  4  1 10  -14   13
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TOR INT" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤎🤍 TOR vs INT 💙🖤 - SA (MD 28)</div><div class="v">📍 Stadio Olimpico Grande Torino, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VEN ATA" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🧡 VEN vs ATA 🖤💙 - SA (MD 28)</div><div class="v">📍 Stadio Penzo, Venice</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  ATA    14  5  4  5   -2   19
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-03-21">Sun 21 Mar</div><div class="ev" data-t="ATA MIL" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤💙 ATA vs MIL ❤️🖤 - SA (MD 29)</div><div class="v">📍 Gewiss Stadium, Bergamo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+ 10  ATA    14  5  4  5   -2   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FIO GEN" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💜🤍 FIO vs GEN 💙❤️ - SA (MD 29)</div><div class="v">📍 Stadio Franchi, Florence</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  GEN    14  5  2  7   -7   17
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="INT FRO" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 INT vs FRO 💛💙 - SA (MD 29)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+  6  FRO    15  8  3  4   +9   27
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="JUV COM" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 JUV vs COM 💙🤍 - SA (MD 29)</div><div class="v">📍 Allianz Stadium, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+  7  JUV    14  7  3  4   +8   24
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MON BOL" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 MON vs BOL ❤️💙 - SA (MD 29)</div><div class="v">📍 U-Power Stadium, Monza</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="NAP VEN" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 NAP vs VEN 🖤🧡 - SA (MD 29)</div><div class="v">📍 Stadio Maradona, Naples</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="PAR LAZ" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 PAR vs LAZ 🩵🤍 - SA (MD 29)</div><div class="v">📍 Stadio Tardini, Parma</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ROM LEC" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🧡 ROM vs LEC 💛❤️ - SA (MD 29)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SAS CAG" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🖤 SAS vs CAG ❤️💙 - SA (MD 29)</div><div class="v">📍 Mapei Stadium, Reggio Emilia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  CAG    15  5  2  8  -10   17
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="UDI TOR" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 UDI vs TOR 🤎🤍 - SA (MD 29)</div><div class="v">📍 Bluenergy Stadium, Udine</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  TOR    14  4  3  7   -4   15
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><h2 class="mo" data-month="April 2027">April 2027</h2><div class="day" data-day="2027-04-04">Sun 04 Apr</div><div class="ev" data-t="CAG NAP" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 CAG vs NAP 🩵🩵 - SA (MD 30)</div><div class="v">📍 Unipol Domus, Cagliari</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 12  CAG    15  5  2  8  -10   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="COM FIO" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 COM vs FIO 💜🤍 - SA (MD 30)</div><div class="v">📍 Stadio Sinigaglia, Como</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FRO UDI" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 FRO vs UDI 🖤🤍 - SA (MD 30)</div><div class="v">📍 Stadio Stirpe, Frosinone</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="GEN INT" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ GEN vs INT 💙🖤 - SA (MD 30)</div><div class="v">📍 Stadio Ferraris, Genoa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 11  GEN    14  5  2  7   -7   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LEC LAZ" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛❤️ LEC vs LAZ 🩵🤍 - SA (MD 30)</div><div class="v">📍 Stadio Via del Mare, Lecce</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MIL MON" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 MIL vs MON ❤️🤍 - SA (MD 30)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ROM BOL" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🧡 ROM vs BOL ❤️💙 - SA (MD 30)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+  8  BOL    15  6  4  5   +2   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SAS ATA" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🖤 SAS vs ATA 🖤💙 - SA (MD 30)</div><div class="v">📍 Mapei Stadium, Reggio Emilia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  ATA    14  5  4  5   -2   19
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TOR JUV" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤎🤍 TOR vs JUV 🤍🖤 - SA (MD 30)</div><div class="v">📍 Stadio Olimpico Grande Torino, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VEN PAR" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🧡 VEN vs PAR 💛💙 - SA (MD 30)</div><div class="v">📍 Stadio Penzo, Venice</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 18  VEN    15  3  2 10  -16   11
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-04-11">Sun 11 Apr</div><div class="ev" data-t="BOL VEN" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BOL vs VEN 🖤🧡 - SA (MD 31)</div><div class="v">📍 Stadio Dall&#x27;Ara, Bologna</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="CAG ATA" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 CAG vs ATA 🖤💙 - SA (MD 31)</div><div class="v">📍 Unipol Domus, Cagliari</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  ATA    14  5  4  5   -2   19
+ 12  CAG    15  5  2  8  -10   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FIO MIL" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💜🤍 FIO vs MIL ❤️🖤 - SA (MD 31)</div><div class="v">📍 Stadio Franchi, Florence</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FRO GEN" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 FRO vs GEN 💙❤️ - SA (MD 31)</div><div class="v">📍 Stadio Stirpe, Frosinone</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+ 11  GEN    14  5  2  7   -7   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="INT ROM" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 INT vs ROM ❤️🧡 - SA (MD 31)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+  3  INT    14 10  3  1  +19   33
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="JUV LEC" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 JUV vs LEC 💛❤️ - SA (MD 31)</div><div class="v">📍 Allianz Stadium, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LAZ TOR" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 LAZ vs TOR 🤎🤍 - SA (MD 31)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="NAP SAS" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 NAP vs SAS 💚🖤 - SA (MD 31)</div><div class="v">📍 Stadio Maradona, Naples</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="PAR COM" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 PAR vs COM 💙🤍 - SA (MD 31)</div><div class="v">📍 Stadio Tardini, Parma</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="UDI MON" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 UDI vs MON ❤️🤍 - SA (MD 31)</div><div class="v">📍 Bluenergy Stadium, Udine</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  MON    14  4  1  9   -7   13
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-04-18">Sun 18 Apr</div><div class="ev" data-t="ATA UDI" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤💙 ATA vs UDI 🖤🤍 - SA (MD 32)</div><div class="v">📍 Gewiss Stadium, Bergamo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  ATA    14  5  4  5   -2   19
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BOL CAG" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BOL vs CAG ❤️💙 - SA (MD 32)</div><div class="v">📍 Stadio Dall&#x27;Ara, Bologna</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+ 12  CAG    15  5  2  8  -10   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="COM FRO" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 COM vs FRO 💛💙 - SA (MD 32)</div><div class="v">📍 Stadio Sinigaglia, Como</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+  6  FRO    15  8  3  4   +9   27
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FIO PAR" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💜🤍 FIO vs PAR 💛💙 - SA (MD 32)</div><div class="v">📍 Stadio Franchi, Florence</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 16  FIO    14  3  3  8  -10   12
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MIL NAP" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 MIL vs NAP 🩵🩵 - SA (MD 32)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+  9  NAP    14  5  4  5   +4   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MON INT" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 MON vs INT 💙🖤 - SA (MD 32)</div><div class="v">📍 U-Power Stadium, Monza</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ROM LAZ" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🧡 ROM vs LAZ 🩵🤍 - SA (MD 32)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+  2  ROM    14 10  3  1  +28   33
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SAS LEC" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🖤 SAS vs LEC 💛❤️ - SA (MD 32)</div><div class="v">📍 Mapei Stadium, Reggio Emilia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  LEC    15  4  1 10  -14   13
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TOR GEN" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤎🤍 TOR vs GEN 💙❤️ - SA (MD 32)</div><div class="v">📍 Stadio Olimpico Grande Torino, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  GEN    14  5  2  7   -7   17
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VEN JUV" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🧡 VEN vs JUV 🤍🖤 - SA (MD 32)</div><div class="v">📍 Stadio Penzo, Venice</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-04-25">Sun 25 Apr</div><div class="ev" data-t="CAG MON" data-when="2027-04-25 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 CAG vs MON ❤️🤍 - SA (MD 33)</div><div class="v">📍 Unipol Domus, Cagliari</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  CAG    15  5  2  8  -10   17
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FRO ROM" data-when="2027-04-25 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 FRO vs ROM ❤️🧡 - SA (MD 33)</div><div class="v">📍 Stadio Stirpe, Frosinone</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+  6  FRO    15  8  3  4   +9   27
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="GEN SAS" data-when="2027-04-25 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ GEN vs SAS 💚🖤 - SA (MD 33)</div><div class="v">📍 Stadio Ferraris, Genoa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  GEN    14  5  2  7   -7   17
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="INT BOL" data-when="2027-04-25 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 INT vs BOL ❤️💙 - SA (MD 33)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+  8  BOL    15  6  4  5   +2   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="JUV FIO" data-when="2027-04-25 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 JUV vs FIO 💜🤍 - SA (MD 33)</div><div class="v">📍 Allianz Stadium, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LAZ COM" data-when="2027-04-25 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 LAZ vs COM 💙🤍 - SA (MD 33)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+  5  COM    15 10  2  3  +12   32
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LEC MIL" data-when="2027-04-25 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛❤️ LEC vs MIL ❤️🖤 - SA (MD 33)</div><div class="v">📍 Stadio Via del Mare, Lecce</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="NAP UDI" data-when="2027-04-25 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 NAP vs UDI 🖤🤍 - SA (MD 33)</div><div class="v">📍 Stadio Maradona, Naples</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="PAR ATA" data-when="2027-04-25 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 PAR vs ATA 🖤💙 - SA (MD 33)</div><div class="v">📍 Stadio Tardini, Parma</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  ATA    14  5  4  5   -2   19
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VEN TOR" data-when="2027-04-25 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🧡 VEN vs TOR 🤎🤍 - SA (MD 33)</div><div class="v">📍 Stadio Penzo, Venice</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  TOR    14  4  3  7   -4   15
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><h2 class="mo" data-month="May 2027">May 2027</h2><div class="day" data-day="2027-05-02">Sun 02 May</div><div class="ev" data-t="ATA JUV" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤💙 ATA vs JUV 🤍🖤 - SA (MD 34)</div><div class="v">📍 Gewiss Stadium, Bergamo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+ 10  ATA    14  5  4  5   -2   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BOL FIO" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BOL vs FIO 💜🤍 - SA (MD 34)</div><div class="v">📍 Stadio Dall&#x27;Ara, Bologna</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="COM INT" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 COM vs INT 💙🖤 - SA (MD 34)</div><div class="v">📍 Stadio Sinigaglia, Como</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+  5  COM    15 10  2  3  +12   32
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LEC CAG" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛❤️ LEC vs CAG ❤️💙 - SA (MD 34)</div><div class="v">📍 Stadio Via del Mare, Lecce</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  CAG    15  5  2  8  -10   17
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MIL LAZ" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 MIL vs LAZ 🩵🤍 - SA (MD 34)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+  4  MIL    14 10  3  1  +16   33
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MON VEN" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 MON vs VEN 🖤🧡 - SA (MD 34)</div><div class="v">📍 U-Power Stadium, Monza</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  MON    14  4  1  9   -7   13
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ROM NAP" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🧡 ROM vs NAP 🩵🩵 - SA (MD 34)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+  9  NAP    14  5  4  5   +4   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SAS FRO" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🖤 SAS vs FRO 💛💙 - SA (MD 34)</div><div class="v">📍 Mapei Stadium, Reggio Emilia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TOR PAR" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤎🤍 TOR vs PAR 💛💙 - SA (MD 34)</div><div class="v">📍 Stadio Olimpico Grande Torino, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  TOR    14  4  3  7   -4   15
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="UDI GEN" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 UDI vs GEN 💙❤️ - SA (MD 34)</div><div class="v">📍 Bluenergy Stadium, Udine</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  GEN    14  5  2  7   -7   17
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-05-09">Sun 09 May</div><div class="ev" data-t="FIO ROM" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💜🤍 FIO vs ROM ❤️🧡 - SA (MD 35)</div><div class="v">📍 Stadio Franchi, Florence</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FRO ATA" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 FRO vs ATA 🖤💙 - SA (MD 35)</div><div class="v">📍 Stadio Stirpe, Frosinone</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+ 10  ATA    14  5  4  5   -2   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="GEN CAG" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ GEN vs CAG ❤️💙 - SA (MD 35)</div><div class="v">📍 Stadio Ferraris, Genoa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  GEN    14  5  2  7   -7   17
+ 12  CAG    15  5  2  8  -10   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="INT LEC" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 INT vs LEC 💛❤️ - SA (MD 35)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LAZ SAS" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 LAZ vs SAS 💚🖤 - SA (MD 35)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="NAP MON" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 NAP vs MON ❤️🤍 - SA (MD 35)</div><div class="v">📍 Stadio Maradona, Naples</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="PAR MIL" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 PAR vs MIL ❤️🖤 - SA (MD 35)</div><div class="v">📍 Stadio Tardini, Parma</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TOR BOL" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤎🤍 TOR vs BOL ❤️💙 - SA (MD 35)</div><div class="v">📍 Stadio Olimpico Grande Torino, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="UDI JUV" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 UDI vs JUV 🤍🖤 - SA (MD 35)</div><div class="v">📍 Bluenergy Stadium, Udine</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VEN COM" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🧡 VEN vs COM 💙🤍 - SA (MD 35)</div><div class="v">📍 Stadio Penzo, Venice</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-05-16">Sun 16 May</div><div class="ev" data-t="BOL FRO" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BOL vs FRO 💛💙 - SA (MD 36)</div><div class="v">📍 Stadio Dall&#x27;Ara, Bologna</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+  8  BOL    15  6  4  5   +2   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="CAG TOR" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 CAG vs TOR 🤎🤍 - SA (MD 36)</div><div class="v">📍 Unipol Domus, Cagliari</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  CAG    15  5  2  8  -10   17
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="COM ATA" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 COM vs ATA 🖤💙 - SA (MD 36)</div><div class="v">📍 Stadio Sinigaglia, Como</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+ 10  ATA    14  5  4  5   -2   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="JUV INT" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 JUV vs INT 💙🖤 - SA (MD 36)</div><div class="v">📍 Allianz Stadium, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+  7  JUV    14  7  3  4   +8   24
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LAZ UDI" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 LAZ vs UDI 🖤🤍 - SA (MD 36)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LEC FIO" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛❤️ LEC vs FIO 💜🤍 - SA (MD 36)</div><div class="v">📍 Stadio Via del Mare, Lecce</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  LEC    15  4  1 10  -14   13
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MIL ROM" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 MIL vs ROM ❤️🧡 - SA (MD 36)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+  4  MIL    14 10  3  1  +16   33
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MON PAR" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 MON vs PAR 💛💙 - SA (MD 36)</div><div class="v">📍 U-Power Stadium, Monza</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  MON    14  4  1  9   -7   13
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="NAP GEN" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 NAP vs GEN 💙❤️ - SA (MD 36)</div><div class="v">📍 Stadio Maradona, Naples</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 11  GEN    14  5  2  7   -7   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SAS VEN" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🖤 SAS vs VEN 🖤🧡 - SA (MD 36)</div><div class="v">📍 Mapei Stadium, Reggio Emilia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 17  SAS    15  3  3  9  -15   12
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-05-23">Sun 23 May</div><div class="ev" data-t="ATA LEC" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤💙 ATA vs LEC 💛❤️ - SA (MD 37)</div><div class="v">📍 Gewiss Stadium, Bergamo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  ATA    14  5  4  5   -2   19
+ 15  LEC    15  4  1 10  -14   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FIO MON" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💜🤍 FIO vs MON ❤️🤍 - SA (MD 37)</div><div class="v">📍 Stadio Franchi, Florence</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  MON    14  4  1  9   -7   13
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FRO CAG" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 FRO vs CAG ❤️💙 - SA (MD 37)</div><div class="v">📍 Stadio Stirpe, Frosinone</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+ 12  CAG    15  5  2  8  -10   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="GEN BOL" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ GEN vs BOL ❤️💙 - SA (MD 37)</div><div class="v">📍 Stadio Ferraris, Genoa</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+ 11  GEN    14  5  2  7   -7   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="INT LAZ" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 INT vs LAZ 🩵🤍 - SA (MD 37)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+  3  INT    14 10  3  1  +19   33
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="PAR JUV" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💙 PAR vs JUV 🤍🖤 - SA (MD 37)</div><div class="v">📍 Stadio Tardini, Parma</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  JUV    14  7  3  4   +8   24
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="ROM COM" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🧡 ROM vs COM 💙🤍 - SA (MD 37)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+  5  COM    15 10  2  3  +12   32
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TOR NAP" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤎🤍 TOR vs NAP 🩵🩵 - SA (MD 37)</div><div class="v">📍 Stadio Olimpico Grande Torino, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 13  TOR    14  4  3  7   -4   15
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="UDI SAS" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 UDI vs SAS 💚🖤 - SA (MD 37)</div><div class="v">📍 Bluenergy Stadium, Udine</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 17  SAS    15  3  3  9  -15   12
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VEN MIL" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🧡 VEN vs MIL ❤️🖤 - SA (MD 37)</div><div class="v">📍 Stadio Penzo, Venice</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-05-30">Sun 30 May</div><div class="ev" data-t="BOL PAR" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BOL vs PAR 💛💙 - SA (MD 38)</div><div class="v">📍 Stadio Dall&#x27;Ara, Bologna</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  BOL    15  6  4  5   +2   22
+ 20  PAR    14  2  2 10  -16    8
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="CAG ROM" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 CAG vs ROM ❤️🧡 - SA (MD 38)</div><div class="v">📍 Unipol Domus, Cagliari</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  ROM    14 10  3  1  +28   33
+ 12  CAG    15  5  2  8  -10   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="COM GEN" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 COM vs GEN 💙❤️ - SA (MD 38)</div><div class="v">📍 Stadio Sinigaglia, Como</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  COM    15 10  2  3  +12   32
+ 11  GEN    14  5  2  7   -7   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="JUV FRO" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 JUV vs FRO 💛💙 - SA (MD 38)</div><div class="v">📍 Allianz Stadium, Turin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  FRO    15  8  3  4   +9   27
+  7  JUV    14  7  3  4   +8   24
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LAZ FIO" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 LAZ vs FIO 💜🤍 - SA (MD 38)</div><div class="v">📍 Stadio Olimpico, Rome</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  LAZ    14 11  3  0  +20   36
+ 16  FIO    14  3  3  8  -10   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="LEC VEN" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛❤️ LEC vs VEN 🖤🧡 - SA (MD 38)</div><div class="v">📍 Stadio Via del Mare, Lecce</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  LEC    15  4  1 10  -14   13
+ 18  VEN    15  3  2 10  -16   11
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MIL UDI" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 MIL vs UDI 🖤🤍 - SA (MD 38)</div><div class="v">📍 San Siro, Milan</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  MIL    14 10  3  1  +16   33
+ 19  UDI    15  2  3 10  -17    9
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="MON TOR" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 MON vs TOR 🤎🤍 - SA (MD 38)</div><div class="v">📍 U-Power Stadium, Monza</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  TOR    14  4  3  7   -4   15
+ 14  MON    14  4  1  9   -7   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="NAP ATA" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 NAP vs ATA 🖤💙 - SA (MD 38)</div><div class="v">📍 Stadio Maradona, Naples</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NAP    14  5  4  5   +4   19
+ 10  ATA    14  5  4  5   -2   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SAS INT" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🖤 SAS vs INT 💙🖤 - SA (MD 38)</div><div class="v">📍 Mapei Stadium, Reggio Emilia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  INT    14 10  3  1  +19   33
+ 17  SAS    15  3  3  9  -15   12
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 15 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div>
+<h2>Serie A table</h2>
+<div class="box"><table><tr><th>#</th><th>Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>Pts</th></tr><tr><td>1</td><td>🩵🤍 LAZ</td><td>14</td><td>11</td><td>3</td><td>0</td><td>+20</td><td><b>36</b></td></tr><tr><td>2</td><td>❤️🧡 ROM</td><td>14</td><td>10</td><td>3</td><td>1</td><td>+28</td><td><b>33</b></td></tr><tr><td>3</td><td>💙🖤 INT</td><td>14</td><td>10</td><td>3</td><td>1</td><td>+19</td><td><b>33</b></td></tr><tr><td>4</td><td>❤️🖤 MIL</td><td>14</td><td>10</td><td>3</td><td>1</td><td>+16</td><td><b>33</b></td></tr><tr><td>5</td><td>💙🤍 COM</td><td>15</td><td>10</td><td>2</td><td>3</td><td>+12</td><td><b>32</b></td></tr><tr><td>6</td><td>💛💙 FRO</td><td>15</td><td>8</td><td>3</td><td>4</td><td>+9</td><td><b>27</b></td></tr><tr><td>7</td><td>🤍🖤 JUV</td><td>14</td><td>7</td><td>3</td><td>4</td><td>+8</td><td><b>24</b></td></tr><tr><td>8</td><td>❤️💙 BOL</td><td>15</td><td>6</td><td>4</td><td>5</td><td>+2</td><td><b>22</b></td></tr><tr><td>9</td><td>🩵🩵 NAP</td><td>14</td><td>5</td><td>4</td><td>5</td><td>+4</td><td><b>19</b></td></tr><tr><td>10</td><td>🖤💙 ATA</td><td>14</td><td>5</td><td>4</td><td>5</td><td>-2</td><td><b>19</b></td></tr><tr><td>11</td><td>💙❤️ GEN</td><td>14</td><td>5</td><td>2</td><td>7</td><td>-7</td><td><b>17</b></td></tr><tr><td>12</td><td>❤️💙 CAG</td><td>15</td><td>5</td><td>2</td><td>8</td><td>-10</td><td><b>17</b></td></tr><tr><td>13</td><td>🤎🤍 TOR</td><td>14</td><td>4</td><td>3</td><td>7</td><td>-4</td><td><b>15</b></td></tr><tr><td>14</td><td>❤️🤍 MON</td><td>14</td><td>4</td><td>1</td><td>9</td><td>-7</td><td><b>13</b></td></tr><tr><td>15</td><td>💛❤️ LEC</td><td>15</td><td>4</td><td>1</td><td>10</td><td>-14</td><td><b>13</b></td></tr><tr><td>16</td><td>💜🤍 FIO</td><td>14</td><td>3</td><td>3</td><td>8</td><td>-10</td><td><b>12</b></td></tr><tr><td>17</td><td>💚🖤 SAS</td><td>15</td><td>3</td><td>3</td><td>9</td><td>-15</td><td><b>12</b></td></tr><tr><td>18</td><td>🖤🧡 VEN</td><td>15</td><td>3</td><td>2</td><td>10</td><td>-16</td><td><b>11</b></td></tr><tr><td>19</td><td>🖤🤍 UDI</td><td>15</td><td>2</td><td>3</td><td>10</td><td>-17</td><td><b>9</b></td></tr><tr><td>20</td><td>💛💙 PAR</td><td>14</td><td>2</td><td>2</td><td>10</td><td>-16</td><td><b>8</b></td></tr></table>
+<p class="sub" style="margin:8px 0 0">As of 14 Dec 2026, after Saturday's Matchday 15 games (Sunday's results added in tonight's update).</p></div>
+<footer>Finished matches show the before-match table, then the match report and full table · "TBC" means the kick-off time hasn't been set for TV yet, and the date can still move.<br>Unofficial fan-made calendar, not affiliated with the Serie A or any club.</footer>
+</main>
+<script>
+const norm = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+document.getElementById('q').addEventListener('input', e => {
+  const q = norm(e.target.value.trim());
+  document.querySelectorAll('.ck').forEach(l => {
+    const inp = l.querySelector('input');
+    const hit = !q || norm(l.textContent + ' ' + inp.value).includes(q) || inp.checked;
+    l.classList.toggle('off', !hit);
+  });
+});
+const CLUBS = {"LAZ": "🩵🤍 Lazio", "ROM": "❤️🧡 AS Roma", "INT": "💙🖤 Inter", "MIL": "❤️🖤 AC Milan", "COM": "💙🤍 Como", "FRO": "💛💙 Frosinone", "JUV": "🤍🖤 Juventus", "BOL": "❤️💙 Bologna", "NAP": "🩵🩵 Napoli", "ATA": "🖤💙 Atalanta", "GEN": "💙❤️ Genoa", "CAG": "❤️💙 Cagliari", "TOR": "🤎🤍 Torino", "MON": "❤️🤍 Monza", "LEC": "💛❤️ Lecce", "FIO": "💜🤍 Fiorentina", "SAS": "💚🖤 Sassuolo", "VEN": "🖤🧡 Venezia", "UDI": "🖤🤍 Udinese", "PAR": "💛💙 Parma"};
+const SITE = "sultan-gaming.github.io/football-calendars/seriea";
+const boxes = [...document.querySelectorAll('.ck input')];
+function feedUrls(path, label) {
+  const https = "https://" + SITE + "/" + path;
+  return '<div class="subrow"><b>' + label + '</b><div class="row">'
+    + '<a class="btn" href="webcal://' + SITE + '/' + path + '">Subscribe (iPhone / Mac)</a>'
+    + '<a class="btn alt" href="https://calendar.google.com/calendar/r?cid=' + encodeURIComponent('webcal://' + SITE + '/' + path) + '">Google</a>'
+    + '<a class="btn alt" href="https://outlook.live.com/calendar/0/addfromweb?url=' + encodeURIComponent(https) + '&name=' + encodeURIComponent('SA ' + label) + '">Outlook</a>'
+    + '</div></div>';
+}
+// Only the soonest of the picked clubs' next matches is "Next match" (several only if they kick off at the same time).
+function markNext(sel, showAll) {
+  const evs = [...document.querySelectorAll('.ev')];
+  const cand = evs.filter(e => {
+    const nx = (e.dataset.next || '').split(' ').filter(Boolean);
+    return showAll ? nx.includes('ALL') : nx.some(x => sel.includes(x));
+  });
+  const first = cand.map(e => e.dataset.when).sort()[0];
+  evs.forEach(e => {
+    const on = cand.includes(e) && e.dataset.when === first;
+    e.classList.toggle('on', on);
+    const d = e.querySelector('details.nxd'); if (d && d.tagName === 'DETAILS' && !d.classList.contains('keep')) d.open = on;
+  });
+}
+function render() {
+  const sel = boxes.filter(b => b.checked).map(b => b.value);
+  const showAll = sel.length === 0;
+  document.querySelectorAll('.ev').forEach(e => {
+    const t = e.dataset.t.split(' ');
+    e.classList.toggle('hide', !showAll && !t.some(x => sel.includes(x)));
+  });
+  markNext(sel, showAll);
+  document.querySelectorAll('.day').forEach(d => {
+    let n = d.nextElementSibling, any = false;
+    while (n && n.classList.contains('ev')) { if (!n.classList.contains('hide')) any = true; n = n.nextElementSibling; }
+    d.classList.toggle('hide', !any);
+  });
+  document.querySelectorAll('.mo').forEach(m => {
+    let n = m.nextElementSibling, any = false;
+    while (n && !n.classList.contains('mo') && n.id !== 'end') { if (n.classList.contains('ev') && !n.classList.contains('hide')) any = true; n = n.nextElementSibling; }
+    m.classList.toggle('hide', !any);
+  });
+  document.getElementById('fxh').textContent = showAll ? 'Fixtures (all teams)' : 'Fixtures: ' + sel.join(', ');
+  let html = showAll ? feedUrls('seriea.ics', 'All Serie A matches')
+    : sel.map(c => feedUrls('teams/' + c + '.ics', CLUBS[c])).join('');
+  if (sel.length > 1) html += '<p class="sub" style="margin-top:8px">Add each team you picked. Matches between your teams appear in both.</p>';
+  document.getElementById('subs').innerHTML = html;
+  try { localStorage.setItem('seriea_teams', sel.join(',')); } catch (e) {}
+  history.replaceState(null, '', sel.length ? '#' + sel.join(',') : location.pathname);
+}
+let start = (location.hash.slice(1) || '').split(',').filter(Boolean);
+if (!start.length) { try { start = (localStorage.getItem('seriea_teams') || '').split(',').filter(Boolean); } catch (e) {} }
+boxes.forEach(b => { b.checked = start.includes(b.value); b.addEventListener('change', render); });
+document.getElementById('all').onclick = () => { boxes.forEach(b => b.checked = false); render(); };
+render();
+document.getElementById('share').addEventListener('click', async () => {
+  const url = location.href;
+  if (navigator.share) { try { await navigator.share({title: 'Serie A Calendar', text: 'Serie A calendar for your phone', url}); } catch (e) {} return; }
+  try { await navigator.clipboard.writeText(url); } catch (e) {}
+  const c = document.getElementById('copied'); c.style.display = 'block'; setTimeout(() => c.style.display = 'none', 2500);
+});
+</script>
+</body></html>

@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Ligue 1//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ligue 1 · ESTAC Troyes
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Ligue 1 fixtures with standings\, updated after each matchda
+ y. Add once: it keeps working every season.\nPreview: https://sultan-gami
+ ng.github.io/football-calendars/ligue1/
+BEGIN:VEVENT
+UID:ligue1-2026-27-TRO-REN@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:💙🤍 TRO vs REN ❤️🖤 - L1 (MD 15)
+LOCATION:Stade de l'Aube\, Troyes
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n 10  REN    13  6  2  5   +0   20\n 14  TRO    14  4  2  8  -11 
+   14\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 14 games 
+ (Sunday's results added in tonight's update).
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-AUX-TRO@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270116T194500Z
+DTEND:20270116T214500Z
+SUMMARY:🤍💙 AUX vs TRO 💙🤍 - L1 (MD 16)
+LOCATION:Stade de l'Abbé-Deschamps\, Auxerre
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-TRO-ASM@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270122T194500Z
+DTEND:20270122T214500Z
+SUMMARY:💙🤍 TRO vs ASM ❤️🤍 - L1 (MD 17)
+LOCATION:Stade de l'Aube\, Troyes
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-OM-TRO@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270131T161500Z
+DTEND:20270131T181500Z
+SUMMARY:🤍🩵 OM vs TRO 💙🤍 - L1 (MD 18)
+LOCATION:Vélodrome\, Marseille
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-TRO-LIL@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 TRO vs LIL ❤️💙 - L1 (MD 19)
+LOCATION:Stade de l'Aube\, Troyes
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-PFC-TRO@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:💙🩵 PFC vs TRO 💙🤍 - L1 (MD 20)
+LOCATION:Stade Jean-Bouin\, Paris
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-RCL-TRO@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:❤️💛 RCL vs TRO 💙🤍 - L1 (MD 21)
+LOCATION:Stade Bollaert-Delelis\, Lens
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-TRO-NIC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 TRO vs NIC 🖤❤️ - L1 (MD 22)
+LOCATION:Stade de l'Aube\, Troyes
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-TRO-LOR@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 TRO vs LOR 🧡🖤 - L1 (MD 23)
+LOCATION:Stade de l'Aube\, Troyes
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-OL-TRO@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+SUMMARY:🤍❤️ OL vs TRO 💙🤍 - L1 (MD 24)
+LOCATION:Groupama Stadium\, Lyon
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-TRO-AUX@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 TRO vs AUX 🤍💙 - L1 (MD 25)
+LOCATION:Stade de l'Aube\, Troyes
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-HAC-TRO@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+TRANSP:TRANSPARENT
+SUMMARY:🩵💙 HAC vs TRO 💙🤍 - L1 (MD 26)
+LOCATION:Stade Océane\, Le Havre
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-TRO-ANG@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 TRO vs ANG 🖤🤍 - L1 (MD 27)
+LOCATION:Stade de l'Aube\, Troyes
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-REN-TRO@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+SUMMARY:❤️🖤 REN vs TRO 💙🤍 - L1 (MD 28)
+LOCATION:Roazhon Park\, Rennes
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-TRO-TFC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 TRO vs TFC 💜🤍 - L1 (MD 29)
+LOCATION:Stade de l'Aube\, Troyes
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-TRO-BRE@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 TRO vs BRE ❤️❤️ - L1 (MD 30)
+LOCATION:Stade de l'Aube\, Troyes
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LMA-TRO@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+TRANSP:TRANSPARENT
+SUMMARY:💛❤️ LMA vs TRO 💙🤍 - L1 (MD 31)
+LOCATION:MMArena\, Le Mans
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-STR-TRO@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:💙💙 STR vs TRO 💙🤍 - L1 (MD 32)
+LOCATION:Stade de la Meinau\, Strasbourg
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-TRO-PSG@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 TRO vs PSG 💙❤️ - L1 (MD 33)
+LOCATION:Stade de l'Aube\, Troyes
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-ASM-TRO@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+TRANSP:TRANSPARENT
+SUMMARY:❤️🤍 ASM vs TRO 💙🤍 - L1 (MD 34)
+LOCATION:Stade Louis II\, Monaco
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+END:VCALENDAR

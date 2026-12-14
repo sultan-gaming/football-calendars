@@ -1,0 +1,241 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Ligue 1//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ligue 1 · Le Mans FC
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Ligue 1 fixtures with standings\, updated after each matchda
+ y. Add once: it keeps working every season.\nPreview: https://sultan-gami
+ ng.github.io/football-calendars/ligue1/
+BEGIN:VEVENT
+UID:ligue1-2026-27-LMA-OL@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270103T140000Z
+DTEND:20270103T160000Z
+SUMMARY:💛❤️ LMA vs OL 🤍❤️ - L1 (MD 15)
+LOCATION:MMArena\, Le Mans
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  4  OL     13  7  2  4   +6   23\n 13  LMA    14  3  6  5   -7 
+   15\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 14 games 
+ (Sunday's results added in tonight's update).
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-STR-LMA@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270116T194500Z
+DTEND:20270116T214500Z
+SUMMARY:💙💙 STR vs LMA 💛❤️ - L1 (MD 16)
+LOCATION:Stade de la Meinau\, Strasbourg
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LMA-ANG@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270123T194500Z
+DTEND:20270123T214500Z
+SUMMARY:💛❤️ LMA vs ANG 🖤🤍 - L1 (MD 17)
+LOCATION:MMArena\, Le Mans
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LMA-NIC@claude
+DTSTAMP:20261214T195232Z
+DTSTART:20270130T194500Z
+DTEND:20270130T214500Z
+SUMMARY:💛❤️ LMA vs NIC 🖤❤️ - L1 (MD 18)
+LOCATION:MMArena\, Le Mans
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LOR-LMA@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 LOR vs LMA 💛❤️ - L1 (MD 19)
+LOCATION:Stade du Moustoir\, Lorient
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LMA-PSG@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+TRANSP:TRANSPARENT
+SUMMARY:💛❤️ LMA vs PSG 💙❤️ - L1 (MD 20)
+LOCATION:MMArena\, Le Mans
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-ASM-LMA@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:❤️🤍 ASM vs LMA 💛❤️ - L1 (MD 21)
+LOCATION:Stade Louis II\, Monaco
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LMA-PFC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:💛❤️ LMA vs PFC 💙🩵 - L1 (MD 22)
+LOCATION:MMArena\, Le Mans
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-TFC-LMA@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+TRANSP:TRANSPARENT
+SUMMARY:💜🤍 TFC vs LMA 💛❤️ - L1 (MD 23)
+LOCATION:Stadium de Toulouse\, Toulouse
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LMA-REN@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+SUMMARY:💛❤️ LMA vs REN ❤️🖤 - L1 (MD 24)
+LOCATION:MMArena\, Le Mans
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-ANG-LMA@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:🖤🤍 ANG vs LMA 💛❤️ - L1 (MD 25)
+LOCATION:Stade Raymond-Kopa\, Angers
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LMA-OM@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+TRANSP:TRANSPARENT
+SUMMARY:💛❤️ LMA vs OM 🤍🩵 - L1 (MD 26)
+LOCATION:MMArena\, Le Mans
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LMA-AUX@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:💛❤️ LMA vs AUX 🤍💙 - L1 (MD 27)
+LOCATION:MMArena\, Le Mans
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-BRE-LMA@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+SUMMARY:❤️❤️ BRE vs LMA 💛❤️ - L1 (MD 28)
+LOCATION:Stade Francis-Le Blé\, Brest
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LMA-HAC@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+TRANSP:TRANSPARENT
+SUMMARY:💛❤️ LMA vs HAC 🩵💙 - L1 (MD 29)
+LOCATION:MMArena\, Le Mans
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-RCL-LMA@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+TRANSP:TRANSPARENT
+SUMMARY:❤️💛 RCL vs LMA 💛❤️ - L1 (MD 30)
+LOCATION:Stade Bollaert-Delelis\, Lens
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LMA-TRO@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+TRANSP:TRANSPARENT
+SUMMARY:💛❤️ LMA vs TRO 💙🤍 - L1 (MD 31)
+LOCATION:MMArena\, Le Mans
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-OL-LMA@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+TRANSP:TRANSPARENT
+SUMMARY:🤍❤️ OL vs LMA 💛❤️ - L1 (MD 32)
+LOCATION:Groupama Stadium\, Lyon
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LMA-STR@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+TRANSP:TRANSPARENT
+SUMMARY:💛❤️ LMA vs STR 💙💙 - L1 (MD 33)
+LOCATION:MMArena\, Le Mans
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:ligue1-2026-27-LIL-LMA@claude
+DTSTAMP:20261214T195232Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+TRANSP:TRANSPARENT
+SUMMARY:❤️💙 LIL vs LMA 💛❤️ - L1 (MD 34)
+LOCATION:Stade Pierre-Mauroy\, Lille
+DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
+  the day may still move within the weekend. This event updates automatica
+ lly.
+END:VEVENT
+END:VCALENDAR

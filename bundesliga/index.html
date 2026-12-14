@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bundesliga 2026-27 calendar</title>
+<style>
+:root{--bg:#f4f4f2;--card:#fff;--tx:#1a1a1a;--mu:#666;--bd:#e2e2de;--ac:#d20515;--pre:#f1f1ee}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--card:#1e1e1e;--tx:#eee;--mu:#9a9a9a;--bd:#2c2c2c;--ac:#ff6b6b;--pre:#262626}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+main{max-width:600px;margin:auto;padding:20px 14px 40px}h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:24px 0 4px}
+.sub{color:var(--mu);font-size:13px;margin:0 0 12px}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin:12px 0}
+.q{font-weight:700;margin:0 0 8px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ck{display:flex;gap:8px;align-items:center;font-size:14px;padding:6px 8px;border:1px solid var(--bd);border-radius:8px;cursor:pointer}
+.ck input{width:18px;height:18px;accent-color:var(--ac)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{display:inline-block;padding:8px 12px;border-radius:10px;background:var(--ac);color:#fff;text-decoration:none;font-weight:600;font-size:13px;border:0;font-family:inherit;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.subrow{border-top:1px solid var(--bd);padding:10px 0 2px;margin-top:10px}.subrow b{display:block;margin-bottom:6px}
+.once{border-color:var(--ac);font-size:14px}
+.day{font-size:12px;color:var(--mu);font-weight:600;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.ev{display:flex;gap:12px;background:var(--card);border:1px solid var(--bd);border-left:4px solid var(--bd);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.ev.hl{border-left-color:var(--ac)}.t{font-size:13px;font-weight:600;min-width:44px}.t span{color:var(--mu);font-weight:400}
+.b{flex:1;min-width:0}.n{font-weight:600}.v{font-size:13px;color:var(--mu)}
+.tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;display:inline-block;margin-bottom:4px}
+.tag.next{background:#fde2e4;color:#d20515}.tag.done{background:#e6e6e3;color:#444}
+summary{cursor:pointer;font-size:13px;color:var(--ac);margin-top:6px}
+pre{font:11.5px/1.5 ui-monospace,Menlo,monospace;background:var(--pre);padding:10px;border-radius:8px;overflow-x:auto;margin:6px 0 0}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:4px 3px;text-align:right;border-bottom:1px solid var(--bd)}td:nth-child(2),th:nth-child(2){text-align:left}
+.hide{display:none}.ev .nxt,.ev .nxd{display:none}.ev.on .nxt{display:inline-block}.ev.on .nxd{display:block}.ev.on{border-left-color:var(--ac)}footer{color:var(--mu);font-size:12px;margin-top:28px}
+.lg{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}.lg a,.lg span{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--bd);color:var(--tx);background:var(--card)}.lg .cur{background:var(--ac);border-color:var(--ac);color:#fff}
+.srch{width:100%;padding:10px 12px;font:inherit;font-size:15px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);margin:0 0 8px}.ck.off{display:none}
+</style></head><body><main>
+<nav class="lg"><a href="https://sultan-gaming.github.io/isl-calendar/">🇮🇳 ISL</a><a href="https://sultan-gaming.github.io/laliga-calendar/">🇪🇸 LaLiga</a><a href="https://sultan-gaming.github.io/epl-calendar/">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</a><a href="https://sultan-gaming.github.io/football-calendars/seriea/">🇮🇹 Serie A</a><span class="cur">🇩🇪 Bundesliga</span><a href="https://sultan-gaming.github.io/football-calendars/ligue1/">🇫🇷 Ligue 1</a><a href="https://sultan-gaming.github.io/ucl-calendar/">⭐ Champions League</a><a href="https://sultan-gaming.github.io/ucl-calendar/clubs/">🔍 Clubs</a></nav>
+<h1>🇩🇪 Bundesliga 2026-27 calendar</h1>
+<p class="sub">All times German time (CET/CEST) · Updated 14 Dec 2026, 20:52 CET</p>
+
+<div class="box">
+<p class="q">Which team's calendar do you want?</p>
+<input id="q" class="srch" type="search" placeholder="🔍 Search clubs…" autocomplete="off">
+<div class="grid"><label class="ck"><input type="checkbox" value="KOE"><span>❤️🤍 1. FC Köln</span></label><label class="ck"><input type="checkbox" value="B04"><span>❤️🖤 Bayer Leverkusen</span></label><label class="ck"><input type="checkbox" value="FCB"><span>❤️🤍 Bayern München</span></label><label class="ck"><input type="checkbox" value="BVB"><span>💛🖤 Borussia Dortmund</span></label><label class="ck"><input type="checkbox" value="BMG"><span>🤍💚 Borussia Mönchengladbach</span></label><label class="ck"><input type="checkbox" value="SGE"><span>🖤🤍 Eintracht Frankfurt</span></label><label class="ck"><input type="checkbox" value="FCA"><span>❤️💚 FC Augsburg</span></label><label class="ck"><input type="checkbox" value="HSV"><span>🤍💙 Hamburger SV</span></label><label class="ck"><input type="checkbox" value="M05"><span>❤️❤️ Mainz 05</span></label><label class="ck"><input type="checkbox" value="RBL"><span>🤍❤️ RB Leipzig</span></label><label class="ck"><input type="checkbox" value="SCF"><span>🖤❤️ SC Freiburg</span></label><label class="ck"><input type="checkbox" value="SCP"><span>💙🖤 SC Paderborn</span></label><label class="ck"><input type="checkbox" value="SVE"><span>🤍🖤 SV Elversberg</span></label><label class="ck"><input type="checkbox" value="S04"><span>💙💙 Schalke 04</span></label><label class="ck"><input type="checkbox" value="TSG"><span>💙🤍 TSG Hoffenheim</span></label><label class="ck"><input type="checkbox" value="FCU"><span>❤️💛 Union Berlin</span></label><label class="ck"><input type="checkbox" value="VFB"><span>🤍❤️ VfB Stuttgart</span></label><label class="ck"><input type="checkbox" value="SVW"><span>💚🤍 Werder Bremen</span></label></div>
+<div class="row"><button class="btn alt" type="button" id="all">Show all matches</button></div>
+<div id="subs"></div>
+</div>
+
+<div class="box once">✅ <b>Add it once, and that's it.</b> The same link keeps working every season. Kick-off times and next season's fixtures appear automatically.</div>
+<div class="row"><button class="btn alt" id="share" type="button">📤 Share</button>
+<a class="btn alt" href="https://wa.me/?text=%E2%9A%BD%20Bundesliga%20calendar%20for%20your%20phone%3A%20pick%20your%20team%28s%29%2C%20kit%20colours%2C%20standings%20and%20head%20to%20head%2C%20updated%20automatically%20after%20every%20matchday.%20Add%20it%20once%20%F0%9F%91%89%20https%3A//sultan-gaming.github.io/football-calendars/bundesliga/">WhatsApp</a></div>
+<p class="sub" id="copied" style="display:none;margin-top:8px">✅ Link copied</p>
+
+<h2 id="fxh">Fixtures</h2>
+<h2 class="mo" data-month="December 2026">December 2026</h2><div class="day" data-day="2026-12-13">Sun 13 Dec</div><div class="ev" data-t="M05 SCF" data-when="2026-12-13 14:30" data-next="SCF M05 ALL"><div class="t">15:30<br><span>17:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">❤️❤️ M05 vs SCF 🖤❤️ - BL (MD 13)</div><div class="v">📍 Mewa Arena, Mainz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TSG FCB" data-when="2026-12-13 16:30" data-next="FCB TSG"><div class="t">17:30<br><span>19:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙🤍 TSG vs FCB ❤️🤍 - BL (MD 13)</div><div class="v">📍 PreZero Arena, Sinsheim</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SVW B04" data-when="2026-12-13 18:30" data-next="B04 SVW"><div class="t">19:30<br><span>21:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💚🤍 SVW vs B04 ❤️🖤 - BL (MD 13)</div><div class="v">📍 Weserstadion, Bremen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+  7  SVW    12  5  4  3   +5   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2026-12-18">Fri 18 Dec</div><div class="ev" data-t="FCB SVW" data-when="2026-12-18 19:30" data-next=""><div class="t">20:30<br><span>22:30</span></div><div class="b"><div class="n">❤️🤍 FCB vs SVW 💚🤍 - BL (MD 14)</div><div class="v">📍 Allianz Arena, Munich</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+  7  SVW    12  5  4  3   +5   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2026-12-19">Sat 19 Dec</div><div class="ev" data-t="SVE HSV" data-when="2026-12-19 14:30" data-next="SVE HSV"><div class="t">15:30<br><span>17:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🤍🖤 SVE vs HSV 🤍💙 - BL (MD 14)</div><div class="v">📍 Ursapharm-Arena, Spiesen-Elversberg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  SVE    13  6  1  6   -1   19
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="M05 KOE" data-when="2026-12-19 14:30" data-next="KOE"><div class="t">15:30<br><span>17:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">❤️❤️ M05 vs KOE ❤️🤍 - BL (MD 14)</div><div class="v">📍 Mewa Arena, Mainz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  KOE    13  4  4  5   +2   16
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCA SCP" data-when="2026-12-19 14:30" data-next="FCA SCP"><div class="t">15:30<br><span>17:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">❤️💚 FCA vs SCP 💙🖤 - BL (MD 14)</div><div class="v">📍 WWK Arena, Augsburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  FCA    13  5  3  5   +6   18
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="B04 SGE" data-when="2026-12-19 14:30" data-next="SGE"><div class="t">15:30<br><span>17:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">❤️🖤 B04 vs SGE 🖤🤍 - BL (MD 14)</div><div class="v">📍 BayArena, Leverkusen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+  6  SGE    13  5  5  3   -3   20
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="RBL BVB" data-when="2026-12-19 17:30" data-next="BVB RBL"><div class="t">18:30<br><span>20:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🤍❤️ RBL vs BVB 💛🖤 - BL (MD 14)</div><div class="v">📍 Red Bull Arena, Leipzig</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+  5  RBL    13  7  1  5  +13   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2026-12-20">Sun 20 Dec</div><div class="ev" data-t="SCF VFB" data-when="2026-12-20 14:30" data-next="VFB"><div class="t">15:30<br><span>17:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🖤❤️ SCF vs VFB 🤍❤️ - BL (MD 14)</div><div class="v">📍 Europa-Park Stadion, Freiburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+ 10  VFB    13  5  2  6   -2   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCU TSG" data-when="2026-12-20 16:30" data-next="FCU"><div class="t">17:30<br><span>19:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">❤️💛 FCU vs TSG 💙🤍 - BL (MD 14)</div><div class="v">📍 Stadion An der Alten Försterei, Berlin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  TSG    12  4  1  7   -6   13
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="S04 BMG" data-when="2026-12-20 18:30" data-next="S04 BMG"><div class="t">19:30<br><span>21:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙💙 S04 vs BMG 🤍💚 - BL (MD 14)</div><div class="v">📍 Veltins-Arena, Gelsenkirchen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 16  S04    13  2  4  7  -12   10
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><h2 class="mo" data-month="January 2027">January 2027</h2><div class="day" data-day="2027-01-08">Fri 08 Jan</div><div class="ev" data-t="BVB M05" data-when="2027-01-08 19:30" data-next=""><div class="t">20:30<br><span>22:30</span></div><div class="b"><div class="n">💛🖤 BVB vs M05 ❤️❤️ - BL (MD 15)</div><div class="v">📍 Signal Iduna Park, Dortmund</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-09">Sat 09 Jan</div><div class="ev" data-t="SCP RBL" data-when="2027-01-09 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">💙🖤 SCP vs RBL 🤍❤️ - BL (MD 15)</div><div class="v">📍 Home Deluxe Arena, Paderborn</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="KOE SCF" data-when="2027-01-09 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">❤️🤍 KOE vs SCF 🖤❤️ - BL (MD 15)</div><div class="v">📍 RheinEnergieStadion, Cologne</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+ 11  KOE    13  4  4  5   +2   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SGE S04" data-when="2027-01-09 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">🖤🤍 SGE vs S04 💙💙 - BL (MD 15)</div><div class="v">📍 Deutsche Bank Park, Frankfurt</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TSG SVE" data-when="2027-01-09 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">💙🤍 TSG vs SVE 🤍🖤 - BL (MD 15)</div><div class="v">📍 PreZero Arena, Sinsheim</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  SVE    13  6  1  6   -1   19
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VFB FCA" data-when="2027-01-09 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">🤍❤️ VFB vs FCA ❤️💚 - BL (MD 15)</div><div class="v">📍 MHPArena, Stuttgart</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  FCA    13  5  3  5   +6   18
+ 10  VFB    13  5  2  6   -2   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BMG FCB" data-when="2027-01-09 17:30" data-next=""><div class="t">18:30<br><span>20:30</span></div><div class="b"><div class="n">🤍💚 BMG vs FCB ❤️🤍 - BL (MD 15)</div><div class="v">📍 Borussia-Park, Mönchengladbach</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-10">Sun 10 Jan</div><div class="ev" data-t="SVW FCU" data-when="2027-01-10 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">💚🤍 SVW vs FCU ❤️💛 - BL (MD 15)</div><div class="v">📍 Weserstadion, Bremen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="HSV B04" data-when="2027-01-10 16:30" data-next=""><div class="t">17:30<br><span>19:30</span></div><div class="b"><div class="n">🤍💙 HSV vs B04 ❤️🖤 - BL (MD 15)</div><div class="v">📍 Volksparkstadion, Hamburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-12">Tue 12 Jan</div><div class="ev" data-t="RBL VFB" data-when="2027-01-12 17:30" data-next=""><div class="t">18:30<br><span>20:30</span></div><div class="b"><div class="n">🤍❤️ RBL vs VFB 🤍❤️ - BL (MD 16)</div><div class="v">📍 Red Bull Arena, Leipzig</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+ 10  VFB    13  5  2  6   -2   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="KOE BVB" data-when="2027-01-12 19:30" data-next=""><div class="t">20:30<br><span>22:30</span></div><div class="b"><div class="n">❤️🤍 KOE vs BVB 💛🖤 - BL (MD 16)</div><div class="v">📍 RheinEnergieStadion, Cologne</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+ 11  KOE    13  4  4  5   +2   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="M05 TSG" data-when="2027-01-12 19:30" data-next=""><div class="t">20:30<br><span>22:30</span></div><div class="b"><div class="n">❤️❤️ M05 vs TSG 💙🤍 - BL (MD 16)</div><div class="v">📍 Mewa Arena, Mainz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  M05    12  5  1  6   +0   16
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCA BMG" data-when="2027-01-12 19:30" data-next=""><div class="t">20:30<br><span>22:30</span></div><div class="b"><div class="n">❤️💚 FCA vs BMG 🤍💚 - BL (MD 16)</div><div class="v">📍 WWK Arena, Augsburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  FCA    13  5  3  5   +6   18
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-13">Wed 13 Jan</div><div class="ev" data-t="SVE SGE" data-when="2027-01-13 17:30" data-next=""><div class="t">18:30<br><span>20:30</span></div><div class="b"><div class="n">🤍🖤 SVE vs SGE 🖤🤍 - BL (MD 16)</div><div class="v">📍 Ursapharm-Arena, Spiesen-Elversberg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+  8  SVE    13  6  1  6   -1   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCU SCP" data-when="2027-01-13 19:30" data-next=""><div class="t">20:30<br><span>22:30</span></div><div class="b"><div class="n">❤️💛 FCU vs SCP 💙🖤 - BL (MD 16)</div><div class="v">📍 Stadion An der Alten Försterei, Berlin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  SCP    13  3  4  6   -4   13
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SCF HSV" data-when="2027-01-13 19:30" data-next=""><div class="t">20:30<br><span>22:30</span></div><div class="b"><div class="n">🖤❤️ SCF vs HSV 🤍💙 - BL (MD 16)</div><div class="v">📍 Europa-Park Stadion, Freiburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCB B04" data-when="2027-01-13 19:30" data-next=""><div class="t">20:30<br><span>22:30</span></div><div class="b"><div class="n">❤️🤍 FCB vs B04 ❤️🖤 - BL (MD 16)</div><div class="v">📍 Allianz Arena, Munich</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+  3  B04    12  8  1  3  +10   25
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-14">Thu 14 Jan</div><div class="ev" data-t="S04 SVW" data-when="2027-01-14 19:30" data-next=""><div class="t">20:30<br><span>22:30</span></div><div class="b"><div class="n">💙💙 S04 vs SVW 💚🤍 - BL (MD 16)</div><div class="v">📍 Veltins-Arena, Gelsenkirchen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-15">Fri 15 Jan</div><div class="ev" data-t="VFB M05" data-when="2027-01-15 19:30" data-next=""><div class="t">20:30<br><span>22:30</span></div><div class="b"><div class="n">🤍❤️ VFB vs M05 ❤️❤️ - BL (MD 17)</div><div class="v">📍 MHPArena, Stuttgart</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  VFB    13  5  2  6   -2   17
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-16">Sat 16 Jan</div><div class="ev" data-t="SCP KOE" data-when="2027-01-16 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">💙🖤 SCP vs KOE ❤️🤍 - BL (MD 17)</div><div class="v">📍 Home Deluxe Arena, Paderborn</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  KOE    13  4  4  5   +2   16
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="HSV FCA" data-when="2027-01-16 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">🤍💙 HSV vs FCA ❤️💚 - BL (MD 17)</div><div class="v">📍 Volksparkstadion, Hamburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  FCA    13  5  3  5   +6   18
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BMG FCU" data-when="2027-01-16 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">🤍💚 BMG vs FCU ❤️💛 - BL (MD 17)</div><div class="v">📍 Borussia-Park, Mönchengladbach</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 17  FCU    13  1  4  8  -21    7
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TSG RBL" data-when="2027-01-16 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">💙🤍 TSG vs RBL 🤍❤️ - BL (MD 17)</div><div class="v">📍 PreZero Arena, Sinsheim</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BVB SCF" data-when="2027-01-16 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">💛🖤 BVB vs SCF 🖤❤️ - BL (MD 17)</div><div class="v">📍 Signal Iduna Park, Dortmund</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+  4  SCF    12  7  3  2  +11   24
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SGE FCB" data-when="2027-01-16 17:30" data-next=""><div class="t">18:30<br><span>20:30</span></div><div class="b"><div class="n">🖤🤍 SGE vs FCB ❤️🤍 - BL (MD 17)</div><div class="v">📍 Deutsche Bank Park, Frankfurt</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+  6  SGE    13  5  5  3   -3   20
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-17">Sun 17 Jan</div><div class="ev" data-t="SVW SVE" data-when="2027-01-17 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">💚🤍 SVW vs SVE 🤍🖤 - BL (MD 17)</div><div class="v">📍 Weserstadion, Bremen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+  8  SVE    13  6  1  6   -1   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="B04 S04" data-when="2027-01-17 16:30" data-next=""><div class="t">17:30<br><span>19:30</span></div><div class="b"><div class="n">❤️🖤 B04 vs S04 💙💙 - BL (MD 17)</div><div class="v">📍 BayArena, Leverkusen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-22">Fri 22 Jan</div><div class="ev" data-t="SVW SCF" data-when="2027-01-22 19:30" data-next=""><div class="t">20:30<br><span>22:30</span></div><div class="b"><div class="n">💚🤍 SVW vs SCF 🖤❤️ - BL (MD 18)</div><div class="v">📍 Weserstadion, Bremen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+  7  SVW    12  5  4  3   +5   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-23">Sat 23 Jan</div><div class="ev" data-t="SCP M05" data-when="2027-01-23 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">💙🖤 SCP vs M05 ❤️❤️ - BL (MD 18)</div><div class="v">📍 Home Deluxe Arena, Paderborn</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  M05    12  5  1  6   +0   16
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="S04 FCA" data-when="2027-01-23 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">💙💙 S04 vs FCA ❤️💚 - BL (MD 18)</div><div class="v">📍 Veltins-Arena, Gelsenkirchen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  FCA    13  5  3  5   +6   18
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BMG RBL" data-when="2027-01-23 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">🤍💚 BMG vs RBL 🤍❤️ - BL (MD 18)</div><div class="v">📍 Borussia-Park, Mönchengladbach</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VFB FCB" data-when="2027-01-23 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">🤍❤️ VFB vs FCB ❤️🤍 - BL (MD 18)</div><div class="v">📍 MHPArena, Stuttgart</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+ 10  VFB    13  5  2  6   -2   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="HSV BVB" data-when="2027-01-23 17:30" data-next=""><div class="t">18:30<br><span>20:30</span></div><div class="b"><div class="n">🤍💙 HSV vs BVB 💛🖤 - BL (MD 18)</div><div class="v">📍 Volksparkstadion, Hamburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-24">Sun 24 Jan</div><div class="ev" data-t="SGE FCU" data-when="2027-01-24 14:30" data-next=""><div class="t">15:30<br><span>17:30</span></div><div class="b"><div class="n">🖤🤍 SGE vs FCU ❤️💛 - BL (MD 18)</div><div class="v">📍 Deutsche Bank Park, Frankfurt</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="B04 SVE" data-when="2027-01-24 16:30" data-next=""><div class="t">17:30<br><span>19:30</span></div><div class="b"><div class="n">❤️🖤 B04 vs SVE 🤍🖤 - BL (MD 18)</div><div class="v">📍 BayArena, Leverkusen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+  8  SVE    13  6  1  6   -1   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TSG KOE" data-when="2027-01-24 18:30" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💙🤍 TSG vs KOE ❤️🤍 - BL (MD 18)</div><div class="v">📍 PreZero Arena, Sinsheim</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  KOE    13  4  4  5   +2   16
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-01-30">Sat 30 Jan</div><div class="ev" data-t="SVE BMG" data-when="2027-01-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 SVE vs BMG 🤍💚 - BL (MD 19)</div><div class="v">📍 Ursapharm-Arena, Spiesen-Elversberg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  SVE    13  6  1  6   -1   19
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="KOE VFB" data-when="2027-01-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 KOE vs VFB 🤍❤️ - BL (MD 19)</div><div class="v">📍 RheinEnergieStadion, Cologne</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  VFB    13  5  2  6   -2   17
+ 11  KOE    13  4  4  5   +2   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCU B04" data-when="2027-01-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💛 FCU vs B04 ❤️🖤 - BL (MD 19)</div><div class="v">📍 Stadion An der Alten Försterei, Berlin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="M05 HSV" data-when="2027-01-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️❤️ M05 vs HSV 🤍💙 - BL (MD 19)</div><div class="v">📍 Mewa Arena, Mainz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  M05    12  5  1  6   +0   16
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCA SGE" data-when="2027-01-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💚 FCA vs SGE 🖤🤍 - BL (MD 19)</div><div class="v">📍 WWK Arena, Augsburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+  9  FCA    13  5  3  5   +6   18
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SCF SCP" data-when="2027-01-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤❤️ SCF vs SCP 💙🖤 - BL (MD 19)</div><div class="v">📍 Europa-Park Stadion, Freiburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="RBL SVW" data-when="2027-01-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RBL vs SVW 💚🤍 - BL (MD 19)</div><div class="v">📍 Red Bull Arena, Leipzig</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+  7  SVW    12  5  4  3   +5   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BVB TSG" data-when="2027-01-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛🖤 BVB vs TSG 💙🤍 - BL (MD 19)</div><div class="v">📍 Signal Iduna Park, Dortmund</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCB S04" data-when="2027-01-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 FCB vs S04 💙💙 - BL (MD 19)</div><div class="v">📍 Allianz Arena, Munich</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><h2 class="mo" data-month="February 2027">February 2027</h2><div class="day" data-day="2027-02-06">Sat 06 Feb</div><div class="ev" data-t="SCP BVB" data-when="2027-02-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 SCP vs BVB 💛🖤 - BL (MD 20)</div><div class="v">📍 Home Deluxe Arena, Paderborn</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="S04 FCU" data-when="2027-02-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 S04 vs FCU ❤️💛 - BL (MD 20)</div><div class="v">📍 Veltins-Arena, Gelsenkirchen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 16  S04    13  2  4  7  -12   10
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SVW KOE" data-when="2027-02-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 SVW vs KOE ❤️🤍 - BL (MD 20)</div><div class="v">📍 Weserstadion, Bremen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+ 11  KOE    13  4  4  5   +2   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="HSV RBL" data-when="2027-02-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 HSV vs RBL 🤍❤️ - BL (MD 20)</div><div class="v">📍 Volksparkstadion, Hamburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BMG SCF" data-when="2027-02-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 BMG vs SCF 🖤❤️ - BL (MD 20)</div><div class="v">📍 Borussia-Park, Mönchengladbach</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SGE M05" data-when="2027-02-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 SGE vs M05 ❤️❤️ - BL (MD 20)</div><div class="v">📍 Deutsche Bank Park, Frankfurt</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="B04 FCA" data-when="2027-02-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 B04 vs FCA ❤️💚 - BL (MD 20)</div><div class="v">📍 BayArena, Leverkusen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+  9  FCA    13  5  3  5   +6   18
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VFB TSG" data-when="2027-02-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ VFB vs TSG 💙🤍 - BL (MD 20)</div><div class="v">📍 MHPArena, Stuttgart</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  VFB    13  5  2  6   -2   17
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCB SVE" data-when="2027-02-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 FCB vs SVE 🤍🖤 - BL (MD 20)</div><div class="v">📍 Allianz Arena, Munich</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+  8  SVE    13  6  1  6   -1   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-02-13">Sat 13 Feb</div><div class="ev" data-t="SVE S04" data-when="2027-02-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 SVE vs S04 💙💙 - BL (MD 21)</div><div class="v">📍 Ursapharm-Arena, Spiesen-Elversberg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  SVE    13  6  1  6   -1   19
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="KOE HSV" data-when="2027-02-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 KOE vs HSV 🤍💙 - BL (MD 21)</div><div class="v">📍 RheinEnergieStadion, Cologne</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  KOE    13  4  4  5   +2   16
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCU FCB" data-when="2027-02-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💛 FCU vs FCB ❤️🤍 - BL (MD 21)</div><div class="v">📍 Stadion An der Alten Försterei, Berlin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="M05 BMG" data-when="2027-02-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️❤️ M05 vs BMG 🤍💚 - BL (MD 21)</div><div class="v">📍 Mewa Arena, Mainz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  M05    12  5  1  6   +0   16
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCA SVW" data-when="2027-02-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💚 FCA vs SVW 💚🤍 - BL (MD 21)</div><div class="v">📍 WWK Arena, Augsburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+  9  FCA    13  5  3  5   +6   18
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SCF SGE" data-when="2027-02-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤❤️ SCF vs SGE 🖤🤍 - BL (MD 21)</div><div class="v">📍 Europa-Park Stadion, Freiburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+  6  SGE    13  5  5  3   -3   20
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TSG SCP" data-when="2027-02-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 TSG vs SCP 💙🖤 - BL (MD 21)</div><div class="v">📍 PreZero Arena, Sinsheim</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  SCP    13  3  4  6   -4   13
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="RBL B04" data-when="2027-02-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RBL vs B04 ❤️🖤 - BL (MD 21)</div><div class="v">📍 Red Bull Arena, Leipzig</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+  5  RBL    13  7  1  5  +13   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BVB VFB" data-when="2027-02-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛🖤 BVB vs VFB 🤍❤️ - BL (MD 21)</div><div class="v">📍 Signal Iduna Park, Dortmund</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+ 10  VFB    13  5  2  6   -2   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-02-20">Sat 20 Feb</div><div class="ev" data-t="SVE FCU" data-when="2027-02-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 SVE vs FCU ❤️💛 - BL (MD 22)</div><div class="v">📍 Ursapharm-Arena, Spiesen-Elversberg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  SVE    13  6  1  6   -1   19
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="S04 SCF" data-when="2027-02-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 S04 vs SCF 🖤❤️ - BL (MD 22)</div><div class="v">📍 Veltins-Arena, Gelsenkirchen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SVW BVB" data-when="2027-02-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 SVW vs BVB 💛🖤 - BL (MD 22)</div><div class="v">📍 Weserstadion, Bremen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+  7  SVW    12  5  4  3   +5   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="HSV TSG" data-when="2027-02-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 HSV vs TSG 💙🤍 - BL (MD 22)</div><div class="v">📍 Volksparkstadion, Hamburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  HSV    13  5  1  7  -15   16
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BMG KOE" data-when="2027-02-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 BMG vs KOE ❤️🤍 - BL (MD 22)</div><div class="v">📍 Borussia-Park, Mönchengladbach</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  KOE    13  4  4  5   +2   16
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SGE RBL" data-when="2027-02-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 SGE vs RBL 🤍❤️ - BL (MD 22)</div><div class="v">📍 Deutsche Bank Park, Frankfurt</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+  6  SGE    13  5  5  3   -3   20
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="B04 M05" data-when="2027-02-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 B04 vs M05 ❤️❤️ - BL (MD 22)</div><div class="v">📍 BayArena, Leverkusen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VFB SCP" data-when="2027-02-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ VFB vs SCP 💙🖤 - BL (MD 22)</div><div class="v">📍 MHPArena, Stuttgart</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  VFB    13  5  2  6   -2   17
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCB FCA" data-when="2027-02-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 FCB vs FCA ❤️💚 - BL (MD 22)</div><div class="v">📍 Allianz Arena, Munich</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+  9  FCA    13  5  3  5   +6   18
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-02-27">Sat 27 Feb</div><div class="ev" data-t="SCP SVW" data-when="2027-02-27 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 SCP vs SVW 💚🤍 - BL (MD 23)</div><div class="v">📍 Home Deluxe Arena, Paderborn</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="KOE SGE" data-when="2027-02-27 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 KOE vs SGE 🖤🤍 - BL (MD 23)</div><div class="v">📍 RheinEnergieStadion, Cologne</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+ 11  KOE    13  4  4  5   +2   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="M05 S04" data-when="2027-02-27 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️❤️ M05 vs S04 💙💙 - BL (MD 23)</div><div class="v">📍 Mewa Arena, Mainz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  M05    12  5  1  6   +0   16
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCA SVE" data-when="2027-02-27 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💚 FCA vs SVE 🤍🖤 - BL (MD 23)</div><div class="v">📍 WWK Arena, Augsburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  SVE    13  6  1  6   -1   19
+  9  FCA    13  5  3  5   +6   18
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SCF B04" data-when="2027-02-27 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤❤️ SCF vs B04 ❤️🖤 - BL (MD 23)</div><div class="v">📍 Europa-Park Stadion, Freiburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+  4  SCF    12  7  3  2  +11   24
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TSG BMG" data-when="2027-02-27 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 TSG vs BMG 🤍💚 - BL (MD 23)</div><div class="v">📍 PreZero Arena, Sinsheim</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  TSG    12  4  1  7   -6   13
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VFB HSV" data-when="2027-02-27 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ VFB vs HSV 🤍💙 - BL (MD 23)</div><div class="v">📍 MHPArena, Stuttgart</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  VFB    13  5  2  6   -2   17
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="RBL FCB" data-when="2027-02-27 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RBL vs FCB ❤️🤍 - BL (MD 23)</div><div class="v">📍 Red Bull Arena, Leipzig</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+  5  RBL    13  7  1  5  +13   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BVB FCU" data-when="2027-02-27 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛🖤 BVB vs FCU ❤️💛 - BL (MD 23)</div><div class="v">📍 Signal Iduna Park, Dortmund</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><h2 class="mo" data-month="March 2027">March 2027</h2><div class="day" data-day="2027-03-02">Tue 02 Mar</div><div class="ev" data-t="SVE RBL" data-when="2027-03-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 SVE vs RBL 🤍❤️ - BL (MD 24)</div><div class="v">📍 Ursapharm-Arena, Spiesen-Elversberg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+  8  SVE    13  6  1  6   -1   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="S04 KOE" data-when="2027-03-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 S04 vs KOE ❤️🤍 - BL (MD 24)</div><div class="v">📍 Veltins-Arena, Gelsenkirchen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  KOE    13  4  4  5   +2   16
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SVW M05" data-when="2027-03-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 SVW vs M05 ❤️❤️ - BL (MD 24)</div><div class="v">📍 Weserstadion, Bremen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="HSV SCP" data-when="2027-03-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 HSV vs SCP 💙🖤 - BL (MD 24)</div><div class="v">📍 Volksparkstadion, Hamburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  HSV    13  5  1  7  -15   16
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BMG VFB" data-when="2027-03-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 BMG vs VFB 🤍❤️ - BL (MD 24)</div><div class="v">📍 Borussia-Park, Mönchengladbach</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  VFB    13  5  2  6   -2   17
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCU FCA" data-when="2027-03-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💛 FCU vs FCA ❤️💚 - BL (MD 24)</div><div class="v">📍 Stadion An der Alten Försterei, Berlin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  FCA    13  5  3  5   +6   18
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SGE BVB" data-when="2027-03-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 SGE vs BVB 💛🖤 - BL (MD 24)</div><div class="v">📍 Deutsche Bank Park, Frankfurt</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+  6  SGE    13  5  5  3   -3   20
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="B04 TSG" data-when="2027-03-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 B04 vs TSG 💙🤍 - BL (MD 24)</div><div class="v">📍 BayArena, Leverkusen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCB SCF" data-when="2027-03-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 FCB vs SCF 🖤❤️ - BL (MD 24)</div><div class="v">📍 Allianz Arena, Munich</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+  4  SCF    12  7  3  2  +11   24
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-03-06">Sat 06 Mar</div><div class="ev" data-t="SCP BMG" data-when="2027-03-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 SCP vs BMG 🤍💚 - BL (MD 25)</div><div class="v">📍 Home Deluxe Arena, Paderborn</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  SCP    13  3  4  6   -4   13
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="KOE FCU" data-when="2027-03-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 KOE vs FCU ❤️💛 - BL (MD 25)</div><div class="v">📍 RheinEnergieStadion, Cologne</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  KOE    13  4  4  5   +2   16
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="HSV SGE" data-when="2027-03-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 HSV vs SGE 🖤🤍 - BL (MD 25)</div><div class="v">📍 Volksparkstadion, Hamburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="M05 SVE" data-when="2027-03-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️❤️ M05 vs SVE 🤍🖤 - BL (MD 25)</div><div class="v">📍 Mewa Arena, Mainz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  SVE    13  6  1  6   -1   19
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SCF FCA" data-when="2027-03-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤❤️ SCF vs FCA ❤️💚 - BL (MD 25)</div><div class="v">📍 Europa-Park Stadion, Freiburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+  9  FCA    13  5  3  5   +6   18
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TSG SVW" data-when="2027-03-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 TSG vs SVW 💚🤍 - BL (MD 25)</div><div class="v">📍 PreZero Arena, Sinsheim</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VFB B04" data-when="2027-03-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ VFB vs B04 ❤️🖤 - BL (MD 25)</div><div class="v">📍 MHPArena, Stuttgart</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+ 10  VFB    13  5  2  6   -2   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="RBL S04" data-when="2027-03-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RBL vs S04 💙💙 - BL (MD 25)</div><div class="v">📍 Red Bull Arena, Leipzig</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BVB FCB" data-when="2027-03-06 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛🖤 BVB vs FCB ❤️🤍 - BL (MD 25)</div><div class="v">📍 Signal Iduna Park, Dortmund</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+  2  FCB    12  7  5  0  +21   26
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-03-12">Fri 12 Mar</div><div class="ev" data-t="FCB M05" data-when="2027-03-12 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 FCB vs M05 ❤️❤️ - BL (MD 26)</div><div class="v">📍 Allianz Arena, Munich</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-03-13">Sat 13 Mar</div><div class="ev" data-t="SVE BVB" data-when="2027-03-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 SVE vs BVB 💛🖤 - BL (MD 26)</div><div class="v">📍 Ursapharm-Arena, Spiesen-Elversberg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+  8  SVE    13  6  1  6   -1   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="S04 TSG" data-when="2027-03-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 S04 vs TSG 💙🤍 - BL (MD 26)</div><div class="v">📍 Veltins-Arena, Gelsenkirchen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  TSG    12  4  1  7   -6   13
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SVW VFB" data-when="2027-03-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 SVW vs VFB 🤍❤️ - BL (MD 26)</div><div class="v">📍 Weserstadion, Bremen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+ 10  VFB    13  5  2  6   -2   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BMG HSV" data-when="2027-03-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 BMG vs HSV 🤍💙 - BL (MD 26)</div><div class="v">📍 Borussia-Park, Mönchengladbach</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  HSV    13  5  1  7  -15   16
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCU SCF" data-when="2027-03-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💛 FCU vs SCF 🖤❤️ - BL (MD 26)</div><div class="v">📍 Stadion An der Alten Försterei, Berlin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCA RBL" data-when="2027-03-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💚 FCA vs RBL 🤍❤️ - BL (MD 26)</div><div class="v">📍 WWK Arena, Augsburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+  9  FCA    13  5  3  5   +6   18
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SGE SCP" data-when="2027-03-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 SGE vs SCP 💙🖤 - BL (MD 26)</div><div class="v">📍 Deutsche Bank Park, Frankfurt</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="B04 KOE" data-when="2027-03-13 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 B04 vs KOE ❤️🤍 - BL (MD 26)</div><div class="v">📍 BayArena, Leverkusen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+ 11  KOE    13  4  4  5   +2   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-03-20">Sat 20 Mar</div><div class="ev" data-t="SCP B04" data-when="2027-03-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 SCP vs B04 ❤️🖤 - BL (MD 27)</div><div class="v">📍 Home Deluxe Arena, Paderborn</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="KOE FCB" data-when="2027-03-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 KOE vs FCB ❤️🤍 - BL (MD 27)</div><div class="v">📍 RheinEnergieStadion, Cologne</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+ 11  KOE    13  4  4  5   +2   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="HSV SVW" data-when="2027-03-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 HSV vs SVW 💚🤍 - BL (MD 27)</div><div class="v">📍 Volksparkstadion, Hamburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="M05 FCA" data-when="2027-03-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️❤️ M05 vs FCA ❤️💚 - BL (MD 27)</div><div class="v">📍 Mewa Arena, Mainz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  FCA    13  5  3  5   +6   18
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SCF SVE" data-when="2027-03-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤❤️ SCF vs SVE 🤍🖤 - BL (MD 27)</div><div class="v">📍 Europa-Park Stadion, Freiburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+  8  SVE    13  6  1  6   -1   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TSG SGE" data-when="2027-03-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 TSG vs SGE 🖤🤍 - BL (MD 27)</div><div class="v">📍 PreZero Arena, Sinsheim</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VFB S04" data-when="2027-03-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ VFB vs S04 💙💙 - BL (MD 27)</div><div class="v">📍 MHPArena, Stuttgart</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  VFB    13  5  2  6   -2   17
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="RBL FCU" data-when="2027-03-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RBL vs FCU ❤️💛 - BL (MD 27)</div><div class="v">📍 Red Bull Arena, Leipzig</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BVB BMG" data-when="2027-03-20 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛🖤 BVB vs BMG 🤍💚 - BL (MD 27)</div><div class="v">📍 Signal Iduna Park, Dortmund</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><h2 class="mo" data-month="April 2027">April 2027</h2><div class="day" data-day="2027-04-03">Sat 03 Apr</div><div class="ev" data-t="SVE KOE" data-when="2027-04-03 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 SVE vs KOE ❤️🤍 - BL (MD 28)</div><div class="v">📍 Ursapharm-Arena, Spiesen-Elversberg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  SVE    13  6  1  6   -1   19
+ 11  KOE    13  4  4  5   +2   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="S04 SCP" data-when="2027-04-03 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 S04 vs SCP 💙🖤 - BL (MD 28)</div><div class="v">📍 Veltins-Arena, Gelsenkirchen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  SCP    13  3  4  6   -4   13
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BMG SVW" data-when="2027-04-03 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 BMG vs SVW 💚🤍 - BL (MD 28)</div><div class="v">📍 Borussia-Park, Mönchengladbach</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCU M05" data-when="2027-04-03 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💛 FCU vs M05 ❤️❤️ - BL (MD 28)</div><div class="v">📍 Stadion An der Alten Försterei, Berlin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  M05    12  5  1  6   +0   16
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCA TSG" data-when="2027-04-03 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💚 FCA vs TSG 💙🤍 - BL (MD 28)</div><div class="v">📍 WWK Arena, Augsburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  FCA    13  5  3  5   +6   18
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SGE VFB" data-when="2027-04-03 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 SGE vs VFB 🤍❤️ - BL (MD 28)</div><div class="v">📍 Deutsche Bank Park, Frankfurt</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+ 10  VFB    13  5  2  6   -2   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="B04 BVB" data-when="2027-04-03 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 B04 vs BVB 💛🖤 - BL (MD 28)</div><div class="v">📍 BayArena, Leverkusen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+  3  B04    12  8  1  3  +10   25
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="RBL SCF" data-when="2027-04-03 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RBL vs SCF 🖤❤️ - BL (MD 28)</div><div class="v">📍 Red Bull Arena, Leipzig</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+  5  RBL    13  7  1  5  +13   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCB HSV" data-when="2027-04-03 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 FCB vs HSV 🤍💙 - BL (MD 28)</div><div class="v">📍 Allianz Arena, Munich</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-04-10">Sat 10 Apr</div><div class="ev" data-t="SCP FCB" data-when="2027-04-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 SCP vs FCB ❤️🤍 - BL (MD 29)</div><div class="v">📍 Home Deluxe Arena, Paderborn</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SVW SGE" data-when="2027-04-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 SVW vs SGE 🖤🤍 - BL (MD 29)</div><div class="v">📍 Weserstadion, Bremen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+  7  SVW    12  5  4  3   +5   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="KOE FCA" data-when="2027-04-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 KOE vs FCA ❤️💚 - BL (MD 29)</div><div class="v">📍 RheinEnergieStadion, Cologne</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  FCA    13  5  3  5   +6   18
+ 11  KOE    13  4  4  5   +2   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="HSV FCU" data-when="2027-04-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 HSV vs FCU ❤️💛 - BL (MD 29)</div><div class="v">📍 Volksparkstadion, Hamburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  HSV    13  5  1  7  -15   16
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BMG B04" data-when="2027-04-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 BMG vs B04 ❤️🖤 - BL (MD 29)</div><div class="v">📍 Borussia-Park, Mönchengladbach</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="M05 RBL" data-when="2027-04-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️❤️ M05 vs RBL 🤍❤️ - BL (MD 29)</div><div class="v">📍 Mewa Arena, Mainz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TSG SCF" data-when="2027-04-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 TSG vs SCF 🖤❤️ - BL (MD 29)</div><div class="v">📍 PreZero Arena, Sinsheim</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VFB SVE" data-when="2027-04-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ VFB vs SVE 🤍🖤 - BL (MD 29)</div><div class="v">📍 MHPArena, Stuttgart</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  SVE    13  6  1  6   -1   19
+ 10  VFB    13  5  2  6   -2   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BVB S04" data-when="2027-04-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛🖤 BVB vs S04 💙💙 - BL (MD 29)</div><div class="v">📍 Signal Iduna Park, Dortmund</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-04-17">Sat 17 Apr</div><div class="ev" data-t="SVE SCP" data-when="2027-04-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 SVE vs SCP 💙🖤 - BL (MD 30)</div><div class="v">📍 Ursapharm-Arena, Spiesen-Elversberg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  SVE    13  6  1  6   -1   19
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="S04 HSV" data-when="2027-04-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 S04 vs HSV 🤍💙 - BL (MD 30)</div><div class="v">📍 Veltins-Arena, Gelsenkirchen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  HSV    13  5  1  7  -15   16
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCU VFB" data-when="2027-04-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💛 FCU vs VFB 🤍❤️ - BL (MD 30)</div><div class="v">📍 Stadion An der Alten Försterei, Berlin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  VFB    13  5  2  6   -2   17
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCA BVB" data-when="2027-04-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💚 FCA vs BVB 💛🖤 - BL (MD 30)</div><div class="v">📍 WWK Arena, Augsburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+  9  FCA    13  5  3  5   +6   18
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SGE BMG" data-when="2027-04-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 SGE vs BMG 🤍💚 - BL (MD 30)</div><div class="v">📍 Deutsche Bank Park, Frankfurt</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SCF M05" data-when="2027-04-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤❤️ SCF vs M05 ❤️❤️ - BL (MD 30)</div><div class="v">📍 Europa-Park Stadion, Freiburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="B04 SVW" data-when="2027-04-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 B04 vs SVW 💚🤍 - BL (MD 30)</div><div class="v">📍 BayArena, Leverkusen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+  7  SVW    12  5  4  3   +5   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="RBL KOE" data-when="2027-04-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RBL vs KOE ❤️🤍 - BL (MD 30)</div><div class="v">📍 Red Bull Arena, Leipzig</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+ 11  KOE    13  4  4  5   +2   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCB TSG" data-when="2027-04-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 FCB vs TSG 💙🤍 - BL (MD 30)</div><div class="v">📍 Allianz Arena, Munich</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-04-24">Sat 24 Apr</div><div class="ev" data-t="SCP FCA" data-when="2027-04-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 SCP vs FCA ❤️💚 - BL (MD 31)</div><div class="v">📍 Home Deluxe Arena, Paderborn</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  FCA    13  5  3  5   +6   18
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SVW FCB" data-when="2027-04-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 SVW vs FCB ❤️🤍 - BL (MD 31)</div><div class="v">📍 Weserstadion, Bremen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+  7  SVW    12  5  4  3   +5   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="KOE M05" data-when="2027-04-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 KOE vs M05 ❤️❤️ - BL (MD 31)</div><div class="v">📍 RheinEnergieStadion, Cologne</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  KOE    13  4  4  5   +2   16
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="HSV SVE" data-when="2027-04-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 HSV vs SVE 🤍🖤 - BL (MD 31)</div><div class="v">📍 Volksparkstadion, Hamburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  SVE    13  6  1  6   -1   19
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BMG S04" data-when="2027-04-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 BMG vs S04 💙💙 - BL (MD 31)</div><div class="v">📍 Borussia-Park, Mönchengladbach</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 16  S04    13  2  4  7  -12   10
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SGE B04" data-when="2027-04-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 SGE vs B04 ❤️🖤 - BL (MD 31)</div><div class="v">📍 Deutsche Bank Park, Frankfurt</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+  6  SGE    13  5  5  3   -3   20
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TSG FCU" data-when="2027-04-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 TSG vs FCU ❤️💛 - BL (MD 31)</div><div class="v">📍 PreZero Arena, Sinsheim</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  TSG    12  4  1  7   -6   13
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VFB SCF" data-when="2027-04-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ VFB vs SCF 🖤❤️ - BL (MD 31)</div><div class="v">📍 MHPArena, Stuttgart</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+ 10  VFB    13  5  2  6   -2   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BVB RBL" data-when="2027-04-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛🖤 BVB vs RBL 🤍❤️ - BL (MD 31)</div><div class="v">📍 Signal Iduna Park, Dortmund</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+  5  RBL    13  7  1  5  +13   22
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><h2 class="mo" data-month="May 2027">May 2027</h2><div class="day" data-day="2027-05-08">Sat 08 May</div><div class="ev" data-t="SVE TSG" data-when="2027-05-08 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 SVE vs TSG 💙🤍 - BL (MD 32)</div><div class="v">📍 Ursapharm-Arena, Spiesen-Elversberg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  SVE    13  6  1  6   -1   19
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="S04 SGE" data-when="2027-05-08 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 S04 vs SGE 🖤🤍 - BL (MD 32)</div><div class="v">📍 Veltins-Arena, Gelsenkirchen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCU SVW" data-when="2027-05-08 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💛 FCU vs SVW 💚🤍 - BL (MD 32)</div><div class="v">📍 Stadion An der Alten Försterei, Berlin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="M05 BVB" data-when="2027-05-08 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️❤️ M05 vs BVB 💛🖤 - BL (MD 32)</div><div class="v">📍 Mewa Arena, Mainz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCA VFB" data-when="2027-05-08 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💚 FCA vs VFB 🤍❤️ - BL (MD 32)</div><div class="v">📍 WWK Arena, Augsburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  FCA    13  5  3  5   +6   18
+ 10  VFB    13  5  2  6   -2   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SCF KOE" data-when="2027-05-08 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤❤️ SCF vs KOE ❤️🤍 - BL (MD 32)</div><div class="v">📍 Europa-Park Stadion, Freiburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+ 11  KOE    13  4  4  5   +2   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="B04 HSV" data-when="2027-05-08 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 B04 vs HSV 🤍💙 - BL (MD 32)</div><div class="v">📍 BayArena, Leverkusen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="RBL SCP" data-when="2027-05-08 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RBL vs SCP 💙🖤 - BL (MD 32)</div><div class="v">📍 Red Bull Arena, Leipzig</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCB BMG" data-when="2027-05-08 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 FCB vs BMG 🤍💚 - BL (MD 32)</div><div class="v">📍 Allianz Arena, Munich</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-05-15">Sat 15 May</div><div class="ev" data-t="SCP FCU" data-when="2027-05-15 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 SCP vs FCU ❤️💛 - BL (MD 33)</div><div class="v">📍 Home Deluxe Arena, Paderborn</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  SCP    13  3  4  6   -4   13
+ 17  FCU    13  1  4  8  -21    7
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SVW S04" data-when="2027-05-15 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 SVW vs S04 💙💙 - BL (MD 33)</div><div class="v">📍 Weserstadion, Bremen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="HSV SCF" data-when="2027-05-15 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 HSV vs SCF 🖤❤️ - BL (MD 33)</div><div class="v">📍 Volksparkstadion, Hamburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  SCF    12  7  3  2  +11   24
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BMG FCA" data-when="2027-05-15 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 BMG vs FCA ❤️💚 - BL (MD 33)</div><div class="v">📍 Borussia-Park, Mönchengladbach</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  FCA    13  5  3  5   +6   18
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SGE SVE" data-when="2027-05-15 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤🤍 SGE vs SVE 🤍🖤 - BL (MD 33)</div><div class="v">📍 Deutsche Bank Park, Frankfurt</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  SGE    13  5  5  3   -3   20
+  8  SVE    13  6  1  6   -1   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="B04 FCB" data-when="2027-05-15 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 B04 vs FCB ❤️🤍 - BL (MD 33)</div><div class="v">📍 BayArena, Leverkusen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+  3  B04    12  8  1  3  +10   25
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="TSG M05" data-when="2027-05-15 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 TSG vs M05 ❤️❤️ - BL (MD 33)</div><div class="v">📍 PreZero Arena, Sinsheim</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  M05    12  5  1  6   +0   16
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="VFB RBL" data-when="2027-05-15 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ VFB vs RBL 🤍❤️ - BL (MD 33)</div><div class="v">📍 MHPArena, Stuttgart</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+ 10  VFB    13  5  2  6   -2   17
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="BVB KOE" data-when="2027-05-15 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛🖤 BVB vs KOE ❤️🤍 - BL (MD 33)</div><div class="v">📍 Signal Iduna Park, Dortmund</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+ 11  KOE    13  4  4  5   +2   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="day" data-day="2027-05-22">Sat 22 May</div><div class="ev" data-t="SVE SVW" data-when="2027-05-22 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 SVE vs SVW 💚🤍 - BL (MD 34)</div><div class="v">📍 Ursapharm-Arena, Spiesen-Elversberg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  SVW    12  5  4  3   +5   19
+  8  SVE    13  6  1  6   -1   19
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="S04 B04" data-when="2027-05-22 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 S04 vs B04 ❤️🖤 - BL (MD 34)</div><div class="v">📍 Veltins-Arena, Gelsenkirchen</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  B04    12  8  1  3  +10   25
+ 16  S04    13  2  4  7  -12   10
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="KOE SCP" data-when="2027-05-22 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 KOE vs SCP 💙🖤 - BL (MD 34)</div><div class="v">📍 RheinEnergieStadion, Cologne</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  KOE    13  4  4  5   +2   16
+ 14  SCP    13  3  4  6   -4   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCU BMG" data-when="2027-05-22 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💛 FCU vs BMG 🤍💚 - BL (MD 34)</div><div class="v">📍 Stadion An der Alten Försterei, Berlin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 17  FCU    13  1  4  8  -21    7
+ 18  BMG    13  1  3  9  -16    6
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="M05 VFB" data-when="2027-05-22 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️❤️ M05 vs VFB 🤍❤️ - BL (MD 34)</div><div class="v">📍 Mewa Arena, Mainz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  VFB    13  5  2  6   -2   17
+ 12  M05    12  5  1  6   +0   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCA HSV" data-when="2027-05-22 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💚 FCA vs HSV 🤍💙 - BL (MD 34)</div><div class="v">📍 WWK Arena, Augsburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  FCA    13  5  3  5   +6   18
+ 13  HSV    13  5  1  7  -15   16
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="SCF BVB" data-when="2027-05-22 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🖤❤️ SCF vs BVB 💛🖤 - BL (MD 34)</div><div class="v">📍 Europa-Park Stadion, Freiburg</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BVB    13  9  3  1  +12   30
+  4  SCF    12  7  3  2  +11   24
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="RBL TSG" data-when="2027-05-22 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RBL vs TSG 💙🤍 - BL (MD 34)</div><div class="v">📍 Red Bull Arena, Leipzig</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  RBL    13  7  1  5  +13   22
+ 15  TSG    12  4  1  7   -6   13
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div><div class="ev" data-t="FCB SGE" data-when="2027-05-22 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 FCB vs SGE 🖤🤍 - BL (MD 34)</div><div class="v">📍 Allianz Arena, Munich</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  FCB    12  7  5  0  +21   26
+  6  SGE    13  5  5  3   -3   20
+
+Standings as of 14 Dec 2026, after Saturday&#x27;s Matchday 13 games (Sunday&#x27;s results added in tonight&#x27;s update).</pre></details></div></div>
+<h2>Bundesliga table</h2>
+<div class="box"><table><tr><th>#</th><th>Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>Pts</th></tr><tr><td>1</td><td>💛🖤 BVB</td><td>13</td><td>9</td><td>3</td><td>1</td><td>+12</td><td><b>30</b></td></tr><tr><td>2</td><td>❤️🤍 FCB</td><td>12</td><td>7</td><td>5</td><td>0</td><td>+21</td><td><b>26</b></td></tr><tr><td>3</td><td>❤️🖤 B04</td><td>12</td><td>8</td><td>1</td><td>3</td><td>+10</td><td><b>25</b></td></tr><tr><td>4</td><td>🖤❤️ SCF</td><td>12</td><td>7</td><td>3</td><td>2</td><td>+11</td><td><b>24</b></td></tr><tr><td>5</td><td>🤍❤️ RBL</td><td>13</td><td>7</td><td>1</td><td>5</td><td>+13</td><td><b>22</b></td></tr><tr><td>6</td><td>🖤🤍 SGE</td><td>13</td><td>5</td><td>5</td><td>3</td><td>-3</td><td><b>20</b></td></tr><tr><td>7</td><td>💚🤍 SVW</td><td>12</td><td>5</td><td>4</td><td>3</td><td>+5</td><td><b>19</b></td></tr><tr><td>8</td><td>🤍🖤 SVE</td><td>13</td><td>6</td><td>1</td><td>6</td><td>-1</td><td><b>19</b></td></tr><tr><td>9</td><td>❤️💚 FCA</td><td>13</td><td>5</td><td>3</td><td>5</td><td>+6</td><td><b>18</b></td></tr><tr><td>10</td><td>🤍❤️ VFB</td><td>13</td><td>5</td><td>2</td><td>6</td><td>-2</td><td><b>17</b></td></tr><tr><td>11</td><td>❤️🤍 KOE</td><td>13</td><td>4</td><td>4</td><td>5</td><td>+2</td><td><b>16</b></td></tr><tr><td>12</td><td>❤️❤️ M05</td><td>12</td><td>5</td><td>1</td><td>6</td><td>+0</td><td><b>16</b></td></tr><tr><td>13</td><td>🤍💙 HSV</td><td>13</td><td>5</td><td>1</td><td>7</td><td>-15</td><td><b>16</b></td></tr><tr><td>14</td><td>💙🖤 SCP</td><td>13</td><td>3</td><td>4</td><td>6</td><td>-4</td><td><b>13</b></td></tr><tr><td>15</td><td>💙🤍 TSG</td><td>12</td><td>4</td><td>1</td><td>7</td><td>-6</td><td><b>13</b></td></tr><tr><td>16</td><td>💙💙 S04</td><td>13</td><td>2</td><td>4</td><td>7</td><td>-12</td><td><b>10</b></td></tr><tr><td>17</td><td>❤️💛 FCU</td><td>13</td><td>1</td><td>4</td><td>8</td><td>-21</td><td><b>7</b></td></tr><tr><td>18</td><td>🤍💚 BMG</td><td>13</td><td>1</td><td>3</td><td>9</td><td>-16</td><td><b>6</b></td></tr></table>
+<p class="sub" style="margin:8px 0 0">As of 14 Dec 2026, after Saturday's Matchday 13 games (Sunday's results added in tonight's update).</p></div>
+<footer>Finished matches show the before-match table, then the match report and full table · "TBC" means the kick-off time hasn't been set for TV yet, and the date can still move.<br>Unofficial fan-made calendar, not affiliated with the Bundesliga or any club.</footer>
+</main>
+<script>
+const norm = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+document.getElementById('q').addEventListener('input', e => {
+  const q = norm(e.target.value.trim());
+  document.querySelectorAll('.ck').forEach(l => {
+    const inp = l.querySelector('input');
+    const hit = !q || norm(l.textContent + ' ' + inp.value).includes(q) || inp.checked;
+    l.classList.toggle('off', !hit);
+  });
+});
+const CLUBS = {"BVB": "💛🖤 Borussia Dortmund", "FCB": "❤️🤍 Bayern München", "B04": "❤️🖤 Bayer Leverkusen", "SCF": "🖤❤️ SC Freiburg", "RBL": "🤍❤️ RB Leipzig", "SGE": "🖤🤍 Eintracht Frankfurt", "SVW": "💚🤍 Werder Bremen", "SVE": "🤍🖤 SV Elversberg", "FCA": "❤️💚 FC Augsburg", "VFB": "🤍❤️ VfB Stuttgart", "KOE": "❤️🤍 1. FC Köln", "M05": "❤️❤️ Mainz 05", "HSV": "🤍💙 Hamburger SV", "SCP": "💙🖤 SC Paderborn", "TSG": "💙🤍 TSG Hoffenheim", "S04": "💙💙 Schalke 04", "FCU": "❤️💛 Union Berlin", "BMG": "🤍💚 Borussia Mönchengladbach"};
+const SITE = "sultan-gaming.github.io/football-calendars/bundesliga";
+const boxes = [...document.querySelectorAll('.ck input')];
+function feedUrls(path, label) {
+  const https = "https://" + SITE + "/" + path;
+  return '<div class="subrow"><b>' + label + '</b><div class="row">'
+    + '<a class="btn" href="webcal://' + SITE + '/' + path + '">Subscribe (iPhone / Mac)</a>'
+    + '<a class="btn alt" href="https://calendar.google.com/calendar/r?cid=' + encodeURIComponent('webcal://' + SITE + '/' + path) + '">Google</a>'
+    + '<a class="btn alt" href="https://outlook.live.com/calendar/0/addfromweb?url=' + encodeURIComponent(https) + '&name=' + encodeURIComponent('BL ' + label) + '">Outlook</a>'
+    + '</div></div>';
+}
+// Only the soonest of the picked clubs' next matches is "Next match" (several only if they kick off at the same time).
+function markNext(sel, showAll) {
+  const evs = [...document.querySelectorAll('.ev')];
+  const cand = evs.filter(e => {
+    const nx = (e.dataset.next || '').split(' ').filter(Boolean);
+    return showAll ? nx.includes('ALL') : nx.some(x => sel.includes(x));
+  });
+  const first = cand.map(e => e.dataset.when).sort()[0];
+  evs.forEach(e => {
+    const on = cand.includes(e) && e.dataset.when === first;
+    e.classList.toggle('on', on);
+    const d = e.querySelector('details.nxd'); if (d && d.tagName === 'DETAILS' && !d.classList.contains('keep')) d.open = on;
+  });
+}
+function render() {
+  const sel = boxes.filter(b => b.checked).map(b => b.value);
+  const showAll = sel.length === 0;
+  document.querySelectorAll('.ev').forEach(e => {
+    const t = e.dataset.t.split(' ');
+    e.classList.toggle('hide', !showAll && !t.some(x => sel.includes(x)));
+  });
+  markNext(sel, showAll);
+  document.querySelectorAll('.day').forEach(d => {
+    let n = d.nextElementSibling, any = false;
+    while (n && n.classList.contains('ev')) { if (!n.classList.contains('hide')) any = true; n = n.nextElementSibling; }
+    d.classList.toggle('hide', !any);
+  });
+  document.querySelectorAll('.mo').forEach(m => {
+    let n = m.nextElementSibling, any = false;
+    while (n && !n.classList.contains('mo') && n.id !== 'end') { if (n.classList.contains('ev') && !n.classList.contains('hide')) any = true; n = n.nextElementSibling; }
+    m.classList.toggle('hide', !any);
+  });
+  document.getElementById('fxh').textContent = showAll ? 'Fixtures (all teams)' : 'Fixtures: ' + sel.join(', ');
+  let html = showAll ? feedUrls('bundesliga.ics', 'All Bundesliga matches')
+    : sel.map(c => feedUrls('teams/' + c + '.ics', CLUBS[c])).join('');
+  if (sel.length > 1) html += '<p class="sub" style="margin-top:8px">Add each team you picked. Matches between your teams appear in both.</p>';
+  document.getElementById('subs').innerHTML = html;
+  try { localStorage.setItem('bundesliga_teams', sel.join(',')); } catch (e) {}
+  history.replaceState(null, '', sel.length ? '#' + sel.join(',') : location.pathname);
+}
+let start = (location.hash.slice(1) || '').split(',').filter(Boolean);
+if (!start.length) { try { start = (localStorage.getItem('bundesliga_teams') || '').split(',').filter(Boolean); } catch (e) {} }
+boxes.forEach(b => { b.checked = start.includes(b.value); b.addEventListener('change', render); });
+document.getElementById('all').onclick = () => { boxes.forEach(b => b.checked = false); render(); };
+render();
+document.getElementById('share').addEventListener('click', async () => {
+  const url = location.href;
+  if (navigator.share) { try { await navigator.share({title: 'Bundesliga Calendar', text: 'Bundesliga calendar for your phone', url}); } catch (e) {} return; }
+  try { await navigator.clipboard.writeText(url); } catch (e) {}
+  const c = document.getElementById('copied'); c.style.display = 'block'; setTimeout(() => c.style.display = 'none', 2500);
+});
+</script>
+</body></html>
