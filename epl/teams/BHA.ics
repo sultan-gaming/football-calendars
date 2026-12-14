@@ -1,0 +1,246 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Premier League//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Premier League · Brighton & Hove Albion
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Premier League fixtures with standings\, updated after each 
+ matchweek. Add once: it keeps working every season.\nPreview: https://sul
+ tan-gaming.github.io/football-calendars/epl/
+BEGIN:VEVENT
+UID:epl-2026-27-BHA-IPS@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:💙🤍 BHA vs IPS 💙🤍 - PL (MW 16)
+LOCATION:Amex Stadium\, Brighton
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  3  BHA    15  8  3  4  +17   27\n 18  IPS    15  3  3  9  -13 
+   12\n\nStandings as of 14 Dec 2026\, after Sunday's matches (Hull v Spur
+ s to play).
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-FUL-BHA@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:🤍🖤 FUL vs BHA 💙🤍 - PL (MW 17)
+LOCATION:Craven Cottage\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-TOT-BHA@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20261229T193000Z
+DTEND:20261229T213000Z
+SUMMARY:🤍💙 TOT vs BHA 💙🤍 - PL (MW 18)
+LOCATION:Tottenham Hotspur Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BHA-MUN@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270102T123000Z
+DTEND:20270102T143000Z
+SUMMARY:💙🤍 BHA vs MUN ❤️🖤 - PL (MW 19)
+LOCATION:Amex Stadium\, Brighton
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BHA-BOU@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:💙🤍 BHA vs BOU 🖤❤️ - PL (MW 20)
+LOCATION:Amex Stadium\, Brighton
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BRE-BHA@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270118T200000Z
+DTEND:20270118T220000Z
+SUMMARY:🤍❤️ BRE vs BHA 💙🤍 - PL (MW 21)
+LOCATION:Gtech Community Stadium\, London
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BHA-MCI@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270123T200000Z
+DTEND:20270123T220000Z
+SUMMARY:💙🤍 BHA vs MCI 🩵🤍 - PL (MW 22)
+LOCATION:Amex Stadium\, Brighton
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-NEW-BHA@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270130T150000Z
+DTEND:20270130T170000Z
+SUMMARY:🖤🤍 NEW vs BHA 💙🤍 - PL (MW 23)
+LOCATION:St James' Park\, Newcastle
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BHA-HUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 BHA vs HUL 🧡🖤 - PL (MW 24)
+LOCATION:Amex Stadium\, Brighton
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-MUN-BHA@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+TRANSP:TRANSPARENT
+SUMMARY:❤️🖤 MUN vs BHA 💙🤍 - PL (MW 25)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BHA-TOT@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 BHA vs TOT 🤍💙 - PL (MW 26)
+LOCATION:Amex Stadium\, Brighton
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-IPS-BHA@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 IPS vs BHA 💙🤍 - PL (MW 27)
+LOCATION:Portman Road\, Ipswich
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BHA-FUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 BHA vs FUL 🤍🖤 - PL (MW 28)
+LOCATION:Amex Stadium\, Brighton
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-LEE-BHA@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+SUMMARY:🤍🤍 LEE vs BHA 💙🤍 - PL (MW 29)
+LOCATION:Elland Road\, Leeds
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BHA-COV@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 BHA vs COV 🩵🩵 - PL (MW 30)
+LOCATION:Amex Stadium\, Brighton
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-AVL-BHA@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:❤️🩵 AVL vs BHA 💙🤍 - PL (MW 31)
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BHA-CHE@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 BHA vs CHE 💙💙 - PL (MW 32)
+LOCATION:Amex Stadium\, Brighton
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-EVE-BHA@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 EVE vs BHA 💙🤍 - PL (MW 33)
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BHA-NFO@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 BHA vs NFO ❤️🤍 - PL (MW 34)
+LOCATION:Amex Stadium\, Brighton
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BHA-SUN@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 BHA vs SUN ❤️🤍 - PL (MW 35)
+LOCATION:Amex Stadium\, Brighton
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-CRY-BHA@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+TRANSP:TRANSPARENT
+SUMMARY:❤️💙 CRY vs BHA 💙🤍 - PL (MW 36)
+LOCATION:Selhurst Park\, London
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BHA-LIV@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 BHA vs LIV ❤️❤️ - PL (MW 37)
+LOCATION:Amex Stadium\, Brighton
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-ARS-BHA@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:❤️🤍 ARS vs BHA 💙🤍 - PL (MW 38)
+LOCATION:Emirates Stadium\, London
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+END:VCALENDAR

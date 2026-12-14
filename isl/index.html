@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISL 2026-27 calendar</title>
+<style>
+:root{--bg:#f4f4f2;--card:#fff;--tx:#1a1a1a;--mu:#666;--bd:#e2e2de;--ac:#0b6e4f;--pre:#f1f1ee}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--card:#1e1e1e;--tx:#eee;--mu:#9a9a9a;--bd:#2c2c2c;--ac:#4cc79a;--pre:#262626}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+main{max-width:560px;margin:auto;padding:20px 14px 40px}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:26px 0 4px}
+.sub{color:var(--mu);font-size:13px;margin:0 0 14px}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-block;padding:9px 14px;border-radius:10px;background:var(--ac);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+button.btn{font:inherit;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.day{font-size:12px;color:var(--mu);font-weight:600;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.ev{display:flex;gap:12px;background:var(--card);border:1px solid var(--bd);border-left:4px solid var(--bd);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.ev.hl{border-left-color:var(--ac)}
+.t{font-size:13px;font-weight:600;min-width:44px}.t span{color:var(--mu);font-weight:400}
+.b{flex:1;min-width:0}.n{font-weight:600}.v{font-size:13px;color:var(--mu)}
+.tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;display:inline-block;margin-bottom:4px}
+.tag.next{background:#dff3ea;color:#0b6e4f}.tag.done{background:#e6e6e3;color:#444}
+summary{cursor:pointer;font-size:13px;color:var(--ac);margin-top:6px}
+pre{font:11.5px/1.5 ui-monospace,Menlo,monospace;background:var(--pre);padding:10px;border-radius:8px;overflow-x:auto;margin:6px 0 0}
+.once{background:var(--card);border:1px solid var(--ac);border-radius:10px;padding:10px 12px;margin:14px 0 8px;font-size:14px}
+.why{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:8px 12px;margin-bottom:6px}
+.why ul{margin:6px 0 2px;padding-left:4px;list-style:none;font-size:14px}.why li{padding:3px 0}
+.key{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:6px 12px}
+.kr{display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--bd);font-size:14px}
+.kr:last-child{border-bottom:0}.ke{width:44px}.kr b{width:52px}.kr span:last-child{color:var(--mu)}
+footer{color:var(--mu);font-size:12px;margin-top:28px}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin:12px 0}
+.q{font-weight:700;margin:0 0 8px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ck{display:flex;gap:8px;align-items:center;font-size:14px;padding:6px 8px;border:1px solid var(--bd);border-radius:8px;cursor:pointer}
+.ck input{width:18px;height:18px;accent-color:var(--ac)}
+.subrow{border-top:1px solid var(--bd);padding:10px 0 2px;margin-top:10px}.subrow b{display:block;margin-bottom:6px}
+.hide{display:none}
+.ev .nxt,.ev .nxd{display:none}.ev.on .nxt{display:inline-block}.ev.on .nxd{display:block}.ev.on{border-left-color:var(--ac)}
+.lg{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}.lg a,.lg span{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--bd);color:var(--tx);background:var(--card)}.lg .cur{background:var(--ac);border-color:var(--ac);color:#fff}
+.srch{width:100%;padding:10px 12px;font:inherit;font-size:15px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);margin:0 0 8px}.ck.off{display:none}
+</style></head><body><main>
+<nav class="lg"><span class="cur">🇮🇳 ISL</span><a href="https://sultan-gaming.github.io/football-calendars/laliga/">🇪🇸 LaLiga</a><a href="https://sultan-gaming.github.io/football-calendars/epl/">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</a><a href="https://sultan-gaming.github.io/football-calendars/seriea/">🇮🇹 Serie A</a><a href="https://sultan-gaming.github.io/football-calendars/bundesliga/">🇩🇪 Bundesliga</a><a href="https://sultan-gaming.github.io/football-calendars/ligue1/">🇫🇷 Ligue 1</a><a href="https://sultan-gaming.github.io/football-calendars/ucl/">⭐ Champions League</a><a href="https://sultan-gaming.github.io/football-calendars/uel/">🟠 Europa League</a><a href="https://sultan-gaming.github.io/football-calendars/uecl/">🟢 Conference League</a><a href="https://sultan-gaming.github.io/football-calendars/spl/">🇸🇦 Saudi Pro League</a><a href="https://sultan-gaming.github.io/football-calendars/aclw/">🌏 ACL Elite West</a><a href="https://sultan-gaming.github.io/football-calendars/acle/">🌏 ACL Elite East</a><a href="https://sultan-gaming.github.io/football-calendars/concacaf/">🌎 Concacaf CC</a><a href="https://sultan-gaming.github.io/football-calendars/#cups">🏆 Cups</a><a href="https://sultan-gaming.github.io/football-calendars/clubs/">🔍 Clubs</a></nav>
+<h1>⚽ ISL 2026-27 calendar</h1>
+<p class="sub">All times IST (Indian Standard Time) · Updated 15 Dec 2026, 01:59 IST</p>
+<div class="box">
+<p class="q">Which team's calendar do you want?</p>
+<input id="q" class="srch" type="search" placeholder="🔍 Search clubs…" autocomplete="off">
+<div class="grid"><label class="ck"><input type="checkbox" value="BFC"><span>💙💙 Bengaluru FC</span></label><label class="ck"><input type="checkbox" value="CFC"><span>💙🤍 Chennaiyin FC</span></label><label class="ck"><input type="checkbox" value="CHB"><span>❤️🤍 Churchill Brothers</span></label><label class="ck"><input type="checkbox" value="EBFC"><span>❤️💛 East Bengal</span></label><label class="ck"><input type="checkbox" value="FCG"><span>🧡💙 FC Goa</span></label><label class="ck"><input type="checkbox" value="IKFC"><span>🧡🤍 Inter Kashi</span></label><label class="ck"><input type="checkbox" value="KBFC"><span>💛💙 Kerala Blasters</span></label><label class="ck"><input type="checkbox" value="MBSG"><span>💚❤️ Mohun Bagan Super Giant</span></label><label class="ck"><input type="checkbox" value="MCFC"><span>🩵🤍 Mumbai City</span></label><label class="ck"><input type="checkbox" value="NEUFC"><span>❤️🖤 NorthEast United</span></label><label class="ck"><input type="checkbox" value="OFC"><span>💜🤍 Odisha FC</span></label><label class="ck"><input type="checkbox" value="PFC"><span>🧡🖤 Punjab FC</span></label><label class="ck"><input type="checkbox" value="SCD"><span>❤️🖤 Sporting Club Delhi</span></label></div>
+<div class="btns" style="margin-top:10px"><button class="btn alt" type="button" id="all">Show all matches</button></div>
+<div id="subs"></div>
+</div>
+<div class="btns"><button class="btn alt" id="share" type="button">📤 Share</button>
+<a class="btn alt" href="https://wa.me/?text=%E2%9A%BD%20ISL%20calendar%20for%20your%20phone%3A%20every%20match%2C%20kit%20colours%2C%20standings%20and%20head%20to%20head%2C%20updated%20automatically%20after%20every%20match%20day.%20Add%20it%20once%20and%20it%20works%20every%20season%20%F0%9F%91%89%20https%3A//sultan-gaming.github.io/football-calendars/isl/">WhatsApp</a></div>
+<p class="sub" id="copied" style="display:none;margin-top:8px">✅ Link copied</p>
+<div class="once">✅ <b>Add it once, and that's it.</b> The same link keeps working every season. Next year's fixtures appear automatically.</div>
+<details class="why"><summary>💡 Why use it</summary><ul>
+<li>🆓 <b>Free:</b> no app, no ads, no sign-up</li>
+<li>🔒 <b>Private:</b> no login, no personal data collected</li>
+<li>📱 <b>Works with your calendar:</b> iPhone, Mac, Google, Samsung, Outlook</li>
+<li>⏰ <b>Never miss kick-off:</b> set one alert on the ISL calendar</li>
+<li>🗓️ <b>Plan around matches:</b> next to your other plans</li>
+<li>🏠 <b>Widgets and lock screen:</b> upcoming matches show automatically</li>
+<li>✈️ <b>Works offline:</b> once synced, it's on your phone</li>
+<li>🌍 <b>Right time anywhere:</b> your phone's own time zone</li>
+<li>🤝 <b>Easy to share:</b> one link for your friends</li>
+<li>♻️ <b>Set and forget:</b> works every season</li>
+</ul></details>
+<h2 id="fxh">Fixtures</h2>
+<h2 class="mo">December 2026</h2><div class="day">Mon 14 Dec</div><div class="ev" data-t="KBFC PFC" data-when="2026-12-14 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><span class="tag done">Finished</span><div class="n">💛💙 KBFC vs PFC 🧡🖤 - ISL (Wk 10)</div><div class="v">📍 JLN Stadium, Kochi</div><details open><summary>Before match</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  KBFC    7  3  3  1   +3   12
+  7  PFC     7  3  2  2   -1   11
+
+Standings as of 14 Dec 2026, before KBFC vs PFC.</pre></details><details open><summary>After match</summary><pre>FT: KBFC 0-0 PFC  (HT 0-0)
+
+CARDS
+  29&#x27;        A. Dohling - Yellow
+  69&#x27;        N. Kosovic - Yellow
+
+SUBSTITUTIONS
+  34&#x27;        V. Mohanan on, A. Luna off
+  46&#x27;        K. Sanathoi Singh on, M. Kipgen off
+  66&#x27;        A. Singh on, A. Planas off
+  66&#x27;        N. Shaiza on, K. Lhungdim off
+  80&#x27;        L. Augustine on, Diego Raposo off
+
+Referee: A. Purkayastha
+
+FULL TABLE
+Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BFC     7  6  1  0   +8   19
+  2  MBSG    9  6  1  2   +4   19
+  3  NEUFC  10  5  3  2  +10   18
+  4  CFC     9  4  3  2   +7   15
+  5  FCG     9  4  3  2   +4   15
+  6  KBFC    8  3  4  1   +3   13
+  7  PFC     8  3  3  2   -1   12
+  8  EBFC    7  3  1  3   +6   10
+  9  SCD     8  2  4  2   +2   10
+ 10  CHB     9  2  1  6  -13    7
+ 11  OFC     6  0  2  4   -5    2
+ 12  MCFC    8  0  2  6  -10    2
+ 13  IKFC    8  0  2  6  -15    2
+
+Full ISL table after KBFC 0-0 PFC.</pre></details></div></div><div class="day">Wed 16 Dec</div><div class="ev" data-t="CFC IKFC" data-when="2026-12-16 11:30" data-next="CFC IKFC ALL"><div class="t">17:00<br><span>19:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙🤍 CFC vs IKFC 🧡🤍 - ISL (Wk 10)</div><div class="v">📍 JLN Stadium, Chennai</div><details class="nxd" open><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  CFC     9  4  3  2   +7   15
+ 13  IKFC    8  0  2  6  -15    2
+
+Standings as of 14 Dec 2026, after KBFC 0-0 PFC.
+
+HEAD TO HEAD (last 1 meeting)
+  07 Apr 2026  CFC 1-2 IKFC  (ISL)
+  CFC 0 wins · 0 draws · IKFC 1 win
+  Only 1 competitive meeting so far.</pre></details></div></div><div class="ev" data-t="OFC SCD" data-when="2026-12-16 14:00" data-next="OFC SCD"><div class="t">19:30<br><span>21:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💜🤍 OFC vs SCD ❤️🖤 - ISL (Wk 11)</div><div class="v">📍 Kalinga Stadium, Bhubaneswar</div><details class="nxd" open><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  SCD     8  2  4  2   +2   10
+ 11  OFC     6  0  2  4   -5    2
+
+Standings as of 14 Dec 2026, after KBFC 0-0 PFC.
+
+HEAD TO HEAD (last 1 meeting)
+  08 May 2026  SCD 1-2 OFC  (ISL)
+  OFC 1 win · 0 draws · SCD 0 wins
+  Only 1 competitive meeting so far.</pre></details></div></div><div class="day">Thu 17 Dec</div><div class="ev" data-t="MCFC MBSG" data-when="2026-12-17 11:30" data-next="MBSG MCFC"><div class="t">17:00<br><span>19:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🩵🤍 MCFC vs MBSG 💚❤️ - ISL (Wk 11)</div><div class="v">📍 Mumbai Football Arena, Mumbai</div><details class="nxd" open><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MBSG    9  6  1  2   +4   19
+ 12  MCFC    8  0  2  6  -10    2
+
+Standings as of 14 Dec 2026, after KBFC 0-0 PFC.
+
+HEAD TO HEAD (last 5 meetings)
+  20 Mar 2026  MBSG 0-1 MCFC  (ISL)
+  01 Mar 2025  MCFC 2-2 MBSG  (ISL)
+  13 Sep 2024  MBSG 2-2 MCFC  (ISL)
+  04 May 2024  MBSG 1-3 MCFC  (ISL final)
+  15 Apr 2024  MBSG 2-1 MCFC  (ISL)
+  MCFC 2 wins · 2 draws · MBSG 1 win</pre></details></div></div><div class="ev" data-t="BFC EBFC" data-when="2026-12-17 14:00" data-next="BFC EBFC"><div class="t">19:30<br><span>21:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙💙 BFC vs EBFC ❤️💛 - ISL (Wk 11)</div><div class="v">📍 Sree Kanteerava Stadium, Bengaluru</div><details class="nxd" open><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BFC     7  6  1  0   +8   19
+  8  EBFC    7  3  1  3   +6   10
+
+Standings as of 14 Dec 2026, after KBFC 0-0 PFC.</pre></details></div></div><div class="day">Sun 20 Dec</div><div class="ev" data-t="SCD CHB" data-when="2026-12-20 11:30" data-next="CHB"><div class="t">17:00<br><span>19:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">❤️🖤 SCD vs CHB ❤️🤍 - ISL (Wk 11)</div><div class="v">📍 JLN Stadium, New Delhi</div><details class="nxd" open><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  SCD     8  2  4  2   +2   10
+ 10  CHB     9  2  1  6  -13    7
+
+Standings as of 14 Dec 2026, after KBFC 0-0 PFC.</pre></details></div></div><div class="ev" data-t="OFC KBFC" data-when="2026-12-20 14:00" data-next="KBFC"><div class="t">19:30<br><span>21:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💜🤍 OFC vs KBFC 💛💙 - ISL (Wk 11)</div><div class="v">📍 Kalinga Stadium, Bhubaneswar</div><details class="nxd" open><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  KBFC    8  3  4  1   +3   13
+ 11  OFC     6  0  2  4   -5    2
+
+Standings as of 14 Dec 2026, after KBFC 0-0 PFC.
+
+HEAD TO HEAD (last 5 meetings)
+  23 Apr 2026  KBFC 2-1 OFC  (ISL)
+  13 Jan 2025  KBFC 3-2 OFC  (ISL)
+  03 Oct 2024  OFC 2-2 KBFC  (ISL)
+  19 Apr 2024  OFC 2-1 KBFC  (ISL playoff, aet)
+  02 Feb 2024  OFC 2-1 KBFC  (ISL)
+  OFC 2 wins · 1 draw · KBFC 2 wins</pre></details></div></div><div class="day">Mon 21 Dec</div><div class="ev" data-t="MCFC IKFC" data-when="2026-12-21 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">🩵🤍 MCFC vs IKFC 🧡🤍 - ISL (Wk 11)</div><div class="v">📍 Mumbai Football Arena, Mumbai</div></div></div><div class="ev" data-t="EBFC NEUFC" data-when="2026-12-21 14:00" data-next="NEUFC"><div class="t">19:30<br><span>21:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">❤️💛 EBFC vs NEUFC ❤️🖤 - ISL (Wk 12)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div><details class="nxd" open><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  NEUFC  10  5  3  2  +10   18
+  8  EBFC    7  3  1  3   +6   10
+
+Standings as of 14 Dec 2026, after KBFC 0-0 PFC.
+
+HEAD TO HEAD (last 5 meetings)
+  16 Feb 2026  EBFC 3-0 NEUFC  (ISL)
+  08 Mar 2025  NEUFC 4-0 EBFC  (ISL)
+  29 Nov 2024  EBFC 1-0 NEUFC  (ISL)
+  10 Feb 2024  NEUFC 3-2 EBFC  (ISL)
+  04 Dec 2023  EBFC 5-0 NEUFC  (ISL)
+  EBFC 3 wins · 0 draws · NEUFC 2 wins</pre></details></div></div><div class="day">Tue 22 Dec</div><div class="ev" data-t="BFC PFC" data-when="2026-12-22 11:30" data-next="PFC"><div class="t">17:00<br><span>19:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙💙 BFC vs PFC 🧡🖤 - ISL (Wk 12)</div><div class="v">📍 Sree Kanteerava Stadium, Bengaluru</div><details class="nxd" open><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BFC     7  6  1  0   +8   19
+  7  PFC     8  3  3  2   -1   12
+
+Standings as of 14 Dec 2026, after KBFC 0-0 PFC.</pre></details></div></div><div class="ev" data-t="FCG MBSG" data-when="2026-12-22 14:00" data-next="FCG"><div class="t">19:30<br><span>21:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🧡💙 FCG vs MBSG 💚❤️ - ISL (Wk 12)</div><div class="v">📍 Fatorda Stadium, Goa</div><details class="nxd" open><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MBSG    9  6  1  2   +4   19
+  5  FCG     9  4  3  2   +4   15
+
+Standings as of 14 Dec 2026, after KBFC 0-0 PFC.</pre></details></div></div><h2 class="mo">January 2027</h2><div class="day">Sun 03 Jan</div><div class="ev" data-t="EBFC OFC" data-when="2027-01-03 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️💛 EBFC vs OFC 💜🤍 - ISL (Wk 12)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="ev" data-t="BFC KBFC" data-when="2027-01-03 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💙💙 BFC vs KBFC 💛💙 - ISL (Wk 12)</div><div class="v">📍 Sree Kanteerava Stadium, Bengaluru</div></div></div><div class="day">Thu 07 Jan</div><div class="ev" data-t="PFC IKFC" data-when="2027-01-07 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🧡🖤 PFC vs IKFC 🧡🤍 - ISL (Wk 12)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="day">Fri 08 Jan</div><div class="ev" data-t="CFC OFC" data-when="2027-01-08 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💙🤍 CFC vs OFC 💜🤍 - ISL (Wk 13)</div><div class="v">📍 JLN Stadium, Chennai</div></div></div><div class="day">Sat 09 Jan</div><div class="ev" data-t="EBFC FCG" data-when="2027-01-09 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️💛 EBFC vs FCG 🧡💙 - ISL (Wk 13)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="ev" data-t="CHB BFC" data-when="2027-01-09 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️🤍 CHB vs BFC 💙💙 - ISL (Wk 13)</div><div class="v">📍 Fatorda Stadium, Goa</div></div></div><div class="day">Sun 10 Jan</div><div class="ev" data-t="MBSG KBFC" data-when="2027-01-10 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💚❤️ MBSG vs KBFC 💛💙 - ISL (Wk 13)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="ev" data-t="SCD PFC" data-when="2027-01-10 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️🖤 SCD vs PFC 🧡🖤 - ISL (Wk 13)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="day">Tue 12 Jan</div><div class="ev" data-t="MCFC OFC" data-when="2027-01-12 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🩵🤍 MCFC vs OFC 💜🤍 - ISL (Wk 13)</div><div class="v">📍 Mumbai Football Arena, Mumbai</div></div></div><div class="day">Fri 15 Jan</div><div class="ev" data-t="PFC FCG" data-when="2027-01-15 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">🧡🖤 PFC vs FCG 🧡💙 - ISL (Wk 14)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="ev" data-t="OFC CHB" data-when="2027-01-15 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💜🤍 OFC vs CHB ❤️🤍 - ISL (Wk 14)</div><div class="v">📍 Kalinga Stadium, Bhubaneswar</div></div></div><div class="day">Sat 16 Jan</div><div class="ev" data-t="BFC IKFC" data-when="2027-01-16 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💙💙 BFC vs IKFC 🧡🤍 - ISL (Wk 14)</div><div class="v">📍 Sree Kanteerava Stadium, Bengaluru</div></div></div><div class="ev" data-t="KBFC EBFC" data-when="2027-01-16 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💛💙 KBFC vs EBFC ❤️💛 - ISL (Wk 14)</div><div class="v">📍 JLN Stadium, Kochi</div></div></div><div class="day">Sun 17 Jan</div><div class="ev" data-t="SCD CFC" data-when="2027-01-17 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️🖤 SCD vs CFC 💙🤍 - ISL (Wk 14)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="ev" data-t="MCFC NEUFC" data-when="2027-01-17 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🩵🤍 MCFC vs NEUFC ❤️🖤 - ISL (Wk 14)</div><div class="v">📍 Mumbai Football Arena, Mumbai</div></div></div><div class="day">Fri 22 Jan</div><div class="ev" data-t="PFC NEUFC" data-when="2027-01-22 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🧡🖤 PFC vs NEUFC ❤️🖤 - ISL (Wk 15)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="day">Sat 23 Jan</div><div class="ev" data-t="IKFC BFC" data-when="2027-01-23 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">🧡🤍 IKFC vs BFC 💙💙 - ISL (Wk 15)</div><div class="v">📍 Shiv Chhatrapati Sports Complex, Pune</div></div></div><div class="ev" data-t="KBFC MBSG" data-when="2027-01-23 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💛💙 KBFC vs MBSG 💚❤️ - ISL (Wk 15)</div><div class="v">📍 JLN Stadium, Kochi</div></div></div><div class="day">Sun 24 Jan</div><div class="ev" data-t="EBFC CFC" data-when="2027-01-24 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️💛 EBFC vs CFC 💙🤍 - ISL (Wk 15)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="ev" data-t="SCD MCFC" data-when="2027-01-24 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️🖤 SCD vs MCFC 🩵🤍 - ISL (Wk 15)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="day">Sat 30 Jan</div><div class="ev" data-t="CFC MBSG" data-when="2027-01-30 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💙🤍 CFC vs MBSG 💚❤️ - ISL (Wk 15)</div><div class="v">📍 JLN Stadium, Chennai</div></div></div><div class="ev" data-t="EBFC BFC" data-when="2027-01-30 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️💛 EBFC vs BFC 💙💙 - ISL (Wk 16)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="day">Sun 31 Jan</div><div class="ev" data-t="OFC MCFC" data-when="2027-01-31 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💜🤍 OFC vs MCFC 🩵🤍 - ISL (Wk 16)</div><div class="v">📍 Kalinga Stadium, Bhubaneswar</div></div></div><div class="ev" data-t="CHB IKFC" data-when="2027-01-31 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️🤍 CHB vs IKFC 🧡🤍 - ISL (Wk 16)</div><div class="v">📍 Fatorda Stadium, Goa</div></div></div><h2 class="mo">February 2027</h2><div class="day">Thu 04 Feb</div><div class="ev" data-t="FCG OFC" data-when="2027-02-04 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🧡💙 FCG vs OFC 💜🤍 - ISL (Wk 16)</div><div class="v">📍 Bambolim Stadium, Goa</div></div></div><div class="day">Fri 05 Feb</div><div class="ev" data-t="PFC EBFC" data-when="2027-02-05 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">🧡🖤 PFC vs EBFC ❤️💛 - ISL (Wk 16)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="ev" data-t="BFC CHB" data-when="2027-02-05 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💙💙 BFC vs CHB ❤️🤍 - ISL (Wk 16)</div><div class="v">📍 Sree Kanteerava Stadium, Bengaluru</div></div></div><div class="day">Sat 06 Feb</div><div class="ev" data-t="MBSG SCD" data-when="2027-02-06 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💚❤️ MBSG vs SCD ❤️🖤 - ISL (Wk 17)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="ev" data-t="MCFC CFC" data-when="2027-02-06 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🩵🤍 MCFC vs CFC 💙🤍 - ISL (Wk 17)</div><div class="v">📍 Mumbai Football Arena, Mumbai</div></div></div><div class="day">Sun 07 Feb</div><div class="ev" data-t="KBFC IKFC" data-when="2027-02-07 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💛💙 KBFC vs IKFC 🧡🤍 - ISL (Wk 17)</div><div class="v">📍 JLN Stadium, Kochi</div></div></div><div class="ev" data-t="FCG NEUFC" data-when="2027-02-07 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🧡💙 FCG vs NEUFC ❤️🖤 - ISL (Wk 17)</div><div class="v">📍 Bambolim Stadium, Goa</div></div></div><div class="day">Tue 09 Feb</div><div class="ev" data-t="SCD EBFC" data-when="2027-02-09 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️🖤 SCD vs EBFC ❤️💛 - ISL (Wk 17)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="day">Fri 12 Feb</div><div class="ev" data-t="MBSG FCG" data-when="2027-02-12 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💚❤️ MBSG vs FCG 🧡💙 - ISL (Wk 17)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="ev" data-t="NEUFC IKFC" data-when="2027-02-12 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️🖤 NEUFC vs IKFC 🧡🤍 - ISL (Wk 18)</div><div class="v">📍 Indira Gandhi Athletic Stadium, Guwahati</div></div></div><div class="day">Sat 13 Feb</div><div class="ev" data-t="CHB CFC" data-when="2027-02-13 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️🤍 CHB vs CFC 💙🤍 - ISL (Wk 18)</div><div class="v">📍 Fatorda Stadium, Goa</div></div></div><div class="day">Sun 14 Feb</div><div class="ev" data-t="KBFC OFC" data-when="2027-02-14 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💛💙 KBFC vs OFC 💜🤍 - ISL (Wk 18)</div><div class="v">📍 JLN Stadium, Kochi</div></div></div><div class="ev" data-t="MCFC BFC" data-when="2027-02-14 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🩵🤍 MCFC vs BFC 💙💙 - ISL (Wk 18)</div><div class="v">📍 Mumbai Football Arena, Mumbai</div></div></div><div class="day">Tue 16 Feb</div><div class="ev" data-t="NEUFC CHB" data-when="2027-02-16 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️🖤 NEUFC vs CHB ❤️🤍 - ISL (Wk 18)</div><div class="v">📍 Indira Gandhi Athletic Stadium, Guwahati</div></div></div><div class="day">Wed 17 Feb</div><div class="ev" data-t="MCFC FCG" data-when="2027-02-17 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🩵🤍 MCFC vs FCG 🧡💙 - ISL (Wk 18)</div><div class="v">📍 Mumbai Football Arena, Mumbai</div></div></div><div class="day">Thu 18 Feb</div><div class="ev" data-t="EBFC IKFC" data-when="2027-02-18 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️💛 EBFC vs IKFC 🧡🤍 - ISL (Wk 19)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="day">Sat 20 Feb</div><div class="ev" data-t="MBSG NEUFC" data-when="2027-02-20 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💚❤️ MBSG vs NEUFC ❤️🖤 - ISL (Wk 19)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="ev" data-t="PFC SCD" data-when="2027-02-20 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🧡🖤 PFC vs SCD ❤️🖤 - ISL (Wk 19)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="day">Sun 21 Feb</div><div class="ev" data-t="CFC BFC" data-when="2027-02-21 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💙🤍 CFC vs BFC 💙💙 - ISL (Wk 19)</div><div class="v">📍 JLN Stadium, Chennai</div></div></div><div class="ev" data-t="FCG CHB" data-when="2027-02-21 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🧡💙 FCG vs CHB ❤️🤍 - ISL (Wk 19)</div><div class="v">📍 Bambolim Stadium, Goa</div></div></div><div class="day">Mon 22 Feb</div><div class="ev" data-t="OFC IKFC" data-when="2027-02-22 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💜🤍 OFC vs IKFC 🧡🤍 - ISL (Wk 19)</div><div class="v">📍 Kalinga Stadium, Bhubaneswar</div></div></div><div class="day">Thu 25 Feb</div><div class="ev" data-t="MCFC CHB" data-when="2027-02-25 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🩵🤍 MCFC vs CHB ❤️🤍 - ISL (Wk 20)</div><div class="v">📍 Mumbai Football Arena, Mumbai</div></div></div><div class="day">Sat 27 Feb</div><div class="ev" data-t="OFC PFC" data-when="2027-02-27 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💜🤍 OFC vs PFC 🧡🖤 - ISL (Wk 20)</div><div class="v">📍 Kalinga Stadium, Bhubaneswar</div></div></div><div class="ev" data-t="BFC FCG" data-when="2027-02-27 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💙💙 BFC vs FCG 🧡💙 - ISL (Wk 20)</div><div class="v">📍 Sree Kanteerava Stadium, Bengaluru</div></div></div><div class="day">Sun 28 Feb</div><div class="ev" data-t="KBFC CFC" data-when="2027-02-28 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💛💙 KBFC vs CFC 💙🤍 - ISL (Wk 20)</div><div class="v">📍 JLN Stadium, Kochi</div></div></div><div class="ev" data-t="MBSG EBFC" data-when="2027-02-28 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💚❤️ MBSG vs EBFC ❤️💛 - ISL (Wk 20)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><h2 class="mo">March 2027</h2><div class="day">Mon 01 Mar</div><div class="ev" data-t="CHB SCD" data-when="2027-03-01 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️🤍 CHB vs SCD ❤️🖤 - ISL (Wk 20)</div><div class="v">📍 Fatorda Stadium, Goa</div></div></div><div class="ev" data-t="NEUFC MCFC" data-when="2027-03-01 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️🖤 NEUFC vs MCFC 🩵🤍 - ISL (Wk 21)</div><div class="v">📍 Indira Gandhi Athletic Stadium, Guwahati</div></div></div><div class="day">Wed 03 Mar</div><div class="ev" data-t="PFC KBFC" data-when="2027-03-03 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🧡🖤 PFC vs KBFC 💛💙 - ISL (Wk 21)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="day">Fri 05 Mar</div><div class="ev" data-t="MBSG IKFC" data-when="2027-03-05 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💚❤️ MBSG vs IKFC 🧡🤍 - ISL (Wk 21)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="ev" data-t="SCD FCG" data-when="2027-03-05 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️🖤 SCD vs FCG 🧡💙 - ISL (Wk 21)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="day">Sat 06 Mar</div><div class="ev" data-t="BFC OFC" data-when="2027-03-06 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💙💙 BFC vs OFC 💜🤍 - ISL (Wk 21)</div><div class="v">📍 Sree Kanteerava Stadium, Bengaluru</div></div></div><div class="ev" data-t="CFC NEUFC" data-when="2027-03-06 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💙🤍 CFC vs NEUFC ❤️🖤 - ISL (Wk 21)</div><div class="v">📍 JLN Stadium, Chennai</div></div></div><div class="day">Sun 07 Mar</div><div class="ev" data-t="PFC CHB" data-when="2027-03-07 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">🧡🖤 PFC vs CHB ❤️🤍 - ISL (Wk 22)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="ev" data-t="EBFC KBFC" data-when="2027-03-07 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️💛 EBFC vs KBFC 💛💙 - ISL (Wk 22)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="day">Tue 09 Mar</div><div class="ev" data-t="FCG IKFC" data-when="2027-03-09 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🧡💙 FCG vs IKFC 🧡🤍 - ISL (Wk 22)</div><div class="v">📍 Bambolim Stadium, Goa</div></div></div><div class="day">Fri 12 Mar</div><div class="ev" data-t="EBFC CHB" data-when="2027-03-12 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️💛 EBFC vs CHB ❤️🤍 - ISL (Wk 22)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="ev" data-t="IKFC PFC" data-when="2027-03-12 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🧡🤍 IKFC vs PFC 🧡🖤 - ISL (Wk 22)</div><div class="v">📍 Shiv Chhatrapati Sports Complex, Pune</div></div></div><div class="day">Sat 13 Mar</div><div class="ev" data-t="CFC FCG" data-when="2027-03-13 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💙🤍 CFC vs FCG 🧡💙 - ISL (Wk 22)</div><div class="v">📍 JLN Stadium, Chennai</div></div></div><div class="ev" data-t="MCFC KBFC" data-when="2027-03-13 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🩵🤍 MCFC vs KBFC 💛💙 - ISL (Wk 23)</div><div class="v">📍 Mumbai Football Arena, Mumbai</div></div></div><div class="day">Sun 14 Mar</div><div class="ev" data-t="NEUFC OFC" data-when="2027-03-14 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️🖤 NEUFC vs OFC 💜🤍 - ISL (Wk 23)</div><div class="v">📍 Indira Gandhi Athletic Stadium, Guwahati</div></div></div><div class="ev" data-t="BFC MBSG" data-when="2027-03-14 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💙💙 BFC vs MBSG 💚❤️ - ISL (Wk 23)</div><div class="v">📍 Sree Kanteerava Stadium, Bengaluru</div></div></div><div class="day">Tue 16 Mar</div><div class="ev" data-t="PFC CFC" data-when="2027-03-16 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🧡🖤 PFC vs CFC 💙🤍 - ISL (Wk 23)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="day">Thu 18 Mar</div><div class="ev" data-t="SCD NEUFC" data-when="2027-03-18 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️🖤 SCD vs NEUFC ❤️🖤 - ISL (Wk 23)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="ev" data-t="KBFC BFC" data-when="2027-03-18 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💛💙 KBFC vs BFC 💙💙 - ISL (Wk 23)</div><div class="v">📍 JLN Stadium, Kochi</div></div></div><div class="day">Fri 19 Mar</div><div class="ev" data-t="OFC EBFC" data-when="2027-03-19 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💜🤍 OFC vs EBFC ❤️💛 - ISL (Wk 24)</div><div class="v">📍 Kalinga Stadium, Bhubaneswar</div></div></div><div class="day">Sat 20 Mar</div><div class="ev" data-t="MBSG CHB" data-when="2027-03-20 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💚❤️ MBSG vs CHB ❤️🤍 - ISL (Wk 24)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="ev" data-t="MCFC PFC" data-when="2027-03-20 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🩵🤍 MCFC vs PFC 🧡🖤 - ISL (Wk 24)</div><div class="v">📍 Mumbai Football Arena, Mumbai</div></div></div><h2 class="mo">April 2027</h2><div class="day">Sat 03 Apr</div><div class="ev" data-t="CFC SCD" data-when="2027-04-03 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💙🤍 CFC vs SCD ❤️🖤 - ISL (Wk 24)</div><div class="v">📍 JLN Stadium, Chennai</div></div></div><div class="ev" data-t="KBFC FCG" data-when="2027-04-03 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💛💙 KBFC vs FCG 🧡💙 - ISL (Wk 24)</div><div class="v">📍 JLN Stadium, Kochi</div></div></div><div class="day">Sun 04 Apr</div><div class="ev" data-t="PFC MBSG" data-when="2027-04-04 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">🧡🖤 PFC vs MBSG 💚❤️ - ISL (Wk 24)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="ev" data-t="BFC NEUFC" data-when="2027-04-04 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💙💙 BFC vs NEUFC ❤️🖤 - ISL (Wk 25)</div><div class="v">📍 Sree Kanteerava Stadium, Bengaluru</div></div></div><div class="day">Mon 05 Apr</div><div class="ev" data-t="CHB OFC" data-when="2027-04-05 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️🤍 CHB vs OFC 💜🤍 - ISL (Wk 25)</div><div class="v">📍 Fatorda Stadium, Goa</div></div></div><div class="ev" data-t="IKFC MCFC" data-when="2027-04-05 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🧡🤍 IKFC vs MCFC 🩵🤍 - ISL (Wk 25)</div><div class="v">📍 Shiv Chhatrapati Sports Complex, Pune</div></div></div><div class="day">Wed 07 Apr</div><div class="ev" data-t="SCD KBFC" data-when="2027-04-07 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️🖤 SCD vs KBFC 💛💙 - ISL (Wk 25)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="ev" data-t="FCG EBFC" data-when="2027-04-07 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🧡💙 FCG vs EBFC ❤️💛 - ISL (Wk 25)</div><div class="v">📍 Bambolim Stadium, Goa</div></div></div><div class="day">Fri 09 Apr</div><div class="ev" data-t="OFC CFC" data-when="2027-04-09 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💜🤍 OFC vs CFC 💙🤍 - ISL (Wk 25)</div><div class="v">📍 Kalinga Stadium, Bhubaneswar</div></div></div><div class="ev" data-t="PFC BFC" data-when="2027-04-09 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">🧡🖤 PFC vs BFC 💙💙 - ISL (Wk 26)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="day">Sat 10 Apr</div><div class="ev" data-t="NEUFC EBFC" data-when="2027-04-10 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️🖤 NEUFC vs EBFC ❤️💛 - ISL (Wk 26)</div><div class="v">📍 Indira Gandhi Athletic Stadium, Guwahati</div></div></div><div class="ev" data-t="MBSG MCFC" data-when="2027-04-10 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">💚❤️ MBSG vs MCFC 🩵🤍 - ISL (Wk 26)</div><div class="v">📍 VYBK (Salt Lake), Kolkata</div></div></div><div class="day">Sun 11 Apr</div><div class="ev" data-t="SCD IKFC" data-when="2027-04-11 11:30" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️🖤 SCD vs IKFC 🧡🤍 - ISL (Wk 26)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div><div class="ev" data-t="CHB KBFC" data-when="2027-04-11 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️🤍 CHB vs KBFC 💛💙 - ISL (Wk 26)</div><div class="v">📍 Fatorda Stadium, Goa</div></div></div><div class="day">Thu 15 Apr</div><div class="ev" data-t="SCD OFC" data-when="2027-04-15 14:00" data-next=""><div class="t">19:30<br><span>21:30</span></div><div class="b"><div class="n">❤️🖤 SCD vs OFC 💜🤍 - ISL (Wk 26)</div><div class="v">📍 JLN Stadium, New Delhi</div></div></div>
+<h2 id="end">Club colours</h2>
+<div class="key"><div class="kr"><span class="ke">💙💙</span><b>BFC</b><span>Bengaluru FC</span></div><div class="kr"><span class="ke">💙🤍</span><b>CFC</b><span>Chennaiyin FC</span></div><div class="kr"><span class="ke">❤️🤍</span><b>CHB</b><span>Churchill Brothers</span></div><div class="kr"><span class="ke">❤️💛</span><b>EBFC</b><span>East Bengal</span></div><div class="kr"><span class="ke">🧡💙</span><b>FCG</b><span>FC Goa</span></div><div class="kr"><span class="ke">🧡🤍</span><b>IKFC</b><span>Inter Kashi</span></div><div class="kr"><span class="ke">💛💙</span><b>KBFC</b><span>Kerala Blasters</span></div><div class="kr"><span class="ke">💚❤️</span><b>MBSG</b><span>Mohun Bagan Super Giant</span></div><div class="kr"><span class="ke">🩵🤍</span><b>MCFC</b><span>Mumbai City</span></div><div class="kr"><span class="ke">❤️🖤</span><b>NEUFC</b><span>NorthEast United</span></div><div class="kr"><span class="ke">💜🤍</span><b>OFC</b><span>Odisha FC</span></div><div class="kr"><span class="ke">🧡🖤</span><b>PFC</b><span>Punjab FC</span></div><div class="kr"><span class="ke">❤️🖤</span><b>SCD</b><span>Sporting Club Delhi</span></div></div>
+<footer>Finished matches show the before-match table, then the match report and full table · the next match shows its two-team table. Tick clubs to see each one's own next match.</footer>
+</main>
+<script>
+const norm = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+document.getElementById('q').addEventListener('input', e => {
+  const q = norm(e.target.value.trim());
+  document.querySelectorAll('.ck').forEach(l => {
+    const inp = l.querySelector('input');
+    const hit = !q || norm(l.textContent + ' ' + inp.value).includes(q) || inp.checked;
+    l.classList.toggle('off', !hit);
+  });
+});
+const CLUBS = {"BFC": "💙💙 Bengaluru FC", "CFC": "💙🤍 Chennaiyin FC", "CHB": "❤️🤍 Churchill Brothers", "EBFC": "❤️💛 East Bengal", "FCG": "🧡💙 FC Goa", "IKFC": "🧡🤍 Inter Kashi", "KBFC": "💛💙 Kerala Blasters", "MBSG": "💚❤️ Mohun Bagan Super Giant", "MCFC": "🩵🤍 Mumbai City", "NEUFC": "❤️🖤 NorthEast United", "OFC": "💜🤍 Odisha FC", "PFC": "🧡🖤 Punjab FC", "SCD": "❤️🖤 Sporting Club Delhi"};
+const SITE = "sultan-gaming.github.io/football-calendars/isl";
+const boxes = [...document.querySelectorAll('.ck input')];
+function feedUrls(path, label) {
+  const https = "https://" + SITE + "/" + path;
+  return '<div class="subrow"><b>' + label + '</b><div class="btns">'
+    + '<a class="btn" href="webcal://' + SITE + '/' + path + '">Subscribe (iPhone / Mac)</a>'
+    + '<a class="btn alt" href="https://calendar.google.com/calendar/r?cid=' + encodeURIComponent('webcal://' + SITE + '/' + path) + '">Google</a>'
+    + '<a class="btn alt" href="https://outlook.live.com/calendar/0/addfromweb?url=' + encodeURIComponent(https) + '&name=' + encodeURIComponent('ISL ' + label) + '">Outlook</a>'
+    + '</div></div>';
+}
+// Only the soonest of the picked clubs' next matches is "Next match" (several only if they kick off at the same time).
+function markNext(sel, showAll) {
+  const evs = [...document.querySelectorAll('.ev')];
+  const cand = evs.filter(e => {
+    const nx = (e.dataset.next || '').split(' ').filter(Boolean);
+    return showAll ? nx.includes('ALL') : nx.some(x => sel.includes(x));
+  });
+  const first = cand.map(e => e.dataset.when).sort()[0];
+  evs.forEach(e => {
+    const on = cand.includes(e) && e.dataset.when === first;
+    e.classList.toggle('on', on);
+    const d = e.querySelector('details.nxd'); if (d && d.tagName === 'DETAILS' && !d.classList.contains('keep')) d.open = on;
+  });
+}
+function render() {
+  const sel = boxes.filter(b => b.checked).map(b => b.value);
+  const showAll = sel.length === 0;
+  document.querySelectorAll('.ev').forEach(e => {
+    const t = e.dataset.t.split(' ');
+    e.classList.toggle('hide', !showAll && !t.some(x => sel.includes(x)));
+  });
+  markNext(sel, showAll);
+  document.querySelectorAll('.day').forEach(d => {
+    let n = d.nextElementSibling, any = false;
+    while (n && n.classList.contains('ev')) { if (!n.classList.contains('hide')) any = true; n = n.nextElementSibling; }
+    d.classList.toggle('hide', !any);
+  });
+  document.querySelectorAll('.mo').forEach(m => {
+    let n = m.nextElementSibling, any = false;
+    while (n && !n.classList.contains('mo') && n.id !== 'end') { if (n.classList.contains('ev') && !n.classList.contains('hide')) any = true; n = n.nextElementSibling; }
+    m.classList.toggle('hide', !any);
+  });
+  document.getElementById('fxh').textContent = showAll ? 'Fixtures (all teams)' : 'Fixtures: ' + sel.join(', ');
+  let html = showAll ? feedUrls('isl.ics', 'All ISL matches')
+    : sel.map(c => feedUrls('teams/' + c + '.ics', CLUBS[c])).join('');
+  if (sel.length) html += '<p class="sub" style="margin-top:8px">' + (sel.length > 1 ? 'Add each team you picked. Matches between your teams appear in both. ' : '') + 'Playoff and final dates are included.</p>';
+  document.getElementById('subs').innerHTML = html;
+  try { localStorage.setItem('isl_teams', sel.join(',')); } catch (e) {}
+  history.replaceState(null, '', sel.length ? '#' + sel.join(',') : location.pathname);
+}
+let start = (location.hash.slice(1) || '').split(',').filter(Boolean);
+if (!start.length) { try { start = (localStorage.getItem('isl_teams') || '').split(',').filter(Boolean); } catch (e) {} }
+boxes.forEach(b => { b.checked = start.includes(b.value); b.addEventListener('change', render); });
+document.getElementById('all').onclick = () => { boxes.forEach(b => b.checked = false); render(); };
+render();
+document.getElementById("share").addEventListener("click", async () => {
+  const data = {title: "ISL Calendar", text: "\u26bd ISL calendar for your phone: every match, kit colours, standings and head to head, updated automatically after every match day. Add it once and it works every season", url: "https://sultan-gaming.github.io/football-calendars/isl/"};
+  data.url = location.href;
+  if (navigator.share) { try { await navigator.share(data); } catch (e) {} return; }
+  try { await navigator.clipboard.writeText(location.href); } catch (e) {}
+  const c = document.getElementById("copied"); c.style.display = "block";
+  setTimeout(() => c.style.display = "none", 2500);
+});
+</script>
+</body></html>

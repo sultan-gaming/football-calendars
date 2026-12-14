@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LaLiga 2026-27 calendar</title>
+<style>
+:root{--bg:#f4f4f2;--card:#fff;--tx:#1a1a1a;--mu:#666;--bd:#e2e2de;--ac:#c8102e;--pre:#f1f1ee}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--card:#1e1e1e;--tx:#eee;--mu:#9a9a9a;--bd:#2c2c2c;--ac:#ff5a6e;--pre:#262626}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+main{max-width:600px;margin:auto;padding:20px 14px 40px}h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:24px 0 4px}
+.sub{color:var(--mu);font-size:13px;margin:0 0 12px}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin:12px 0}
+.q{font-weight:700;margin:0 0 8px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ck{display:flex;gap:8px;align-items:center;font-size:14px;padding:6px 8px;border:1px solid var(--bd);border-radius:8px;cursor:pointer}
+.ck input{width:18px;height:18px;accent-color:var(--ac)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{display:inline-block;padding:8px 12px;border-radius:10px;background:var(--ac);color:#fff;text-decoration:none;font-weight:600;font-size:13px;border:0;font-family:inherit;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.subrow{border-top:1px solid var(--bd);padding:10px 0 2px;margin-top:10px}.subrow b{display:block;margin-bottom:6px}
+.once{border-color:var(--ac);font-size:14px}
+.day{font-size:12px;color:var(--mu);font-weight:600;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.ev{display:flex;gap:12px;background:var(--card);border:1px solid var(--bd);border-left:4px solid var(--bd);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.ev.hl{border-left-color:var(--ac)}.t{font-size:13px;font-weight:600;min-width:44px}.t span{color:var(--mu);font-weight:400}
+.b{flex:1;min-width:0}.n{font-weight:600}.v{font-size:13px;color:var(--mu)}
+.tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;display:inline-block;margin-bottom:4px}
+.tag.next{background:#fde3e7;color:#a00d25}.tag.done{background:#e6e6e3;color:#444}
+summary{cursor:pointer;font-size:13px;color:var(--ac);margin-top:6px}
+pre{font:11.5px/1.5 ui-monospace,Menlo,monospace;background:var(--pre);padding:10px;border-radius:8px;overflow-x:auto;margin:6px 0 0}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:4px 3px;text-align:right;border-bottom:1px solid var(--bd)}td:nth-child(2),th:nth-child(2){text-align:left}
+.hide{display:none}.ev .nxt,.ev .nxd{display:none}.ev.on .nxt{display:inline-block}.ev.on .nxd{display:block}.ev.on{border-left-color:var(--ac)}footer{color:var(--mu);font-size:12px;margin-top:28px}
+.lg{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}.lg a,.lg span{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--bd);color:var(--tx);background:var(--card)}.lg .cur{background:var(--ac);border-color:var(--ac);color:#fff}
+.srch{width:100%;padding:10px 12px;font:inherit;font-size:15px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);margin:0 0 8px}.ck.off{display:none}
+</style></head><body><main>
+<nav class="lg"><a href="https://sultan-gaming.github.io/football-calendars/isl/">🇮🇳 ISL</a><span class="cur">🇪🇸 LaLiga</span><a href="https://sultan-gaming.github.io/football-calendars/epl/">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</a><a href="https://sultan-gaming.github.io/football-calendars/seriea/">🇮🇹 Serie A</a><a href="https://sultan-gaming.github.io/football-calendars/bundesliga/">🇩🇪 Bundesliga</a><a href="https://sultan-gaming.github.io/football-calendars/ligue1/">🇫🇷 Ligue 1</a><a href="https://sultan-gaming.github.io/football-calendars/ucl/">⭐ Champions League</a><a href="https://sultan-gaming.github.io/football-calendars/uel/">🟠 Europa League</a><a href="https://sultan-gaming.github.io/football-calendars/uecl/">🟢 Conference League</a><a href="https://sultan-gaming.github.io/football-calendars/spl/">🇸🇦 Saudi Pro League</a><a href="https://sultan-gaming.github.io/football-calendars/aclw/">🌏 ACL Elite West</a><a href="https://sultan-gaming.github.io/football-calendars/acle/">🌏 ACL Elite East</a><a href="https://sultan-gaming.github.io/football-calendars/concacaf/">🌎 Concacaf CC</a><a href="https://sultan-gaming.github.io/football-calendars/#cups">🏆 Cups</a><a href="https://sultan-gaming.github.io/football-calendars/clubs/">🔍 Clubs</a></nav>
+<h1>⚽ LaLiga 2026-27 calendar</h1>
+<p class="sub">All times Spain (CET/CEST) · Updated 14 Dec 2026, 21:29 CET</p>
+
+<div class="box">
+<p class="q">Which team's calendar do you want?</p>
+<input id="q" class="srch" type="search" placeholder="🔍 Search clubs…" autocomplete="off">
+<div class="grid"><label class="ck"><input type="checkbox" value="ATH"><span>❤️🖤 Athletic Club</span></label><label class="ck"><input type="checkbox" value="ATM"><span>❤️🤍 Atlético de Madrid</span></label><label class="ck"><input type="checkbox" value="CEL"><span>🩵🩵 Celta de Vigo</span></label><label class="ck"><input type="checkbox" value="ALA"><span>💙💙 Deportivo Alavés</span></label><label class="ck"><input type="checkbox" value="DEP"><span>💙🤍 Deportivo de La Coruña</span></label><label class="ck"><input type="checkbox" value="ELC"><span>🤍💚 Elche</span></label><label class="ck"><input type="checkbox" value="ESP"><span>🤍💙 Espanyol</span></label><label class="ck"><input type="checkbox" value="BAR"><span>❤️💙 FC Barcelona</span></label><label class="ck"><input type="checkbox" value="GET"><span>💙🖤 Getafe</span></label><label class="ck"><input type="checkbox" value="LEV"><span>💙❤️ Levante</span></label><label class="ck"><input type="checkbox" value="MAL"><span>🩵🤍 Málaga</span></label><label class="ck"><input type="checkbox" value="OSA"><span>❤️💙 Osasuna</span></label><label class="ck"><input type="checkbox" value="RAC"><span>💚💚 Racing de Santander</span></label><label class="ck"><input type="checkbox" value="RAY"><span>🤍❤️ Rayo Vallecano</span></label><label class="ck"><input type="checkbox" value="BET"><span>💚🤍 Real Betis</span></label><label class="ck"><input type="checkbox" value="RMA"><span>🤍💛 Real Madrid</span></label><label class="ck"><input type="checkbox" value="RSO"><span>💙🤍 Real Sociedad</span></label><label class="ck"><input type="checkbox" value="SEV"><span>🤍🤍 Sevilla</span></label><label class="ck"><input type="checkbox" value="VAL"><span>🤍🖤 Valencia</span></label><label class="ck"><input type="checkbox" value="VIL"><span>💛💛 Villarreal</span></label></div>
+<div class="row"><button class="btn alt" type="button" id="all">Show all matches</button></div>
+<div id="subs"></div>
+</div>
+
+<div class="box once">✅ <b>Add it once, and that's it.</b> The same link keeps working every season. Kick-off times and next season's fixtures appear automatically.</div>
+<div class="row"><button class="btn alt" id="share" type="button">📤 Share</button>
+<a class="btn alt" href="https://wa.me/?text=%E2%9A%BD%20LaLiga%20calendar%20for%20your%20phone%3A%20pick%20your%20team%28s%29%2C%20kit%20colours%2C%20standings%20and%20head%20to%20head%2C%20updated%20automatically%20after%20every%20matchday.%20Add%20it%20once%20%F0%9F%91%89%20https%3A//sultan-gaming.github.io/football-calendars/laliga/">WhatsApp</a></div>
+<p class="sub" id="copied" style="display:none;margin-top:8px">✅ Link copied</p>
+
+<h2 id="fxh">Fixtures</h2>
+<h2 class="mo" data-month="December 2026">December 2026</h2><div class="day" data-day="2026-12-14">Mon 14 Dec</div><div class="ev" data-t="ESP CEL" data-when="2026-12-14 20:00" data-next="CEL ESP ALL"><div class="t">21:00<br><span>23:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🤍💙 ESP vs CEL 🩵🩵 - LaLiga (MD 16)</div><div class="v">📍 Cornellà (Barcelona)</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  ESP    15  4  5  6   +0   17
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).
+
+HEAD TO HEAD (last 5 meetings)
+  14 Feb 2026  ESP 2-2 CEL  (LaLiga)
+  30 Nov 2025  CEL 0-1 ESP  (LaLiga)
+  12 Apr 2025  CEL 0-2 ESP  (LaLiga)
+  30 Nov 2024  ESP 3-1 CEL  (LaLiga)
+  18 Mar 2023  ESP 1-3 CEL  (LaLiga)
+  ESP 3 wins · 1 draw · CEL 1 win</pre></details></div></div><div class="day" data-day="2026-12-19">Sat 19 Dec</div><div class="ev" data-t="SEV RAC" data-when="2026-12-19 13:00" data-next="RAC SEV"><div class="t">14:00<br><span>16:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🤍🤍 SEV vs RAC 💚💚 - LaLiga (MD 17)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+ 10  RAC    16  6  3  7  -11   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VAL ESP" data-when="2026-12-19 15:15" data-next="VAL"><div class="t">16:15<br><span>18:15</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🤍🖤 VAL vs ESP 🤍💙 - LaLiga (MD 17)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  ESP    15  4  5  6   +0   17
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="OSA VIL" data-when="2026-12-19 17:30" data-next="OSA VIL"><div class="t">18:30<br><span>20:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">❤️💙 OSA vs VIL 💛💛 - LaLiga (MD 17)</div><div class="v">📍 Pamplona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  VIL    16  7  3  6   +6   24
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BAR RSO" data-when="2026-12-19 20:00" data-next="BAR RSO"><div class="t">21:00<br><span>23:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">❤️💙 BAR vs RSO 💙🤍 - LaLiga (MD 17)</div><div class="v">📍 Barcelona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+  6  RSO    17  8  1  8   -6   25
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2026-12-20">Sun 20 Dec</div><div class="ev" data-t="RAY MAL" data-when="2026-12-20 13:00" data-next="MAL RAY"><div class="t">14:00<br><span>16:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🤍❤️ RAY vs MAL 🩵🤍 - LaLiga (MD 17)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  RAY    16  5  3  8  -12   18
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="CEL ATM" data-when="2026-12-20 15:15" data-next="ATM"><div class="t">16:15<br><span>18:15</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🩵🩵 CEL vs ATM ❤️🤍 - LaLiga (MD 17)</div><div class="v">📍 Vigo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="GET LEV" data-when="2026-12-20 17:30" data-next="GET LEV"><div class="t">18:30<br><span>20:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙🖤 GET vs LEV 💙❤️ - LaLiga (MD 17)</div><div class="v">📍 Getafe (Madrid)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 17  LEV    16  2  7  7   -8   13
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ALA ELC" data-when="2026-12-20 17:30" data-next="ALA ELC"><div class="t">18:30<br><span>20:30</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙💙 ALA vs ELC 🤍💚 - LaLiga (MD 17)</div><div class="v">📍 Vitoria-Gasteiz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  ALA    16  5  6  5   +1   21
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="DEP RMA" data-when="2026-12-20 20:00" data-next="DEP RMA"><div class="t">21:00<br><span>23:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙🤍 DEP vs RMA 🤍💛 - LaLiga (MD 17)</div><div class="v">📍 A Coruña</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 11  DEP    16  4  7  5   -4   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2026-12-21">Mon 21 Dec</div><div class="ev" data-t="ATH BET" data-when="2026-12-21 20:00" data-next="ATH BET"><div class="t">21:00<br><span>23:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">❤️🖤 ATH vs BET 💚🤍 - LaLiga (MD 17)</div><div class="v">📍 Bilbao</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+  7  ATH    16  6  6  4   +9   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><h2 class="mo" data-month="January 2027">January 2027</h2><div class="day" data-day="2027-01-02">Sat 02 Jan</div><div class="ev" data-t="RAY ATM" data-when="2027-01-02 13:00" data-next=""><div class="t">14:00<br><span>16:00</span></div><div class="b"><div class="n">🤍❤️ RAY vs ATM ❤️🤍 - LaLiga (MD 18)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="LEV VAL" data-when="2027-01-02 15:15" data-next=""><div class="t">16:15<br><span>18:15</span></div><div class="b"><div class="n">💙❤️ LEV vs VAL 🤍🖤 - LaLiga (MD 18)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  VAL    16  4  5  7   -8   17
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RSO OSA" data-when="2027-01-02 17:30" data-next=""><div class="t">18:30<br><span>20:30</span></div><div class="b"><div class="n">💙🤍 RSO vs OSA ❤️💙 - LaLiga (MD 18)</div><div class="v">📍 San Sebastián</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ESP BAR" data-when="2027-01-02 20:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">🤍💙 ESP vs BAR ❤️💙 - LaLiga (MD 18)</div><div class="v">📍 Cornellà (Barcelona)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-01-03">Sun 03 Jan</div><div class="ev" data-t="VIL SEV" data-when="2027-01-03 13:00" data-next=""><div class="t">14:00<br><span>16:00</span></div><div class="b"><div class="n">💛💛 VIL vs SEV 🤍🤍 - LaLiga (MD 18)</div><div class="v">📍 Villarreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+  8  VIL    16  7  3  6   +6   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RMA GET" data-when="2027-01-03 15:15" data-next=""><div class="t">16:15<br><span>18:15</span></div><div class="b"><div class="n">🤍💛 RMA vs GET 💙🖤 - LaLiga (MD 18)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAC ATH" data-when="2027-01-03 17:30" data-next=""><div class="t">18:30<br><span>20:30</span></div><div class="b"><div class="n">💚💚 RAC vs ATH ❤️🖤 - LaLiga (MD 18)</div><div class="v">📍 Santander</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+ 10  RAC    16  6  3  7  -11   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="MAL ELC" data-when="2027-01-03 17:30" data-next=""><div class="t">18:30<br><span>20:30</span></div><div class="b"><div class="n">🩵🤍 MAL vs ELC 🤍💚 - LaLiga (MD 18)</div><div class="v">📍 Málaga</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 19  ELC    16  2  6  8   -9   12
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="CEL DEP" data-when="2027-01-03 20:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">🩵🩵 CEL vs DEP 💙🤍 - LaLiga (MD 18)</div><div class="v">📍 Vigo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  DEP    16  4  7  5   -4   19
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-01-04">Mon 04 Jan</div><div class="ev" data-t="BET ALA" data-when="2027-01-04 20:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">💚🤍 BET vs ALA 💙💙 - LaLiga (MD 18)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+  9  ALA    16  5  6  5   +1   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-01-10">Sun 10 Jan</div><div class="ev" data-t="ATH VIL" data-when="2027-01-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 ATH vs VIL 💛💛 - LaLiga (MD 19)</div><div class="v">📍 Bilbao</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+  8  VIL    16  7  3  6   +6   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ELC GET" data-when="2027-01-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 ELC vs GET 💙🖤 - LaLiga (MD 19)</div><div class="v">📍 Elche</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 18  GET    16  3  4  9  -18   13
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RMA LEV" data-when="2027-01-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💛 RMA vs LEV 💙❤️ - LaLiga (MD 19)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="OSA BAR" data-when="2027-01-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 OSA vs BAR ❤️💙 - LaLiga (MD 19)</div><div class="v">📍 Pamplona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="DEP RAY" data-when="2027-01-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 DEP vs RAY 🤍❤️ - LaLiga (MD 19)</div><div class="v">📍 A Coruña</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  DEP    16  4  7  5   -4   19
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATM RAC" data-when="2027-01-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 ATM vs RAC 💚💚 - LaLiga (MD 19)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 10  RAC    16  6  3  7  -11   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ALA RSO" data-when="2027-01-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 ALA vs RSO 💙🤍 - LaLiga (MD 19)</div><div class="v">📍 Vitoria-Gasteiz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+  9  ALA    16  5  6  5   +1   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="SEV CEL" data-when="2027-01-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🤍 SEV vs CEL 🩵🩵 - LaLiga (MD 19)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ESP BET" data-when="2027-01-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 ESP vs BET 💚🤍 - LaLiga (MD 19)</div><div class="v">📍 Cornellà (Barcelona)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VAL MAL" data-when="2027-01-10 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 VAL vs MAL 🩵🤍 - LaLiga (MD 19)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  VAL    16  4  5  7   -8   17
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-01-17">Sun 17 Jan</div><div class="ev" data-t="MAL RMA" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 MAL vs RMA 🤍💛 - LaLiga (MD 20)</div><div class="v">📍 Málaga</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BAR ELC" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BAR vs ELC 🤍💚 - LaLiga (MD 20)</div><div class="v">📍 Barcelona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VIL ALA" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💛 VIL vs ALA 💙💙 - LaLiga (MD 20)</div><div class="v">📍 Villarreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  VIL    16  7  3  6   +6   24
+  9  ALA    16  5  6  5   +1   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAC OSA" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚💚 RAC vs OSA ❤️💙 - LaLiga (MD 20)</div><div class="v">📍 Santander</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  RAC    16  6  3  7  -11   21
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="LEV ESP" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ LEV vs ESP 🤍💙 - LaLiga (MD 20)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  ESP    15  4  5  6   +0   17
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="CEL VAL" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 CEL vs VAL 🤍🖤 - LaLiga (MD 20)</div><div class="v">📍 Vigo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  VAL    16  4  5  7   -8   17
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="GET ATH" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 GET vs ATH ❤️🖤 - LaLiga (MD 20)</div><div class="v">📍 Getafe (Madrid)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAY SEV" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RAY vs SEV 🤍🤍 - LaLiga (MD 20)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BET DEP" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 BET vs DEP 💙🤍 - LaLiga (MD 20)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+ 11  DEP    16  4  7  5   -4   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATM RSO" data-when="2027-01-17 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 ATM vs RSO 💙🤍 - LaLiga (MD 20)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+  6  RSO    17  8  1  8   -6   25
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-01-24">Sun 24 Jan</div><div class="ev" data-t="RMA BET" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💛 RMA vs BET 💚🤍 - LaLiga (MD 21)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+  4  BET    16  9  4  3   +5   31
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="GET OSA" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 GET vs OSA ❤️💙 - LaLiga (MD 21)</div><div class="v">📍 Getafe (Madrid)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  OSA    16  5  4  7  -13   19
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VAL SEV" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 VAL vs SEV 🤍🤍 - LaLiga (MD 21)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ELC RAY" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 ELC vs RAY 🤍❤️ - LaLiga (MD 21)</div><div class="v">📍 Elche</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  RAY    16  5  3  8  -12   18
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ALA BAR" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 ALA vs BAR ❤️💙 - LaLiga (MD 21)</div><div class="v">📍 Vitoria-Gasteiz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+  9  ALA    16  5  6  5   +1   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RSO MAL" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 RSO vs MAL 🩵🤍 - LaLiga (MD 21)</div><div class="v">📍 San Sebastián</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAC CEL" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚💚 RAC vs CEL 🩵🩵 - LaLiga (MD 21)</div><div class="v">📍 Santander</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  RAC    16  6  3  7  -11   21
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATH LEV" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 ATH vs LEV 💙❤️ - LaLiga (MD 21)</div><div class="v">📍 Bilbao</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ESP VIL" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 ESP vs VIL 💛💛 - LaLiga (MD 21)</div><div class="v">📍 Cornellà (Barcelona)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  VIL    16  7  3  6   +6   24
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="DEP ATM" data-when="2027-01-24 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 DEP vs ATM ❤️🤍 - LaLiga (MD 21)</div><div class="v">📍 A Coruña</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 11  DEP    16  4  7  5   -4   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-01-31">Sun 31 Jan</div><div class="ev" data-t="BET ELC" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 BET vs ELC 🤍💚 - LaLiga (MD 22)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAY RMA" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RAY vs RMA 🤍💛 - LaLiga (MD 22)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATM ESP" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 ATM vs ESP 🤍💙 - LaLiga (MD 22)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="CEL GET" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 CEL vs GET 💙🖤 - LaLiga (MD 22)</div><div class="v">📍 Vigo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 16  CEL    15  2  7  6   -5   13
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VIL RAC" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💛 VIL vs RAC 💚💚 - LaLiga (MD 22)</div><div class="v">📍 Villarreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  VIL    16  7  3  6   +6   24
+ 10  RAC    16  6  3  7  -11   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="LEV RSO" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ LEV vs RSO 💙🤍 - LaLiga (MD 22)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BAR VAL" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BAR vs VAL 🤍🖤 - LaLiga (MD 22)</div><div class="v">📍 Barcelona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="SEV ATH" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🤍 SEV vs ATH ❤️🖤 - LaLiga (MD 22)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+  7  ATH    16  6  6  4   +9   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="OSA DEP" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 OSA vs DEP 💙🤍 - LaLiga (MD 22)</div><div class="v">📍 Pamplona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  DEP    16  4  7  5   -4   19
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="MAL ALA" data-when="2027-01-31 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 MAL vs ALA 💙💙 - LaLiga (MD 22)</div><div class="v">📍 Málaga</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  ALA    16  5  6  5   +1   21
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><h2 class="mo" data-month="February 2027">February 2027</h2><div class="day" data-day="2027-02-07">Sun 07 Feb</div><div class="ev" data-t="ATH OSA" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 ATH vs OSA ❤️💙 - LaLiga (MD 23)</div><div class="v">📍 Bilbao</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ALA CEL" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 ALA vs CEL 🩵🩵 - LaLiga (MD 23)</div><div class="v">📍 Vitoria-Gasteiz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  ALA    16  5  6  5   +1   21
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BET SEV" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 BET vs SEV 🤍🤍 - LaLiga (MD 23)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+  5  SEV    16  7  5  4   +5   26
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ELC LEV" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 ELC vs LEV 💙❤️ - LaLiga (MD 23)</div><div class="v">📍 Elche</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 17  LEV    16  2  7  7   -8   13
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ESP RAY" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 ESP vs RAY 🤍❤️ - LaLiga (MD 23)</div><div class="v">📍 Cornellà (Barcelona)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  RAY    16  5  3  8  -12   18
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="GET VIL" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 GET vs VIL 💛💛 - LaLiga (MD 23)</div><div class="v">📍 Getafe (Madrid)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  VIL    16  7  3  6   +6   24
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="DEP MAL" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 DEP vs MAL 🩵🤍 - LaLiga (MD 23)</div><div class="v">📍 A Coruña</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  DEP    16  4  7  5   -4   19
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VAL RAC" data-when="2027-02-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 VAL vs RAC 💚💚 - LaLiga (MD 23)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  RAC    16  6  3  7  -11   21
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-02-14">Sun 14 Feb</div><div class="ev" data-t="SEV ESP" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🤍 SEV vs ESP 🤍💙 - LaLiga (MD 24)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="OSA ATM" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 OSA vs ATM ❤️🤍 - LaLiga (MD 24)</div><div class="v">📍 Pamplona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="CEL RAY" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 CEL vs RAY 🤍❤️ - LaLiga (MD 24)</div><div class="v">📍 Vigo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  RAY    16  5  3  8  -12   18
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VIL BAR" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💛 VIL vs BAR ❤️💙 - LaLiga (MD 24)</div><div class="v">📍 Villarreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+  8  VIL    16  7  3  6   +6   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RSO BET" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 RSO vs BET 💚🤍 - LaLiga (MD 24)</div><div class="v">📍 San Sebastián</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+  6  RSO    17  8  1  8   -6   25
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ELC DEP" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 ELC vs DEP 💙🤍 - LaLiga (MD 24)</div><div class="v">📍 Elche</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  DEP    16  4  7  5   -4   19
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VAL ALA" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 VAL vs ALA 💙💙 - LaLiga (MD 24)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  ALA    16  5  6  5   +1   21
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="LEV MAL" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ LEV vs MAL 🩵🤍 - LaLiga (MD 24)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 17  LEV    16  2  7  7   -8   13
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAC GET" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚💚 RAC vs GET 💙🖤 - LaLiga (MD 24)</div><div class="v">📍 Santander</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  RAC    16  6  3  7  -11   21
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RMA ATH" data-when="2027-02-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💛 RMA vs ATH ❤️🖤 - LaLiga (MD 24)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+  7  ATH    16  6  6  4   +9   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-02-21">Sun 21 Feb</div><div class="ev" data-t="ALA RAC" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 ALA vs RAC 💚💚 - LaLiga (MD 25)</div><div class="v">📍 Vitoria-Gasteiz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  ALA    16  5  6  5   +1   21
+ 10  RAC    16  6  3  7  -11   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="MAL BET" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 MAL vs BET 💚🤍 - LaLiga (MD 25)</div><div class="v">📍 Málaga</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VIL VAL" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💛 VIL vs VAL 🤍🖤 - LaLiga (MD 25)</div><div class="v">📍 Villarreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  VIL    16  7  3  6   +6   24
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BAR LEV" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BAR vs LEV 💙❤️ - LaLiga (MD 25)</div><div class="v">📍 Barcelona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATH CEL" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 ATH vs CEL 🩵🩵 - LaLiga (MD 25)</div><div class="v">📍 Bilbao</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ESP OSA" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 ESP vs OSA ❤️💙 - LaLiga (MD 25)</div><div class="v">📍 Cornellà (Barcelona)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  OSA    16  5  4  7  -13   19
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="SEV RMA" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🤍 SEV vs RMA 🤍💛 - LaLiga (MD 25)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+  5  SEV    16  7  5  4   +5   26
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATM ELC" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 ATM vs ELC 🤍💚 - LaLiga (MD 25)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="DEP RSO" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 DEP vs RSO 💙🤍 - LaLiga (MD 25)</div><div class="v">📍 A Coruña</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+ 11  DEP    16  4  7  5   -4   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAY GET" data-when="2027-02-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RAY vs GET 💙🖤 - LaLiga (MD 25)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  RAY    16  5  3  8  -12   18
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-02-28">Sun 28 Feb</div><div class="ev" data-t="CEL ESP" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 CEL vs ESP 🤍💙 - LaLiga (MD 26)</div><div class="v">📍 Vigo</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  ESP    15  4  5  6   +0   17
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).
+
+HEAD TO HEAD (last 5 meetings)
+  14 Feb 2026  ESP 2-2 CEL  (LaLiga)
+  30 Nov 2025  CEL 0-1 ESP  (LaLiga)
+  12 Apr 2025  CEL 0-2 ESP  (LaLiga)
+  30 Nov 2024  ESP 3-1 CEL  (LaLiga)
+  18 Mar 2023  ESP 1-3 CEL  (LaLiga)
+  CEL 1 win · 1 draw · ESP 3 wins</pre></details></div></div><div class="ev" data-t="LEV DEP" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ LEV vs DEP 💙🤍 - LaLiga (MD 26)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  DEP    16  4  7  5   -4   19
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="MAL ATM" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 MAL vs ATM ❤️🤍 - LaLiga (MD 26)</div><div class="v">📍 Málaga</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="OSA SEV" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 OSA vs SEV 🤍🤍 - LaLiga (MD 26)</div><div class="v">📍 Pamplona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RMA VAL" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💛 RMA vs VAL 🤍🖤 - LaLiga (MD 26)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="GET ALA" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 GET vs ALA 💙💙 - LaLiga (MD 26)</div><div class="v">📍 Getafe (Madrid)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  ALA    16  5  6  5   +1   21
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATH BAR" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 ATH vs BAR ❤️💙 - LaLiga (MD 26)</div><div class="v">📍 Bilbao</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+  7  ATH    16  6  6  4   +9   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAC RAY" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚💚 RAC vs RAY 🤍❤️ - LaLiga (MD 26)</div><div class="v">📍 Santander</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  RAC    16  6  3  7  -11   21
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BET VIL" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 BET vs VIL 💛💛 - LaLiga (MD 26)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+  8  VIL    16  7  3  6   +6   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RSO ELC" data-when="2027-02-28 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 RSO vs ELC 🤍💚 - LaLiga (MD 26)</div><div class="v">📍 San Sebastián</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><h2 class="mo" data-month="March 2027">March 2027</h2><div class="day" data-day="2027-03-07">Sun 07 Mar</div><div class="ev" data-t="BAR BET" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BAR vs BET 💚🤍 - LaLiga (MD 27)</div><div class="v">📍 Barcelona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+  4  BET    16  9  4  3   +5   31
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ELC MAL" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 ELC vs MAL 🩵🤍 - LaLiga (MD 27)</div><div class="v">📍 Elche</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 19  ELC    16  2  6  8   -9   12
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ALA ATH" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 ALA vs ATH ❤️🖤 - LaLiga (MD 27)</div><div class="v">📍 Vitoria-Gasteiz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+  9  ALA    16  5  6  5   +1   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAY OSA" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RAY vs OSA ❤️💙 - LaLiga (MD 27)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  OSA    16  5  4  7  -13   19
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="SEV RSO" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🤍 SEV vs RSO 💙🤍 - LaLiga (MD 27)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+  6  RSO    17  8  1  8   -6   25
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATM CEL" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 ATM vs CEL 🩵🩵 - LaLiga (MD 27)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VIL RMA" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💛 VIL vs RMA 🤍💛 - LaLiga (MD 27)</div><div class="v">📍 Villarreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+  8  VIL    16  7  3  6   +6   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VAL LEV" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 VAL vs LEV 💙❤️ - LaLiga (MD 27)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  VAL    16  4  5  7   -8   17
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="DEP GET" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 DEP vs GET 💙🖤 - LaLiga (MD 27)</div><div class="v">📍 A Coruña</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  DEP    16  4  7  5   -4   19
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ESP RAC" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 ESP vs RAC 💚💚 - LaLiga (MD 27)</div><div class="v">📍 Cornellà (Barcelona)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  RAC    16  6  3  7  -11   21
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-03-14">Sun 14 Mar</div><div class="ev" data-t="OSA CEL" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 OSA vs CEL 🩵🩵 - LaLiga (MD 28)</div><div class="v">📍 Pamplona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  OSA    16  5  4  7  -13   19
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ELC VIL" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 ELC vs VIL 💛💛 - LaLiga (MD 28)</div><div class="v">📍 Elche</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  VIL    16  7  3  6   +6   24
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ALA SEV" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 ALA vs SEV 🤍🤍 - LaLiga (MD 28)</div><div class="v">📍 Vitoria-Gasteiz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+  9  ALA    16  5  6  5   +1   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATH VAL" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 ATH vs VAL 🤍🖤 - LaLiga (MD 28)</div><div class="v">📍 Bilbao</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BET LEV" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 BET vs LEV 💙❤️ - LaLiga (MD 28)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAC ATM" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚💚 RAC vs ATM ❤️🤍 - LaLiga (MD 28)</div><div class="v">📍 Santander</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 10  RAC    16  6  3  7  -11   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="MAL RAY" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 MAL vs RAY 🤍❤️ - LaLiga (MD 28)</div><div class="v">📍 Málaga</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  RAY    16  5  3  8  -12   18
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="GET RSO" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 GET vs RSO 💙🤍 - LaLiga (MD 28)</div><div class="v">📍 Getafe (Madrid)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BAR DEP" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BAR vs DEP 💙🤍 - LaLiga (MD 28)</div><div class="v">📍 Barcelona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+ 11  DEP    16  4  7  5   -4   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RMA ESP" data-when="2027-03-14 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💛 RMA vs ESP 🤍💙 - LaLiga (MD 28)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-03-21">Sun 21 Mar</div><div class="ev" data-t="VIL MAL" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💛 VIL vs MAL 🩵🤍 - LaLiga (MD 29)</div><div class="v">📍 Villarreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  VIL    16  7  3  6   +6   24
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="SEV ELC" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🤍 SEV vs ELC 🤍💚 - LaLiga (MD 29)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="LEV OSA" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ LEV vs OSA ❤️💙 - LaLiga (MD 29)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  OSA    16  5  4  7  -13   19
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="CEL RMA" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 CEL vs RMA 🤍💛 - LaLiga (MD 29)</div><div class="v">📍 Vigo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAY BAR" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RAY vs BAR ❤️💙 - LaLiga (MD 29)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RSO ALA" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 RSO vs ALA 💙💙 - LaLiga (MD 29)</div><div class="v">📍 San Sebastián</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+  9  ALA    16  5  6  5   +1   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ESP ATH" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 ESP vs ATH ❤️🖤 - LaLiga (MD 29)</div><div class="v">📍 Cornellà (Barcelona)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAC BET" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚💚 RAC vs BET 💚🤍 - LaLiga (MD 29)</div><div class="v">📍 Santander</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+ 10  RAC    16  6  3  7  -11   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VAL DEP" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 VAL vs DEP 💙🤍 - LaLiga (MD 29)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  DEP    16  4  7  5   -4   19
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATM GET" data-when="2027-03-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 ATM vs GET 💙🖤 - LaLiga (MD 29)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><h2 class="mo" data-month="April 2027">April 2027</h2><div class="day" data-day="2027-04-04">Sun 04 Apr</div><div class="ev" data-t="LEV RAY" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ LEV vs RAY 🤍❤️ - LaLiga (MD 30)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  RAY    16  5  3  8  -12   18
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BAR SEV" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BAR vs SEV 🤍🤍 - LaLiga (MD 30)</div><div class="v">📍 Barcelona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+  5  SEV    16  7  5  4   +5   26
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="MAL OSA" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 MAL vs OSA ❤️💙 - LaLiga (MD 30)</div><div class="v">📍 Málaga</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  OSA    16  5  4  7  -13   19
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATH RAC" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 ATH vs RAC 💚💚 - LaLiga (MD 30)</div><div class="v">📍 Bilbao</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+ 10  RAC    16  6  3  7  -11   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="DEP VIL" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 DEP vs VIL 💛💛 - LaLiga (MD 30)</div><div class="v">📍 A Coruña</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  VIL    16  7  3  6   +6   24
+ 11  DEP    16  4  7  5   -4   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RSO VAL" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 RSO vs VAL 🤍🖤 - LaLiga (MD 30)</div><div class="v">📍 San Sebastián</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ELC ALA" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 ELC vs ALA 💙💙 - LaLiga (MD 30)</div><div class="v">📍 Elche</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  ALA    16  5  6  5   +1   21
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RMA ATM" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💛 RMA vs ATM ❤️🤍 - LaLiga (MD 30)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+  3  ATM    17 11  2  4  +15   35
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="GET ESP" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 GET vs ESP 🤍💙 - LaLiga (MD 30)</div><div class="v">📍 Getafe (Madrid)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  ESP    15  4  5  6   +0   17
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BET CEL" data-when="2027-04-04 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 BET vs CEL 🩵🩵 - LaLiga (MD 30)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-04-11">Sun 11 Apr</div><div class="ev" data-t="RAY RSO" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RAY vs RSO 💙🤍 - LaLiga (MD 31)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ESP MAL" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 ESP vs MAL 🩵🤍 - LaLiga (MD 31)</div><div class="v">📍 Cornellà (Barcelona)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  ESP    15  4  5  6   +0   17
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VIL ATH" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💛 VIL vs ATH ❤️🖤 - LaLiga (MD 31)</div><div class="v">📍 Villarreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+  8  VIL    16  7  3  6   +6   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ALA BET" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 ALA vs BET 💚🤍 - LaLiga (MD 31)</div><div class="v">📍 Vitoria-Gasteiz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+  9  ALA    16  5  6  5   +1   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VAL GET" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 VAL vs GET 💙🖤 - LaLiga (MD 31)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  VAL    16  4  5  7   -8   17
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="SEV DEP" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🤍 SEV vs DEP 💙🤍 - LaLiga (MD 31)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+ 11  DEP    16  4  7  5   -4   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="CEL ELC" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 CEL vs ELC 🤍💚 - LaLiga (MD 31)</div><div class="v">📍 Vigo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 16  CEL    15  2  7  6   -5   13
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAC BAR" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚💚 RAC vs BAR ❤️💙 - LaLiga (MD 31)</div><div class="v">📍 Santander</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+ 10  RAC    16  6  3  7  -11   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="OSA RMA" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 OSA vs RMA 🤍💛 - LaLiga (MD 31)</div><div class="v">📍 Pamplona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATM LEV" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 ATM vs LEV 💙❤️ - LaLiga (MD 31)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-04-18">Sun 18 Apr</div><div class="ev" data-t="ATM SEV" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 ATM vs SEV 🤍🤍 - LaLiga (MD 32)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+  5  SEV    16  7  5  4   +5   26
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BAR ESP" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BAR vs ESP 🤍💙 - LaLiga (MD 32)</div><div class="v">📍 Barcelona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="LEV VIL" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ LEV vs VIL 💛💛 - LaLiga (MD 32)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  VIL    16  7  3  6   +6   24
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RSO RAC" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 RSO vs RAC 💚💚 - LaLiga (MD 32)</div><div class="v">📍 San Sebastián</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+ 10  RAC    16  6  3  7  -11   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="MAL VAL" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 MAL vs VAL 🤍🖤 - LaLiga (MD 32)</div><div class="v">📍 Málaga</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  VAL    16  4  5  7   -8   17
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="DEP CEL" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 DEP vs CEL 🩵🩵 - LaLiga (MD 32)</div><div class="v">📍 A Coruña</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  DEP    16  4  7  5   -4   19
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ELC OSA" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 ELC vs OSA ❤️💙 - LaLiga (MD 32)</div><div class="v">📍 Elche</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  OSA    16  5  4  7  -13   19
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ALA RAY" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 ALA vs RAY 🤍❤️ - LaLiga (MD 32)</div><div class="v">📍 Vitoria-Gasteiz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  ALA    16  5  6  5   +1   21
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BET ATH" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 BET vs ATH ❤️🖤 - LaLiga (MD 32)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+  7  ATH    16  6  6  4   +9   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="GET RMA" data-when="2027-04-18 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 GET vs RMA 🤍💛 - LaLiga (MD 32)</div><div class="v">📍 Getafe (Madrid)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-04-21">Wed 21 Apr</div><div class="ev" data-t="GET BET" data-when="2027-04-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 GET vs BET 💚🤍 - LaLiga (MD 33)</div><div class="v">📍 Getafe (Madrid)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VAL RAY" data-when="2027-04-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 VAL vs RAY 🤍❤️ - LaLiga (MD 33)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  RAY    16  5  3  8  -12   18
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="CEL BAR" data-when="2027-04-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 CEL vs BAR ❤️💙 - LaLiga (MD 33)</div><div class="v">📍 Vigo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="OSA ALA" data-when="2027-04-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 OSA vs ALA 💙💙 - LaLiga (MD 33)</div><div class="v">📍 Pamplona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  ALA    16  5  6  5   +1   21
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RMA ELC" data-when="2027-04-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💛 RMA vs ELC 🤍💚 - LaLiga (MD 33)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATH DEP" data-when="2027-04-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 ATH vs DEP 💙🤍 - LaLiga (MD 33)</div><div class="v">📍 Bilbao</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+ 11  DEP    16  4  7  5   -4   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAC MAL" data-when="2027-04-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚💚 RAC vs MAL 🩵🤍 - LaLiga (MD 33)</div><div class="v">📍 Santander</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  RAC    16  6  3  7  -11   21
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VIL ATM" data-when="2027-04-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💛 VIL vs ATM ❤️🤍 - LaLiga (MD 33)</div><div class="v">📍 Villarreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+  8  VIL    16  7  3  6   +6   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="SEV LEV" data-when="2027-04-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🤍 SEV vs LEV 💙❤️ - LaLiga (MD 33)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ESP RSO" data-when="2027-04-21 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 ESP vs RSO 💙🤍 - LaLiga (MD 33)</div><div class="v">📍 Cornellà (Barcelona)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><h2 class="mo" data-month="May 2027">May 2027</h2><div class="day" data-day="2027-05-02">Sun 02 May</div><div class="ev" data-t="DEP RAC" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 DEP vs RAC 💚💚 - LaLiga (MD 34)</div><div class="v">📍 A Coruña</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  RAC    16  6  3  7  -11   21
+ 11  DEP    16  4  7  5   -4   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="CEL SEV" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 CEL vs SEV 🤍🤍 - LaLiga (MD 34)</div><div class="v">📍 Vigo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RSO ATH" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 RSO vs ATH ❤️🖤 - LaLiga (MD 34)</div><div class="v">📍 San Sebastián</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+  7  ATH    16  6  6  4   +9   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BAR OSA" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BAR vs OSA ❤️💙 - LaLiga (MD 34)</div><div class="v">📍 Barcelona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAY VIL" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RAY vs VIL 💛💛 - LaLiga (MD 34)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  VIL    16  7  3  6   +6   24
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="MAL GET" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 MAL vs GET 💙🖤 - LaLiga (MD 34)</div><div class="v">📍 Málaga</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 18  GET    16  3  4  9  -18   13
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BET VAL" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 BET vs VAL 🤍🖤 - LaLiga (MD 34)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ELC ESP" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 ELC vs ESP 🤍💙 - LaLiga (MD 34)</div><div class="v">📍 Elche</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  ESP    15  4  5  6   +0   17
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="LEV RMA" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ LEV vs RMA 🤍💛 - LaLiga (MD 34)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATM ALA" data-when="2027-05-02 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 ATM vs ALA 💙💙 - LaLiga (MD 34)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+  9  ALA    16  5  6  5   +1   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-05-09">Sun 09 May</div><div class="ev" data-t="VAL ATM" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 VAL vs ATM ❤️🤍 - LaLiga (MD 35)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="OSA RSO" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 OSA vs RSO 💙🤍 - LaLiga (MD 35)</div><div class="v">📍 Pamplona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ALA LEV" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 ALA vs LEV 💙❤️ - LaLiga (MD 35)</div><div class="v">📍 Vitoria-Gasteiz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  ALA    16  5  6  5   +1   21
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATH MAL" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 ATH vs MAL 🩵🤍 - LaLiga (MD 35)</div><div class="v">📍 Bilbao</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAC SEV" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚💚 RAC vs SEV 🤍🤍 - LaLiga (MD 35)</div><div class="v">📍 Santander</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+ 10  RAC    16  6  3  7  -11   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAY DEP" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RAY vs DEP 💙🤍 - LaLiga (MD 35)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  DEP    16  4  7  5   -4   19
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BET ESP" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 BET vs ESP 🤍💙 - LaLiga (MD 35)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RMA BAR" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💛 RMA vs BAR ❤️💙 - LaLiga (MD 35)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+  2  RMA    17 13  1  3  +30   40
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="GET ELC" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 GET vs ELC 🤍💚 - LaLiga (MD 35)</div><div class="v">📍 Getafe (Madrid)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 18  GET    16  3  4  9  -18   13
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VIL CEL" data-when="2027-05-09 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💛 VIL vs CEL 🩵🩵 - LaLiga (MD 35)</div><div class="v">📍 Villarreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  VIL    16  7  3  6   +6   24
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-05-16">Sun 16 May</div><div class="ev" data-t="ATM RAY" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 ATM vs RAY 🤍❤️ - LaLiga (MD 36)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="SEV VIL" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🤍 SEV vs VIL 💛💛 - LaLiga (MD 36)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+  8  VIL    16  7  3  6   +6   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RSO BAR" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 RSO vs BAR ❤️💙 - LaLiga (MD 36)</div><div class="v">📍 San Sebastián</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+  6  RSO    17  8  1  8   -6   25
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ELC ATH" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 ELC vs ATH ❤️🖤 - LaLiga (MD 36)</div><div class="v">📍 Elche</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="MAL CEL" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 MAL vs CEL 🩵🩵 - LaLiga (MD 36)</div><div class="v">📍 Málaga</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 16  CEL    15  2  7  6   -5   13
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="DEP ALA" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 DEP vs ALA 💙💙 - LaLiga (MD 36)</div><div class="v">📍 A Coruña</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  ALA    16  5  6  5   +1   21
+ 11  DEP    16  4  7  5   -4   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="LEV GET" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ LEV vs GET 💙🖤 - LaLiga (MD 36)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 17  LEV    16  2  7  7   -8   13
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ESP VAL" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 ESP vs VAL 🤍🖤 - LaLiga (MD 36)</div><div class="v">📍 Cornellà (Barcelona)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  ESP    15  4  5  6   +0   17
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RMA RAC" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💛 RMA vs RAC 💚💚 - LaLiga (MD 36)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 10  RAC    16  6  3  7  -11   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="OSA BET" data-when="2027-05-16 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 OSA vs BET 💚🤍 - LaLiga (MD 36)</div><div class="v">📍 Pamplona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-05-23">Sun 23 May</div><div class="ev" data-t="RAY BET" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍❤️ RAY vs BET 💚🤍 - LaLiga (MD 37)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  BET    16  9  4  3   +5   31
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BAR MAL" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 BAR vs MAL 🩵🤍 - LaLiga (MD 37)</div><div class="v">📍 Barcelona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VAL ELC" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🖤 VAL vs ELC 🤍💚 - LaLiga (MD 37)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 15  VAL    16  4  5  7   -8   17
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="CEL RSO" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🩵 CEL vs RSO 💙🤍 - LaLiga (MD 37)</div><div class="v">📍 Vigo</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+ 16  CEL    15  2  7  6   -5   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATM ATH" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🤍 ATM vs ATH ❤️🖤 - LaLiga (MD 37)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+  7  ATH    16  6  6  4   +9   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ALA RMA" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙💙 ALA vs RMA 🤍💛 - LaLiga (MD 37)</div><div class="v">📍 Vitoria-Gasteiz</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+  9  ALA    16  5  6  5   +1   21
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="SEV GET" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍🤍 SEV vs GET 💙🖤 - LaLiga (MD 37)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="VIL OSA" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💛💛 VIL vs OSA ❤️💙 - LaLiga (MD 37)</div><div class="v">📍 Villarreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  VIL    16  7  3  6   +6   24
+ 12  OSA    16  5  4  7  -13   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RAC LEV" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚💚 RAC vs LEV 💙❤️ - LaLiga (MD 37)</div><div class="v">📍 Santander</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  RAC    16  6  3  7  -11   21
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="DEP ESP" data-when="2027-05-23 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 DEP vs ESP 🤍💙 - LaLiga (MD 37)</div><div class="v">📍 A Coruña</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  DEP    16  4  7  5   -4   19
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="day" data-day="2027-05-30">Sun 30 May</div><div class="ev" data-t="LEV CEL" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙❤️ LEV vs CEL 🩵🩵 - LaLiga (MD 38)</div><div class="v">📍 Valencia</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 16  CEL    15  2  7  6   -5   13
+ 17  LEV    16  2  7  7   -8   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RMA DEP" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💛 RMA vs DEP 💙🤍 - LaLiga (MD 38)</div><div class="v">📍 Madrid</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  RMA    17 13  1  3  +30   40
+ 11  DEP    16  4  7  5   -4   19
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="BET ATM" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💚🤍 BET vs ATM ❤️🤍 - LaLiga (MD 38)</div><div class="v">📍 Seville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  ATM    17 11  2  4  +15   35
+  4  BET    16  9  4  3   +5   31
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="RSO VIL" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🤍 RSO vs VIL 💛💛 - LaLiga (MD 38)</div><div class="v">📍 San Sebastián</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  RSO    17  8  1  8   -6   25
+  8  VIL    16  7  3  6   +6   24
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="MAL SEV" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 MAL vs SEV 🤍🤍 - LaLiga (MD 38)</div><div class="v">📍 Málaga</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  SEV    16  7  5  4   +5   26
+ 20  MAL    16  0  5 11  -27    5
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ELC RAC" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💚 ELC vs RAC 💚💚 - LaLiga (MD 38)</div><div class="v">📍 Elche</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  RAC    16  6  3  7  -11   21
+ 19  ELC    16  2  6  8   -9   12
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ATH RAY" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️🖤 ATH vs RAY 🤍❤️ - LaLiga (MD 38)</div><div class="v">📍 Bilbao</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  ATH    16  6  6  4   +9   24
+ 13  RAY    16  5  3  8  -12   18
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="ESP ALA" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🤍💙 ESP vs ALA 💙💙 - LaLiga (MD 38)</div><div class="v">📍 Cornellà (Barcelona)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  ALA    16  5  6  5   +1   21
+ 14  ESP    15  4  5  6   +0   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="GET BAR" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 GET vs BAR ❤️💙 - LaLiga (MD 38)</div><div class="v">📍 Getafe (Madrid)</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  BAR    17 16  0  1  +50   48
+ 18  GET    16  3  4  9  -18   13
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div><div class="ev" data-t="OSA VAL" data-when="2027-05-30 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">❤️💙 OSA vs VAL 🤍🖤 - LaLiga (MD 38)</div><div class="v">📍 Pamplona</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  OSA    16  5  4  7  -13   19
+ 15  VAL    16  4  5  7   -8   17
+
+Standings as of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</pre></details></div></div>
+<h2>LaLiga table</h2>
+<div class="box"><table><tr><th>#</th><th>Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>Pts</th></tr><tr><td>1</td><td>❤️💙 BAR</td><td>17</td><td>16</td><td>0</td><td>1</td><td>+50</td><td><b>48</b></td></tr><tr><td>2</td><td>🤍💛 RMA</td><td>17</td><td>13</td><td>1</td><td>3</td><td>+30</td><td><b>40</b></td></tr><tr><td>3</td><td>❤️🤍 ATM</td><td>17</td><td>11</td><td>2</td><td>4</td><td>+15</td><td><b>35</b></td></tr><tr><td>4</td><td>💚🤍 BET</td><td>16</td><td>9</td><td>4</td><td>3</td><td>+5</td><td><b>31</b></td></tr><tr><td>5</td><td>🤍🤍 SEV</td><td>16</td><td>7</td><td>5</td><td>4</td><td>+5</td><td><b>26</b></td></tr><tr><td>6</td><td>💙🤍 RSO</td><td>17</td><td>8</td><td>1</td><td>8</td><td>-6</td><td><b>25</b></td></tr><tr><td>7</td><td>❤️🖤 ATH</td><td>16</td><td>6</td><td>6</td><td>4</td><td>+9</td><td><b>24</b></td></tr><tr><td>8</td><td>💛💛 VIL</td><td>16</td><td>7</td><td>3</td><td>6</td><td>+6</td><td><b>24</b></td></tr><tr><td>9</td><td>💙💙 ALA</td><td>16</td><td>5</td><td>6</td><td>5</td><td>+1</td><td><b>21</b></td></tr><tr><td>10</td><td>💚💚 RAC</td><td>16</td><td>6</td><td>3</td><td>7</td><td>-11</td><td><b>21</b></td></tr><tr><td>11</td><td>💙🤍 DEP</td><td>16</td><td>4</td><td>7</td><td>5</td><td>-4</td><td><b>19</b></td></tr><tr><td>12</td><td>❤️💙 OSA</td><td>16</td><td>5</td><td>4</td><td>7</td><td>-13</td><td><b>19</b></td></tr><tr><td>13</td><td>🤍❤️ RAY</td><td>16</td><td>5</td><td>3</td><td>8</td><td>-12</td><td><b>18</b></td></tr><tr><td>14</td><td>🤍💙 ESP</td><td>15</td><td>4</td><td>5</td><td>6</td><td>+0</td><td><b>17</b></td></tr><tr><td>15</td><td>🤍🖤 VAL</td><td>16</td><td>4</td><td>5</td><td>7</td><td>-8</td><td><b>17</b></td></tr><tr><td>16</td><td>🩵🩵 CEL</td><td>15</td><td>2</td><td>7</td><td>6</td><td>-5</td><td><b>13</b></td></tr><tr><td>17</td><td>💙❤️ LEV</td><td>16</td><td>2</td><td>7</td><td>7</td><td>-8</td><td><b>13</b></td></tr><tr><td>18</td><td>💙🖤 GET</td><td>16</td><td>3</td><td>4</td><td>9</td><td>-18</td><td><b>13</b></td></tr><tr><td>19</td><td>🤍💚 ELC</td><td>16</td><td>2</td><td>6</td><td>8</td><td>-9</td><td><b>12</b></td></tr><tr><td>20</td><td>🩵🤍 MAL</td><td>16</td><td>0</td><td>5</td><td>11</td><td>-27</td><td><b>5</b></td></tr></table>
+<p class="sub" style="margin:8px 0 0">As of 14 Dec 2026, after Matchday 16 (Espanyol v Celta to play).</p></div>
+<footer>Finished matches show the before-match table, then the match report and full table · "TBC" means LaLiga hasn't set the kick-off time yet.<br>Unofficial fan-made calendar, not affiliated with LaLiga or any club.</footer>
+</main>
+<script>
+const norm = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+document.getElementById('q').addEventListener('input', e => {
+  const q = norm(e.target.value.trim());
+  document.querySelectorAll('.ck').forEach(l => {
+    const inp = l.querySelector('input');
+    const hit = !q || norm(l.textContent + ' ' + inp.value).includes(q) || inp.checked;
+    l.classList.toggle('off', !hit);
+  });
+});
+const CLUBS = {"ALA": "💙💙 Deportivo Alavés", "ATH": "❤️🖤 Athletic Club", "ATM": "❤️🤍 Atlético de Madrid", "BAR": "❤️💙 FC Barcelona", "BET": "💚🤍 Real Betis", "CEL": "🩵🩵 Celta de Vigo", "DEP": "💙🤍 Deportivo de La Coruña", "ELC": "🤍💚 Elche", "ESP": "🤍💙 Espanyol", "GET": "💙🖤 Getafe", "LEV": "💙❤️ Levante", "MAL": "🩵🤍 Málaga", "OSA": "❤️💙 Osasuna", "RAC": "💚💚 Racing de Santander", "RAY": "🤍❤️ Rayo Vallecano", "RMA": "🤍💛 Real Madrid", "RSO": "💙🤍 Real Sociedad", "SEV": "🤍🤍 Sevilla", "VAL": "🤍🖤 Valencia", "VIL": "💛💛 Villarreal"};
+const SITE = "sultan-gaming.github.io/football-calendars/laliga";
+const boxes = [...document.querySelectorAll('.ck input')];
+function feedUrls(path, label) {
+  const https = "https://" + SITE + "/" + path;
+  return '<div class="subrow"><b>' + label + '</b><div class="row">'
+    + '<a class="btn" href="webcal://' + SITE + '/' + path + '">Subscribe (iPhone / Mac)</a>'
+    + '<a class="btn alt" href="https://calendar.google.com/calendar/r?cid=' + encodeURIComponent('webcal://' + SITE + '/' + path) + '">Google</a>'
+    + '<a class="btn alt" href="https://outlook.live.com/calendar/0/addfromweb?url=' + encodeURIComponent(https) + '&name=' + encodeURIComponent('LaLiga ' + label) + '">Outlook</a>'
+    + '</div></div>';
+}
+// Only the soonest of the picked clubs' next matches is "Next match" (several only if they kick off at the same time).
+function markNext(sel, showAll) {
+  const evs = [...document.querySelectorAll('.ev')];
+  const cand = evs.filter(e => {
+    const nx = (e.dataset.next || '').split(' ').filter(Boolean);
+    return showAll ? nx.includes('ALL') : nx.some(x => sel.includes(x));
+  });
+  const first = cand.map(e => e.dataset.when).sort()[0];
+  evs.forEach(e => {
+    const on = cand.includes(e) && e.dataset.when === first;
+    e.classList.toggle('on', on);
+    const d = e.querySelector('details.nxd'); if (d && d.tagName === 'DETAILS' && !d.classList.contains('keep')) d.open = on;
+  });
+}
+function render() {
+  const sel = boxes.filter(b => b.checked).map(b => b.value);
+  const showAll = sel.length === 0;
+  document.querySelectorAll('.ev').forEach(e => {
+    const t = e.dataset.t.split(' ');
+    e.classList.toggle('hide', !showAll && !t.some(x => sel.includes(x)));
+  });
+  markNext(sel, showAll);
+  document.querySelectorAll('.day').forEach(d => {
+    let n = d.nextElementSibling, any = false;
+    while (n && n.classList.contains('ev')) { if (!n.classList.contains('hide')) any = true; n = n.nextElementSibling; }
+    d.classList.toggle('hide', !any);
+  });
+  document.querySelectorAll('.mo').forEach(m => {
+    let n = m.nextElementSibling, any = false;
+    while (n && !n.classList.contains('mo') && n.id !== 'end') { if (n.classList.contains('ev') && !n.classList.contains('hide')) any = true; n = n.nextElementSibling; }
+    m.classList.toggle('hide', !any);
+  });
+  document.getElementById('fxh').textContent = showAll ? 'Fixtures (all teams)' : 'Fixtures: ' + sel.join(', ');
+  let html = showAll ? feedUrls('laliga.ics', 'All LaLiga matches')
+    : sel.map(c => feedUrls('teams/' + c + '.ics', CLUBS[c])).join('');
+  if (sel.length > 1) html += '<p class="sub" style="margin-top:8px">Add each team you picked. Matches between your teams appear in both.</p>';
+  document.getElementById('subs').innerHTML = html;
+  try { localStorage.setItem('ll_teams', sel.join(',')); } catch (e) {}
+  history.replaceState(null, '', sel.length ? '#' + sel.join(',') : location.pathname);
+}
+let start = (location.hash.slice(1) || '').split(',').filter(Boolean);
+if (!start.length) { try { start = (localStorage.getItem('ll_teams') || '').split(',').filter(Boolean); } catch (e) {} }
+boxes.forEach(b => { b.checked = start.includes(b.value); b.addEventListener('change', render); });
+document.getElementById('all').onclick = () => { boxes.forEach(b => b.checked = false); render(); };
+render();
+document.getElementById('share').addEventListener('click', async () => {
+  const url = location.href;
+  if (navigator.share) { try { await navigator.share({title: 'LaLiga Calendar', text: 'LaLiga calendar for your phone', url}); } catch (e) {} return; }
+  try { await navigator.clipboard.writeText(url); } catch (e) {}
+  const c = document.getElementById('copied'); c.style.display = 'block'; setTimeout(() => c.style.display = 'none', 2500);
+});
+</script>
+</body></html>

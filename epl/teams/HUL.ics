@@ -1,0 +1,258 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Premier League//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Premier League · Hull City
+X-WR-TIMEZONE:Europe/London
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Premier League fixtures with standings\, updated after each 
+ matchweek. Add once: it keeps working every season.\nPreview: https://sul
+ tan-gaming.github.io/football-calendars/epl/
+BEGIN:VEVENT
+UID:epl-2026-27-HUL-TOT@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20261214T200000Z
+DTEND:20261214T220000Z
+SUMMARY:🧡🖤 HUL vs TOT 🤍💙 - PL (MW 15)
+LOCATION:MKM Stadium\, Hull
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n 11  HUL    14  5  6  3   +5   21\n 12  TOT    14  5  5  4   +3 
+   20\n\nStandings as of 14 Dec 2026\, after Sunday's matches (Hull v Spur
+ s to play).\n\nHEAD TO HEAD (last 5 meetings)\n  21 May 2017  HUL 1-7 TOT
+   (Premier League)\n  14 Dec 2016  TOT 3-0 HUL  (Premier League)\n  16 Ma
+ y 2015  TOT 2-0 HUL  (Premier League)\n  23 Nov 2014  HUL 1-2 TOT  (Premi
+ er League)\n  01 Feb 2014  HUL 1-1 TOT  (Premier League)\n  HUL 0 wins ·
+  1 draw · TOT 4 wins
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-MCI-HUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:🩵🤍 MCI vs HUL 🧡🖤 - PL (MW 16)
+LOCATION:Etihad Stadium\, Manchester
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-HUL-LIV@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20261226T173000Z
+DTEND:20261226T193000Z
+SUMMARY:🧡🖤 HUL vs LIV ❤️❤️ - PL (MW 17)
+LOCATION:MKM Stadium\, Hull
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-HUL-LEE@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20261229T193000Z
+DTEND:20261229T213000Z
+SUMMARY:🧡🖤 HUL vs LEE 🤍🤍 - PL (MW 18)
+LOCATION:MKM Stadium\, Hull
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-SUN-HUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:❤️🤍 SUN vs HUL 🧡🖤 - PL (MW 19)
+LOCATION:Stadium of Light\, Sunderland
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-NFO-HUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270105T193000Z
+DTEND:20270105T213000Z
+SUMMARY:❤️🤍 NFO vs HUL 🧡🖤 - PL (MW 20)
+LOCATION:City Ground\, Nottingham
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-HUL-ARS@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270116T150000Z
+DTEND:20270116T170000Z
+SUMMARY:🧡🖤 HUL vs ARS ❤️🤍 - PL (MW 21)
+LOCATION:MKM Stadium\, Hull
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-IPS-HUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270123T150000Z
+DTEND:20270123T170000Z
+SUMMARY:💙🤍 IPS vs HUL 🧡🖤 - PL (MW 22)
+LOCATION:Portman Road\, Ipswich
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-HUL-CRY@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270131T140000Z
+DTEND:20270131T160000Z
+SUMMARY:🧡🖤 HUL vs CRY ❤️💙 - PL (MW 23)
+LOCATION:MKM Stadium\, Hull
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BHA-HUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 BHA vs HUL 🧡🖤 - PL (MW 24)
+LOCATION:Amex Stadium\, Brighton
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-HUL-SUN@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 HUL vs SUN ❤️🤍 - PL (MW 25)
+LOCATION:MKM Stadium\, Hull
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-LIV-HUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+TRANSP:TRANSPARENT
+SUMMARY:❤️❤️ LIV vs HUL 🧡🖤 - PL (MW 26)
+LOCATION:Anfield\, Liverpool
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-HUL-MCI@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 HUL vs MCI 🩵🤍 - PL (MW 27)
+LOCATION:MKM Stadium\, Hull
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-LEE-HUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+TRANSP:TRANSPARENT
+SUMMARY:🤍🤍 LEE vs HUL 🧡🖤 - PL (MW 28)
+LOCATION:Elland Road\, Leeds
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-AVL-HUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+TRANSP:TRANSPARENT
+SUMMARY:❤️🩵 AVL vs HUL 🧡🖤 - PL (MW 29)
+LOCATION:Villa Park\, Birmingham
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-HUL-CHE@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 HUL vs CHE 💙💙 - PL (MW 30)
+LOCATION:MKM Stadium\, Hull
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-MUN-HUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+TRANSP:TRANSPARENT
+SUMMARY:❤️🖤 MUN vs HUL 🧡🖤 - PL (MW 31)
+LOCATION:Old Trafford\, Manchester
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-HUL-COV@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 HUL vs COV 🩵🩵 - PL (MW 32)
+LOCATION:MKM Stadium\, Hull
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-TOT-HUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+TRANSP:TRANSPARENT
+SUMMARY:🤍💙 TOT vs HUL 🧡🖤 - PL (MW 33)
+LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-HUL-BOU@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 HUL vs BOU 🖤❤️ - PL (MW 34)
+LOCATION:MKM Stadium\, Hull
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-EVE-HUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 EVE vs HUL 🧡🖤 - PL (MW 35)
+LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-HUL-FUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 HUL vs FUL 🤍🖤 - PL (MW 36)
+LOCATION:MKM Stadium\, Hull
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-BRE-HUL@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+TRANSP:TRANSPARENT
+SUMMARY:🤍❤️ BRE vs HUL 🧡🖤 - PL (MW 37)
+LOCATION:Gtech Community Stadium\, London
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:epl-2026-27-HUL-NEW@claude
+DTSTAMP:20261214T202954Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+TRANSP:TRANSPARENT
+SUMMARY:🧡🖤 HUL vs NEW 🖤🤍 - PL (MW 38)
+LOCATION:MKM Stadium\, Hull
+DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
+ lso move to Sunday or Monday. This event updates automatically.
+END:VEVENT
+END:VCALENDAR

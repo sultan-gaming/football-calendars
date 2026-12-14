@@ -1,0 +1,185 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Claude//Champions League//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Champions League · Fenerbahçe
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-CALDESC:Champions League fixtures with standings\, updated after eac
+ h matchday. Add once: it keeps working every season.\nPreview: https://su
+ ltan-gaming.github.io/football-calendars/ucl/
+BEGIN:VEVENT
+UID:ucl-2026-27-FEN-VIL@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270120T174500Z
+DTEND:20270120T194500Z
+SUMMARY:💛💙 FEN vs VIL 💛💛 - UCL (MD 7)
+LOCATION:Istanbul
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n 16  VIL     6  3  0  3   -3    9\n 17  FEN     6  2  3  1   -4 
+    9\n\nStandings as of 14 Dec 2026\, after Matchday 6.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ATM-FEN@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:❤️🤍 ATM vs FEN 💛💙 - UCL (MD 8)
+LOCATION:Madrid
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-02-16@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270216T200000Z
+DTEND:20270216T220000Z
+SUMMARY:🏆 UCL Knockout play-offs · 1st legs (day 1)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-02-17@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270217T200000Z
+DTEND:20270217T220000Z
+SUMMARY:🏆 UCL Knockout play-offs · 1st legs (day 2)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-02-23@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270223T200000Z
+DTEND:20270223T220000Z
+SUMMARY:🏆 UCL Knockout play-offs · 2nd legs (day 1)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-02-24@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270224T200000Z
+DTEND:20270224T220000Z
+SUMMARY:🏆 UCL Knockout play-offs · 2nd legs (day 2)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-03-09@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270309T200000Z
+DTEND:20270309T220000Z
+SUMMARY:🏆 UCL Round of 16 · 1st legs (day 1)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-03-10@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270310T200000Z
+DTEND:20270310T220000Z
+SUMMARY:🏆 UCL Round of 16 · 1st legs (day 2)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-03-16@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270316T200000Z
+DTEND:20270316T220000Z
+SUMMARY:🏆 UCL Round of 16 · 2nd legs (day 1)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-03-17@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270317T200000Z
+DTEND:20270317T220000Z
+SUMMARY:🏆 UCL Round of 16 · 2nd legs (day 2)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-04-06@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270406T190000Z
+DTEND:20270406T210000Z
+SUMMARY:🏆 UCL Quarter-finals · 1st legs (day 1)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-04-07@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270407T190000Z
+DTEND:20270407T210000Z
+SUMMARY:🏆 UCL Quarter-finals · 1st legs (day 2)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-04-13@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270413T190000Z
+DTEND:20270413T210000Z
+SUMMARY:🏆 UCL Quarter-finals · 2nd legs (day 1)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-04-14@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270414T190000Z
+DTEND:20270414T210000Z
+SUMMARY:🏆 UCL Quarter-finals · 2nd legs (day 2)
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-04-27@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270427T190000Z
+DTEND:20270427T210000Z
+SUMMARY:🏆 UCL Semi-final · 1st leg
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-04-28@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270428T190000Z
+DTEND:20270428T210000Z
+SUMMARY:🏆 UCL Semi-final · 1st leg
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-05-04@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270504T190000Z
+DTEND:20270504T210000Z
+SUMMARY:🏆 UCL Semi-final · 2nd leg
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-05-05@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270505T190000Z
+DTEND:20270505T210000Z
+SUMMARY:🏆 UCL Semi-final · 2nd leg
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:ucl-2026-27-ko-2027-06-05@claude
+DTSTAMP:20261214T202954Z
+DTSTART:20270605T190000Z
+DTEND:20270605T210000Z
+SUMMARY:🏆 UCL FINAL · Estadio Metropolitano\, Madrid
+DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
+ al matches once known. Updates automatically.
+END:VEVENT
+END:VCALENDAR
