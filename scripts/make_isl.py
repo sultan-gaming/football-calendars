@@ -1,23 +1,23 @@
 """Build ISL fixtures .ics with a 2-team standings table in each event."""
 from datetime import datetime, timedelta, timezone
 
-AS_OF = "14 Dec 2026, after KBFC 0-0 PFC"
+AS_OF = "17 Dec 2026, after BFC 3-3 EBFC (SC Delhi 6th as reported)"
 
 # Pos, P, W, D, L, GD, Pts  (official ISL standings)
 TABLE = {
-    "BFC":   (1, 7, 6, 1, 0, 8, 19),
-    "MBSG":  (2, 9, 6, 1, 2, 4, 19),
+    "BFC":   (1, 8, 6, 2, 0, 8, 20),
+    "MBSG":  (2, 10, 6, 2, 2, 4, 20),
     "NEUFC": (3, 10, 5, 3, 2, 10, 18),
-    "CFC":   (4, 9, 4, 3, 2, 7, 15),
+    "CFC":   (4, 10, 5, 3, 2, 9, 18),
     "FCG":   (5, 9, 4, 3, 2, 4, 15),
-    "KBFC":  (6, 8, 3, 4, 1, 3, 13),
-    "PFC":   (7, 8, 3, 3, 2, -1, 12),
-    "EBFC":  (8, 7, 3, 1, 3, 6, 10),
-    "SCD":   (9, 8, 2, 4, 2, 2, 10),
+    "SCD":   (6, 9, 3, 4, 2, 3, 13),
+    "KBFC":  (7, 8, 3, 4, 1, 3, 13),
+    "PFC":   (8, 8, 3, 3, 2, -1, 12),
+    "EBFC":  (9, 8, 3, 2, 3, 6, 11),
     "CHB":   (10, 9, 2, 1, 6, -13, 7),
-    "OFC":   (11, 6, 0, 2, 4, -5, 2),
-    "MCFC":  (12, 8, 0, 2, 6, -10, 2),
-    "IKFC":  (13, 8, 0, 2, 6, -15, 2),
+    "MCFC":  (11, 9, 0, 3, 6, -10, 3),
+    "OFC":   (12, 7, 0, 2, 5, -6, 2),
+    "IKFC":  (13, 9, 0, 2, 7, -17, 2),
 }
 
 CLUBS = {
@@ -169,7 +169,11 @@ def fold(line):
 # Finished matches: (date, home, away) -> (score "2-1", full table snapshot after that match)
 # Each finished event shows the result + the full 13-team table as it stood after that match.
 RESULTS = {}
-RESULTS[("2026-12-14", "KBFC", "PFC")] = ("0-0", dict(TABLE))
+RESULTS[("2026-12-14", "KBFC", "PFC")] = ("0-0", {"BFC": (1, 7, 6, 1, 0, 8, 19), "MBSG": (2, 9, 6, 1, 2, 4, 19), "NEUFC": (3, 10, 5, 3, 2, 10, 18), "CFC": (4, 9, 4, 3, 2, 7, 15), "FCG": (5, 9, 4, 3, 2, 4, 15), "KBFC": (6, 8, 3, 4, 1, 3, 13), "PFC": (7, 8, 3, 3, 2, -1, 12), "EBFC": (8, 7, 3, 1, 3, 6, 10), "SCD": (9, 8, 2, 4, 2, 2, 10), "CHB": (10, 9, 2, 1, 6, -13, 7), "OFC": (11, 6, 0, 2, 4, -5, 2), "MCFC": (12, 8, 0, 2, 6, -10, 2), "IKFC": (13, 8, 0, 2, 6, -15, 2)})
+RESULTS[("2026-12-16", "CFC", "IKFC")] = ("2-0", {"BFC": (1, 7, 6, 1, 0, 8, 19), "MBSG": (2, 9, 6, 1, 2, 4, 19), "NEUFC": (3, 10, 5, 3, 2, 10, 18), "CFC": (4, 10, 5, 3, 2, 9, 18), "FCG": (5, 9, 4, 3, 2, 4, 15), "KBFC": (6, 8, 3, 4, 1, 3, 13), "PFC": (7, 8, 3, 3, 2, -1, 12), "EBFC": (8, 7, 3, 1, 3, 6, 10), "SCD": (9, 8, 2, 4, 2, 2, 10), "CHB": (10, 9, 2, 1, 6, -13, 7), "OFC": (11, 6, 0, 2, 4, -5, 2), "MCFC": (12, 8, 0, 2, 6, -10, 2), "IKFC": (13, 9, 0, 2, 7, -17, 2)})
+RESULTS[("2026-12-16", "OFC", "SCD")] = ("0-1", {"BFC": (1, 7, 6, 1, 0, 8, 19), "MBSG": (2, 9, 6, 1, 2, 4, 19), "NEUFC": (3, 10, 5, 3, 2, 10, 18), "CFC": (4, 10, 5, 3, 2, 9, 18), "FCG": (5, 9, 4, 3, 2, 4, 15), "SCD": (6, 9, 3, 4, 2, 3, 13), "KBFC": (7, 8, 3, 4, 1, 3, 13), "PFC": (8, 8, 3, 3, 2, -1, 12), "EBFC": (9, 7, 3, 1, 3, 6, 10), "CHB": (10, 9, 2, 1, 6, -13, 7), "OFC": (11, 7, 0, 2, 5, -6, 2), "MCFC": (12, 8, 0, 2, 6, -10, 2), "IKFC": (13, 9, 0, 2, 7, -17, 2)})
+RESULTS[("2026-12-17", "MCFC", "MBSG")] = ("2-2", {"MBSG": (1, 10, 6, 2, 2, 4, 20), "BFC": (2, 7, 6, 1, 0, 8, 19), "NEUFC": (3, 10, 5, 3, 2, 10, 18), "CFC": (4, 10, 5, 3, 2, 9, 18), "FCG": (5, 9, 4, 3, 2, 4, 15), "SCD": (6, 9, 3, 4, 2, 3, 13), "KBFC": (7, 8, 3, 4, 1, 3, 13), "PFC": (8, 8, 3, 3, 2, -1, 12), "EBFC": (9, 7, 3, 1, 3, 6, 10), "CHB": (10, 9, 2, 1, 6, -13, 7), "MCFC": (11, 9, 0, 3, 6, -10, 3), "OFC": (12, 7, 0, 2, 5, -6, 2), "IKFC": (13, 9, 0, 2, 7, -17, 2)})
+RESULTS[("2026-12-17", "BFC", "EBFC")] = ("3-3", {"BFC": (1, 8, 6, 2, 0, 8, 20), "MBSG": (2, 10, 6, 2, 2, 4, 20), "NEUFC": (3, 10, 5, 3, 2, 10, 18), "CFC": (4, 10, 5, 3, 2, 9, 18), "FCG": (5, 9, 4, 3, 2, 4, 15), "SCD": (6, 9, 3, 4, 2, 3, 13), "KBFC": (7, 8, 3, 4, 1, 3, 13), "PFC": (8, 8, 3, 3, 2, -1, 12), "EBFC": (9, 8, 3, 2, 3, 6, 11), "CHB": (10, 9, 2, 1, 6, -13, 7), "MCFC": (11, 9, 0, 3, 6, -10, 3), "OFC": (12, 7, 0, 2, 5, -6, 2), "IKFC": (13, 9, 0, 2, 7, -17, 2)})
 
 # Pre-match standings for finished matches (shown as "Before match" on the preview page).
 # When adding a result: copy TABLE here BEFORE updating TABLE.
@@ -180,6 +184,10 @@ BEFORE[("2026-12-14", "KBFC", "PFC")] = ("14 Dec 2026, before KBFC vs PFC", {
     "PFC": (7, 7, 3, 2, 2, -1, 11), "EBFC": (8, 7, 3, 1, 3, 6, 10), "SCD": (9, 8, 2, 4, 2, 2, 10),
     "CHB": (10, 9, 2, 1, 6, -13, 7), "OFC": (11, 6, 0, 2, 4, -5, 2), "MCFC": (12, 8, 0, 2, 6, -10, 2),
     "IKFC": (13, 8, 0, 2, 6, -15, 2)})
+BEFORE[("2026-12-16", "CFC", "IKFC")] = ("16 Dec 2026, before CFC vs IKFC", {"BFC": (1, 7, 6, 1, 0, 8, 19), "MBSG": (2, 9, 6, 1, 2, 4, 19), "NEUFC": (3, 10, 5, 3, 2, 10, 18), "CFC": (4, 9, 4, 3, 2, 7, 15), "FCG": (5, 9, 4, 3, 2, 4, 15), "KBFC": (6, 8, 3, 4, 1, 3, 13), "PFC": (7, 8, 3, 3, 2, -1, 12), "EBFC": (8, 7, 3, 1, 3, 6, 10), "SCD": (9, 8, 2, 4, 2, 2, 10), "CHB": (10, 9, 2, 1, 6, -13, 7), "OFC": (11, 6, 0, 2, 4, -5, 2), "MCFC": (12, 8, 0, 2, 6, -10, 2), "IKFC": (13, 8, 0, 2, 6, -15, 2)})
+BEFORE[("2026-12-16", "OFC", "SCD")] = ("16 Dec 2026, before OFC vs SCD", {"BFC": (1, 7, 6, 1, 0, 8, 19), "MBSG": (2, 9, 6, 1, 2, 4, 19), "NEUFC": (3, 10, 5, 3, 2, 10, 18), "CFC": (4, 10, 5, 3, 2, 9, 18), "FCG": (5, 9, 4, 3, 2, 4, 15), "KBFC": (6, 8, 3, 4, 1, 3, 13), "PFC": (7, 8, 3, 3, 2, -1, 12), "EBFC": (8, 7, 3, 1, 3, 6, 10), "SCD": (9, 8, 2, 4, 2, 2, 10), "CHB": (10, 9, 2, 1, 6, -13, 7), "OFC": (11, 6, 0, 2, 4, -5, 2), "MCFC": (12, 8, 0, 2, 6, -10, 2), "IKFC": (13, 9, 0, 2, 7, -17, 2)})
+BEFORE[("2026-12-17", "MCFC", "MBSG")] = ("17 Dec 2026, before MCFC vs MBSG", {"BFC": (1, 7, 6, 1, 0, 8, 19), "MBSG": (2, 9, 6, 1, 2, 4, 19), "NEUFC": (3, 10, 5, 3, 2, 10, 18), "CFC": (4, 10, 5, 3, 2, 9, 18), "FCG": (5, 9, 4, 3, 2, 4, 15), "SCD": (6, 9, 3, 4, 2, 3, 13), "KBFC": (7, 8, 3, 4, 1, 3, 13), "PFC": (8, 8, 3, 3, 2, -1, 12), "EBFC": (9, 7, 3, 1, 3, 6, 10), "CHB": (10, 9, 2, 1, 6, -13, 7), "OFC": (11, 7, 0, 2, 5, -6, 2), "MCFC": (12, 8, 0, 2, 6, -10, 2), "IKFC": (13, 9, 0, 2, 7, -17, 2)})
+BEFORE[("2026-12-17", "BFC", "EBFC")] = ("17 Dec 2026, before BFC vs EBFC", {"MBSG": (1, 10, 6, 2, 2, 4, 20), "BFC": (2, 7, 6, 1, 0, 8, 19), "NEUFC": (3, 10, 5, 3, 2, 10, 18), "CFC": (4, 10, 5, 3, 2, 9, 18), "FCG": (5, 9, 4, 3, 2, 4, 15), "SCD": (6, 9, 3, 4, 2, 3, 13), "KBFC": (7, 8, 3, 4, 1, 3, 13), "PFC": (8, 8, 3, 3, 2, -1, 12), "EBFC": (9, 7, 3, 1, 3, 6, 10), "CHB": (10, 9, 2, 1, 6, -13, 7), "MCFC": (11, 9, 0, 3, 6, -10, 3), "OFC": (12, 7, 0, 2, 5, -6, 2), "IKFC": (13, 9, 0, 2, 7, -17, 2)})
 
 
 def full_table(table, note):
@@ -194,7 +202,24 @@ def full_table(table, note):
 # Head-to-head: last meetings (most recent first), keyed by frozenset of the two clubs.
 # Each entry: (date "DD Mon YYYY", home, home_goals, away_goals, away, competition)
 H2H = {
-    frozenset({"CFC", "IKFC"}): [("07 Apr 2026", "CFC", 1, 2, "IKFC", "ISL")],
+    frozenset({"BFC", "PFC"}): [
+        ("27 Feb 2026", "BFC", 0, 2, "PFC", "ISL"),
+        ("05 Nov 2025", "BFC", 0, 0, "PFC", "Super Cup, PFC won on penalties"),
+        ("01 Feb 2025", "PFC", 3, 2, "BFC", "ISL"),
+    ],
+    frozenset({"CFC", "OFC"}): [
+        ("01 Mar 2026", "OFC", 1, 1, "CFC", "ISL"),
+        ("09 Jan 2025", "CFC", 2, 2, "OFC", "ISL"),
+        ("14 Sep 2024", "OFC", 2, 3, "CFC", "ISL"),
+        ("03 Mar 2024", "CFC", 2, 1, "OFC", "ISL"),
+        ("23 Sep 2023", "OFC", 2, 0, "CFC", "ISL"),
+    ],
+    frozenset({"MCFC", "IKFC"}): [
+        ("15 Mar 2026", "IKFC", 1, 2, "MCFC", "ISL"),
+        ("27 Apr 2025", "IKFC", 0, 1, "MCFC", "Super Cup"),
+    ],
+    frozenset({"FCG", "MBSG"}): [("09 May 2026", "FCG", 1, 1, "MBSG", "ISL")],
+    frozenset({"CFC", "IKFC"}): [("16 Dec 2026", "CFC", 2, 0, "IKFC", "ISL"), ("07 Apr 2026", "CFC", 1, 2, "IKFC", "ISL")],
     frozenset({"OFC", "KBFC"}): [
         ("23 Apr 2026", "KBFC", 2, 1, "OFC", "ISL"),
         ("13 Jan 2025", "KBFC", 3, 2, "OFC", "ISL"),
@@ -216,7 +241,7 @@ H2H = {
         ("04 May 2024", "MBSG", 1, 3, "MCFC", "ISL final"),
         ("15 Apr 2024", "MBSG", 2, 1, "MCFC", "ISL"),
     ],
-    frozenset({"OFC", "SCD"}): [("08 May 2026", "SCD", 1, 2, "OFC", "ISL")],
+    frozenset({"OFC", "SCD"}): [("16 Dec 2026", "OFC", 0, 1, "SCD", "ISL"), ("08 May 2026", "SCD", 1, 2, "OFC", "ISL")],
 }
 
 
@@ -265,6 +290,27 @@ DETAILS[("2026-12-14", "KBFC", "PFC")] = dict(
           (66, "", "A. Singh", "A. Planas"), (66, "", "N. Shaiza", "K. Lhungdim"),
           (80, "", "L. Augustine", "Diego Raposo")],
     referee="A. Purkayastha")
+DETAILS[("2026-12-16", "CFC", "IKFC")] = dict(
+    ht="2-0",
+    goals=[(34, "CFC", "Irfan Yadwad", "S. Prakadeswaran"), (45, "CFC", "Brison Fernandes", "S. Prakadeswaran")],
+    subs=[(59, "IKFC", "T. Singh Huidrom", "R. Gabriel"), (60, "CFC", "B. Miranda", "B. Fernandes"),
+          (71, "CFC", "L. Chawngthu", "N. Stojanovic"), (71, "CFC", "K. Pereira", "S. Prakadeswaran"),
+          (82, "CFC", "D. Biswas", "M. Saheef"), (82, "CFC", "S. Rawat", "I. Yadwad"),
+          (89, "IKFC", "L. Castanha", "L. Renthlei"), (89, "IKFC", "S. Das", "H. Sharma"), (89, "IKFC", "V. Sreekuttan", "S. Passi")],
+    stats={"Possession %": (68, 32), "Shots": (22, 3), "On target": (7, 1), "Corners": (1, 3), "Fouls": (13, 12), "Saves": (1, 5)})
+DETAILS[("2026-12-16", "OFC", "SCD")] = dict(
+    ht="0-1",
+    goals=[(45, "SCD", "Mohammed Aimen", "")])
+DETAILS[("2026-12-17", "MCFC", "MBSG")] = dict(
+    ht="2-1",
+    goals=[(7, "MBSG", "Mehtab Singh", ""), (9, "MCFC", "Mehtab Singh (own goal)", ""),
+           (24, "MCFC", "Wilmar Jordan Gil", "L. Majcen"), (61, "MBSG", "Miguel Figueira", "L. Colaco")])
+DETAILS[("2026-12-17", "BFC", "EBFC")] = dict(
+    ht="2-3",
+    goals=[(15, "BFC", "Mihailo Perovic", ""), (23, "EBFC", "Dani Ramirez", ""), (29, "EBFC", "Raynier Fernandes", ""),
+           (37, "EBFC", "Mohammed Asif Khan", ""), (45, "BFC", "Vinith Venkatesh", ""), (71, "BFC", "Mihailo Perovic", "")],
+    stats={"Possession %": (68, 32), "Shots": (17, 5), "On target": (7, 4), "Corners": (10, 4)})
+
 
 
 def report(date, h, a, score):
