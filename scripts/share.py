@@ -20,7 +20,7 @@ import urllib.parse as _up
 
 BASE = "https://sultan-gaming.github.io/football-calendars"
 SITE_NAME = "Football Calendars"
-IMG_VERSION = "3"   # bump after redrawing images so apps fetch the new picture
+IMG_VERSION = "4"   # bump after redrawing images so apps fetch the new picture
 
 FEATURES = "every match, kit colours, standings and head to head, updated automatically"
 
@@ -57,7 +57,8 @@ def url(slug):
 
 
 def image(slug):
-    return f"{BASE}/img/share/{slug}.png?v={IMG_VERSION}"
+    ext = "jpg" if slug == "home" else "png"  # home is a photo: JPEG keeps it small for WhatsApp
+    return f"{BASE}/img/share/{slug}.{ext}?v={IMG_VERSION}"
 
 
 def title(slug):
@@ -108,7 +109,7 @@ def head(slug):
 <meta property="og:url" content="{url(slug)}">
 <meta property="og:image" content="{img}">
 <meta property="og:image:secure_url" content="{img}">
-<meta property="og:image:type" content="image/png">
+<meta property="og:image:type" content="image/{'jpeg' if img.split('?')[0].endswith('.jpg') else 'png'}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{e(PAGES[slug][1])} calendar preview">
@@ -257,18 +258,23 @@ def _draw_images(out_dir):
 
 
 def _render_home(root):
-    """home.png is drawn from scripts/share_home.html with headless Chrome."""
-    import shutil, subprocess
+    """home.jpg is drawn from scripts/share_home.html with headless Chrome.
+    Its background is a floodlit stadium photo from Adobe Stock (img/share/stadium.jpg)."""
+    import shutil, subprocess, tempfile
     chrome = next((c for c in ("google-chrome", "chromium", "chromium-browser") if shutil.which(c)), None)
     if not chrome:
-        print("Chrome not found: kept the existing img/share/home.png")
+        print("Chrome not found: kept the existing img/share/home.jpg")
         return
-    out = os.path.join(root, "img", "share", "home.png")
-    subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
-                    "--force-device-scale-factor=1", "--window-size=1200,630", f"--screenshot={out}",
-                    "file://" + os.path.join(root, "scripts", "share_home.html")],
-                   check=True, capture_output=True)
-    print("wrote home (from share_home.html)")
+    from PIL import Image
+    with tempfile.TemporaryDirectory() as tmp:
+        shot = os.path.join(tmp, "home.png")
+        subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+                        "--force-device-scale-factor=1", "--window-size=1200,630", f"--screenshot={shot}",
+                        "file://" + os.path.join(root, "scripts", "share_home.html")],
+                       check=True, capture_output=True)
+        Image.open(shot).convert("RGB").save(os.path.join(root, "img", "share", "home.jpg"),
+                                             quality=88, optimize=True, progressive=True)
+    print("wrote home.jpg (from share_home.html)")
 
 
 if __name__ == "__main__":

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Common share picture (img/share/home.png, 1200x630).
+<!-- Common share picture (img/share/home.jpg, 1200x630).
      Redraw: python3 scripts/share.py --home   (needs Google Chrome) -->
 <html><head><meta charset="utf-8"><style>
 @font-face{font-family:I;src:url(file:///usr/share/fonts/opentype/inter/Inter-Bold.otf);font-weight:700}
@@ -7,31 +7,31 @@
 @font-face{font-family:I;src:url(file:///usr/share/fonts/opentype/inter/Inter-ExtraBold.otf);font-weight:800}
 *{box-sizing:border-box;margin:0}
 html,body{width:1200px;height:630px;overflow:hidden}
-body{font-family:I,"Noto Color Emoji",sans-serif;color:#fff;position:relative;
- background:radial-gradient(900px 520px at 88% 8%,#1f8a63 0%,rgba(31,138,99,0) 60%),
-            radial-gradient(700px 500px at 0% 100%,#3d195b 0%,rgba(61,25,91,0) 65%),
-            linear-gradient(135deg,#06281e 0%,#0b1d2e 100%)}
-.pitch{position:absolute;right:-140px;top:-40px;width:720px;height:720px;border:3px solid rgba(255,255,255,.06);border-radius:50%}
-.pitch2{position:absolute;right:210px;top:0;bottom:0;border-left:3px solid rgba(255,255,255,.05)}
-.wrap{position:absolute;inset:0;padding:50px 56px 44px;display:flex;gap:40px}
-.l{flex:1.05;display:flex;flex-direction:column}
-.brand{font-size:22px;font-weight:700;letter-spacing:.18em;color:#7ef0c0}
-h1{font-size:54px;line-height:1.02;font-weight:800;margin-top:14px;letter-spacing:-.02em}
+/* Background: floodlit stadium photo from Adobe Stock (img/share/stadium.jpg, free licence #239375308) */
+body{font-family:I,"Noto Color Emoji",sans-serif;color:#fff;position:relative;background:#04101c url(../img/share/stadium.jpg) center/cover no-repeat}
+.shade{position:absolute;inset:0;background:
+ linear-gradient(90deg,rgba(3,10,20,.92) 0%,rgba(3,10,20,.78) 36%,rgba(3,10,20,.25) 60%,rgba(3,10,20,.15) 100%),
+ linear-gradient(0deg,rgba(2,8,14,.75) 0%,rgba(2,8,14,0) 40%)}
+.glow{position:absolute;right:110px;top:-120px;width:520px;height:300px;background:radial-gradient(closest-side,rgba(120,190,255,.35),rgba(120,190,255,0));filter:blur(10px)}
+.wrap{position:absolute;inset:0;padding:46px 52px 40px;display:flex;gap:34px}
+.l{flex:1;display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:700;letter-spacing:.2em;color:#9fe8ff}
+h1{font-size:56px;line-height:1.02;font-weight:800;margin-top:14px;letter-spacing:-.025em;text-shadow:0 4px 24px rgba(0,0,0,.5)}
 h1 span{background:linear-gradient(90deg,#7ef0c0,#ffe082);-webkit-background-clip:text;color:transparent}
-.get{margin-top:24px;display:flex;flex-direction:column;gap:11px}
-.get div{display:flex;align-items:center;gap:14px;font-size:22px;font-weight:500;color:#e8f3ef}
-.get i{font-style:normal;width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:22px}
+.get{margin-top:24px;display:flex;flex-direction:column;gap:10px}
+.get div{display:flex;align-items:center;gap:14px;font-size:21px;font-weight:500;color:#eef6ff}
+.get i{font-style:normal;width:38px;height:38px;border-radius:11px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;font-size:20px}
 .foot{margin-top:auto;display:flex;gap:10px;align-items:center}
-.pill{padding:9px 16px;border-radius:999px;font-size:17px;font-weight:700;white-space:nowrap}
-.free{background:#ffe082;color:#3a2a00}.url{background:rgba(255,255,255,.1);color:#cfe;font-weight:500}
-.r{width:450px;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:center}
-.c{height:94px;border-radius:20px;background:rgba(255,255,255,.96);color:#141414;display:flex;align-items:center;gap:14px;padding:0 18px;
- box-shadow:0 10px 30px rgba(0,0,0,.35);position:relative;overflow:hidden}
+.pill{padding:9px 16px;border-radius:999px;font-size:16px;font-weight:700;white-space:nowrap}
+.free{background:#ffe082;color:#3a2a00}.url{background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.2);color:#e6f4ff;font-weight:500}
+.r{width:470px;display:grid;grid-template-columns:1fr 1fr;gap:13px;align-content:end;padding-bottom:4px}
+.c{height:92px;border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.98),rgba(236,242,250,.94));color:#111;display:flex;align-items:center;gap:13px;padding:0 16px 0 20px;
+ box-shadow:0 14px 34px rgba(0,0,0,.5);position:relative;overflow:hidden}
 .c::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--k)}
-.c b{font-size:36px;line-height:1}.c span{font-size:20px;font-weight:700;line-height:1.15}
-.c small{display:block;font-size:14px;font-weight:500;color:#666;margin-top:2px}
-.more{grid-column:1/-1;text-align:center;font-size:19px;color:#cfe;font-weight:500;margin-top:2px}
-</style></head><body><div class="pitch"></div><div class="pitch2"></div>
+.c b{font-size:34px;line-height:1}.c span{font-size:19px;font-weight:800;line-height:1.12;letter-spacing:-.01em}
+.c small{display:block;font-size:13px;font-weight:500;color:#5d6670;margin-top:3px;letter-spacing:0}
+.more{grid-column:1/-1;text-align:center;font-size:17px;color:#e6f4ff;font-weight:500;margin-top:4px;padding:8px;border-radius:12px;background:rgba(0,0,0,.45)}
+</style></head><body><div class="glow"></div><div class="shade"></div>
 <div class="wrap"><div class="l">
 <div class="brand">⚽ FOOTBALL CALENDARS</div>
 <h1>Your club's matches,<br><span>on your phone.</span></h1>
