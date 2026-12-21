@@ -16,19 +16,22 @@ body{font-family:I,"Noto Color Emoji",sans-serif;color:#fff;position:relative;ba
 .wrap{position:absolute;inset:0;padding:46px 52px 40px;display:flex;gap:34px}
 .l{flex:1;display:flex;flex-direction:column}
 .brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:700;letter-spacing:.2em;color:#9fe8ff}
-h1{font-size:56px;line-height:1.02;font-weight:800;margin-top:14px;letter-spacing:-.025em;text-shadow:0 4px 24px rgba(0,0,0,.5)}
+h1{font-size:52px;line-height:1.02;font-weight:800;margin-top:14px;letter-spacing:-.025em;text-shadow:0 4px 24px rgba(0,0,0,.5)}
 h1 span{background:linear-gradient(90deg,#7ef0c0,#ffe082);-webkit-background-clip:text;color:transparent}
-.get{margin-top:24px;display:flex;flex-direction:column;gap:10px}
-.get div{display:flex;align-items:center;gap:14px;font-size:21px;font-weight:500;color:#eef6ff}
-.get i{font-style:normal;width:38px;height:38px;border-radius:11px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;font-size:20px}
-.foot{margin-top:auto;display:flex;gap:10px;align-items:center}
+.get{margin-top:20px;display:flex;flex-direction:column;gap:8px}
+.get div{display:flex;align-items:center;gap:14px;font-size:20px;font-weight:500;color:#eef6ff}
+.get i{font-style:normal;width:36px;height:36px;border-radius:11px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;font-size:20px}
+.apps{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px;font-weight:500;color:#cfe3f5}
+.apps em{font-style:normal;font-weight:700;color:#9fe8ff;letter-spacing:.12em;font-size:13px;margin-right:2px}
+.apps span{padding:6px 11px;border-radius:9px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);color:#fff;font-weight:700}
+.foot{margin-top:14px;display:flex;gap:10px;align-items:center}
 .pill{padding:9px 16px;border-radius:999px;font-size:16px;font-weight:700;white-space:nowrap}
 .free{background:#ffe082;color:#3a2a00}.url{background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.2);color:#e6f4ff;font-weight:500}
 .r{width:470px;display:grid;grid-template-columns:1fr 1fr;gap:13px;align-content:end;padding-bottom:4px}
 .c{height:92px;border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.98),rgba(236,242,250,.94));color:#111;display:flex;align-items:center;gap:13px;padding:0 16px 0 20px;
  box-shadow:0 14px 34px rgba(0,0,0,.5);position:relative;overflow:hidden}
 .c::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--k)}
-.c b{font-size:34px;line-height:1}.c span{font-size:19px;font-weight:800;line-height:1.12;letter-spacing:-.01em}
+.c img{width:54px;height:54px;object-fit:contain;flex:none}.c span{font-size:19px;font-weight:800;line-height:1.12;letter-spacing:-.01em}
 .c small{display:block;font-size:13px;font-weight:500;color:#5d6670;margin-top:3px;letter-spacing:0}
 .more{grid-column:1/-1;text-align:center;font-size:17px;color:#e6f4ff;font-weight:500;margin-top:4px;padding:8px;border-radius:12px;background:rgba(0,0,0,.45)}
 </style></head><body><div class="glow"></div><div class="shade"></div>
@@ -42,15 +45,16 @@ h1 span{background:linear-gradient(90deg,#7ef0c0,#ffe082);-webkit-background-cli
 <div><i>📝</i>Match reports after every game</div>
 <div><i>🔄</i>Updates itself when kick-offs change</div>
 </div>
+<div class="apps"><em>ADDS TO</em><span>🍎 iPhone &amp; Mac</span><span>Google Calendar</span><span>Outlook</span><span>Samsung</span></div>
 <div class="foot"><span class="pill free">FREE · NO APP</span><span class="pill url">sultan-gaming.github.io/football-calendars</span></div>
 </div>
 <div class="r">
-<div class="c" style="--k:#3d195b"><b>🏴󠁧󠁢󠁥󠁮󠁧󠁿</b><span>Premier League<small>England</small></span></div>
-<div class="c" style="--k:#c8102e"><b>🇪🇸</b><span>LaLiga<small>Spain</small></span></div>
-<div class="c" style="--k:#0b1f6b"><b>⭐</b><span>Champions League<small>Europe</small></span></div>
-<div class="c" style="--k:#0a3c8c"><b>🇮🇹</b><span>Serie A<small>Italy</small></span></div>
-<div class="c" style="--k:#d20515"><b>🇩🇪</b><span>Bundesliga<small>Germany</small></span></div>
-<div class="c" style="--k:#0b6e4f"><b>🇮🇳</b><span>ISL<small>India</small></span></div>
+<div class="c" style="--k:#3d195b"><img src="../img/share/leagues/epl.svg" alt=""><span>Premier League<small>England</small></span></div>
+<div class="c" style="--k:#ff4b44"><img src="../img/share/leagues/laliga.svg" alt=""><span>LaLiga<small>Spain</small></span></div>
+<div class="c" style="--k:#0b1f6b"><img src="../img/share/leagues/ucl.svg" alt=""><span>Champions League<small>Europe</small></span></div>
+<div class="c" style="--k:#0a3c8c"><img src="../img/share/leagues/seriea.svg" alt=""><span>Serie A<small>Italy</small></span></div>
+<div class="c" style="--k:#d20515"><img src="../img/share/leagues/bundesliga.svg" alt=""><span>Bundesliga<small>Germany</small></span></div>
+<div class="c" style="--k:#f26522"><img src="../img/share/leagues/isl.svg" alt=""><span>ISL<small>India</small></span></div>
 <div class="more">+ Ligue 1, Saudi Pro League, FA Cup &amp; more</div>
 </div></div>
 </body></html>

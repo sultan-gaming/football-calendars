@@ -20,7 +20,7 @@ import urllib.parse as _up
 
 BASE = "https://sultan-gaming.github.io/football-calendars"
 SITE_NAME = "Football Calendars"
-IMG_VERSION = "4"   # bump after redrawing images so apps fetch the new picture
+IMG_VERSION = "5"   # bump after redrawing images so apps fetch the new picture
 
 FEATURES = "every match, kit colours, standings and head to head, updated automatically"
 
@@ -72,7 +72,7 @@ def title(slug):
 
 def description(slug):
     if slug == "home":
-        return (ALL_COMPS + ". Every fixture, kit colours, live tables, head to head and match reports. Free, no app.")
+        return (ALL_COMPS + ". Every fixture, kit colours, live tables, head to head and match reports. Adds to iPhone, Google Calendar, Outlook and Samsung. Free, no app.")
     if slug == "clubs":
         return "Search any club and add all its matches, in every competition, to your phone's calendar. Free, " + FEATURES + "."
     short = PAGES[slug][0]
@@ -87,7 +87,8 @@ COMMON_TEXT = ("⚽ *Football Calendars*: your club's matches on your phone, fre
                "🎨 Kit-colour titles for every club\n"
                "📊 Live tables & head to head\n"
                "📝 Match reports after every game\n"
-               "🔄 Updates itself when kick-offs change\n\n"
+               "🔄 Updates itself when kick-offs change\n"
+               "📲 Adds to iPhone, Google Calendar, Outlook & Samsung\n\n"
                "Pick your club and add it once 👉")
 
 
