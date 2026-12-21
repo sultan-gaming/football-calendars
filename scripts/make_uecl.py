@@ -318,12 +318,14 @@ def h2h_text(a, b):
     dr = len(games) - wa - wb
     pl = lambda n, w: f"{n} {w}{'' if n == 1 else 's'}"
     n = len(games)
+    if not n:
+        return "HEAD TO HEAD\n  No earlier competitive meeting found."
     lines = [f"HEAD TO HEAD (last {n} meeting{'s' if n != 1 else ''})"]
     for d, h, hg, ag, aw, c in games:
         lines.append(f"  {d}  {h} {hg}-{ag} {aw}  ({c})")
     lines.append(f"  {a} {pl(wa, 'win')} · {pl(dr, 'draw')} · {b} {pl(wb, 'win')}")
     if n < 5:
-        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} so far.")
+        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} found.")
     return "\n".join(lines)
 
 

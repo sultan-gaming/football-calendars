@@ -178,7 +178,7 @@ DETAILS[('2026-12-13', 'OL', 'OM')] = {'ht': '1-2', 'goals': [(18, 'OM', 'Amine 
 H2H[frozenset({'ASM', 'NIC'})] = [('08 Feb 2026', 'NIC', 0, 0, 'ASM', 'French Ligue 1'), ('05 Oct 2025', 'ASM', 2, 2, 'NIC', 'French Ligue 1'), ('29 Mar 2025', 'ASM', 2, 1, 'NIC', 'French Ligue 1'), ('27 Oct 2024', 'NIC', 2, 1, 'ASM', 'French Ligue 1'), ('11 Feb 2024', 'NIC', 2, 3, 'ASM', 'French Ligue 1')]
 H2H[frozenset({'BRE', 'OM'})] = [('20 Feb 2026', 'BRE', 2, 0, 'OM', 'French Ligue 1'), ('08 Nov 2025', 'OM', 3, 0, 'BRE', 'French Ligue 1'), ('27 Apr 2025', 'OM', 4, 1, 'BRE', 'French Ligue 1'), ('17 Aug 2024', 'BRE', 1, 5, 'OM', 'French Ligue 1'), ('18 Feb 2024', 'BRE', 1, 0, 'OM', 'French Ligue 1')]
 H2H[frozenset({'LIL', 'STR'})] = [('25 Jan 2026', 'LIL', 1, 4, 'STR', 'French Ligue 1'), ('09 Nov 2025', 'STR', 2, 0, 'LIL', 'French Ligue 1'), ('25 Jan 2025', 'STR', 2, 1, 'LIL', 'French Ligue 1'), ('21 Sep 2024', 'LIL', 3, 3, 'STR', 'French Ligue 1'), ('21 Apr 2024', 'LIL', 1, 0, 'STR', 'French Ligue 1')]
-H2H[frozenset({'LMA', 'OL'})] = []
+H2H[frozenset({'LMA', 'OL'})] = [('15 May 2010', 'OL', 2, 0, 'LMA', 'Ligue 1'), ('08 Aug 2009', 'LMA', 2, 2, 'OL', 'Ligue 1'), ('04 Apr 2009', 'LMA', 1, 3, 'OL', 'Ligue 1'), ('02 Nov 2008', 'OL', 2, 0, 'LMA', 'Ligue 1'), ('16 Feb 2008', 'LMA', 1, 0, 'OL', 'Ligue 1')]
 H2H[frozenset({'LOR', 'AUX'})] = [('01 Mar 2026', 'LOR', 2, 2, 'AUX', 'French Ligue 1'), ('17 Aug 2025', 'AUX', 1, 0, 'LOR', 'French Ligue 1'), ('26 Feb 2023', 'LOR', 0, 1, 'AUX', 'French Ligue 1'), ('16 Sep 2022', 'AUX', 1, 3, 'LOR', 'French Ligue 1'), ('13 Dec 2019', 'LOR', 1, 0, 'AUX', 'French Ligue 2')]
 H2H[frozenset({'PFC', 'HAC'})] = [('22 Mar 2026', 'PFC', 3, 2, 'HAC', 'French Ligue 1'), ('07 Dec 2025', 'HAC', 0, 0, 'PFC', 'French Ligue 1'), ('03 Feb 2023', 'HAC', 0, 0, 'PFC', 'French Ligue 2'), ('30 Dec 2022', 'PFC', 0, 0, 'HAC', 'French Ligue 2'), ('17 Jan 2022', 'PFC', 2, 2, 'HAC', 'French Ligue 2')]
 H2H[frozenset({'RCL', 'PSG'})] = [('16 Aug 2026', 'RCL', 1, 0, 'PSG', 'French Trophee des Champions'), ('13 May 2026', 'RCL', 0, 2, 'PSG', 'French Ligue 1'), ('14 Sep 2025', 'PSG', 2, 0, 'RCL', 'French Ligue 1'), ('18 Jan 2025', 'RCL', 1, 2, 'PSG', 'French Ligue 1'), ('22 Dec 2024', 'RCL', 1, 1, 'PSG', 'Coupe de France')]
@@ -265,12 +265,14 @@ def h2h_text(a, b):
     dr = len(games) - wa - wb
     pl = lambda n, w: f"{n} {w}{'' if n == 1 else 's'}"
     n = len(games)
+    if not n:
+        return "HEAD TO HEAD\n  No earlier competitive meeting found."
     lines = [f"HEAD TO HEAD (last {n} meeting{'s' if n != 1 else ''})"]
     for d, h, hg, ag, aw, c in games:
         lines.append(f"  {d}  {h} {hg}-{ag} {aw}  ({c})")
     lines.append(f"  {a} {pl(wa, 'win')} · {pl(dr, 'draw')} · {b} {pl(wb, 'win')}")
     if n < 5:
-        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} so far.")
+        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} found.")
     return "\n".join(lines)
 
 

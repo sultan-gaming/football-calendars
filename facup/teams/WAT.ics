@@ -12,7 +12,7 @@ X-WR-CALDESC:FA Cup fixtures with standings\, updated after each matchday
  g.github.io/football-calendars/facup/
 BEGIN:VEVENT
 UID:facup-2026-27-WRE-WAT@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270109T171500Z
 DTEND:20270109T191500Z
 SUMMARY:❤️🤍 WRE vs WAT 💛🖤 - FAC (Round 3)
@@ -20,11 +20,11 @@ LOCATION:Wrexham
 DESCRIPTION:HEAD TO HEAD (last 3 meetings)\n  22 Aug 2026  WRE 1-1 WAT  (
  League Championship)\n  17 Mar 2026  WAT 3-1 WRE  (League Championship)\n
    13 Dec 2025  WRE 2-2 WAT  (League Championship)\n  WRE 0 wins · 2 draw
- s · WAT 1 win\n  Only 3 competitive meetings so far.
+ s · WAT 1 win\n  Only 3 competitive meetings found.
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-2026-27-ko0-2027-02-13@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 TRANSP:TRANSPARENT

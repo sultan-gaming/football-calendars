@@ -426,7 +426,7 @@ RESULTS[("2026-12-20", "REI", "RCL")] = ("0-2", dict(TABLE))
 # ---- update 2026-12-21 (results, tables, head to head)
 H2H[frozenset({'AVI', 'NIC'})] = []
 H2H[frozenset({'BRE', 'REN'})] = [('06 Dec 2026', 'REN', 4, 3, 'BRE', 'French Ligue 1'), ('04 Apr 2026', 'BRE', 3, 4, 'REN', 'French Ligue 1'), ('13 Dec 2025', 'REN', 3, 1, 'BRE', 'French Ligue 1'), ('18 Jan 2025', 'REN', 1, 2, 'BRE', 'French Ligue 1'), ('19 Oct 2024', 'BRE', 1, 1, 'REN', 'French Ligue 1')]
-H2H[frozenset({'CH1', 'ASM'})] = []
+H2H[frozenset({'CH1', 'ASM'})] = [('01 Feb 2017', 'CH1', 4, 5, 'ASM', 'Coupe de France, after extra time')]
 H2H[frozenset({'CLE', 'LMA'})] = [('17 Apr 2026', 'LMA', 1, 0, 'CLE', 'French Ligue 2'), ('26 Sep 2025', 'CLE', 1, 1, 'LMA', 'French Ligue 2'), ('02 Nov 2019', 'CLE', 0, 1, 'LMA', 'French Ligue 2')]
 H2H[frozenset({'END', 'OL'})] = []
 H2H[frozenset({'GE1', 'ANN'})] = []
@@ -491,12 +491,14 @@ def h2h_text(a, b):
     dr = len(games) - wa - wb
     pl = lambda n, w: f"{n} {w}{'' if n == 1 else 's'}"
     n = len(games)
+    if not n:
+        return "HEAD TO HEAD\n  No earlier competitive meeting found."
     lines = [f"HEAD TO HEAD (last {n} meeting{'s' if n != 1 else ''})"]
     for d, h, hg, ag, aw, c in games:
         lines.append(f"  {d}  {h} {hg}-{ag} {aw}  ({c})")
     lines.append(f"  {a} {pl(wa, 'win')} · {pl(dr, 'draw')} · {b} {pl(wb, 'win')}")
     if n < 5:
-        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} so far.")
+        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} found.")
     return "\n".join(lines)
 
 

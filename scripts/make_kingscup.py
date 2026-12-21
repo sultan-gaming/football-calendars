@@ -120,6 +120,8 @@ DETAILS = {}   # (date, home, away) -> dict(ht, goals, cards, subs, stats, potm,
 
 # Head to head (next match only). frozenset({A, B}) -> [(date, home, hg, ag, away, comp), ...]
 H2H = {}   # filled by the daily update for each club's next match
+H2H[frozenset({"JAB", "ITT"})] = []
+H2H[frozenset({"AHL", "ULA"})] = []
 H2H[frozenset({"ORO", "OKH"})] = [('04 Apr 2025', 'ORO', 0, 1, 'OKH', 'Saudi Pro League'), ('31 Oct 2024', 'OKH', 4, 0, 'ORO', 'Saudi Pro League')]
 H2H[frozenset({"RIY", "FAY"})] = [('11 Oct 2026', 'FAY', 1, 1, 'RIY', 'Saudi Pro League'), ('04 May 2026', 'FAY', 4, 2, 'RIY', 'Saudi Pro League'), ('10 Jan 2026', 'RIY', 1, 1, 'FAY', 'Saudi Pro League'), ('26 Feb 2025', 'RIY', 0, 0, 'FAY', 'Saudi Pro League'), ('29 Sep 2024', 'FAY', 2, 0, 'RIY', 'Saudi Pro League')]
 H2H[frozenset({"HIL", "HAZ"})] = [('19 Oct 2026', 'HIL', 1, 0, 'HAZ', 'Saudi Pro League'), ('02 May 2026', 'HAZ', 0, 3, 'HIL', 'Saudi Pro League'), ('08 Jan 2026', 'HIL', 3, 0, 'HAZ', 'Saudi Pro League'), ('11 May 2024', 'HIL', 4, 1, 'HAZ', 'Saudi Pro League'), ('25 Nov 2023', 'HAZ', 0, 9, 'HIL', 'Saudi Pro League')]
@@ -177,12 +179,14 @@ def h2h_text(a, b):
     dr = len(games) - wa - wb
     pl = lambda n, w: f"{n} {w}{'' if n == 1 else 's'}"
     n = len(games)
+    if not n:
+        return "HEAD TO HEAD\n  No earlier competitive meeting found."
     lines = [f"HEAD TO HEAD (last {n} meeting{'s' if n != 1 else ''})"]
     for d, h, hg, ag, aw, c in games:
         lines.append(f"  {d}  {h} {hg}-{ag} {aw}  ({c})")
     lines.append(f"  {a} {pl(wa, 'win')} · {pl(dr, 'draw')} · {b} {pl(wb, 'win')}")
     if n < 5:
-        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} so far.")
+        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} found.")
     return "\n".join(lines)
 
 

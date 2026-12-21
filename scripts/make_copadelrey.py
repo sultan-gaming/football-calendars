@@ -240,11 +240,11 @@ DETAILS[('2026-12-17', 'RE2', 'RMA')] = {'ht': '0-1', 'goals': [(5, 'RMA', 'Denz
 # ---- update 2026-12-21 (results, tables, head to head)
 H2H[frozenset({'ANT', 'RSO'})] = []
 H2H[frozenset({'ATH', 'DEP'})] = [('13 Dec 2026', 'DEP', 1, 1, 'ATH', 'LaLiga')]
-H2H[frozenset({'CDC', 'BET'})] = []
-H2H[frozenset({'CDT', 'SEV'})] = []
+H2H[frozenset({'CDC', 'BET'})] = [('22 Mar 2010', 'BET', 2, 0, 'CDC', 'LaLiga 2'), ('17 Oct 2009', 'CDC', 1, 0, 'BET', 'LaLiga 2'), ('12 Nov 2008', 'BET', 2, 0, 'CDC', 'Copa del Rey'), ('29 Oct 2008', 'CDC', 0, 2, 'BET', 'Copa del Rey')]
+H2H[frozenset({'CDT', 'SEV'})] = [('03 Apr 2010', 'SEV', 3, 0, 'CDT', 'LaLiga'), ('21 Nov 2009', 'CDT', 1, 2, 'SEV', 'LaLiga')]
 H2H[frozenset({'CEE', 'RMA'})] = []
 H2H[frozenset({'RA1', 'ATM'})] = [('06 Jan 2022', 'RA1', 0, 5, 'ATM', 'Copa del Rey')]
-H2H[frozenset({'RE1', 'BAR'})] = []
+H2H[frozenset({'RE1', 'BAR'})] = [('01 Mar 2017', 'BAR', 6, 1, 'RE1', 'LaLiga'), ('24 Sep 2016', 'RE1', 0, 5, 'BAR', 'LaLiga'), ('23 Apr 2016', 'BAR', 6, 0, 'RE1', 'LaLiga'), ('17 Feb 2016', 'RE1', 1, 3, 'BAR', 'LaLiga'), ('03 Mar 2012', 'BAR', 3, 1, 'RE1', 'LaLiga')]
 H2H[frozenset({'VAL', 'ALA'})] = [('15 Sep 2026', 'ALA', 0, 1, 'VAL', 'LaLiga'), ('08 Mar 2026', 'VAL', 3, 2, 'ALA', 'LaLiga'), ('20 Oct 2025', 'ALA', 0, 0, 'VAL', 'LaLiga'), ('14 May 2025', 'ALA', 1, 0, 'VAL', 'LaLiga'), ('22 Dec 2024', 'VAL', 2, 2, 'ALA', 'LaLiga')]
 
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
@@ -297,12 +297,14 @@ def h2h_text(a, b):
     dr = len(games) - wa - wb
     pl = lambda n, w: f"{n} {w}{'' if n == 1 else 's'}"
     n = len(games)
+    if not n:
+        return "HEAD TO HEAD\n  No earlier competitive meeting found."
     lines = [f"HEAD TO HEAD (last {n} meeting{'s' if n != 1 else ''})"]
     for d, h, hg, ag, aw, c in games:
         lines.append(f"  {d}  {h} {hg}-{ag} {aw}  ({c})")
     lines.append(f"  {a} {pl(wa, 'win')} · {pl(dr, 'draw')} · {b} {pl(wb, 'win')}")
     if n < 5:
-        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} so far.")
+        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} found.")
     return "\n".join(lines)
 
 

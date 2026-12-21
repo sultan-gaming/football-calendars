@@ -12,20 +12,19 @@ X-WR-CALDESC:AFC Champions League Elite · East fixtures with standings\,
  review: https://sultan-gaming.github.io/football-calendars/acle/
 BEGIN:VEVENT
 UID:acle-2026-27-KYO-JEO@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270209T100000Z
 DTEND:20270209T120000Z
 SUMMARY:💜🤍 KYO vs JEO 💚🖤 - ACLE (MD 7)
 LOCATION:Kyoto
 DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
  -------\n  7  KYO     6  3  1  2   +3   10\n  8  JEO     6  3  1  2   -1 
-   10\n\nStandings as of 14 Dec 2026\, after Matchday 6.\n\nHEAD TO HEAD (
- last 0 meetings)\n  KYO 0 wins · 0 draws · JEO 0 wins\n  Only 0 competi
- tive meetings so far.
+   10\n\nStandings as of 14 Dec 2026\, after Matchday 6.\n\nHEAD TO HEAD\n
+   No earlier competitive meeting found.
 END:VEVENT
 BEGIN:VEVENT
 UID:acle-2026-27-POR-KYO@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270216T100000Z
 DTEND:20270216T120000Z
 SUMMARY:🧡💙 POR vs KYO 💜🤍 - ACLE (MD 8)
@@ -33,7 +32,7 @@ LOCATION:Bangkok
 END:VEVENT
 BEGIN:VEVENT
 UID:acle-2026-27-ko-2027-03-02@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270302T110000Z
 DTEND:20270302T130000Z
 SUMMARY:🏆 ACLE Round of 16 · 1st legs (dates TBC)
@@ -42,7 +41,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:acle-2026-27-ko-2027-03-09@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270309T110000Z
 DTEND:20270309T130000Z
 SUMMARY:🏆 ACLE Round of 16 · 2nd legs (dates TBC)
@@ -51,7 +50,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:acle-2026-27-ko-2027-05-01@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270501T170000Z
 DTEND:20270501T190000Z
 SUMMARY:🏆 ACLE FINAL (Finals stage\, Saudi Arabia · details TBC)

@@ -12,7 +12,7 @@ X-WR-CALDESC:AFC Champions League Elite · West fixtures with standings\,
  review: https://sultan-gaming.github.io/football-calendars/aclw/
 BEGIN:VEVENT
 UID:aclw-2026-27-PAK-EST@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270208T134500Z
 DTEND:20270208T154500Z
 SUMMARY:💚🤍 PAK vs EST 💙💙 - ACLE (MD 7)
@@ -23,11 +23,11 @@ DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
  still to be played).\n\nHEAD TO HEAD (last 2 meetings)\n  25 Nov 2024  ES
  T 0-0 PAK  (AFC Champions League Elite)\n  26 Sep 2020  PAK 2-1 EST  (AFC
   Champions League Elite)\n  PAK 1 win · 1 draw · EST 0 wins\n  Only 2 c
- ompetitive meetings so far.
+ ompetitive meetings found.
 END:VEVENT
 BEGIN:VEVENT
 UID:aclw-2026-27-EST-WAS@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270215T181500Z
 DTEND:20270215T201500Z
 SUMMARY:💙💙 EST vs WAS 💛🖤 - ACLE (MD 8)
@@ -35,7 +35,7 @@ LOCATION:Tehran
 END:VEVENT
 BEGIN:VEVENT
 UID:aclw-2026-27-ko-2027-03-02@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270302T191500Z
 DTEND:20270302T211500Z
 SUMMARY:🏆 ACLE Round of 16 · 1st legs (dates TBC)
@@ -44,7 +44,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:aclw-2026-27-ko-2027-03-09@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270309T191500Z
 DTEND:20270309T211500Z
 SUMMARY:🏆 ACLE Round of 16 · 2nd legs (dates TBC)
@@ -53,7 +53,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:aclw-2026-27-ko-2027-05-01@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270501T170000Z
 DTEND:20270501T190000Z
 SUMMARY:🏆 ACLE FINAL (Finals stage\, Saudi Arabia · details TBC)

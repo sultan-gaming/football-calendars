@@ -12,7 +12,7 @@ X-WR-CALDESC:AFC Champions League Elite · East fixtures with standings\,
  review: https://sultan-gaming.github.io/football-calendars/acle/
 BEGIN:VEVENT
 UID:acle-2026-27-KSW-BUR@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270210T100000Z
 DTEND:20270210T120000Z
 SUMMARY:💛🖤 KSW vs BUR 💙🧡 - ACLE (MD 7)
@@ -20,12 +20,13 @@ LOCATION:Kashiwa
 DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
  -------\n  3  KSW     6  4  1  1  +11   13\n 12  BUR     6  1  3  2   -2 
     6\n\nStandings as of 14 Dec 2026\, after Matchday 6.\n\nHEAD TO HEAD (
- last 0 meetings)\n  KSW 0 wins · 0 draws · BUR 0 wins\n  Only 0 competi
- tive meetings so far.
+ last 2 meetings)\n  01 May 2012  KSW 1-0 BUR  (AFC Champions League)\n  0
+ 7 Mar 2012  BUR 3-2 KSW  (AFC Champions League)\n  KSW 1 win · 0 draws 
+ · BUR 1 win\n  Only 2 competitive meetings found.
 END:VEVENT
 BEGIN:VEVENT
 UID:acle-2026-27-POH-KSW@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270216T100000Z
 DTEND:20270216T120000Z
 SUMMARY:❤️🖤 POH vs KSW 💛🖤 - ACLE (MD 8)
@@ -33,7 +34,7 @@ LOCATION:Pohang
 END:VEVENT
 BEGIN:VEVENT
 UID:acle-2026-27-ko-2027-03-02@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270302T110000Z
 DTEND:20270302T130000Z
 SUMMARY:🏆 ACLE Round of 16 · 1st legs (dates TBC)
@@ -42,7 +43,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:acle-2026-27-ko-2027-03-09@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270309T110000Z
 DTEND:20270309T130000Z
 SUMMARY:🏆 ACLE Round of 16 · 2nd legs (dates TBC)
@@ -51,7 +52,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:acle-2026-27-ko-2027-05-01@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270501T170000Z
 DTEND:20270501T190000Z
 SUMMARY:🏆 ACLE FINAL (Finals stage\, Saudi Arabia · details TBC)

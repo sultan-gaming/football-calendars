@@ -12,7 +12,7 @@ X-WR-CALDESC:FA Cup fixtures with standings\, updated after each matchday
  g.github.io/football-calendars/facup/
 BEGIN:VEVENT
 UID:facup-2026-27-BRE-HUL@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270110T143000Z
 DTEND:20270110T163000Z
 SUMMARY:🤍❤️ BRE vs HUL 🧡🖤 - FAC (Round 3)
@@ -20,11 +20,11 @@ LOCATION:Gtech Community Stadium\, London
 DESCRIPTION:HEAD TO HEAD (last 3 meetings)\n  25 Oct 2026  HUL 1-1 BRE  (
  Premier League)\n  01 Feb 2020  HUL 1-5 BRE  (League Championship)\n  17 
  Aug 2019  BRE 1-1 HUL  (League Championship)\n  BRE 1 win · 2 draws · H
- UL 0 wins\n  Only 3 competitive meetings so far.
+ UL 0 wins\n  Only 3 competitive meetings found.
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-2026-27-ko0-2027-02-13@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 TRANSP:TRANSPARENT

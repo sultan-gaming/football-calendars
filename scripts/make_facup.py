@@ -343,8 +343,8 @@ H2H[frozenset({'AVL', 'BRI'})] = [('24 Sep 2020', 'BRI', 0, 3, 'AVL', 'Carabao C
 H2H[frozenset({'BA1', 'YOR'})] = [('27 Oct 2026', 'BA1', 3, 1, 'YOR', 'League Two'), ('18 Feb 2025', 'BA1', 3, 1, 'YOR', 'National League'), ('22 Oct 2024', 'YOR', 3, 1, 'BA1', 'National League'), ('24 Feb 2024', 'BA1', 2, 0, 'YOR', 'National League'), ('26 Sep 2023', 'YOR', 2, 4, 'BA1', 'National League')]
 H2H[frozenset({'BL1', 'QUE'})] = [('14 Mar 2023', 'BL1', 6, 1, 'QUE', 'League Championship'), ('16 Aug 2022', 'QUE', 0, 1, 'BL1', 'League Championship'), ('23 Feb 2022', 'QUE', 2, 1, 'BL1', 'League Championship'), ('06 Nov 2021', 'BL1', 1, 1, 'QUE', 'League Championship')]
 H2H[frozenset({'BLA', 'NEW'})] = [('27 Feb 2024', 'BLA', 1, 1, 'NEW', 'FA Cup'), ('15 Sep 2020', 'NEW', 1, 0, 'BLA', 'Carabao Cup')]
-H2H[frozenset({'BO1', 'BUR'})] = []
-H2H[frozenset({'BRA', 'ARS'})] = []
+H2H[frozenset({'BO1', 'BUR'})] = [('27 Feb 2016', 'BO1', 1, 2, 'BUR', 'Championship'), ('17 Oct 2015', 'BUR', 2, 0, 'BO1', 'Championship'), ('11 Feb 2014', 'BO1', 0, 1, 'BUR', 'Championship'), ('03 Aug 2013', 'BUR', 1, 1, 'BO1', 'Championship'), ('09 Feb 2013', 'BO1', 2, 1, 'BUR', 'Championship')]
+H2H[frozenset({'BRA', 'ARS'})] = [('11 Dec 2012', 'BRA', 1, 1, 'ARS', 'League Cup, BRA won 3-2 on pens')]
 H2H[frozenset({'BRE', 'HUL'})] = [('25 Oct 2026', 'HUL', 1, 1, 'BRE', 'Premier League'), ('01 Feb 2020', 'HUL', 1, 5, 'BRE', 'League Championship'), ('17 Aug 2019', 'BRE', 1, 1, 'HUL', 'League Championship')]
 H2H[frozenset({'CHA', 'ROT'})] = [('18 Jan 2025', 'ROT', 4, 2, 'CHA', 'League One'), ('07 Sep 2024', 'CHA', 1, 1, 'ROT', 'League One'), ('09 Apr 2022', 'ROT', 0, 1, 'CHA', 'League One'), ('02 Nov 2021', 'CHA', 1, 1, 'ROT', 'League One')]
 H2H[frozenset({'CHE', 'MUN'})] = [('31 Oct 2026', 'CHE', 2, 0, 'MUN', 'Premier League'), ('18 Apr 2026', 'CHE', 0, 1, 'MUN', 'Premier League'), ('20 Sep 2025', 'MUN', 2, 1, 'CHE', 'Premier League'), ('16 May 2025', 'CHE', 1, 0, 'MUN', 'Premier League'), ('03 Nov 2024', 'MUN', 1, 1, 'CHE', 'Premier League')]
@@ -359,7 +359,7 @@ H2H[frozenset({'LEI', 'WIG'})] = [('27 Oct 2026', 'LEI', 3, 0, 'WIG', 'League On
 H2H[frozenset({'LEY', 'CH1'})] = [('03 Dec 2023', 'CH1', 1, 0, 'LEY', 'FA Cup')]
 H2H[frozenset({'LUT', 'POR'})] = [('01 Mar 2025', 'LUT', 1, 0, 'POR', 'League Championship'), ('17 Aug 2024', 'POR', 0, 0, 'LUT', 'League Championship')]
 H2H[frozenset({'MAN', 'TOT'})] = []
-H2H[frozenset({'MI2', 'CAR'})] = []
+H2H[frozenset({'MI2', 'CAR'})] = [('06 Feb 2016', 'CAR', 0, 0, 'MI2', 'Championship'), ('26 Dec 2015', 'MI2', 2, 1, 'CAR', 'Championship'), ('25 Aug 2015', 'MI2', 2, 1, 'CAR', 'League Cup'), ('26 Aug 2008', 'CAR', 2, 1, 'MI2', 'League Cup')]
 H2H[frozenset({'NE1', 'SWA'})] = [('05 Sep 2020', 'NE1', 2, 0, 'SWA', 'Carabao Cup')]
 H2H[frozenset({'NFO', 'LIV'})] = [('29 Aug 2026', 'LIV', 2, 2, 'NFO', 'Premier League'), ('22 Feb 2026', 'NFO', 0, 1, 'LIV', 'Premier League'), ('22 Nov 2025', 'LIV', 0, 3, 'NFO', 'Premier League'), ('14 Jan 2025', 'NFO', 1, 1, 'LIV', 'Premier League'), ('14 Sep 2024', 'LIV', 0, 1, 'NFO', 'Premier League')]
 H2H[frozenset({'NOR', 'DER'})] = [('03 Nov 2026', 'DER', 0, 4, 'NOR', 'League Championship'), ('21 Apr 2026', 'NOR', 2, 1, 'DER', 'League Championship'), ('21 Oct 2025', 'DER', 1, 0, 'NOR', 'League Championship'), ('08 Feb 2025', 'NOR', 1, 1, 'DER', 'League Championship'), ('28 Sep 2024', 'DER', 2, 3, 'NOR', 'League Championship')]
@@ -422,12 +422,14 @@ def h2h_text(a, b):
     dr = len(games) - wa - wb
     pl = lambda n, w: f"{n} {w}{'' if n == 1 else 's'}"
     n = len(games)
+    if not n:
+        return "HEAD TO HEAD\n  No earlier competitive meeting found."
     lines = [f"HEAD TO HEAD (last {n} meeting{'s' if n != 1 else ''})"]
     for d, h, hg, ag, aw, c in games:
         lines.append(f"  {d}  {h} {hg}-{ag} {aw}  ({c})")
     lines.append(f"  {a} {pl(wa, 'win')} · {pl(dr, 'draw')} · {b} {pl(wb, 'win')}")
     if n < 5:
-        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} so far.")
+        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} found.")
     return "\n".join(lines)
 
 

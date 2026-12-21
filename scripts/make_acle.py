@@ -133,7 +133,7 @@ H2H = {}   # filled by the daily update for each club's next match
 # ---- update 2026-12-21 (results, tables, head to head)
 H2H[frozenset({'CAH', 'BEI'})] = [('27 Nov 2025', 'CAH', 2, 1, 'BEI', 'AFC Champions League Two'), ('18 Sep 2025', 'BEI', 2, 2, 'CAH', 'AFC Champions League Two')]
 H2H[frozenset({'DAE', 'KAS'})] = []
-H2H[frozenset({'KSW', 'BUR'})] = []
+H2H[frozenset({'KSW', 'BUR'})] = [('01 May 2012', 'KSW', 1, 0, 'BUR', 'AFC Champions League'), ('07 Mar 2012', 'BUR', 3, 2, 'KSW', 'AFC Champions League')]
 H2H[frozenset({'KYO', 'JEO'})] = []
 H2H[frozenset({'NEW', 'JDT'})] = []
 H2H[frozenset({'RAT', 'GAM'})] = [('11 Mar 2026', 'RAT', 1, 2, 'GAM', 'AFC Champions League Two'), ('04 Mar 2026', 'GAM', 1, 1, 'RAT', 'AFC Champions League Two'), ('11 Dec 2025', 'GAM', 2, 0, 'RAT', 'AFC Champions League Two'), ('02 Oct 2025', 'RAT', 0, 2, 'GAM', 'AFC Champions League Two')]
@@ -190,12 +190,14 @@ def h2h_text(a, b):
     dr = len(games) - wa - wb
     pl = lambda n, w: f"{n} {w}{'' if n == 1 else 's'}"
     n = len(games)
+    if not n:
+        return "HEAD TO HEAD\n  No earlier competitive meeting found."
     lines = [f"HEAD TO HEAD (last {n} meeting{'s' if n != 1 else ''})"]
     for d, h, hg, ag, aw, c in games:
         lines.append(f"  {d}  {h} {hg}-{ag} {aw}  ({c})")
     lines.append(f"  {a} {pl(wa, 'win')} · {pl(dr, 'draw')} · {b} {pl(wb, 'win')}")
     if n < 5:
-        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} so far.")
+        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} found.")
     return "\n".join(lines)
 
 

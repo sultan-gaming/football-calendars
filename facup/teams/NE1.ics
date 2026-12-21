@@ -12,18 +12,18 @@ X-WR-CALDESC:FA Cup fixtures with standings\, updated after each matchday
  g.github.io/football-calendars/facup/
 BEGIN:VEVENT
 UID:facup-2026-27-NE1-SWA@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART:20270109T121500Z
 DTEND:20270109T141500Z
 SUMMARY:🤍🤍 NE1 vs SWA 🤍🖤 - FAC (Round 3)
 LOCATION:Newport County
 DESCRIPTION:HEAD TO HEAD (last 1 meeting)\n  05 Sep 2020  NE1 2-0 SWA  (C
  arabao Cup)\n  NE1 1 win · 0 draws · SWA 0 wins\n  Only 1 competitive m
- eeting so far.
+ eeting found.
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-2026-27-ko0-2027-02-13@claude
-DTSTAMP:20261221T223911Z
+DTSTAMP:20261221T224145Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 TRANSP:TRANSPARENT
