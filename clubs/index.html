@@ -2,6 +2,23 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Club calendars: every competition</title>
+<meta name="description" content="Search any club and add all its matches, in every competition, to your phone&#x27;s calendar. Free, every match, kit colours, standings and head to head, updated automatically.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Football Calendars">
+<meta property="og:title" content="🔍 Find your club: every competition in one calendar">
+<meta property="og:description" content="Search any club and add all its matches, in every competition, to your phone&#x27;s calendar. Free, every match, kit colours, standings and head to head, updated automatically.">
+<meta property="og:url" content="https://sultan-gaming.github.io/football-calendars/clubs/">
+<meta property="og:image" content="https://sultan-gaming.github.io/football-calendars/img/share/clubs.png?v=1">
+<meta property="og:image:secure_url" content="https://sultan-gaming.github.io/football-calendars/img/share/clubs.png?v=1">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Club calendars: every competition calendar preview">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="🔍 Find your club: every competition in one calendar">
+<meta name="twitter:description" content="Search any club and add all its matches, in every competition, to your phone&#x27;s calendar. Free, every match, kit colours, standings and head to head, updated automatically.">
+<meta name="twitter:image" content="https://sultan-gaming.github.io/football-calendars/img/share/clubs.png?v=1">
+<meta name="theme-color" content="#0b6e4f">
 <style>
 :root{--bg:#f4f4f2;--card:#fff;--tx:#1a1a1a;--mu:#666;--bd:#e2e2de;--ac:#0b6e4f;--pre:#f1f1ee}
 @media(prefers-color-scheme:dark){:root{--bg:#121212;--card:#1e1e1e;--tx:#eee;--mu:#9a9a9a;--bd:#2c2c2c;--ac:#4cc79a;--pre:#262626}}
@@ -27,6 +44,7 @@ main{max-width:600px;margin:auto;padding:20px 14px 40px}h1{font-size:22px;margin
 <h1>🔍 Club calendars</h1>
 <p class="sub">Search a club to see all its matches in every competition. Times are shown in your phone's time zone.</p>
 <input id="q" class="srch" type="search" placeholder="Search a club, e.g. Liverpool, Juventus, Kerala Blasters" autocomplete="off" autofocus>
+<style>.shr{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0 4px}.shr button,.shr a{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:10px;margin:0;font:inherit;font-size:14px;font-weight:600;text-decoration:none;cursor:pointer;border:1px solid var(--ac,#0b6e4f);background:transparent;color:var(--ac,#0b6e4f)}.shr .wa{background:#25d366;border-color:#25d366;color:#fff}.shr-ok{font-size:13px;color:var(--mu,#666);margin:4px 0 0;display:none}</style><div class="shr" role="group" aria-label="Share this page"><button type="button" id="share">📤 Share</button><a class="wa" id="share-wa" href="https://wa.me/?text=%F0%9F%94%8D%20Find%20your%20club%20and%20add%20all%20its%20matches%20to%20your%20phone%27s%20calendar%2C%20free%20and%20always%20up%20to%20date.%20https%3A//sultan-gaming.github.io/football-calendars/clubs/" target="_blank" rel="noopener">💬 WhatsApp</a><button type="button" id="share-copy">🔗 Copy link</button></div><p class="shr-ok" id="copied">✅ Link copied</p>
 <div id="res" class="res"></div>
 <div id="club" class="hide">
   <h2 id="cname"></h2>
@@ -90,5 +108,20 @@ async function show(name) {
 }
 q.addEventListener('input', list);
 const h = decodeURIComponent(location.hash.slice(1)); if (h) show(h);
+</script>
+<script>
+(() => {
+  const D = {"title": "🔍 Find your club: every competition in one calendar", "text": "🔍 Find your club and add all its matches to your phone's calendar, free and always up to date."};
+  const link = () => location.href;
+  const msg = () => D.text + " " + link();
+  const done = () => { const c = document.getElementById("copied"); c.style.display = "block"; setTimeout(() => c.style.display = "none", 2500); };
+  const copy = async () => { try { await navigator.clipboard.writeText(link()); } catch (e) { const t = document.createElement("textarea"); t.value = link(); document.body.appendChild(t); t.select(); try { document.execCommand("copy"); } catch (e2) {} t.remove(); } done(); };
+  document.getElementById("share").addEventListener("click", async () => {
+    if (navigator.share) { try { await navigator.share({title: D.title, text: D.text, url: link()}); } catch (e) {} return; }
+    copy();
+  });
+  document.getElementById("share-copy").addEventListener("click", copy);
+  document.getElementById("share-wa").addEventListener("click", ev => { ev.preventDefault(); window.open("https://wa.me/?text=" + encodeURIComponent(msg()), "_blank", "noopener"); });
+})();
 </script>
 </body></html>

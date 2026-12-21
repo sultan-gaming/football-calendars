@@ -10,6 +10,7 @@ All data lives in this file. See docs/UPDATING.md for the after-match routine.
 import html as _h
 import json as _json
 import os
+import share as _share
 import urllib.parse as _up
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -367,6 +368,7 @@ page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AFC Champions League Elite · West {SEASON} calendar</title>
+{_share.head("aclw")}
 <style>
 :root{{--bg:#f4f4f2;--card:#fff;--tx:#1a1a1a;--mu:#666;--bd:#e2e2de;--ac:#0b5a8c;--pre:#f1f1ee}}
 @media(prefers-color-scheme:dark){{:root{{--bg:#121212;--card:#1e1e1e;--tx:#eee;--mu:#9a9a9a;--bd:#2c2c2c;--ac:#5ab2ff;--pre:#262626}}}}
@@ -408,9 +410,7 @@ table{{width:100%;border-collapse:collapse;font-size:13px}}td,th{{padding:4px 3p
 </div>
 
 <div class="box once">✅ <b>Add it once, and that's it.</b> The same link keeps working every season. Kick-off times and next season's fixtures appear automatically.</div>
-<div class="row"><button class="btn alt" id="share" type="button">📤 Share</button>
-<a class="btn alt" href="https://wa.me/?text={_up.quote(SHARE_TEXT)}">WhatsApp</a></div>
-<p class="sub" id="copied" style="display:none;margin-top:8px">✅ Link copied</p>
+{_share.bar("aclw")}
 
 <h2 id="fxh">Fixtures</h2>
 {''.join(cards)}
@@ -485,13 +485,8 @@ if (!start.length) {{ try {{ start = (localStorage.getItem('aclw_teams') || '').
 boxes.forEach(b => {{ b.checked = start.includes(b.value); b.addEventListener('change', render); }});
 document.getElementById('all').onclick = () => {{ boxes.forEach(b => b.checked = false); render(); }};
 render();
-document.getElementById('share').addEventListener('click', async () => {{
-  const url = location.href;
-  if (navigator.share) {{ try {{ await navigator.share({{title: 'AFC Champions League Elite · West Calendar', text: 'AFC Champions League Elite · West calendar for your phone', url}}); }} catch (e) {{}} return; }}
-  try {{ await navigator.clipboard.writeText(url); }} catch (e) {{}}
-  const c = document.getElementById('copied'); c.style.display = 'block'; setTimeout(() => c.style.display = 'none', 2500);
-}});
 </script>
+{_share.script("aclw")}
 </body></html>"""
 write("index.html", page)
 print(f"{len(ALL)} matches ({len(FIX)} timed, {len(FIX_TBC)} TBC); wrote aclw/aclw.ics, {len(CLUBS)} team feeds, index.html")

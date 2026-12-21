@@ -50,3 +50,19 @@ Every day:
 4. Head to head for every club's next match (same as the leagues).
 Known upcoming: Concacaf Champions Cup draw on 21 Dec 2026 (Round One 2–25 Feb); MLS Cup winner and one Caribbean club still to be added.
 Coppa Italia round of 16 already played before this page existed: Inter 1-0 Genoa; Como v Cremonese and Juventus v Sassuolo (1–3 Dec) — add those results.
+
+## Share button and link previews
+
+Every page (home, clubs and each competition) uses the same share buttons and link
+preview from `scripts/share.py`:
+
+- `share.head(slug)` adds the Open Graph tags, so a link pasted in WhatsApp, iMessage,
+  Telegram, X or Facebook shows the page title, a short description and a picture.
+- `share.bar(slug)` and `share.script(slug)` add **📤 Share** (the phone's share sheet),
+  **💬 WhatsApp** and **🔗 Copy link**. The shared link keeps the clubs ticked on the page.
+- Preview pictures are `img/share/<slug>.png` (1200×630). Redraw them with
+  `python3 scripts/share.py`, then bump `IMG_VERSION` in that file and rebuild the pages so
+  apps fetch the new picture. WhatsApp caches a link's preview, so changes can take a while.
+- A new competition needs one line in `PAGES` in `scripts/share.py`, then the three calls
+  in its generator (copy any existing `make_<comp>.py`).
+- The root `index.html` is edited by hand; its share tags were inserted with the same helpers.

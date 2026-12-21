@@ -3,6 +3,7 @@ Premier League and Champions League, with subscribe buttons per competition.
 Fixtures are read live from each competition's team feed, so this page never goes stale.
 Rebuild only when clubs change (new season): run from the football-calendars repo."""
 import html, json, os, runpy, io, contextlib
+import share as _share
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = HERE  # everything lives in football-calendars
@@ -43,6 +44,7 @@ page = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Club calendars: every competition</title>
+""" + _share.head("clubs") + """
 <style>
 :root{--bg:#f4f4f2;--card:#fff;--tx:#1a1a1a;--mu:#666;--bd:#e2e2de;--ac:#0b6e4f;--pre:#f1f1ee}
 @media(prefers-color-scheme:dark){:root{--bg:#121212;--card:#1e1e1e;--tx:#eee;--mu:#9a9a9a;--bd:#2c2c2c;--ac:#4cc79a;--pre:#262626}}
@@ -68,6 +70,7 @@ main{max-width:600px;margin:auto;padding:20px 14px 40px}h1{font-size:22px;margin
 <h1>🔍 Club calendars</h1>
 <p class="sub">Search a club to see all its matches in every competition. Times are shown in your phone's time zone.</p>
 <input id="q" class="srch" type="search" placeholder="Search a club, e.g. Liverpool, Juventus, Kerala Blasters" autocomplete="off" autofocus>
+""" + _share.bar("clubs") + """
 <div id="res" class="res"></div>
 <div id="club" class="hide">
   <h2 id="cname"></h2>
@@ -132,6 +135,7 @@ async function show(name) {
 q.addEventListener('input', list);
 const h = decodeURIComponent(location.hash.slice(1)); if (h) show(h);
 </script>
+""" + _share.script("clubs") + """
 </body></html>"""
 with open(os.path.join(HERE, "clubs", "index.html"), "w", encoding="utf-8") as f:
     f.write(page)

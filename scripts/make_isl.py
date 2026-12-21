@@ -410,6 +410,7 @@ def build_ics(name, team=None):
 
 
 import os
+import share as _share
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "isl")
 
 
@@ -498,6 +499,7 @@ page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ISL 2026-27 calendar</title>
+{_share.head("isl")}
 <style>
 :root{{--bg:#f4f4f2;--card:#fff;--tx:#1a1a1a;--mu:#666;--bd:#e2e2de;--ac:#0b6e4f;--pre:#f1f1ee}}
 @media(prefers-color-scheme:dark){{:root{{--bg:#121212;--card:#1e1e1e;--tx:#eee;--mu:#9a9a9a;--bd:#2c2c2c;--ac:#4cc79a;--pre:#262626}}}}
@@ -545,9 +547,7 @@ footer{{color:var(--mu);font-size:12px;margin-top:28px}}
 <div class="btns" style="margin-top:10px"><button class="btn alt" type="button" id="all">Show all matches</button></div>
 <div id="subs"></div>
 </div>
-<div class="btns"><button class="btn alt" id="share" type="button">📤 Share</button>
-<a class="btn alt" href="https://wa.me/?text={SHARE_TEXT_URL}">WhatsApp</a></div>
-<p class="sub" id="copied" style="display:none;margin-top:8px">✅ Link copied</p>
+{_share.bar("isl")}
 <div class="once">✅ <b>Add it once, and that's it.</b> The same link keeps working every season. Next year's fixtures appear automatically.</div>
 <details class="why"><summary>💡 Why use it</summary><ul>
 <li>🆓 <b>Free:</b> no app, no ads, no sign-up</li>
@@ -633,15 +633,8 @@ if (!start.length) {{ try {{ start = (localStorage.getItem('isl_teams') || '').s
 boxes.forEach(b => {{ b.checked = start.includes(b.value); b.addEventListener('change', render); }});
 document.getElementById('all').onclick = () => {{ boxes.forEach(b => b.checked = false); render(); }};
 render();
-document.getElementById("share").addEventListener("click", async () => {{
-  const data = {{title: "ISL Calendar", text: {SHARE_TEXT_JS}, url: "{SHARE_PAGE}"}};
-  data.url = location.href;
-  if (navigator.share) {{ try {{ await navigator.share(data); }} catch (e) {{}} return; }}
-  try {{ await navigator.clipboard.writeText(location.href); }} catch (e) {{}}
-  const c = document.getElementById("copied"); c.style.display = "block";
-  setTimeout(() => c.style.display = "none", 2500);
-}});
 </script>
+{_share.script("isl")}
 </body></html>"""
 with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
     f.write(page)
