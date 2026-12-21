@@ -231,23 +231,23 @@ H2H = {}   # filled by the daily update for each club's next match
 
 
 # ---- update 2026-12-21 (results, tables, head to head)
-H2H[frozenset({'AEK', 'ROM'})] = []
+H2H[frozenset({'AEK', 'ROM'})] = [('12 Nov 2002', 'ROM', 1, 1, 'AEK', 'UEFA Champions League'), ('25 Sep 2002', 'AEK', 0, 0, 'ROM', 'UEFA Champions League')]
 H2H[frozenset({'AVL', 'BVB'})] = []
 H2H[frozenset({'BET', 'ARS'})] = []
 H2H[frozenset({'BOD', 'ATM'})] = [('28 Jan 2026', 'ATM', 1, 2, 'BOD', 'UEFA Champions League')]
 H2H[frozenset({'COM', 'PSG'})] = []
 H2H[frozenset({'FEN', 'VIL'})] = []
 H2H[frozenset({'GAL', 'FEY'})] = []
-H2H[frozenset({'INT', 'LIV'})] = [('09 Dec 2025', 'INT', 0, 1, 'LIV', 'UEFA Champions League'), ('08 Mar 2022', 'LIV', 0, 1, 'INT', 'UEFA Champions League'), ('16 Feb 2022', 'INT', 0, 2, 'LIV', 'UEFA Champions League')]
+H2H[frozenset({'INT', 'LIV'})] = [('09 Dec 2025', 'INT', 0, 1, 'LIV', 'UEFA Champions League'), ('08 Mar 2022', 'LIV', 0, 1, 'INT', 'UEFA Champions League'), ('16 Feb 2022', 'INT', 0, 2, 'LIV', 'UEFA Champions League'), ('11 Mar 2008', 'INT', 0, 1, 'LIV', 'UEFA Champions League'), ('19 Feb 2008', 'LIV', 2, 0, 'INT', 'UEFA Champions League')]
 H2H[frozenset({'LIL', 'SLO'})] = [('09 Nov 2023', 'SLO', 1, 1, 'LIL', 'UEFA Conference League'), ('26 Oct 2023', 'LIL', 2, 1, 'SLO', 'UEFA Conference League')]
-H2H[frozenset({'MUN', 'BAY'})] = [('12 Dec 2023', 'MUN', 0, 1, 'BAY', 'UEFA Champions League'), ('20 Sep 2023', 'BAY', 4, 3, 'MUN', 'UEFA Champions League')]
+H2H[frozenset({'MUN', 'BAY'})] = [('12 Dec 2023', 'MUN', 0, 1, 'BAY', 'UEFA Champions League'), ('20 Sep 2023', 'BAY', 4, 3, 'MUN', 'UEFA Champions League'), ('09 Apr 2014', 'BAY', 3, 1, 'MUN', 'UEFA Champions League'), ('01 Apr 2014', 'MUN', 1, 1, 'BAY', 'UEFA Champions League'), ('07 Apr 2010', 'MUN', 3, 2, 'BAY', 'UEFA Champions League')]
 H2H[frozenset({'POR', 'SLA'})] = []
 H2H[frozenset({'RBL', 'SHK'})] = [('02 Nov 2022', 'SHK', 0, 4, 'RBL', 'UEFA Champions League'), ('06 Sep 2022', 'RBL', 1, 4, 'SHK', 'UEFA Champions League')]
 H2H[frozenset({'RCL', 'MCI'})] = []
 H2H[frozenset({'RMA', 'LAS'})] = []
 H2H[frozenset({'SAB', 'NAP'})] = []
-H2H[frozenset({'SPO', 'BAR'})] = []
-H2H[frozenset({'VFB', 'BRU'})] = []
+H2H[frozenset({'SPO', 'BAR'})] = [('05 Dec 2017', 'BAR', 2, 0, 'SPO', 'UEFA Champions League'), ('27 Sep 2017', 'SPO', 0, 1, 'BAR', 'UEFA Champions League'), ('26 Nov 2008', 'SPO', 2, 5, 'BAR', 'UEFA Champions League'), ('16 Sep 2008', 'BAR', 3, 1, 'SPO', 'UEFA Champions League'), ('04 Nov 1986', 'SPO', 2, 1, 'BAR', 'UEFA Cup')]
+H2H[frozenset({'VFB', 'BRU'})] = [('12 Dec 2002', 'VFB', 1, 0, 'BRU', 'UEFA Cup'), ('28 Nov 2002', 'BRU', 1, 2, 'VFB', 'UEFA Cup'), ('03 Nov 1998', 'BRU', 3, 2, 'VFB', 'UEFA Cup, after extra time'), ('20 Oct 1998', 'VFB', 1, 1, 'BRU', 'UEFA Cup')]
 H2H[frozenset({'VIK', 'PSV'})] = []
 
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
@@ -294,6 +294,8 @@ def h2h_text(a, b):
     games = H2H.get(frozenset({a, b}))
     if games is None:
         return ""
+    if not games:
+        return "HEAD TO HEAD\n  No earlier competitive meeting found."
     games = games[:5]
     wa = sum(1 for _, h, hg, ag, aw, _c in games if (h == a and hg > ag) or (aw == a and ag > hg))
     wb = sum(1 for _, h, hg, ag, aw, _c in games if (h == b and hg > ag) or (aw == b and ag > hg))
@@ -305,7 +307,7 @@ def h2h_text(a, b):
         lines.append(f"  {d}  {h} {hg}-{ag} {aw}  ({c})")
     lines.append(f"  {a} {pl(wa, 'win')} · {pl(dr, 'draw')} · {b} {pl(wb, 'win')}")
     if n < 5:
-        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} so far.")
+        lines.append(f"  Only {n} competitive meeting{'s' if n != 1 else ''} found.")
     return "\n".join(lines)
 
 
