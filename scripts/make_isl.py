@@ -1,7 +1,7 @@
 """Build ISL fixtures .ics with a 2-team standings table in each event."""
 from datetime import datetime, timedelta, timezone
 
-AS_OF = "20 Dec 2026, after OFC 0-0 KBFC (MCFC v IKFC to play)"
+AS_OF = "20 Dec 2026, after OFC 0-0 KBFC (MCFC v IKFC on 21 Dec)"
 
 # Pos, P, W, D, L, GD, Pts  (official ISL standings)
 TABLE = {
@@ -54,7 +54,6 @@ FIX = [
     ("2026-12-20", "11:30", "SCD", "CHB", 11, "JLN Stadium, New Delhi"),
     ("2026-12-20", "14:00", "OFC", "KBFC", 11, "Kalinga Stadium, Bhubaneswar"),
     ("2026-12-21", "14:00", "MCFC", "IKFC", 11, "Mumbai Football Arena, Mumbai"),
-    # EBFC v NEUFC (12, VYBK Kolkata), planned 21 Dec 14:00 UTC, was POSTPONED; add it back when the ISL sets a new date.
     ("2026-12-22", "11:30", "BFC", "PFC", 12, "Sree Kanteerava Stadium, Bengaluru"),
     ("2026-12-22", "14:00", "FCG", "MBSG", 12, "Fatorda Stadium, Goa"),
     ("2027-01-03", "11:30", "EBFC", "OFC", 12, "VYBK (Salt Lake), Kolkata"),
@@ -66,6 +65,7 @@ FIX = [
     # Phase 1 (rest)
     ('2027-01-10', '11:30', 'MBSG', 'KBFC', 13, 'VYBK (Salt Lake), Kolkata'),
     ('2027-01-10', '14:00', 'SCD', 'PFC', 13, 'JLN Stadium, New Delhi'),
+    ('2027-01-12', '11:30', 'EBFC', 'NEUFC', 12, 'VYBK (Salt Lake), Kolkata'),  # postponed from 21 Dec 2026
     ('2027-01-12', '14:00', 'MCFC', 'OFC', 13, 'Mumbai Football Arena, Mumbai'),
     ('2027-01-15', '11:30', 'PFC', 'FCG', 14, 'JLN Stadium, New Delhi'),
     ('2027-01-15', '14:00', 'OFC', 'CHB', 14, 'Kalinga Stadium, Bhubaneswar'),
@@ -146,6 +146,13 @@ FIX = [
     ('2027-04-11', '11:30', 'SCD', 'IKFC', 26, 'JLN Stadium, New Delhi'),
     ('2027-04-11', '14:00', 'CHB', 'KBFC', 26, 'Fatorda Stadium, Goa'),
     ('2027-04-15', '14:00', 'SCD', 'OFC', 26, 'JLN Stadium, New Delhi'),
+    # Final round (match no. 151-156): ISL says kick-off times to be confirmed; times from ESPN
+    ('2027-04-17', '14:00', 'EBFC', 'MCFC', 27, 'VYBK (Salt Lake), Kolkata'),
+    ('2027-04-17', '14:00', 'KBFC', 'NEUFC', 27, 'JLN Stadium, Kochi'),
+    ('2027-04-17', '14:00', 'OFC', 'MBSG', 27, 'Kalinga Stadium, Bhubaneswar'),
+    ('2027-04-18', '14:00', 'FCG', 'PFC', 27, 'Bambolim Stadium, Goa'),
+    ('2027-04-18', '14:00', 'IKFC', 'CFC', 27, 'Shiv Chhatrapati Sports Complex, Pune'),
+    ('2027-04-18', '14:00', 'SCD', 'BFC', 27, 'JLN Stadium, New Delhi'),
 ]
 
 
