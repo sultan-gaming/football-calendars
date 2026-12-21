@@ -20,7 +20,7 @@ import urllib.parse as _up
 
 BASE = "https://sultan-gaming.github.io/football-calendars"
 SITE_NAME = "Football Calendars"
-IMG_VERSION = "2"   # bump after redrawing images so apps fetch the new picture
+IMG_VERSION = "3"   # bump after redrawing images so apps fetch the new picture
 
 FEATURES = "every match, kit colours, standings and head to head, updated automatically"
 
@@ -63,7 +63,7 @@ def image(slug):
 def title(slug):
     short, full, emoji, _, _ = PAGES[slug]
     if slug == "home":
-        return "⚽ Football Calendars: every league and cup on your phone"
+        return "⚽ Football Calendars: your club's matches, on your phone"
     if slug == "clubs":
         return "🔍 Find your club: every competition in one calendar"
     return f"{emoji} {full} {SEASON} calendar for your phone"
@@ -71,19 +71,23 @@ def title(slug):
 
 def description(slug):
     if slug == "home":
-        return ("All leagues and cups in one place: " + ALL_COMPS + ". Tick your club, add it once. Free: " + FEATURES + ".")
+        return (ALL_COMPS + ". Every fixture, kit colours, live tables, head to head and match reports. Free, no app.")
     if slug == "clubs":
         return "Search any club and add all its matches, in every competition, to your phone's calendar. Free, " + FEATURES + "."
     short = PAGES[slug][0]
     return f"Tick your club and add every {short} match to your phone's calendar. Free: {FEATURES}."
 
 
-ALL_COMPS = ("ISL, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Saudi Pro League, "
-             "Champions League, Europa League, Conference League, AFC Champions League Elite, "
-             "Concacaf Champions Cup, FA Cup, Copa del Rey, Coppa Italia, DFB-Pokal, Coupe de France, "
-             "King's Cup and Saudi Super Cup")
-COMMON_TEXT = ("⚽ Free football calendars for your phone, all leagues and cups in one place: " + ALL_COMPS +
-               ". Pick your club, add it once and every match, kit colours, table and head to head appear automatically 👉")
+TOP_COMPS = "Premier League, LaLiga, Champions League, Serie A, Bundesliga, ISL"
+ALL_COMPS = TOP_COMPS + ", Ligue 1, Saudi Pro League, Europa League, FA Cup and more"
+COMMON_TEXT = ("⚽ *Football Calendars*: your club's matches on your phone, free.\n"
+               + ALL_COMPS + ".\n\n"
+               "📅 Every fixture in your own calendar\n"
+               "🎨 Kit-colour titles for every club\n"
+               "📊 Live tables & head to head\n"
+               "📝 Match reports after every game\n"
+               "🔄 Updates itself when kick-offs change\n\n"
+               "Pick your club and add it once 👉")
 
 
 def share_text(slug):
@@ -246,50 +250,30 @@ def _draw_images(out_dir):
         d.rounded_rectangle((x - 4, 548, x + tw + 36, 594), 23, fill=(0, 0, 0, 90))
         d.text((x + 16, 571), u, font=f_url, fill="white", anchor="lm")
         if slug == "home":
-            img = _home_image(img.size, base, dark, emoji_img, FONT, FONT_M)
+            continue  # drawn by _render_home from share_home.html
         img.save(os.path.join(out_dir, f"{slug}.png"))
         print("wrote", slug)
 
 
-def _home_image(size, base, dark, emoji_img, FONT, FONT_M):
-    """Common preview: every league and cup on one picture."""
-    from PIL import Image, ImageDraw, ImageFont
-    W, H = size
-    img = Image.new("RGB", (W, H), base)
-    px = ImageDraw.Draw(img)
-    for y in range(H):
-        t = y / H
-        px.line([(0, y), (W, y)], fill=tuple(int(base[i] * (1 - t) + dark[i] * t) for i in range(3)))
-    d = ImageDraw.Draw(img, "RGBA")
-    d.rectangle((0, 0, W - 1, H - 1), outline=(255, 255, 255, 60), width=4)
-    ball = emoji_img("⚽", 64)
-    img.paste(ball, (50, 34), ball)
-    d.text((132, 38), "Football Calendars", font=ImageFont.truetype(FONT, 54), fill="white")
-    d.text((52, 112), "Every league & cup on your phone · free · updates automatically",
-           font=ImageFont.truetype(FONT_M, 28), fill=(255, 255, 255, 225))
-    comps = [k for k in PAGES if k not in ("home", "clubs")]
-    cols, gx, gy, cw, chh, gap = 4, 44, 172, 270, 70, 10
-    f = ImageFont.truetype(FONT, 21)
-    for i, k in enumerate(comps):
-        short, _, emoji, colour, _ = PAGES[k]
-        x0 = gx + (i % cols) * (cw + gap)
-        y0 = gy + (i // cols) * (chh + gap)
-        d.rounded_rectangle((x0, y0, x0 + cw, y0 + chh), 16, fill=(255, 255, 255, 240))
-        d.rounded_rectangle((x0, y0, x0 + 10, y0 + chh), 5, fill=colour)
-        e = emoji_img(emoji, 34)
-        img.paste(e, (x0 + 20, y0 + (chh - e.height) // 2), e)
-        name = {"concacaf": "Concacaf CC", "uecl": "Conference Lg"}.get(k, short)
-        while d.textlength(name, font=f) > cw - 72 and len(name) > 4:
-            name = name[:-2] + "…"
-        d.text((x0 + 62, y0 + chh / 2), name, font=f, fill=(26, 26, 26), anchor="lm")
-    fu = ImageFont.truetype(FONT_M, 24)
-    u = "sultan-gaming.github.io/football-calendars"
-    tw = d.textlength(u, font=fu)
-    d.rounded_rectangle((W / 2 - tw / 2 - 20, H - 38, W / 2 + tw / 2 + 20, H - 2), 18, fill=(0, 0, 0, 0))
-    d.text((W / 2, H - 22), u, font=fu, fill="white", anchor="mm")
-    return img
+
+def _render_home(root):
+    """home.png is drawn from scripts/share_home.html with headless Chrome."""
+    import shutil, subprocess
+    chrome = next((c for c in ("google-chrome", "chromium", "chromium-browser") if shutil.which(c)), None)
+    if not chrome:
+        print("Chrome not found: kept the existing img/share/home.png")
+        return
+    out = os.path.join(root, "img", "share", "home.png")
+    subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+                    "--force-device-scale-factor=1", "--window-size=1200,630", f"--screenshot={out}",
+                    "file://" + os.path.join(root, "scripts", "share_home.html")],
+                   check=True, capture_output=True)
+    print("wrote home (from share_home.html)")
 
 
 if __name__ == "__main__":
+    import sys
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    _draw_images(os.path.join(root, "img", "share"))
+    if "--home" not in sys.argv:
+        _draw_images(os.path.join(root, "img", "share"))
+    _render_home(root)
