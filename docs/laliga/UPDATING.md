@@ -19,7 +19,7 @@ Every club's next match must have head to head. For each one that has no H2H ent
 - When LaLiga confirms a matchday's times, move those matches from TBC_RAW/FIX_TBC into FIX
   with the exact date and UTC time (FIX entries override TBC_RAW automatically).
 - Postponed / rescheduled matches: change their date/time in FIX.
-- Missing fixtures (Matchday 23 currently lists 8 of 10): add them when published.
+- Matchday 23 lists 8 of 10 on purpose: Barcelona v Atlético and Real Sociedad v Real Madrid were already played on 2 Dec 2026.
 - New season: start a fresh season in the same files (keep file names and links),
   reset TABLE, update CLUBS/COLOUR/CITY for promoted clubs, and change SEASON.
 
