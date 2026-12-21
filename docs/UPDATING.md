@@ -68,6 +68,10 @@ preview from `scripts/share.py`:
 - Preview pictures are `img/share/<slug>.png` (1200×630). Redraw them with
   `python3 scripts/share.py`, then bump `IMG_VERSION` in that file and rebuild the pages so
   apps fetch the new picture. WhatsApp caches a link's preview, so changes can take a while.
+- Competition logos: `img/logos/<slug>.svg`. Every generator passes its finished page through
+  `share.finish(page, slug)`, which puts the logo in the title and tab bar and ends the footer with
+  the common line "Unofficial fan site, not affiliated with any league or club. Logos and names
+  belong to their owners." A new competition also needs its slug in `share.LOGO_SLUGS` and a logo file.
 - A new competition needs one line in `PAGES` in `scripts/share.py`, then the three calls
   in its generator (copy any existing `make_<comp>.py`).
 - The root `index.html` is edited by hand; its share tags were inserted with the same helpers.
