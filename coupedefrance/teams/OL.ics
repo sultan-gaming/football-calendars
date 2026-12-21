@@ -12,26 +12,42 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-OL-ASN@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T134500Z
+DTEND:20261220T154500Z
 SUMMARY:🤍❤️ OL vs ASN ❤️🤍 - CDF (R64)
 LOCATION:Groupama Stadium\, Lyon
+DESCRIPTION:FT: OL 2-2 (4-1 pens) ASN  (HT 2-1)\n\nGOALS\n  13'  ASN   En
+ zo Tacafred\n  25'  OL    Ruben Kluivert\n45+1'  OL    Keito Nakamura\n90
+ +2'  ASN   Lucas Schnepp\n\nCARDS\n  42'  ASN   Nordine Kandil - Yellow\n
+   43'  OL    Khalis Merah - Yellow\n  43'  OL    Kail Boudache - Yellow\n
+   44'  OL    Noah Nartey - Yellow\n  49'  ASN   El Hadary Raheriniaina - 
+ Yellow\n  73'  OL    Zachary Athekame - Yellow\n  84'  OL    Rémi Himber
+ t - Yellow\n\nSUBSTITUTIONS\n  45'  ASN   Ilyes Housni on\, Nordine Kandi
+ l off\n  45'  ASN   Chafik El Hansar on\, Mamadou Fofana off\n  69'  OL  
+   Rémi Himbert on\, Noah Nartey off\n  76'  ASN   Sidi Cissé on\, Nicho
+ las Saint-Ruf off\n  82'  OL    Julien Duranville on\, Kail Boudache off\
+ n  82'  OL    Steeve Kango on\, Zachary Athekame off\n  82'  ASN   Issam 
+ Bouaoune on\, Zakaria Fdaouch off\n  86'  ASN   Lucas Schnepp on\, Walid 
+ Bouabdelli off\n\nSTATS               OL   ASN\nPossession %        58   
+  42\nShots               11    23\nOn target            4     7\nCorners 
+              5     6\nFouls               14    14\nSaves                
+ 4     2
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-END-OL@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:🤍🤍 END vs OL 🤍❤️ - CDF (R32)
+LOCATION:Endoume
+DESCRIPTION:HEAD TO HEAD (last 0 meetings)\n  END 0 wins · 0 draws · OL
+  0 wins\n  Only 0 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +56,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +66,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +76,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

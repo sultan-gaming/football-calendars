@@ -12,27 +12,42 @@ X-WR-CALDESC:Coppa Italia fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/coppaitalia/
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-BOL-PAL@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:❤️💙 BOL vs PAL 🩷🖤 - CI (R16)
 LOCATION:Stadio Dall'Ara\, Bologna
+DESCRIPTION:FT: BOL 1-1 (2-1 pens) PAL  (HT 1-0)\n\nGOALS\n  35'  BOL   S
+ amuel Mbangula (assist: Federico Bernardeschi)\n  62'  PAL   Alessandro G
+ abrielloni (assist: Claudio Gomes)\n\nCARDS\n  40'  BOL   Roberto Piccoli
+  - Yellow\n45+1'  PAL   Pietro Ceccaroni - Yellow\n  81'  BOL   Nicolò C
+ ambiaghi - Yellow\n90+1'  BOL   Matteo Darmian - Yellow\n\nSUBSTITUTIONS\
+ n  64'  BOL   Jens Odgaard on\, Roberto Piccoli off\n  64'  BOL   Riccard
+ o Orsolini on\, Federico Bernardeschi off\n  66'  PAL   Tommaso Augello o
+ n\, Andrea Bozzolan off\n  66'  PAL   Dominic Vavassori on\, Federico Bar
+ ba off\n  71'  PAL   Filippo Ranocchia on\, Hernani off\n  76'  BOL   Ous
+ sama El Azzouzi on\, Nikola Moro off\n  76'  BOL   Nicolò Cambiaghi on\,
+  Arthur Theate off\n  81'  PAL   Giangiacomo Magnani on\, Claudio Gomes o
+ ff\n  81'  PAL   Joel Pohjanpalo on\, Alessandro Gabrielloni off\n  84'  
+ BOL   Artem Dovbyk on\, Jens Odgaard off\n\nSTATS              BOL   PAL\
+ nPossession %        47    53\nShots               15    15\nOn target   
+          5     6\nCorners              1     3\nFouls               14   
+  13\nSaves                5     5
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-ko0-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
-SUMMARY:🇮🇹 CI Quarter-finals (3–10 Feb · Inter v Bologna/Palermo
- \, Milan/Monza v Como/Cremonese\, Roma/Verona v Juventus/Sassuolo\, Atala
- nta/Udinese v Napoli/Fiorentina)
+SUMMARY:🇮🇹 CI Quarter-finals (3–10 Feb · Milan/Monza v Cremonese
+ \, Roma/Verona v Juventus\, Atalanta/Udinese v Fiorentina)
 DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-ko1-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -42,7 +57,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-ko2-2027-03-24@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 TRANSP:TRANSPARENT
@@ -52,7 +67,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-ko3-2027-05-19@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 TRANSP:TRANSPARENT

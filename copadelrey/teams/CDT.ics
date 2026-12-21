@@ -12,25 +12,45 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-AND-CDT@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261217T180000Z
 DTEND:20261217T200000Z
 SUMMARY:💙💛 AND vs CDT 💙🤍 - CDR (R32)
 LOCATION:FC Andorra
+DESCRIPTION:FT: AND 1-1 (1-3 pens) CDT  (HT 1-0)\n\nGOALS\n  10'  AND   J
+ ulian Rijkhoff (assist: Jordi Cano)\n  51'  CDT   Christian Gomis (assist
+ : Roko Jureskin)\n\nCARDS\n  22'  CDT   Jorge Moreno - Yellow\n  42'  AND
+    Sergio Molina - Yellow\n  56'  CDT   David Rodríguez Ramos - Yellow\n
+   65'  AND   Randy Schneider - Yellow\n  72'  CDT   Fabricio - Yellow\n  
+ 80'  AND   Stefan Golubović - Yellow\n  88'  CDT   Enric Gallego - Yello
+ w\n90+2'  AND   Lautaro Spatz - Yellow\n 111'  CDT   Christian Gomis - Ye
+ llow\n\nSUBSTITUTIONS\n  45'  CDT   Enric Gallego on\, Jorge Moreno off\n
+   45'  CDT   Juanjo on\, Noel López off\n  45'  CDT   Christian Gomis on
+ \, Martin Pecar off\n  63'  CDT   Iván Chapela on\, Jesús Álvarez off\
+ n  69'  AND   Stefan Golubović on\, Jordi Cano off\n  69'  AND   Enes Sa
+ li on\, Julian Rijkhoff off\n  78'  AND   Marc Domenech on\, Randy Schnei
+ der off\n  79'  AND   Diego Diaz on\, Álex Calvo off\n  83'  AND   Thoma
+ s Carrique on\, Andoni López off\n  86'  CDT   Baba Diocou on\, Sergio F
+ ernández off\n 100'  AND   Tiago Olmedo Vila on\, Sergio Molina off\n 10
+ 9'  CDT   Mauro Pittón on\, Fabricio off\n\nSTATS              AND   CDT
+ \nPossession %        63    37\nShots               26     9\nOn target  
+           8     2\nCorners             10     4\nFouls               16  
+   18\nSaves                1     6
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+UID:copadelrey-2026-27-CDT-SEV@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:💙🤍 CDT vs SEV 🤍🤍 - CDR (R16)
+LOCATION:CD Tenerife
+DESCRIPTION:HEAD TO HEAD (last 0 meetings)\n  CDT 0 wins · 0 draws · SE
+ V 0 wins\n  Only 0 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

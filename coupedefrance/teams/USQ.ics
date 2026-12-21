@@ -12,26 +12,30 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-THA-USQ@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
 SUMMARY:🤍🤍 THA vs USQ 🤍🤍 - CDF (R64)
 LOCATION:Thaon
+DESCRIPTION:FT: THA 2-1 USQ  (HT 0-1)\n\nGOALS\n   2'  USQ   Djibril Sarr
+ \n  53'  THA   Thibaut Barbason\n  62'  THA   Matt Condi\n\nCARDS\n  23' 
+  USQ   Billal El Kaddouri - Yellow\n  37'  THA   Diego Alves - Yellow\n  
+ 37'  USQ   Gabin Capuano - Yellow\n  37'  USQ   Mathys Jean-Marie - Red\n
+   46'  THA   Alexandre Leroy - Yellow\n90+1'  THA   Théo Florentin - Yel
+ low\n90+1'  USQ   Youssef Gazzaoui - Yellow\n\nSUBSTITUTIONS\n  29'  USQ 
+   Samuel Ruiz on\, Billal El Kaddouri off\n  45'  THA   Pierre-Ange Omomb
+ é Epoyo on\, Tom Condi off\n  73'  USQ   Djibi Seck on\, Ricardo Coutinh
+ o Da Silva off\n  77'  THA   Antoine Claudot on\, Marouane Fatmi off\n  8
+ 2'  USQ   Warren Tchimbembé on\, Djibril Sarr off\n  83'  USQ   Youssef 
+ Gazzaoui on\, Marius Ros off\n  89'  THA   Théo Florentin on\, Thibaut B
+ arbason off\n90+3'  THA   Baptiste Sadak on\, Loris Petitpain off\n\nSTAT
+ S              THA   USQ\nPossession %        50    50\nShots            
+    10    11\nOn target            4     2\nCorners              5     3\n
+ Fouls               20    15\nSaves                1     2
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +44,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +54,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +64,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

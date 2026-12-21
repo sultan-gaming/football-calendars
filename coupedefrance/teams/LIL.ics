@@ -12,26 +12,43 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-VA1-LIL@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T134500Z
+DTEND:20261220T154500Z
 SUMMARY:🤍🤍 VA1 vs LIL ❤️💙 - CDF (R64)
 LOCATION:Valenciennes FC
+DESCRIPTION:FT: VA1 1-3 LIL  (HT 0-1)\n\nGOALS\n   6'  LIL   Olivier Giro
+ ud\n  52'  LIL   Olivier Giroud (pen)\n  62'  VA1   Thibault Maréchal\n9
+ 0+6'  LIL   Ayase Ueda\n\nCARDS\n  60'  LIL   Isaac Cossier - Yellow\n\nS
+ UBSTITUTIONS\n  69'  VA1   Assue Rayane Jean Christophe Ekra on\, Zaid Am
+ ir off\n  69'  LIL   Nabil Bentaleb on\, Benjamin André off\n  69'  VA1 
+   Luka Boiteau on\, Mabrouk Rouai off\n  70'  LIL   Dilane Bakwa on\, Eth
+ an Mbappé off\n  70'  LIL   Ayase Ueda on\, Olivier Giroud off\n  70'  L
+ IL   Basar Önal on\, Gaetan Perrin off\n  81'  VA1   Derrick Abu on\, Vi
+ ncent Marcel off\n  81'  VA1   Junior Ndiaye on\, Célestin Emmanuel Nyem
+ b off\n  82'  LIL   Osame Sahraoui on\, Hákon Haraldsson off\n  90'  VA1
+    Charles Abi on\, Samir Belloumou off\n\nSTATS              VA1   LIL\n
+ Possession %        38    62\nShots               11    15\nOn target    
+         2     7\nCorners              4     3\nFouls               10    
+  9\nSaves                4     1
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-LIL-TRO@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:❤️💙 LIL vs TRO 💙🤍 - CDF (R32)
+LOCATION:Stade Pierre-Mauroy\, Lille
+DESCRIPTION:HEAD TO HEAD (last 5 meetings)\n  13 Sep 2026  LIL 2-0 TRO  (
+ French Ligue 1)\n  03 Jun 2023  TRO 1-1 LIL  (French Ligue 1)\n  15 Jan 2
+ 023  LIL 5-1 TRO  (French Ligue 1)\n  08 Jan 2023  LIL 2-0 TRO  (Coupe de
+  France)\n  01 May 2022  TRO 3-0 LIL  (French Ligue 1)\n  LIL 3 wins · 1
+  draw · TRO 1 win
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +57,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +67,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +77,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

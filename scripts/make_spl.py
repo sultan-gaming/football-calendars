@@ -84,26 +84,26 @@ COLOUR = {
 
 # ---------------------------------------------------------------- standings
 # code: (pos, P, W, D, L, GD, Pts)   official Saudi Pro League table
-AS_OF = "14 Dec 2026, after Matchday 15"
+AS_OF = "18 Dec 2026, after TAA 2-0 FAI (RIY v HIL, ITT v SHB to play)"
 TABLE = {
-    "HIL": (1, 14, 12, 1, 1, 28, 37),
-    "NSR": (2, 15, 12, 1, 2, 18, 37),
-    "QAD": (3, 15, 11, 1, 3, 22, 34),
-    "AHL": (4, 15, 10, 1, 4, 14, 31),
-    "ITT": (5, 14, 8, 5, 1, 11, 29),
-    "NEO": (6, 15, 7, 2, 6, 5, 23),
-    "ETT": (7, 15, 6, 4, 5, -1, 22),
-    "KHO": (8, 15, 5, 5, 5, -6, 20),
-    "SHB": (9, 14, 5, 5, 4, 6, 20),
-    "DIR": (10, 15, 4, 5, 6, -6, 17),
-    "KHA": (11, 15, 3, 7, 5, -8, 16),
-    "FAY": (12, 15, 3, 6, 6, -4, 15),
-    "FAI": (13, 15, 3, 5, 7, -10, 14),
-    "HAZ": (14, 15, 3, 4, 8, -4, 13),
-    "RIY": (15, 14, 3, 4, 7, -19, 13),
-    "TAA": (16, 15, 1, 6, 8, -15, 9),
-    "FAT": (17, 15, 2, 3, 10, -17, 9),
-    "ABH": (18, 15, 0, 5, 10, -14, 5),
+    "HIL": (1, 15, 13, 1, 1, 29, 40),
+    "NSR": (2, 16, 13, 1, 2, 20, 40),
+    "QAD": (3, 16, 12, 1, 3, 27, 37),
+    "AHL": (4, 16, 11, 1, 4, 16, 34),
+    "ITT": (5, 15, 9, 5, 1, 13, 32),
+    "SHB": (6, 15, 6, 5, 4, 8, 23),
+    "NEO": (7, 16, 7, 2, 7, 3, 23),
+    "KHO": (8, 16, 6, 5, 5, -5, 23),
+    "ETT": (9, 16, 6, 4, 6, -3, 22),
+    "DIR": (10, 16, 5, 5, 6, -2, 20),
+    "KHA": (11, 16, 3, 7, 6, -12, 16),
+    "FAY": (12, 16, 3, 6, 7, -6, 15),
+    "FAI": (13, 16, 3, 5, 8, -12, 14),
+    "HAZ": (14, 16, 3, 4, 9, -9, 13),
+    "RIY": (15, 15, 3, 4, 8, -21, 13),
+    "TAA": (16, 16, 2, 6, 8, -13, 12),
+    "FAT": (17, 16, 2, 3, 11, -18, 9),
+    "ABH": (18, 16, 0, 5, 11, -15, 5),
 }
 
 # ---------------------------------------------------------------- fixtures
@@ -121,45 +121,45 @@ FIX = [
     ("2026-12-18", "18:30", "TAA", "FAI", 16),
     ("2026-12-21", "15:45", "RIY", "HIL", 15),
     ("2026-12-21", "18:30", "ITT", "SHB", 15),
-    ("2026-12-31", "14:10", "ETT", "FAY", 17),
-    ("2026-12-31", "16:10", "KHO", "HAZ", 17),
-    ("2026-12-31", "18:30", "ITT", "TAA", 17),
-    ("2027-01-01", "13:50", "ABH", "FAT", 17),
-    ("2027-01-01", "15:00", "NEO", "AHL", 17),
-    ("2027-01-01", "18:30", "NSR", "HIL", 17),
-    ("2027-01-02", "14:30", "FAI", "RIY", 17),
-    ("2027-01-02", "15:55", "DIR", "SHB", 17),
-    ("2027-01-02", "18:30", "QAD", "KHA", 17),
-    ("2027-01-07", "14:35", "FAY", "NEO", 18),
-    ("2027-01-07", "16:10", "KHO", "ITT", 18),
-    ("2027-01-07", "18:30", "FAT", "NSR", 18),
-    ("2027-01-08", "14:35", "FAI", "HIL", 18),
-    ("2027-01-08", "15:45", "KHA", "TAA", 18),
-    ("2027-01-08", "18:30", "AHL", "DIR", 18),
-    ("2027-01-09", "13:30", "HAZ", "ABH", 18),
-    ("2027-01-09", "16:00", "RIY", "ETT", 18),
-    ("2027-01-09", "18:30", "QAD", "SHB", 18),
-    ("2027-01-14", "14:00", "ABH", "AHL", 19),
-    ("2027-01-14", "16:05", "SHB", "KHA", 19),
-    ("2027-01-14", "18:30", "ETT", "FAT", 19),
-    ("2027-01-15", "13:40", "TAA", "KHO", 19),
-    ("2027-01-15", "16:05", "NSR", "RIY", 19),
-    ("2027-01-15", "18:30", "ITT", "QAD", 19),
-    ("2027-01-16", "14:00", "NEO", "FAI", 19),
-    ("2027-01-16", "16:05", "DIR", "HAZ", 19),
-    ("2027-01-16", "18:30", "HIL", "FAY", 19),
-    ("2027-01-21", "15:55", "AHL", "HIL", 20),
-    ("2027-01-21", "15:55", "KHA", "ABH", 20),
-    ("2027-01-21", "16:00", "FAT", "FAI", 20),
-    ("2027-01-21", "18:30", "NSR", "ETT", 20),
-    ("2027-01-22", "13:40", "FAY", "TAA", 20),
-    ("2027-01-22", "16:20", "HAZ", "ITT", 20),
-    ("2027-01-23", "13:40", "KHO", "DIR", 20),
-    ("2027-01-23", "16:10", "RIY", "SHB", 20),
-    ("2027-01-23", "18:30", "QAD", "NEO", 20),
-    ("2027-01-28", "13:40", "FAI", "QAD", 21),
-    ("2027-01-28", "16:15", "HIL", "KHA", 21),
-    ("2027-01-28", "18:30", "AHL", "KHO", 21),
+    ("2026-12-31", "13:10", "ETT", "FAY", 17),
+    ("2026-12-31", "15:10", "KHO", "HAZ", 17),
+    ("2026-12-31", "17:00", "ITT", "TAA", 17),
+    ("2027-01-01", "12:50", "ABH", "FAT", 17),
+    ("2027-01-01", "14:00", "NEO", "AHL", 17),
+    ("2027-01-01", "16:30", "NSR", "HIL", 17),
+    ("2027-01-02", "13:30", "FAI", "RIY", 17),
+    ("2027-01-02", "14:55", "DIR", "SHB", 17),
+    ("2027-01-02", "16:30", "QAD", "KHA", 17),
+    ("2027-01-07", "13:35", "FAY", "NEO", 18),
+    ("2027-01-07", "15:10", "KHO", "ITT", 18),
+    ("2027-01-07", "16:30", "FAT", "NSR", 18),
+    ("2027-01-08", "13:35", "FAI", "HIL", 18),
+    ("2027-01-08", "14:45", "KHA", "TAA", 18),
+    ("2027-01-08", "17:00", "AHL", "DIR", 18),
+    ("2027-01-09", "12:30", "HAZ", "ABH", 18),
+    ("2027-01-09", "15:00", "RIY", "ETT", 18),
+    ("2027-01-09", "16:30", "QAD", "SHB", 18),
+    ("2027-01-14", "13:00", "ABH", "AHL", 19),
+    ("2027-01-14", "15:05", "SHB", "KHA", 19),
+    ("2027-01-14", "16:30", "ETT", "FAT", 19),
+    ("2027-01-15", "12:40", "TAA", "KHO", 19),
+    ("2027-01-15", "15:05", "NSR", "RIY", 19),
+    ("2027-01-15", "17:00", "ITT", "QAD", 19),
+    ("2027-01-16", "13:00", "NEO", "FAI", 19),
+    ("2027-01-16", "15:05", "DIR", "HAZ", 19),
+    ("2027-01-16", "16:30", "HIL", "FAY", 19),
+    ("2027-01-22", "17:00", "AHL", "HIL", 20),
+    ("2027-01-21", "14:55", "KHA", "ABH", 20),
+    ("2027-01-21", "15:00", "FAT", "FAI", 20),
+    ("2027-01-21", "16:30", "NSR", "ETT", 20),
+    ("2027-01-22", "12:40", "FAY", "TAA", 20),
+    ("2027-01-22", "15:20", "HAZ", "ITT", 20),
+    ("2027-01-23", "12:40", "KHO", "DIR", 20),
+    ("2027-01-23", "15:10", "RIY", "SHB", 20),
+    ("2027-01-23", "16:30", "QAD", "NEO", 20),
+    ("2027-01-28", "12:40", "FAI", "QAD", 21),
+    ("2027-01-28", "15:15", "HIL", "KHA", 21),
+    ("2027-01-28", "17:00", "AHL", "KHO", 21),
 ]
 # FIX_TBC is appended below from the published season list (dates set, times not yet).
 FIX_TBC = []  # filled by _load_tbc()
@@ -170,6 +170,47 @@ DETAILS = {}   # (date, home, away) -> dict(ht, goals, cards, subs, stats, potm,
 
 # Head to head (next match only). frozenset({A, B}) -> [(date, home, hg, ag, away, comp), ...]
 H2H = {}   # filled by the daily update for each club's next match
+
+
+# ---- update 2026-12-21 (results, tables, head to head)
+BEFORE[('2026-12-15', 'HAZ', 'QAD')] = ('15 Dec 2026, before HAZ vs QAD', {'HIL': (1, 14, 12, 1, 1, 28, 37), 'NSR': (2, 15, 12, 1, 2, 18, 37), 'QAD': (3, 15, 11, 1, 3, 22, 34), 'AHL': (4, 15, 10, 1, 4, 14, 31), 'ITT': (5, 14, 8, 5, 1, 11, 29), 'NEO': (6, 15, 7, 2, 6, 5, 23), 'ETT': (7, 15, 6, 4, 5, -1, 22), 'KHO': (8, 15, 5, 5, 5, -6, 20), 'SHB': (9, 14, 5, 5, 4, 6, 20), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 15, 3, 6, 6, -4, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 15, 3, 4, 8, -4, 13), 'RIY': (15, 14, 3, 4, 7, -19, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 15, 2, 3, 10, -17, 9), 'ABH': (18, 15, 0, 5, 10, -14, 5)})
+RESULTS[('2026-12-15', 'HAZ', 'QAD')] = ('1-6', {'HIL': (1, 14, 12, 1, 1, 28, 37), 'QAD': (2, 16, 12, 1, 3, 27, 37), 'NSR': (3, 15, 12, 1, 2, 18, 37), 'AHL': (4, 15, 10, 1, 4, 14, 31), 'ITT': (5, 14, 8, 5, 1, 11, 29), 'NEO': (6, 15, 7, 2, 6, 5, 23), 'ETT': (7, 15, 6, 4, 5, -1, 22), 'SHB': (8, 14, 5, 5, 4, 6, 20), 'KHO': (9, 15, 5, 5, 5, -6, 20), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 15, 3, 6, 6, -4, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 14, 3, 4, 7, -19, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 15, 2, 3, 10, -17, 9), 'ABH': (18, 15, 0, 5, 10, -14, 5)})
+DETAILS[('2026-12-15', 'HAZ', 'QAD')] = {'ht': '1-3', 'goals': [(4, 'QAD', 'Julián Quiñones', ''), (6, 'QAD', 'Mateo Retegui', ''), (30, 'HAZ', 'Aboubacar Diakite', ''), (38, 'QAD', 'Julián Quiñones', ''), (64, 'QAD', 'Julián Quiñones', ''), (73, 'QAD', 'Nacho', ''), (76, 'QAD', 'Abdullah Al-Salem', '')], 'cards': [(24, 'QAD', 'Mohammed Al-Qahtani', 'Yellow')], 'subs': [(70, 'HAZ', 'Mohammed Turki Al Hamdani', 'Ahmed Al-Nakhli'), (70, 'QAD', 'Abdulmalik Al Jaber', 'Eyad Houssa'), (70, 'HAZ', 'Afimico Pululu', 'Abdulaziz Aldhuwayhi'), (70, 'QAD', 'Turki Al-Ammar', 'Sani Suleiman'), (75, 'QAD', 'Mahamadou Sangaré', 'Julián Quiñones'), (75, 'QAD', 'Abdullah Al-Salem', 'Mateo Retegui'), (78, 'HAZ', 'Mory Konaté', 'Aboubacar Bah'), (78, 'QAD', 'Abdulaziz Al-Aliwa', 'Julian Weigl'), (78, 'HAZ', 'Jaser Muneer Shleaah Ateeq', 'Amir Sayoud'), (82, 'HAZ', 'Khalid Faisal Hasan Abduljawad', 'Bonheur Mugisha')], 'stats': {'Possession %': (36, 64), 'Shots': (5, 16), 'On target': (2, 11), 'Corners': (3, 7), 'Fouls': (10, 7), 'Saves': (4, 1)}}
+BEFORE[('2026-12-15', 'AHL', 'ETT')] = ('15 Dec 2026, before AHL vs ETT', {'HIL': (1, 14, 12, 1, 1, 28, 37), 'QAD': (2, 16, 12, 1, 3, 27, 37), 'NSR': (3, 15, 12, 1, 2, 18, 37), 'AHL': (4, 15, 10, 1, 4, 14, 31), 'ITT': (5, 14, 8, 5, 1, 11, 29), 'NEO': (6, 15, 7, 2, 6, 5, 23), 'ETT': (7, 15, 6, 4, 5, -1, 22), 'SHB': (8, 14, 5, 5, 4, 6, 20), 'KHO': (9, 15, 5, 5, 5, -6, 20), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 15, 3, 6, 6, -4, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 14, 3, 4, 7, -19, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 15, 2, 3, 10, -17, 9), 'ABH': (18, 15, 0, 5, 10, -14, 5)})
+RESULTS[('2026-12-15', 'AHL', 'ETT')] = ('3-1', {'HIL': (1, 14, 12, 1, 1, 28, 37), 'QAD': (2, 16, 12, 1, 3, 27, 37), 'NSR': (3, 15, 12, 1, 2, 18, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 14, 8, 5, 1, 11, 29), 'NEO': (6, 15, 7, 2, 6, 5, 23), 'ETT': (7, 16, 6, 4, 6, -3, 22), 'SHB': (8, 14, 5, 5, 4, 6, 20), 'KHO': (9, 15, 5, 5, 5, -6, 20), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 15, 3, 6, 6, -4, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 14, 3, 4, 7, -19, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 15, 2, 3, 10, -17, 9), 'ABH': (18, 15, 0, 5, 10, -14, 5)})
+DETAILS[('2026-12-15', 'AHL', 'ETT')] = {'ht': '2-1', 'goals': [(19, 'AHL', 'Matheus Gonçalves', ''), (41, 'AHL', 'Galeno', ''), ('45+1', 'ETT', 'Jack Hendry', ''), ('90+2', 'AHL', 'Ivan Toney (pen)', '')], 'cards': [(43, 'AHL', 'Naif Masoud', 'Yellow'), (59, 'AHL', 'Eduard Spertsyan', 'Yellow'), (71, 'AHL', 'Merih Demiral', 'Yellow'), (83, 'ETT', 'Jack Hendry', 'Yellow'), ('90+1', 'ETT', 'Marek Rodák', 'Yellow'), ('90+3', 'AHL', 'Ivan Toney', 'Yellow')], 'subs': [(65, 'ETT', 'Turki Al Madani', 'Radhi Al-Otaibi'), (69, 'AHL', 'Mohammed Sulaiman', 'Roger Ibañez'), (69, 'AHL', 'Waheb Saleh', 'Naif Masoud'), (70, 'ETT', 'Sultan Ali Harun', 'Khalid Al-Ghannam'), (75, 'AHL', 'Feras Al-Brikan', 'Francisco Trincão'), (80, 'AHL', 'Saad Balobaid', 'Zakaria Al Hawsawi'), (80, 'ETT', 'Abdulelah Hawsawi', 'Ondrej Duda'), (81, 'ETT', 'Wafi Sheikh Sharif Mohamed', 'Yasir Shammari')], 'stats': {'Possession %': (49, 51), 'Shots': (27, 6), 'On target': (12, 3), 'Corners': (7, 1), 'Fouls': (14, 5), 'Saves': (2, 9)}}
+BEFORE[('2026-12-16', 'FAT', 'KHO')] = ('16 Dec 2026, before FAT vs KHO', {'HIL': (1, 14, 12, 1, 1, 28, 37), 'QAD': (2, 16, 12, 1, 3, 27, 37), 'NSR': (3, 15, 12, 1, 2, 18, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 14, 8, 5, 1, 11, 29), 'NEO': (6, 15, 7, 2, 6, 5, 23), 'ETT': (7, 16, 6, 4, 6, -3, 22), 'SHB': (8, 14, 5, 5, 4, 6, 20), 'KHO': (9, 15, 5, 5, 5, -6, 20), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 15, 3, 6, 6, -4, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 14, 3, 4, 7, -19, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 15, 2, 3, 10, -17, 9), 'ABH': (18, 15, 0, 5, 10, -14, 5)})
+RESULTS[('2026-12-16', 'FAT', 'KHO')] = ('1-2', {'HIL': (1, 14, 12, 1, 1, 28, 37), 'QAD': (2, 16, 12, 1, 3, 27, 37), 'NSR': (3, 15, 12, 1, 2, 18, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 14, 8, 5, 1, 11, 29), 'NEO': (6, 15, 7, 2, 6, 5, 23), 'KHO': (7, 16, 6, 5, 5, -5, 23), 'ETT': (8, 16, 6, 4, 6, -3, 22), 'SHB': (9, 14, 5, 5, 4, 6, 20), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 15, 3, 6, 6, -4, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 14, 3, 4, 7, -19, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 16, 2, 3, 11, -18, 9), 'ABH': (18, 15, 0, 5, 10, -14, 5)})
+DETAILS[('2026-12-16', 'FAT', 'KHO')] = {'ht': '1-0', 'goals': [(35, 'FAT', 'Lukás Haraslín', ''), (71, 'KHO', 'Guga', ''), (89, 'KHO', 'Coba da Costa', '')], 'cards': [(19, 'KHO', 'Sultan Al-Shehri', 'Yellow'), (51, 'KHO', 'Coba da Costa', 'Yellow'), (69, 'FAT', 'Mohammed Al-Sahihi', 'Yellow'), (85, 'KHO', 'Mansour Camara', 'Yellow'), (86, 'FAT', 'Faisal Al Abdulwahed', 'Yellow'), ('90+5', 'FAT', 'Faisal Al Abdulwahed', 'Red'), ('90+6', 'KHO', 'John Buckley', 'Yellow')], 'subs': [(45, 'KHO', 'Guga', 'Sultan Al-Shehri'), (45, 'FAT', 'Zaydou Youssef', 'Abdulaziz Al Fawaz'), (45, 'FAT', 'Abdulelah Al Khaibari', 'Muntathir Al Shaqaq'), (63, 'FAT', 'Mohammed Al-Sahihi', 'Hossam Essadak'), (79, 'FAT', 'Faisal Al Abdulwahed', 'Lukás Haraslín'), (88, 'KHO', 'Julien Domingues', 'Muhammad Sawan'), ('90+5', 'FAT', 'Saad Al-Shurafa', 'Abdulaziz Anwar Abdulrahman Al Suwailem')], 'stats': {'Possession %': (36, 64), 'Shots': (7, 16), 'On target': (3, 4), 'Corners': (7, 9), 'Fouls': (20, 11), 'Saves': (3, 2)}, 'attendance': '6,120'}
+BEFORE[('2026-12-16', 'SHB', 'NEO')] = ('16 Dec 2026, before SHB vs NEO', {'HIL': (1, 14, 12, 1, 1, 28, 37), 'QAD': (2, 16, 12, 1, 3, 27, 37), 'NSR': (3, 15, 12, 1, 2, 18, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 14, 8, 5, 1, 11, 29), 'NEO': (6, 15, 7, 2, 6, 5, 23), 'KHO': (7, 16, 6, 5, 5, -5, 23), 'ETT': (8, 16, 6, 4, 6, -3, 22), 'SHB': (9, 14, 5, 5, 4, 6, 20), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 15, 3, 6, 6, -4, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 14, 3, 4, 7, -19, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 16, 2, 3, 11, -18, 9), 'ABH': (18, 15, 0, 5, 10, -14, 5)})
+RESULTS[('2026-12-16', 'SHB', 'NEO')] = ('4-2', {'HIL': (1, 14, 12, 1, 1, 28, 37), 'QAD': (2, 16, 12, 1, 3, 27, 37), 'NSR': (3, 15, 12, 1, 2, 18, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 14, 8, 5, 1, 11, 29), 'SHB': (6, 15, 6, 5, 4, 8, 23), 'NEO': (7, 16, 7, 2, 7, 3, 23), 'KHO': (8, 16, 6, 5, 5, -5, 23), 'ETT': (9, 16, 6, 4, 6, -3, 22), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 15, 3, 6, 6, -4, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 14, 3, 4, 7, -19, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 16, 2, 3, 11, -18, 9), 'ABH': (18, 15, 0, 5, 10, -14, 5)})
+DETAILS[('2026-12-16', 'SHB', 'NEO')] = {'ht': '0-1', 'goals': [(42, 'NEO', 'Mohannad Abu Taha', ''), (57, 'SHB', 'Roger Martínez', ''), (66, 'SHB', 'Yannick Carrasco (pen)', ''), (73, 'NEO', 'Saïd Benrahma (pen)', ''), (83, 'SHB', 'Thomas Partey', ''), (86, 'SHB', 'Yacine Adli', '')], 'cards': [(10, 'NEO', 'Abdulmalik Al Oyayari', 'Yellow'), (59, 'NEO', 'Faisal Al-Ghamdi', 'Yellow'), (60, 'NEO', 'Valentin Vada', 'Yellow')], 'subs': [(58, 'SHB', 'Mohammed Al Thani', 'Abdullah Al Hawsawi'), (67, 'NEO', 'Alexandre Lacazette', 'Haroune Camara'), (67, 'NEO', 'Abbas Al Hassan', 'Faisal Al-Ghamdi'), (67, 'NEO', 'Ahmed Al Anazi', 'Islam Hawsawi'), (75, 'SHB', 'Thomas Partey', 'Ricardo Mathias'), (87, 'NEO', 'Abdulaziz Al Othman', 'Georgios Masouras'), (90, 'SHB', 'Awad Al Nashri', 'Yacine Adli'), (90, 'SHB', 'Abdullah Saeed', 'Daniel Podence')], 'stats': {'Possession %': (59, 41), 'Shots': (24, 7), 'On target': (11, 4), 'Corners': (4, 1), 'Fouls': (10, 10), 'Saves': (2, 6)}, 'attendance': '4,107'}
+BEFORE[('2026-12-16', 'FAY', 'NSR')] = ('16 Dec 2026, before FAY vs NSR', {'HIL': (1, 14, 12, 1, 1, 28, 37), 'QAD': (2, 16, 12, 1, 3, 27, 37), 'NSR': (3, 15, 12, 1, 2, 18, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 14, 8, 5, 1, 11, 29), 'SHB': (6, 15, 6, 5, 4, 8, 23), 'NEO': (7, 16, 7, 2, 7, 3, 23), 'KHO': (8, 16, 6, 5, 5, -5, 23), 'ETT': (9, 16, 6, 4, 6, -3, 22), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 15, 3, 6, 6, -4, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 14, 3, 4, 7, -19, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 16, 2, 3, 11, -18, 9), 'ABH': (18, 15, 0, 5, 10, -14, 5)})
+RESULTS[('2026-12-16', 'FAY', 'NSR')] = ('2-4', {'NSR': (1, 16, 13, 1, 2, 20, 40), 'HIL': (2, 14, 12, 1, 1, 28, 37), 'QAD': (3, 16, 12, 1, 3, 27, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 14, 8, 5, 1, 11, 29), 'SHB': (6, 15, 6, 5, 4, 8, 23), 'NEO': (7, 16, 7, 2, 7, 3, 23), 'KHO': (8, 16, 6, 5, 5, -5, 23), 'ETT': (9, 16, 6, 4, 6, -3, 22), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 16, 3, 6, 7, -6, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 14, 3, 4, 7, -19, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 16, 2, 3, 11, -18, 9), 'ABH': (18, 15, 0, 5, 10, -14, 5)})
+DETAILS[('2026-12-16', 'FAY', 'NSR')] = {'ht': '1-2', 'goals': [(8, 'NSR', 'Mohamed Simakan', ''), (35, 'NSR', 'Samú Costa', ''), ('45+1', 'FAY', 'Lázaro', ''), (66, 'NSR', 'Cristiano Ronaldo', ''), (73, 'FAY', 'Alfa Semedo', ''), (82, 'NSR', 'Cristiano Ronaldo', '')], 'cards': [(57, 'FAY', 'Alfa Semedo', 'Yellow'), (78, 'FAY', 'Mohammed Al Baqawi', 'Yellow')], 'subs': [(36, 'NSR', 'Aiman Yahya', 'Nader Al Sharari'), (78, 'NSR', 'Abdullah Al-Hamdan', 'Ângelo Gabriel'), (81, 'FAY', 'Nawaf Al-Harthi', 'Ali Al Hussain'), (86, 'NSR', 'Sami Al-Najei', 'João Félix'), (86, 'NSR', 'Abdullah Al-Khaibari', 'Samú Costa'), (86, 'NSR', 'Abdulrahman Ghareeb', 'Rakan Al Ghamdi')], 'stats': {'Possession %': (40, 60), 'Shots': (8, 21), 'On target': (3, 9), 'Corners': (2, 17), 'Fouls': (6, 9), 'Saves': (5, 1)}}
+BEFORE[('2026-12-17', 'RIY', 'ITT')] = ('17 Dec 2026, before RIY vs ITT', {'NSR': (1, 16, 13, 1, 2, 20, 40), 'HIL': (2, 14, 12, 1, 1, 28, 37), 'QAD': (3, 16, 12, 1, 3, 27, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 14, 8, 5, 1, 11, 29), 'SHB': (6, 15, 6, 5, 4, 8, 23), 'NEO': (7, 16, 7, 2, 7, 3, 23), 'KHO': (8, 16, 6, 5, 5, -5, 23), 'ETT': (9, 16, 6, 4, 6, -3, 22), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 16, 3, 6, 7, -6, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 14, 3, 4, 7, -19, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 16, 2, 3, 11, -18, 9), 'ABH': (18, 15, 0, 5, 10, -14, 5)})
+RESULTS[('2026-12-17', 'RIY', 'ITT')] = ('0-2', {'NSR': (1, 16, 13, 1, 2, 20, 40), 'HIL': (2, 14, 12, 1, 1, 28, 37), 'QAD': (3, 16, 12, 1, 3, 27, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 15, 9, 5, 1, 13, 32), 'SHB': (6, 15, 6, 5, 4, 8, 23), 'NEO': (7, 16, 7, 2, 7, 3, 23), 'KHO': (8, 16, 6, 5, 5, -5, 23), 'ETT': (9, 16, 6, 4, 6, -3, 22), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 16, 3, 6, 7, -6, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 15, 3, 4, 8, -21, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 16, 2, 3, 11, -18, 9), 'ABH': (18, 15, 0, 5, 10, -14, 5)})
+DETAILS[('2026-12-17', 'RIY', 'ITT')] = {'ht': '0-2', 'goals': [(11, 'ITT', 'Youssef En-Nesyri', ''), (23, 'ITT', 'Youssef En-Nesyri', '')], 'cards': [(15, 'RIY', 'Trézéguet', 'Red'), (74, 'ITT', 'Dion Lopy', 'Yellow'), (79, 'ITT', 'George Ilenikhena', 'Yellow'), (83, 'RIY', 'Hussain Salem', 'Yellow'), (89, 'RIY', 'Bernard Mensah', 'Yellow')], 'subs': [(45, 'RIY', 'Sultan Alessa', 'Awad Dahal'), (68, 'ITT', 'Ahmed Al-Julaydan', 'Muhannad Al-Shanqiti'), (68, 'ITT', 'George Ilenikhena', 'Youssef En-Nesyri'), (68, 'RIY', 'Fahad Al Jayzani', 'Teddy Okou'), (79, 'ITT', 'Ahmed Al Ghamdi', 'Mukhtar Ali'), (79, 'ITT', 'Suhaib Al Hawsawi', 'Marwan Al-Sahafi'), (85, 'ITT', 'Saleh Al-Shehri', 'Houssem Aouar'), (87, 'RIY', 'Battal Al Harthi', 'Leandro Antunes'), (87, 'RIY', 'Sulaiman Hazazi', 'Hussain Al Shurafaa')], 'stats': {'Possession %': (28, 72), 'Shots': (6, 14), 'On target': (2, 5), 'Corners': (1, 5), 'Fouls': (14, 15), 'Saves': (3, 3)}, 'attendance': '4,359'}
+BEFORE[('2026-12-17', 'HIL', 'ABH')] = ('17 Dec 2026, before HIL vs ABH', {'NSR': (1, 16, 13, 1, 2, 20, 40), 'HIL': (2, 14, 12, 1, 1, 28, 37), 'QAD': (3, 16, 12, 1, 3, 27, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 15, 9, 5, 1, 13, 32), 'SHB': (6, 15, 6, 5, 4, 8, 23), 'NEO': (7, 16, 7, 2, 7, 3, 23), 'KHO': (8, 16, 6, 5, 5, -5, 23), 'ETT': (9, 16, 6, 4, 6, -3, 22), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 16, 3, 6, 7, -6, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 15, 3, 4, 8, -21, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 16, 2, 3, 11, -18, 9), 'ABH': (18, 15, 0, 5, 10, -14, 5)})
+RESULTS[('2026-12-17', 'HIL', 'ABH')] = ('1-0', {'HIL': (1, 15, 13, 1, 1, 29, 40), 'NSR': (2, 16, 13, 1, 2, 20, 40), 'QAD': (3, 16, 12, 1, 3, 27, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 15, 9, 5, 1, 13, 32), 'SHB': (6, 15, 6, 5, 4, 8, 23), 'NEO': (7, 16, 7, 2, 7, 3, 23), 'KHO': (8, 16, 6, 5, 5, -5, 23), 'ETT': (9, 16, 6, 4, 6, -3, 22), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 16, 3, 6, 7, -6, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 15, 3, 4, 8, -21, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 16, 2, 3, 11, -18, 9), 'ABH': (18, 16, 0, 5, 11, -15, 5)})
+DETAILS[('2026-12-17', 'HIL', 'ABH')] = {'ht': '0-0', 'goals': [(88, 'HIL', 'Sergej Milinkovic-Savic', '')], 'cards': [(24, 'ABH', 'Mateo Borrell', 'Yellow'), (70, 'ABH', 'Faisal Al Sibyani', 'Yellow')], 'subs': [(45, 'ABH', 'Faisal Al Sibyani', 'Mateo Borrell'), (59, 'HIL', 'Crysencio Summerville', 'Salem Al-Dawsari'), (69, 'HIL', 'Sultan Mandash', 'Hassan Al-Tambakti'), (72, 'ABH', 'Feras Al Ghamdi', 'Abdullah Al Fahad'), (80, 'ABH', 'Abdulkarim Darisi', 'Alimani Gory'), (86, 'HIL', 'Mohamed Kanno', 'Nasser Al-Dawsari'), (89, 'ABH', 'Amar Al Yuhaybi', 'Michy Batshuayi')], 'stats': {'Possession %': (66, 34), 'Shots': (22, 1), 'On target': (5, 0), 'Corners': (4, 1), 'Fouls': (3, 10), 'Saves': (0, 4)}}
+BEFORE[('2026-12-18', 'KHA', 'DIR')] = ('18 Dec 2026, before KHA vs DIR', {'HIL': (1, 15, 13, 1, 1, 29, 40), 'NSR': (2, 16, 13, 1, 2, 20, 40), 'QAD': (3, 16, 12, 1, 3, 27, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 15, 9, 5, 1, 13, 32), 'SHB': (6, 15, 6, 5, 4, 8, 23), 'NEO': (7, 16, 7, 2, 7, 3, 23), 'KHO': (8, 16, 6, 5, 5, -5, 23), 'ETT': (9, 16, 6, 4, 6, -3, 22), 'DIR': (10, 15, 4, 5, 6, -6, 17), 'KHA': (11, 15, 3, 7, 5, -8, 16), 'FAY': (12, 16, 3, 6, 7, -6, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 15, 3, 4, 8, -21, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 16, 2, 3, 11, -18, 9), 'ABH': (18, 16, 0, 5, 11, -15, 5)})
+RESULTS[('2026-12-18', 'KHA', 'DIR')] = ('1-5', {'HIL': (1, 15, 13, 1, 1, 29, 40), 'NSR': (2, 16, 13, 1, 2, 20, 40), 'QAD': (3, 16, 12, 1, 3, 27, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 15, 9, 5, 1, 13, 32), 'SHB': (6, 15, 6, 5, 4, 8, 23), 'NEO': (7, 16, 7, 2, 7, 3, 23), 'KHO': (8, 16, 6, 5, 5, -5, 23), 'ETT': (9, 16, 6, 4, 6, -3, 22), 'DIR': (10, 16, 5, 5, 6, -2, 20), 'KHA': (11, 16, 3, 7, 6, -12, 16), 'FAY': (12, 16, 3, 6, 7, -6, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 15, 3, 4, 8, -21, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 16, 2, 3, 11, -18, 9), 'ABH': (18, 16, 0, 5, 11, -15, 5)})
+DETAILS[('2026-12-18', 'KHA', 'DIR')] = {'ht': '0-3', 'goals': [(2, 'DIR', 'Enzo Millot', ''), (37, 'DIR', 'Darwin Núñez', ''), (39, 'DIR', 'Darwin Núñez', ''), (53, 'KHA', 'Joshua King', ''), (59, 'DIR', 'Idrissa Gueye', ''), (64, 'DIR', 'Darwin Núñez', '')], 'cards': [(4, 'KHA', 'Ahmad Asiri', 'Yellow'), (15, 'KHA', 'Majed Kanabah', 'Red'), (17, 'DIR', 'Enzo Millot', 'Yellow'), (31, 'KHA', 'Joshua King', 'Yellow'), (67, 'KHA', 'Mateo Benegas', 'Yellow'), (74, 'KHA', 'Mansour Hamzi', 'Yellow')], 'subs': [(45, 'KHA', 'Mateo Benegas', 'Musa Barrow'), (70, 'DIR', 'Hussain Al-Qahtani', 'Sultan Al Farhan'), (70, 'DIR', 'Abdulelah Al-Malki', 'Idrissa Gueye'), (70, 'KHA', 'Abdoulie Mboge', 'Fawaz Al Saqour'), (75, 'DIR', 'Meshari Al Nemer', 'Darwin Núñez'), (76, 'DIR', 'Clayton Diandy', 'Adil Boulbina'), (80, 'KHA', 'Thamer Al Khaibri', 'Angelo Fulgini'), (80, 'KHA', 'Hussain Ahmed Al Issa', 'Joshua King'), (82, 'DIR', 'Abdullah Al Zaid', 'Enzo Millot')]}
+BEFORE[('2026-12-18', 'TAA', 'FAI')] = ('18 Dec 2026, before TAA vs FAI', {'HIL': (1, 15, 13, 1, 1, 29, 40), 'NSR': (2, 16, 13, 1, 2, 20, 40), 'QAD': (3, 16, 12, 1, 3, 27, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 15, 9, 5, 1, 13, 32), 'SHB': (6, 15, 6, 5, 4, 8, 23), 'NEO': (7, 16, 7, 2, 7, 3, 23), 'KHO': (8, 16, 6, 5, 5, -5, 23), 'ETT': (9, 16, 6, 4, 6, -3, 22), 'DIR': (10, 16, 5, 5, 6, -2, 20), 'KHA': (11, 16, 3, 7, 6, -12, 16), 'FAY': (12, 16, 3, 6, 7, -6, 15), 'FAI': (13, 15, 3, 5, 7, -10, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 15, 3, 4, 8, -21, 13), 'TAA': (16, 15, 1, 6, 8, -15, 9), 'FAT': (17, 16, 2, 3, 11, -18, 9), 'ABH': (18, 16, 0, 5, 11, -15, 5)})
+RESULTS[('2026-12-18', 'TAA', 'FAI')] = ('2-0', {'HIL': (1, 15, 13, 1, 1, 29, 40), 'NSR': (2, 16, 13, 1, 2, 20, 40), 'QAD': (3, 16, 12, 1, 3, 27, 37), 'AHL': (4, 16, 11, 1, 4, 16, 34), 'ITT': (5, 15, 9, 5, 1, 13, 32), 'SHB': (6, 15, 6, 5, 4, 8, 23), 'NEO': (7, 16, 7, 2, 7, 3, 23), 'KHO': (8, 16, 6, 5, 5, -5, 23), 'ETT': (9, 16, 6, 4, 6, -3, 22), 'DIR': (10, 16, 5, 5, 6, -2, 20), 'KHA': (11, 16, 3, 7, 6, -12, 16), 'FAY': (12, 16, 3, 6, 7, -6, 15), 'FAI': (13, 16, 3, 5, 8, -12, 14), 'HAZ': (14, 16, 3, 4, 9, -9, 13), 'RIY': (15, 15, 3, 4, 8, -21, 13), 'TAA': (16, 16, 2, 6, 8, -13, 12), 'FAT': (17, 16, 2, 3, 11, -18, 9), 'ABH': (18, 16, 0, 5, 11, -15, 5)})
+DETAILS[('2026-12-18', 'TAA', 'FAI')] = {'ht': '1-0', 'goals': [(45, 'TAA', 'Younes El Bahraoui', ''), (49, 'TAA', 'Younes El Bahraoui', '')], 'cards': [(12, 'FAI', 'Jaime Seoane', 'Yellow'), (15, 'TAA', 'Faris Al Ghamdi', 'Yellow'), (51, 'TAA', 'Parfait Guiagon', 'Yellow'), (52, 'TAA', 'Mohammed Al Hurayji', 'Red')], 'subs': [(26, 'FAI', 'Abdullah Almogren', 'Christian Bassogog'), (26, 'FAI', 'Abdullah Subayt', 'Andrei Girotto'), (58, 'TAA', 'Nasser Al Haleel', 'Parfait Guiagon'), (76, 'FAI', 'Yousef Al Shammari', 'Abdulaziz Al-Bishi'), (76, 'FAI', 'Abdulrahman Al Sharif', 'Jaime Seoane'), (79, 'TAA', 'Marin Petkov', 'Mohammed Al Kuwaykibi'), (83, 'FAI', 'Hussain Al Zarie', 'Mohammed Al-Shanqiti'), (87, 'TAA', 'Nedim Bajrami', 'Younes El Bahraoui')], 'stats': {'Possession %': (44, 56), 'Shots': (9, 18), 'On target': (3, 3), 'Corners': (4, 7), 'Fouls': (18, 7), 'Saves': (3, 1)}}
+H2H[frozenset({'ABH', 'FAT'})] = [('07 Apr 2024', 'ABH', 2, 1, 'FAT', 'Saudi Pro League'), ('20 Oct 2023', 'FAT', 4, 1, 'ABH', 'Saudi Pro League'), ('10 Mar 2023', 'ABH', 2, 2, 'FAT', 'Saudi Pro League'), ('02 Oct 2022', 'FAT', 3, 0, 'ABH', 'Saudi Pro League')]
+H2H[frozenset({'DIR', 'SHB'})] = []
+H2H[frozenset({'ETT', 'FAY'})] = [('13 Mar 2026', 'FAY', 1, 0, 'ETT', 'Saudi Pro League'), ('22 Nov 2025', 'ETT', 3, 2, 'FAY', 'Saudi Pro League'), ('15 Mar 2025', 'ETT', 0, 2, 'FAY', 'Saudi Pro League'), ('26 Oct 2024', 'FAY', 1, 1, 'ETT', 'Saudi Pro League'), ('03 May 2024', 'ETT', 1, 2, 'FAY', 'Saudi Pro League')]
+H2H[frozenset({'FAI', 'RIY'})] = []
+H2H[frozenset({'ITT', 'SHB'})] = [('17 May 2026', 'SHB', 3, 2, 'ITT', 'Saudi Pro League'), ('27 Dec 2025', 'ITT', 2, 0, 'SHB', 'Saudi Pro League'), ('29 Nov 2025', 'ITT', 4, 1, 'SHB', "Saudi King's Cup"), ('20 May 2025', 'SHB', 2, 3, 'ITT', 'Saudi Pro League'), ('01 Apr 2025', 'ITT', 3, 2, 'SHB', "Saudi King's Cup")]
+H2H[frozenset({'ITT', 'TAA'})] = [('29 Apr 2026', 'TAA', 0, 2, 'ITT', 'Saudi Pro League'), ('03 Jan 2026', 'ITT', 1, 0, 'TAA', 'Saudi Pro League'), ('06 Feb 2025', 'TAA', 1, 2, 'ITT', 'Saudi Pro League'), ('29 Aug 2024', 'ITT', 2, 1, 'TAA', 'Saudi Pro League'), ('05 Apr 2024', 'ITT', 0, 0, 'TAA', 'Saudi Pro League')]
+H2H[frozenset({'KHO', 'HAZ'})] = [('12 Mar 2026', 'HAZ', 2, 1, 'KHO', 'Saudi Pro League'), ('21 Nov 2025', 'KHO', 1, 2, 'HAZ', 'Saudi Pro League')]
+H2H[frozenset({'NEO', 'AHL'})] = [('24 Jan 2026', 'NEO', 0, 3, 'AHL', 'Saudi Pro League'), ('28 Aug 2025', 'AHL', 1, 0, 'NEO', 'Saudi Pro League')]
+H2H[frozenset({'NSR', 'HIL'})] = [('12 May 2026', 'NSR', 1, 1, 'HIL', 'Saudi Pro League'), ('12 Jan 2026', 'HIL', 3, 1, 'NSR', 'Saudi Pro League'), ('04 Apr 2025', 'HIL', 1, 3, 'NSR', 'Saudi Pro League'), ('01 Nov 2024', 'NSR', 1, 1, 'HIL', 'Saudi Pro League'), ('31 May 2024', 'HIL', 1, 1, 'NSR', "Saudi King's Cup")]
+H2H[frozenset({'QAD', 'KHA'})] = [('03 Feb 2026', 'KHA', 0, 1, 'QAD', 'Saudi Pro League'), ('19 Sep 2025', 'QAD', 2, 1, 'KHA', 'Saudi Pro League'), ('23 Apr 2025', 'KHA', 1, 1, 'QAD', 'Saudi Pro League'), ('29 Nov 2024', 'QAD', 1, 0, 'KHA', 'Saudi Pro League')]
+H2H[frozenset({'RIY', 'HIL'})] = [('25 Jan 2026', 'RIY', 1, 1, 'HIL', 'Saudi Pro League'), ('29 Aug 2025', 'HIL', 2, 0, 'RIY', 'Saudi Pro League'), ('14 Feb 2025', 'HIL', 1, 1, 'RIY', 'Saudi Pro League'), ('14 Sep 2024', 'RIY', 0, 3, 'HIL', 'Saudi Pro League'), ('08 Mar 2024', 'RIY', 1, 3, 'HIL', 'Saudi Pro League')]
 
 TBC_RAW = """
 

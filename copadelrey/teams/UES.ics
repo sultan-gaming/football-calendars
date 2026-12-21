@@ -12,25 +12,27 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-UES-VAL@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:🤍🤍 UES vs VAL 🤍🖤 - CDR (R32)
 LOCATION:UE Sant Andreu
+DESCRIPTION:FT: UES 1-2 VAL  (HT 1-0)\n\nGOALS\n  31'  UES   Alexis Garc
+ ía (assist: Iñaki Álvarez)\n  58'  VAL   Hugo Duro\n90+1'  VAL   Hugo 
+ Duro (pen)\n\nSUBSTITUTIONS\n  45'  VAL   David Otorbi on\, Ryunosuke Sat
+ o off\n  60'  VAL   Umar Sadiq on\, Dani Raba off\n  60'  VAL   Filip Ugr
+ inic on\, Pepelu off\n  60'  VAL   Jesús Vázquez on\, Pablo Maffeo off\
+ n  66'  UES   Álex Bermejo on\, Carles Garrido off\n  66'  UES   Andreu 
+ on\, Javi Gómez off\n  73'  UES   Pablo Agudín on\, Sergi Serrano off\n
+   73'  UES   Oscar Carrasco on\, Pau Darbra off\n  86'  VAL   Luis Rioja 
+ on\, Harvey Elliott off\n90+2'  UES   Sergi Armero on\, Marc Delgado off\
+ n\nSTATS              UES   VAL\nPossession %        40    60\nShots     
+           19    16\nOn target            6     6\nCorners              5 
+     7\nFouls               10    15\nSaves                4     5
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

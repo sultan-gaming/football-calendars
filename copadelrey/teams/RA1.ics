@@ -12,25 +12,43 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-RA1-OSA@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:🤍🤍 RA1 vs OSA ❤️💙 - CDR (R32)
 LOCATION:CF Rayo Majadahonda
+DESCRIPTION:FT: RA1 2-1 OSA  (HT 0-0)\n\nGOALS\n  52'  RA1   Jorge Herran
+ do (own goal)\n  58'  RA1   Rubén Quintanilla\n  67'  OSA   Raúl Garcí
+ a (assist: Enrique Barja)\n\nCARDS\n  35'  RA1   Antonio Amaro Mendo - Ye
+ llow\n  44'  RA1   Daniel Gallardo - Yellow\n  57'  OSA   Asier Osambela 
+ - Yellow\n  88'  OSA   Enrique Barja - Yellow\n  90'  RA1   Gonzalo Calç
+ ada - Yellow\n90+1'  RA1   David Del Pozo - Yellow\n\nSUBSTITUTIONS\n  63
+ '  OSA   Raúl Moro on\, Jonathan Dubasin off\n  63'  OSA   Aimar Oroz on
+ \, Asier Osambela off\n  63'  OSA   Ante Budimir on\, Iker Muñoz off\n  
+ 63'  OSA   Jon Moncayola on\, Rubén García off\n  68'  RA1   Yuya Yoshi
+ mura on\, Jeremy Jorge off\n  68'  RA1   Tarsi on\, Antonio Amaro Mendo o
+ ff\n  68'  RA1   Gonzalo Calçada on\, José Cambra off\n  72'  RA1   Dan
+ iel Ramos on\, Daniel Gallardo off\n  78'  RA1   David Del Pozo on\, Mani
+ n Gonzaga off\n  82'  OSA   Valentin Rosier on\, Iñigo Arguibide off\n\n
+ STATS              RA1   OSA\nPossession %        33    67\nShots        
+         6    21\nOn target            2     4\nCorners              3    
+  6\nFouls               12     9\nSaves                3     1
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+UID:copadelrey-2026-27-RA1-ATM@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:🤍🤍 RA1 vs ATM ❤️🤍 - CDR (R16)
+LOCATION:CF Rayo Majadahonda
+DESCRIPTION:HEAD TO HEAD (last 1 meeting)\n  06 Jan 2022  RA1 0-5 ATM  (C
+ opa del Rey)\n  RA1 0 wins · 0 draws · ATM 1 win\n  Only 1 competitive 
+ meeting so far.
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

@@ -12,25 +12,37 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-CAD-RE1@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261217T180000Z
 DTEND:20261217T200000Z
 SUMMARY:💛💙 CAD vs RE1 ❤️🤍 - CDR (R32)
 LOCATION:Cádiz CF
+DESCRIPTION:FT: CAD 2-4 (aet) RE1  (HT 1-0)\n\nGOALS\n  10'  CAD   Garcí
+ a Pascual (assist: Efe Ugiagbe)\n  84'  RE1   Aimar Duñabeitia (assist: 
+ César Gelabert)\n  91'  CAD   Antonio Cordero (assist: Ibon Sánchez)\n 
+  97'  RE1   César Gelabert (assist: Antonio Casas)\n 103'  RE1   Antonio
+  Casas (assist: Diego Sanchez)\n105+1'  RE1   Manuel Rivera Domínguez (o
+ wn goal)\n\nCARDS\n   5'  RE1   Jorge - Yellow\n  41'  CAD   Damián Rodr
+ íguez - Yellow\n  44'  RE1   Aimar Duñabeitia - Yellow\n  53'  CAD   Ga
+ rcía Pascual - Yellow\n  54'  RE1   Pablo Vázquez - Yellow\n  80'  RE1 
+   Diego Sanchez - Yellow\n  82'  RE1   Iker Martínez - Yellow\n  83'  CA
+ D   Borja Vázquez - Red\n105+4'  RE1   Nikita Iosifov - Yellow\n\nSUBSTI
+ TUTIONS\n  45'  RE1   Pablo Vázquez on\, Pablo García off\n  45'  RE1  
+  Nikita Iosifov on\, Jorge off\n  53'  CAD   Marc-Oliver Doué on\, Efe U
+ giagbe off\n  58'  RE1   Juan Otero on\, Enol Prendes off\n  58'  RE1   C
+ ésar Gelabert on\, Bruno Rubio off\n  64'  CAD   Antonio Cordero on\, Go
+ nzalo Petit off\n  64'  CAD   Borja Vázquez on\, Damián Rodríguez off\
+ n  74'  RE1   Antonio Casas on\, Andrés Ferrari off\n  76'  CAD   Vladys
+ lav Kopotun on\, García Pascual off\n  76'  CAD   Dilan Zárate on\, Jan
+ dro Orellana off\n  90'  CAD   Juan Díaz on\, Manuel Fernández off\n  9
+ 0'  RE1   Guillermo Rosas on\, Iker Martínez off\n\nSTATS              C
+ AD   RE1\nPossession %        37    63\nShots               15    26\nOn 
+ target            5    10\nCorners              8     7\nFouls           
+     19    20\nSaves                7     3
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

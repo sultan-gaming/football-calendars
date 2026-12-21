@@ -12,25 +12,33 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-ANT-VIL@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:🤍🤍 ANT vs VIL 💛💛 - CDR (R32)
 LOCATION:Antequera CF
+DESCRIPTION:FT: ANT 1-1 (4-2 pens) VIL  (HT 0-1)\n\nGOALS\n  20'  VIL   G
+ erard Moreno\n  61'  ANT   Adrià Gené (assist: Luismi Gutiérrez)\n\nCA
+ RDS\n  10'  ANT   Rafael Diz - Yellow\n  49'  VIL   Sergi Cardona - Yello
+ w\n  56'  ANT   Luismi Gutiérrez - Yellow\n  81'  ANT   Israel Domíngue
+ z - Yellow\n  81'  VIL   Pau Navarro - Yellow\n 115'  VIL   Santi Comesa
+ ña - Yellow\n\nSUBSTITUTIONS\n  64'  VIL   Carlos Romero on\, Sergi Card
+ ona off\n  65'  VIL   Alberto Moleiro on\, Nizar El Jmili off\n  65'  VIL
+    Nicolas Pépé on\, Ilias Akhomach off\n  66'  ANT   Raúl Alarcón on
+ \, David Cuenca Barreno off\n  72'  ANT   Israel Domínguez on\, Adrià G
+ ené off\n  72'  ANT   Moi Parra on\, Cristian Fernández off\n  78'  VIL
+    Georges Mikautadze on\, Ayoze Pérez off\n  98'  VIL   Santi Comesaña
+  on\, Carlos Macià off\n  98'  ANT   Carlos Mangada on\, Rafael Diz off\
+ n 105'  VIL   Logan Costa on\, Pau Navarro off\n 114'  ANT   Pablo Rodrí
+ guez on\, Luismi Gutiérrez off\n 114'  ANT   Samu Almagro on\, Destiny I
+ lahude off\n\nSTATS              ANT   VIL\nPossession %        38    62\
+ nShots               16    22\nOn target            5     6\nCorners     
+          6     5\nFouls               17    24\nSaves                5   
+   4
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

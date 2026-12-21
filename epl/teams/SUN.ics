@@ -12,27 +12,56 @@ X-WR-CALDESC:Premier League fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/epl/
 BEGIN:VEVENT
 UID:epl-2026-27-SUN-CRY@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
 SUMMARY:❤️🤍 SUN vs CRY ❤️💙 - PL (MW 16)
 LOCATION:Stadium of Light\, Sunderland
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n 17  SUN    15  3  4  8  -11   13\n 20  CRY    15  3  2 10  -16 
-   11\n\nStandings as of 14 Dec 2026\, after Sunday's matches (Hull v Spur
- s to play).
+DESCRIPTION:FT: SUN 2-2 CRY  (HT 0-2)\n\nGOALS\n  18'  CRY   Darío Osori
+ o (assist: Yéremy Pino)\n45+3'  CRY   Darío Osorio (assist: Jefferson L
+ erma)\n  54'  SUN   Nordi Mukiele (assist: Trai Hume)\n90+5'  SUN   Kevin
+  Danso (assist: Trai Hume)\n\nCARDS\n  39'  CRY   Darío Osorio - Yellow\
+ n45+1'  SUN   Jules Ahoka - Yellow\n  61'  SUN   Nilson Angulo - Yellow\n
+   69'  CRY   Daichi Kamada - Yellow\n\nSUBSTITUTIONS\n  45'  CRY   Dwight
+  McNeil on\, Darío Osorio off\n  63'  SUN   Noah Sadiki on\, Tymur Tutie
+ rov off\n  77'  SUN   Jocelin Ta Bi on\, Habib Diarra off\n  80'  CRY   E
+ vann Guessand on\, Yéremy Pino off\n  80'  CRY   Anan Khalaili on\, Ben 
+ Chilwell off\n  90'  SUN   Juan Angulo on\, Thomas Meunier off\n90+3'  CR
+ Y   Eddie Nketiah on\, Jean-Philippe Mateta off\n\nSTATS              SUN
+    CRY\nPossession %        53    47\nShots               16     7\nOn ta
+ rget            5     4\nCorners              7     2\nFouls             
+   14    14\nSaves                2     3\n\nAttendance: 43\,559\n\nFULL T
+ ABLE\nPos  Team    P  W  D  L   GD  Pts\n--------------------------------
+ -\n  1  ARS    15 10  4  1  +13   34\n  2  MCI    16  9  4  3  +11   31\n
+   3  BHA    16  9  3  4  +21   30\n  4  LIV    16  8  5  3   +7   29\n  5
+   LEE    16  7  6  3  +10   27\n  6  BRE    16  6  7  3  +12   25\n  7  N
+ EW    16  7  4  5   +4   25\n  8  HUL    16  6  6  4   +6   24\n  9  CHE 
+    15  7  2  6   +3   23\n 10  BOU    16  6  5  5   +0   23\n 11  AVL    
+ 15  5  7  3   +4   22\n 12  TOT    16  5  5  6   +0   20\n 13  NFO    16 
+  4  6  6   -4   18\n 14  EVE    16  4  6  6   -5   18\n 15  COV    16  5 
+  1 10  -17   16\n 16  SUN    16  3  5  8  -11   14\n 17  FUL    16  2  7 
+  7   -8   13\n 18  CRY    16  3  3 10  -16   12\n 19  IPS    16  3  3 10 
+  -17   12\n 20  MUN    15  2  5  8  -13   11\n\nFull Premier League table
+  after SUN 2-2 CRY.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-EVE-SUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261226T150000Z
 DTEND:20261226T170000Z
 SUMMARY:💙🤍 EVE vs SUN ❤️🤍 - PL (MW 17)
 LOCATION:Hill Dickinson Stadium\, Liverpool
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n 14  EVE    16  4  6  6   -5   18\n 16  SUN    16  3  5  8  -11 
+   14\n\nStandings as of 20 Dec 2026\, after ARS 3-2 MUN (CHE v AVL to pla
+ y).\n\nHEAD TO HEAD (last 3 meetings)\n  17 May 2026  EVE 1-3 SUN  (Premi
+ er League)\n  10 Jan 2026  EVE 1-1 SUN  (FA Cup)\n  03 Nov 2025  SUN 1-1 
+ EVE  (Premier League)\n  EVE 0 wins · 2 draws · SUN 1 win\n  Only 3 com
+ petitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-MUN-SUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261230T193000Z
 DTEND:20261230T213000Z
 SUMMARY:❤️🖤 MUN vs SUN ❤️🤍 - PL (MW 18)
@@ -40,7 +69,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-SUN-HUL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270102T150000Z
 DTEND:20270102T170000Z
 SUMMARY:❤️🤍 SUN vs HUL 🧡🖤 - PL (MW 19)
@@ -48,7 +77,7 @@ LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-SUN-LIV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270105T201500Z
 DTEND:20270105T221500Z
 SUMMARY:❤️🤍 SUN vs LIV ❤️❤️ - PL (MW 20)
@@ -56,7 +85,7 @@ LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-CHE-SUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270116T150000Z
 DTEND:20270116T170000Z
 SUMMARY:💙💙 CHE vs SUN ❤️🤍 - PL (MW 21)
@@ -64,7 +93,7 @@ LOCATION:Stamford Bridge\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-SUN-COV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270124T140000Z
 DTEND:20270124T160000Z
 SUMMARY:❤️🤍 SUN vs COV 🩵🩵 - PL (MW 22)
@@ -72,7 +101,7 @@ LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-TOT-SUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270131T140000Z
 DTEND:20270131T160000Z
 SUMMARY:🤍💙 TOT vs SUN ❤️🤍 - PL (MW 23)
@@ -80,51 +109,39 @@ LOCATION:Tottenham Hotspur Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-SUN-AVL@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
 SUMMARY:❤️🤍 SUN vs AVL ❤️🩵 - PL (MW 24)
 LOCATION:Stadium of Light\, Sunderland
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-HUL-SUN@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
 SUMMARY:🧡🖤 HUL vs SUN ❤️🤍 - PL (MW 25)
 LOCATION:MKM Stadium\, Hull
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-SUN-EVE@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
 SUMMARY:❤️🤍 SUN vs EVE 💙🤍 - PL (MW 26)
 LOCATION:Stadium of Light\, Sunderland
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-CRY-SUN@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
 SUMMARY:❤️💙 CRY vs SUN ❤️🤍 - PL (MW 27)
 LOCATION:Selhurst Park\, London
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-SUN-MUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -135,7 +152,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-SUN-BRE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -146,7 +163,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-SUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -157,7 +174,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-SUN-IPS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -168,7 +185,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-SUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
@@ -179,7 +196,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-NFO-SUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -190,7 +207,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-SUN-NEW@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
@@ -201,7 +218,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-BHA-SUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
@@ -212,7 +229,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-SUN-BOU@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
@@ -223,7 +240,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LEE-SUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -234,7 +251,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-SUN-MCI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

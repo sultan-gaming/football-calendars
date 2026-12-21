@@ -12,52 +12,83 @@ X-WR-CALDESC:Saudi Pro League fixtures with standings\, updated after eac
  ltan-gaming.github.io/football-calendars/spl/
 BEGIN:VEVENT
 UID:spl-2026-27-HAZ-QAD@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261215T155000Z
 DTEND:20261215T175000Z
 SUMMARY:🧡🖤 HAZ vs QAD ❤️💛 - SPL (MD 16)
 LOCATION:Al Hazem Club Stadium\, Ar Rass
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  3  QAD    15 11  1  3  +22   34\n 14  HAZ    15  3  4  8   -4 
-   13\n\nStandings as of 14 Dec 2026\, after Matchday 15.
+DESCRIPTION:FT: HAZ 1-6 QAD  (HT 1-3)\n\nGOALS\n   4'  QAD   Julián Qui
+ ñones\n   6'  QAD   Mateo Retegui\n  30'  HAZ   Aboubacar Diakite\n  38'
+   QAD   Julián Quiñones\n  64'  QAD   Julián Quiñones\n  73'  QAD   N
+ acho\n  76'  QAD   Abdullah Al-Salem\n\nCARDS\n  24'  QAD   Mohammed Al-Q
+ ahtani - Yellow\n\nSUBSTITUTIONS\n  70'  HAZ   Mohammed Turki Al Hamdani 
+ on\, Ahmed Al-Nakhli off\n  70'  QAD   Abdulmalik Al Jaber on\, Eyad Hous
+ sa off\n  70'  HAZ   Afimico Pululu on\, Abdulaziz Aldhuwayhi off\n  70' 
+  QAD   Turki Al-Ammar on\, Sani Suleiman off\n  75'  QAD   Mahamadou Sang
+ aré on\, Julián Quiñones off\n  75'  QAD   Abdullah Al-Salem on\, Mate
+ o Retegui off\n  78'  HAZ   Mory Konaté on\, Aboubacar Bah off\n  78'  Q
+ AD   Abdulaziz Al-Aliwa on\, Julian Weigl off\n  78'  HAZ   Jaser Muneer 
+ Shleaah Ateeq on\, Amir Sayoud off\n  82'  HAZ   Khalid Faisal Hasan Abdu
+ ljawad on\, Bonheur Mugisha off\n\nSTATS              HAZ   QAD\nPossessi
+ on %        36    64\nShots                5    16\nOn target            
+ 2    11\nCorners              3     7\nFouls               10     7\nSave
+ s                4     1\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts
+ \n---------------------------------\n  1  HIL    14 12  1  1  +28   37\n 
+  2  QAD    16 12  1  3  +27   37\n  3  NSR    15 12  1  2  +18   37\n  4 
+  AHL    15 10  1  4  +14   31\n  5  ITT    14  8  5  1  +11   29\n  6  NE
+ O    15  7  2  6   +5   23\n  7  ETT    15  6  4  5   -1   22\n  8  SHB  
+   14  5  5  4   +6   20\n  9  KHO    15  5  5  5   -6   20\n 10  DIR    1
+ 5  4  5  6   -6   17\n 11  KHA    15  3  7  5   -8   16\n 12  FAY    15  
+ 3  6  6   -4   15\n 13  FAI    15  3  5  7  -10   14\n 14  HAZ    16  3  
+ 4  9   -9   13\n 15  RIY    14  3  4  7  -19   13\n 16  TAA    15  1  6  
+ 8  -15    9\n 17  FAT    15  2  3 10  -17    9\n 18  ABH    15  0  5 10  
+ -14    5\n\nFull Saudi Pro League table after HAZ 1-6 QAD.
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-QAD-KHA@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270102T183000Z
-DTEND:20270102T203000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270102T163000Z
+DTEND:20270102T183000Z
 SUMMARY:❤️💛 QAD vs KHA 💚💛 - SPL (MD 17)
 LOCATION:Prince Saud bin Jalawi Stadium\, Khobar
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  3  QAD    16 12  1  3  +27   37\n 11  KHA    16  3  7  6  -12 
+   16\n\nStandings as of 18 Dec 2026\, after TAA 2-0 FAI (RIY v HIL\, ITT 
+ v SHB to play).\n\nHEAD TO HEAD (last 4 meetings)\n  03 Feb 2026  KHA 0-1
+  QAD  (Saudi Pro League)\n  19 Sep 2025  QAD 2-1 KHA  (Saudi Pro League)\
+ n  23 Apr 2025  KHA 1-1 QAD  (Saudi Pro League)\n  29 Nov 2024  QAD 1-0 K
+ HA  (Saudi Pro League)\n  QAD 3 wins · 1 draw · KHA 0 wins\n  Only 4 co
+ mpetitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-QAD-SHB@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270109T183000Z
-DTEND:20270109T203000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270109T163000Z
+DTEND:20270109T183000Z
 SUMMARY:❤️💛 QAD vs SHB 🤍🖤 - SPL (MD 18)
 LOCATION:Prince Saud bin Jalawi Stadium\, Khobar
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-ITT-QAD@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270115T183000Z
-DTEND:20270115T203000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270115T170000Z
+DTEND:20270115T190000Z
 SUMMARY:💛🖤 ITT vs QAD ❤️💛 - SPL (MD 19)
 LOCATION:King Abdullah Sports City\, Jeddah
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-QAD-NEO@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270123T183000Z
-DTEND:20270123T203000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270123T163000Z
+DTEND:20270123T183000Z
 SUMMARY:❤️💛 QAD vs NEO 💙🖤 - SPL (MD 20)
 LOCATION:Prince Saud bin Jalawi Stadium\, Khobar
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-FAI-QAD@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270128T134000Z
-DTEND:20270128T154000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270128T124000Z
+DTEND:20270128T144000Z
 SUMMARY:🤎💛 FAI vs QAD ❤️💛 - SPL (MD 21)
 LOCATION:Al Majma'ah Sports City\, Harmah
 END:VEVENT

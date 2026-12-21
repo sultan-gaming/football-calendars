@@ -12,25 +12,30 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-ARO-ATM@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:🤍🤍 ARO vs ATM ❤️🤍 - CDR (R32)
 LOCATION:Arosa SC
+DESCRIPTION:FT: ARO 0-5 ATM  (HT 0-1)\n\nGOALS\n  11'  ATM   Cristian Rom
+ ero (assist: Lee Kang-In)\n  56'  ATM   Arnau Ortiz (assist: Lee Kang-In)
+ \n  60'  ATM   Arnau Ortiz (assist: Jonathan David)\n  74'  ATM   Arnau O
+ rtiz (assist: Rodrigo Mendoza)\n  80'  ATM   Arnau Ortiz (assist: Johnny 
+ Cardoso)\n\nSUBSTITUTIONS\n  45'  ATM   Dávid Hancko on\, Cristian Romer
+ o off\n  45'  ATM   Jorge Castillo on\, Giuliano Simeone off\n  53'  ATM 
+   Koke on\, Morten Hjulmand off\n  58'  ARO   Jorge Maceira González on\
+ , Alejandro Rey Cantero off\n  58'  ARO   Antón Concheiro on\, Mateo Are
+ llano off\n  64'  ARO   José Rivera on\, Marcos Remeseiro off\n  64'  AR
+ O   Martín Diz on\, Inaki Martínez off\n  66'  ATM   Johnny Cardoso on\
+ , Jonathan David off\n  77'  ATM   Obed Vargas on\, Lee Kang-In off\n  81
+ '  ARO   Adrian Lombao Chao on\, Hugo García Fernández off\n\nSTATS    
+           ARO   ATM\nPossession %        36    64\nShots                7
+     20\nOn target            1    10\nCorners              3     4\nFouls
+                11    13\nSaves                5     1
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

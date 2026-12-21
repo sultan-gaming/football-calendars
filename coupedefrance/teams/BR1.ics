@@ -12,26 +12,28 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-BR1-GE1@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
 SUMMARY:🤍🤍 BR1 vs GE1 🤍🤍 - CDF (R64)
 LOCATION:Bressuire
+DESCRIPTION:FT: BR1 2-3 GE1  (HT 1-2)\n\nGOALS\n  36'  GE1   Jimmy Estèv
+ e\n  41'  BR1   Anatole Dabin (pen)\n  45'  GE1   Loan Husson\n  66'  GE1
+    Jimmy Estève\n90+4'  BR1   Ali Babouzid Larbas\n\nCARDS\n  44'  BR1  
+  Axel Babonneau - Yellow\n  73'  BR1   Mehoue Traore - Yellow\n  76'  BR1
+    Louison Billeau - Yellow\n\nSUBSTITUTIONS\n  59'  BR1   David Charif o
+ n\, Jordan Battais off\n  60'  BR1   Maxime Bacle on\, Mathurin Maudet of
+ f\n  70'  GE1   Ibrahim Taounti on\, Valentin Picoulet Sonder off\n  78' 
+  BR1   Ali Babouzid Larbas on\, Mehoue Traore off\n  83'  BR1   Emilien B
+ odin Paulet on\, Romain Robert off\n  83'  BR1   Noah Liaigre on\, Enzo B
+ arreira off\n90+4'  GE1   Malick Diane Gastdorf on\, Loan Husson off\n\nS
+ TATS              BR1   GE1\nPossession %        42    58\nShots         
+        9    14\nOn target            4     8\nCorners              0     
+ 8\nFouls               20    10\nSaves                4     2
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +42,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +52,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +62,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

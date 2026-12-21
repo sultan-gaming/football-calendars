@@ -12,26 +12,39 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-SA4-RA1@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
 SUMMARY:🤍🤍 SA4 vs RA1 🤍🤍 - CDF (R64)
 LOCATION:Saint-Omer
+DESCRIPTION:FT: SA4 1-3 RA1  (HT 1-2)\n\nGOALS\n   5'  RA1   Alexis Chail
+ let\n  18'  RA1   Alexis Chaillet\n  41'  SA4   Enzo Hairion\n  65'  RA1 
+   Alexis Chaillet\n\nCARDS\n  11'  SA4   Asik Hasib - Yellow\n\nSUBSTITUT
+ IONS\n  59'  RA1   Maxence Verquin on\, Maramadou-Lamine Kaba off\n  59' 
+  RA1   Victor Tilliez on\, Naïm-Karim Cissokho off\n  61'  SA4   Louis B
+ eaucamp on\, Asik Hasib off\n  63'  RA1   Kalpi Ouattara on\, Maka Gakou 
+ off\n  70'  SA4   Argjend Mernica on\, Luca Strobbe off\n  70'  SA4   Ré
+ mi Lebigot on\, Gregor Geru off\n  80'  RA1   Dariel Alberto Bernal Madru
+ ga on\, Alexis Chaillet off\n  82'  SA4   Julien Perrault on\, Raphaël F
+ lahaut off\n  82'  SA4   Hugo Dubreucq on\, Lucas Telliez off\n\nSTATS   
+            SA4   RA1\nPossession %        50    50\nShots                
+ 9     9\nOn target            3     4\nCorners              7     0\nFoul
+ s               20    12\nSaves                1     2
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-RA1-SA2@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:🤍🤍 RA1 vs SA2 💚🤍 - CDF (R32)
+LOCATION:Racing Besançon
+DESCRIPTION:HEAD TO HEAD (last 0 meetings)\n  RA1 0 wins · 0 draws · SA
+ 2 0 wins\n  Only 0 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +53,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +63,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +73,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

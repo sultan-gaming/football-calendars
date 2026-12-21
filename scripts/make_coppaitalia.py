@@ -32,6 +32,7 @@ CLUBS = {
     "MON": "Monza",
     "ATA": "Atalanta",
     "UDI": "Udinese",
+    "INT": "Inter",
 }
 CITY = {
     "BOL": "Stadio Dall'Ara, Bologna",
@@ -44,6 +45,7 @@ CITY = {
     "MON": "U-Power Stadium, Monza",
     "ATA": "Gewiss Stadium, Bergamo",
     "UDI": "Bluenergy Stadium, Udine",
+    "INT": "San Siro, Milan",
 }  # used as the event location
 COLOUR = {
     "BOL": "❤️💙",
@@ -56,11 +58,12 @@ COLOUR = {
     "MON": "❤️🤍",
     "ATA": "🖤💙",
     "UDI": "🖤🤍",
+    "INT": "💙🖤",
 }  # home shirts as heart emoji (closest colours)
 
 # ---------------------------------------------------------------- standings
 # cup competition: no table (zeros kept only so shared helpers work)
-AS_OF = "—"
+AS_OF = "16 Dec 2026, after NAP 1-1 (4-5 pens) FIO"
 TABLE = {
     "BOL": (1, 0, 0, 0, 0, 0, 0),
     "PAL": (2, 0, 0, 0, 0, 0, 0),
@@ -72,6 +75,7 @@ TABLE = {
     "MON": (8, 0, 0, 0, 0, 0, 0),
     "ATA": (9, 0, 0, 0, 0, 0, 0),
     "UDI": (10, 0, 0, 0, 0, 0, 0),
+    "INT": (11, 0, 0, 0, 0, 0, 0),
 }
 
 # ---------------------------------------------------------------- fixtures
@@ -83,6 +87,7 @@ FIX = [
     ("2027-01-12", "20:00", "ROM", "HEL", "R16"),
     ("2027-01-13", "20:00", "MIL", "MON", "R16"),
     ("2027-01-26", "20:00", "ATA", "UDI", "R16"),
+    ("2027-02-03", None, "INT", "BOL", "QF"),  # date in the 3-10 Feb window not set yet
 ]
 # FIX_TBC is appended below from the published season list (dates set, times not yet).
 FIX_TBC = []  # filled by _load_tbc()
@@ -93,6 +98,20 @@ DETAILS = {}   # (date, home, away) -> dict(ht, goals, cards, subs, stats, potm,
 
 # Head to head (next match only). frozenset({A, B}) -> [(date, home, hg, ag, away, comp), ...]
 H2H = {}   # filled by the daily update for each club's next match
+
+
+# ---- update 2026-12-21 (results, tables, head to head)
+RESULTS[('2026-12-15', 'BOL', 'PAL')] = ('1-1 (2-1 pens)', {'BOL': (1, 0, 0, 0, 0, 0, 0), 'PAL': (2, 0, 0, 0, 0, 0, 0), 'NAP': (3, 0, 0, 0, 0, 0, 0), 'FIO': (4, 0, 0, 0, 0, 0, 0), 'ROM': (5, 0, 0, 0, 0, 0, 0), 'HEL': (6, 0, 0, 0, 0, 0, 0), 'MIL': (7, 0, 0, 0, 0, 0, 0), 'MON': (8, 0, 0, 0, 0, 0, 0), 'ATA': (9, 0, 0, 0, 0, 0, 0), 'UDI': (10, 0, 0, 0, 0, 0, 0)})
+DETAILS[('2026-12-15', 'BOL', 'PAL')] = {'ht': '1-0', 'goals': [(35, 'BOL', 'Samuel Mbangula', 'Federico Bernardeschi'), (62, 'PAL', 'Alessandro Gabrielloni', 'Claudio Gomes')], 'cards': [(40, 'BOL', 'Roberto Piccoli', 'Yellow'), ('45+1', 'PAL', 'Pietro Ceccaroni', 'Yellow'), (81, 'BOL', 'Nicolò Cambiaghi', 'Yellow'), ('90+1', 'BOL', 'Matteo Darmian', 'Yellow')], 'subs': [(64, 'BOL', 'Jens Odgaard', 'Roberto Piccoli'), (64, 'BOL', 'Riccardo Orsolini', 'Federico Bernardeschi'), (66, 'PAL', 'Tommaso Augello', 'Andrea Bozzolan'), (66, 'PAL', 'Dominic Vavassori', 'Federico Barba'), (71, 'PAL', 'Filippo Ranocchia', 'Hernani'), (76, 'BOL', 'Oussama El Azzouzi', 'Nikola Moro'), (76, 'BOL', 'Nicolò Cambiaghi', 'Arthur Theate'), (81, 'PAL', 'Giangiacomo Magnani', 'Claudio Gomes'), (81, 'PAL', 'Joel Pohjanpalo', 'Alessandro Gabrielloni'), (84, 'BOL', 'Artem Dovbyk', 'Jens Odgaard')], 'stats': {'Possession %': (47, 53), 'Shots': (15, 15), 'On target': (5, 6), 'Corners': (1, 3), 'Fouls': (14, 13), 'Saves': (5, 5)}}
+RESULTS[('2026-12-16', 'NAP', 'FIO')] = ('1-1 (4-5 pens)', {'BOL': (1, 0, 0, 0, 0, 0, 0), 'PAL': (2, 0, 0, 0, 0, 0, 0), 'NAP': (3, 0, 0, 0, 0, 0, 0), 'FIO': (4, 0, 0, 0, 0, 0, 0), 'ROM': (5, 0, 0, 0, 0, 0, 0), 'HEL': (6, 0, 0, 0, 0, 0, 0), 'MIL': (7, 0, 0, 0, 0, 0, 0), 'MON': (8, 0, 0, 0, 0, 0, 0), 'ATA': (9, 0, 0, 0, 0, 0, 0), 'UDI': (10, 0, 0, 0, 0, 0, 0)})
+DETAILS[('2026-12-16', 'NAP', 'FIO')] = {'ht': '0-1', 'goals': [(24, 'FIO', 'Alieu Njie', 'Beto'), (72, 'NAP', 'Costantino Favasuli', '')], 'cards': [(38, 'FIO', 'Beto', 'Yellow'), ('90+6', 'NAP', 'Scott McTominay', 'Red'), ('90+6', 'FIO', 'Viery', 'Red')], 'subs': [(44, 'NAP', 'Matteo Politano', 'Giovane'), (45, 'NAP', 'Scott McTominay', 'Luca Marianucci'), (45, 'FIO', 'Joao Victor', 'Alieu Njie'), (45, 'NAP', 'Rasmus Højlund', 'Lorenzo Lucca'), (58, 'NAP', 'Costantino Favasuli', 'Leonardo Spinazzola'), (64, 'FIO', 'Cher Ndour', 'Arthur Atta'), (76, 'FIO', 'Christ Inao Oulaï', 'Nicolò Fagioli'), (76, 'FIO', 'Mateo Pellegrino', 'Beto'), (81, 'NAP', 'Billy Gilmour', 'Frank Anguissa'), ('90+3', 'FIO', 'Pedro Gonçalves', 'Álex Jiménez')], 'stats': {'Possession %': (60, 40), 'Shots': (22, 18), 'On target': (7, 6), 'Corners': (10, 4), 'Fouls': (5, 4), 'Saves': (5, 6)}}
+H2H[frozenset({'ATA', 'UDI'})] = [('07 Mar 2026', 'ATA', 2, 2, 'UDI', 'Italian Serie A'), ('01 Nov 2025', 'UDI', 1, 0, 'ATA', 'Italian Serie A'), ('11 Jan 2025', 'UDI', 0, 0, 'ATA', 'Italian Serie A'), ('10 Nov 2024', 'ATA', 2, 1, 'UDI', 'Italian Serie A'), ('27 Jan 2024', 'ATA', 2, 0, 'UDI', 'Italian Serie A')]
+H2H[frozenset({'MIL', 'MON'})] = [('24 May 2025', 'MIL', 2, 0, 'MON', 'Italian Serie A'), ('02 Nov 2024', 'MON', 0, 1, 'MIL', 'Italian Serie A'), ('18 Feb 2024', 'MON', 4, 2, 'MIL', 'Italian Serie A'), ('17 Dec 2023', 'MIL', 3, 0, 'MON', 'Italian Serie A'), ('18 Feb 2023', 'MON', 0, 1, 'MIL', 'Italian Serie A')]
+H2H[frozenset({'ROM', 'HEL'})] = [('24 May 2026', 'HEL', 0, 2, 'ROM', 'Italian Serie A'), ('28 Sep 2025', 'ROM', 2, 0, 'HEL', 'Italian Serie A'), ('19 Apr 2025', 'ROM', 1, 0, 'HEL', 'Italian Serie A'), ('03 Nov 2024', 'HEL', 3, 2, 'ROM', 'Italian Serie A'), ('20 Jan 2024', 'ROM', 2, 1, 'HEL', 'Italian Serie A')]
+
+
+# ---- update 2026-12-21 (results, tables, head to head)
+H2H[frozenset({'INT', 'BOL'})] = [('17 Oct 2026', 'BOL', 1, 3, 'INT', 'Italian Serie A'), ('23 May 2026', 'BOL', 3, 3, 'INT', 'Italian Serie A'), ('04 Jan 2026', 'INT', 3, 1, 'BOL', 'Italian Serie A'), ('19 Dec 2025', 'BOL', 1, 1, 'INT', 'Italian Supercoppa'), ('20 Apr 2025', 'BOL', 1, 0, 'INT', 'Italian Serie A')]
 
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 
@@ -214,7 +233,7 @@ def title(f):
 
 # Knockout placeholders (UTC). Replaced by real ties once drawn.
 KNOCKOUT = [
-    ("2027-02-03", None, "🇮🇹 CI Quarter-finals (3–10 Feb · Inter v Bologna/Palermo, Milan/Monza v Como/Cremonese, Roma/Verona v Juventus/Sassuolo, Atalanta/Udinese v Napoli/Fiorentina)"),
+    ("2027-02-03", None, "🇮🇹 CI Quarter-finals (3–10 Feb · Milan/Monza v Cremonese, Roma/Verona v Juventus, Atalanta/Udinese v Fiorentina)"),
     ("2027-03-03", None, "🇮🇹 CI Semi-finals · 1st legs"),
     ("2027-03-24", None, "🇮🇹 CI Semi-finals · 2nd legs"),
     ("2027-05-19", None, "🇮🇹 CI FINAL · Stadio Olimpico, Rome"),

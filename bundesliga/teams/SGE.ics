@@ -12,27 +12,57 @@ X-WR-CALDESC:Bundesliga fixtures with standings\, updated after each matc
  aming.github.io/football-calendars/bundesliga/
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-SGE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20261219T143000Z
 DTEND:20261219T163000Z
 SUMMARY:❤️🖤 B04 vs SGE 🖤🤍 - BL (MD 14)
 LOCATION:BayArena\, Leverkusen
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  3  B04    12  8  1  3  +10   25\n  6  SGE    13  5  5  3   -3 
-   20\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 13 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: B04 4-1 SGE  (HT 1-0)\n\nGOALS\n  11'  B04   Afonso Morei
+ ra (assist: Moussa Diaby)\n  83'  B04   Patrik Schick (pen)\n  88'  B04  
+  Afonso Moreira (assist: Malik Tillman)\n  90'  SGE   Malik Pimpong (assi
+ st: Can Uzun)\n90+2'  B04   Nathan Tella (assist: Ibrahim Maza)\n\nCARDS\
+ n45+2'  B04   Ezequiel Fernández - Yellow\n  56'  SGE   Ritsu Doan - Yel
+ low\n  63'  SGE   Elias Baum - Red\n  81'  SGE   Raphael Onyedika - Yello
+ w\n\nSUBSTITUTIONS\n  71'  SGE   Keita Kosugi on\, Ritsu Doan off\n  71' 
+  B04   Malik Tillman on\, Moussa Diaby off\n  74'  SGE   Ayoube Amaimouni
+  on\, Farès Chaïbi off\n  84'  SGE   Younes Ebnoutalib on\, Jonathan Bu
+ rkardt off\n  84'  SGE   Malik Pimpong on\, Noël Aséko off\n  84'  B04 
+   Christian Kofane on\, Patrik Schick off\n  89'  B04   Nathan Tella on\,
+  Afonso Moreira off\n  89'  B04   Guela Doué on\, Miguel Gutiérrez off\
+ n\nSTATS              B04   SGE\nPossession %        50    50\nShots     
+           15    16\nOn target            7     3\nCorners              7 
+     5\nFouls                5    10\nSaves                2     3\n\nFULL
+  TABLE\nPos  Team    P  W  D  L   GD  Pts\n------------------------------
+ ---\n  1  B04    14 10  1  3  +16   31\n  2  BVB    13  9  3  1  +12   30
+ \n  3  FCB    14  8  5  1  +21   29\n  4  SCF    13  8  3  2  +14   27\n 
+  5  RBL    13  7  1  5  +13   22\n  6  FCA    14  6  3  5   +7   21\n  7 
+  SVE    14  6  2  6   -1   20\n  8  SGE    14  5  5  4   -6   20\n  9  SV
+ W    14  5  4  5   +0   19\n 10  KOE    14  4  5  5   +2   17\n 11  VFB  
+   13  5  2  6   -2   17\n 12  M05    14  5  2  7   -3   17\n 13  HSV    1
+ 4  5  2  7  -15   17\n 14  TSG    13  5  1  7   -4   16\n 15  SCP    14  
+ 3  4  7   -5   13\n 16  S04    13  2  4  7  -12   10\n 17  FCU    13  1  
+ 4  8  -21    7\n 18  BMG    13  1  3  9  -16    6\n\nFull Bundesliga tabl
+ e after B04 4-1 SGE.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SGE-S04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270109T143000Z
 DTEND:20270109T163000Z
 SUMMARY:🖤🤍 SGE vs S04 💙💙 - BL (MD 15)
 LOCATION:Deutsche Bank Park\, Frankfurt
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  8  SGE    14  5  5  4   -6   20\n 16  S04    14  3  4  7  -11 
+   13\n\nStandings as of 20 Dec 2026\, after S04 2-1 BMG.\n\nHEAD TO HEAD 
+ (last 5 meetings)\n  20 May 2023  S04 2-2 SGE  (German Bundesliga)\n  21 
+ Jan 2023  SGE 3-0 S04  (German Bundesliga)\n  15 May 2021  S04 4-3 SGE  (
+ German Bundesliga)\n  17 Jan 2021  SGE 3-1 S04  (German Bundesliga)\n  17
+  Jun 2020  SGE 2-1 S04  (German Bundesliga)\n  SGE 3 wins · 1 draw · S0
+ 4 1 win
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVE-SGE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270113T173000Z
 DTEND:20270113T193000Z
 SUMMARY:🤍🖤 SVE vs SGE 🖤🤍 - BL (MD 16)
@@ -40,7 +70,7 @@ LOCATION:Ursapharm-Arena\, Spiesen-Elversberg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SGE-FCB@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270116T173000Z
 DTEND:20270116T193000Z
 SUMMARY:🖤🤍 SGE vs FCB ❤️🤍 - BL (MD 17)
@@ -48,7 +78,7 @@ LOCATION:Deutsche Bank Park\, Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SGE-FCU@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270124T143000Z
 DTEND:20270124T163000Z
 SUMMARY:🖤🤍 SGE vs FCU ❤️💛 - BL (MD 18)
@@ -56,55 +86,39 @@ LOCATION:Deutsche Bank Park\, Frankfurt
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCA-SGE@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270129T193000Z
+DTEND:20270129T213000Z
 SUMMARY:❤️💚 FCA vs SGE 🖤🤍 - BL (MD 19)
 LOCATION:WWK Arena\, Augsburg
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SGE-M05@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270206T143000Z
+DTEND:20270206T163000Z
 SUMMARY:🖤🤍 SGE vs M05 ❤️❤️ - BL (MD 20)
 LOCATION:Deutsche Bank Park\, Frankfurt
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCF-SGE@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270214T163000Z
+DTEND:20270214T183000Z
 SUMMARY:🖤❤️ SCF vs SGE 🖤🤍 - BL (MD 21)
 LOCATION:Europa-Park Stadion\, Freiburg
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SGE-RBL@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270220T173000Z
+DTEND:20270220T193000Z
 SUMMARY:🖤🤍 SGE vs RBL 🤍❤️ - BL (MD 22)
 LOCATION:Deutsche Bank Park\, Frankfurt
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-KOE-SGE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
@@ -116,7 +130,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SGE-BVB@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 TRANSP:TRANSPARENT
@@ -128,7 +142,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-HSV-SGE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 TRANSP:TRANSPARENT
@@ -140,7 +154,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SGE-SCP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -152,7 +166,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-TSG-SGE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -164,7 +178,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SGE-VFB@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 TRANSP:TRANSPARENT
@@ -176,7 +190,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-SGE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -188,7 +202,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SGE-BMG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
@@ -200,7 +214,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SGE-B04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -212,7 +226,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-S04-SGE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
@@ -224,7 +238,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SGE-SVE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
@@ -236,7 +250,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCB-SGE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 TRANSP:TRANSPARENT

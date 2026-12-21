@@ -12,25 +12,32 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-CDC-ALB@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:🖤🤍 CDC vs ALB 🤍🤍 - CDR (R32)
 LOCATION:CD Castellón
+DESCRIPTION:FT: CDC 3-1 ALB  (HT 1-1)\n\nGOALS\n   5'  CDC   Varo (assist
+ : Hamza Bellari)\n  32'  ALB   Ilias Kostis (own goal)\n  49'  CDC   Varo
+ \n  57'  CDC   Ilias Kostis\n\nCARDS\n  21'  CDC   Martín Conde - Red\n 
+  45'  ALB   Fabio Garcia-Moreno - Yellow\n  48'  ALB   Agus Medina - Yell
+ ow\n  68'  ALB   Munir El Haddadi - Yellow\n  82'  ALB   Pepe Sanchez - Y
+ ellow\n  84'  CDC   Amir Saipi - Yellow\n\nSUBSTITUTIONS\n  35'  CDC   Lu
+ cas Alcázar on\, Francisco Castillo off\n  53'  ALB   Munir El Haddadi o
+ n\, Fabio Garcia-Moreno off\n  60'  ALB   Álex Rubio on\, Mario Soberón
+  off\n  60'  ALB   Ortu on\, Agus Medina off\n  66'  CDC   Iñigo Córdob
+ a on\, Antonio Gala off\n  66'  CDC   Pablo Santiago on\, Hamza Bellari o
+ ff\n  73'  ALB   Higinio Marín on\, Roberto González off\n  73'  ALB   
+ Joaquín Domingo on\, José Corpas off\n  79'  CDC   Diego Hernández Bar
+ riuso on\, Raúl Sánchez off\n  79'  CDC   Jaime Pérez on\, Varo off\n\
+ nSTATS              CDC   ALB\nPossession %        45    55\nShots       
+         10    14\nOn target            6     2\nCorners              6   
+   8\nFouls               15    22\nSaves                2     3\n\nAttend
+ ance: 7\,423
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

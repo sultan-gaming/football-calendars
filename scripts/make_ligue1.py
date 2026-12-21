@@ -84,19 +84,19 @@ COLOUR = {
 
 # ---------------------------------------------------------------- standings
 # code: (pos, P, W, D, L, GD, Pts)   official Ligue 1 table
-AS_OF = "14 Dec 2026, after Saturday's Matchday 14 games (Sunday's results added in tonight's update)"
+AS_OF = "13 Dec 2026, after OL 1-2 OM"
 TABLE = {
     "PSG": (1, 14, 11, 2, 1, 19, 35),
-    "OM": (2, 13, 8, 0, 5, 10, 24),
+    "OM": (2, 14, 9, 0, 5, 11, 27),
     "PFC": (3, 14, 7, 3, 4, 8, 24),
-    "OL": (4, 13, 7, 2, 4, 6, 23),
-    "ASM": (5, 13, 6, 5, 2, 5, 23),
-    "LIL": (6, 13, 6, 4, 3, 5, 22),
-    "BRE": (7, 14, 6, 3, 5, 6, 21),
-    "RCL": (8, 14, 6, 2, 6, 5, 20),
-    "NIC": (9, 14, 6, 2, 6, 3, 20),
-    "REN": (10, 13, 6, 2, 5, 0, 20),
-    "LOR": (11, 13, 5, 4, 4, 1, 19),
+    "OL": (4, 14, 7, 2, 5, 5, 23),
+    "ASM": (5, 14, 6, 5, 3, 3, 23),
+    "REN": (6, 14, 7, 2, 5, 2, 23),
+    "LIL": (7, 14, 6, 4, 4, 3, 22),
+    "LOR": (8, 14, 6, 4, 4, 3, 22),
+    "BRE": (9, 14, 6, 3, 5, 6, 21),
+    "RCL": (10, 14, 6, 2, 6, 5, 20),
+    "NIC": (11, 14, 6, 2, 6, 3, 20),
     "TFC": (12, 14, 4, 6, 4, 0, 18),
     "LMA": (13, 14, 3, 6, 5, -7, 15),
     "TRO": (14, 14, 4, 2, 8, -11, 14),
@@ -110,6 +110,8 @@ TABLE = {
 # (date YYYY-MM-DD, kick-off "HH:MM" UTC or None if TBC, home, away, matchday)
 # Matches with None are shown as all-day "time TBC" events until the league sets the time.
 FIX = [
+    ("2027-02-28", "19:45", "PSG", "RCL", 22),
+    ("2027-02-07", "19:45", "PSG", "OM", 19),
     ("2026-12-13", "14:00", "LOR", "LIL", 14),
     ("2026-12-13", "16:15", "REN", "ASM", 14),
     ("2026-12-13", "19:45", "OL", "OM", 14),
@@ -160,14 +162,35 @@ DETAILS = {}   # (date, home, away) -> dict(ht, goals, cards, subs, stats, potm,
 # Head to head (next match only). frozenset({A, B}) -> [(date, home, hg, ag, away, comp), ...]
 H2H = {}   # filled by the daily update for each club's next match
 
+
+# ---- update 2026-12-21 (results, tables, head to head)
+BEFORE[('2026-12-13', 'LOR', 'LIL')] = ('13 Dec 2026, before LOR vs LIL', {'PSG': (1, 14, 11, 2, 1, 19, 35), 'OM': (2, 13, 8, 0, 5, 10, 24), 'PFC': (3, 14, 7, 3, 4, 8, 24), 'OL': (4, 13, 7, 2, 4, 6, 23), 'ASM': (5, 13, 6, 5, 2, 5, 23), 'LIL': (6, 13, 6, 4, 3, 5, 22), 'BRE': (7, 14, 6, 3, 5, 6, 21), 'RCL': (8, 14, 6, 2, 6, 5, 20), 'NIC': (9, 14, 6, 2, 6, 3, 20), 'REN': (10, 13, 6, 2, 5, 0, 20), 'LOR': (11, 13, 5, 4, 4, 1, 19), 'TFC': (12, 14, 4, 6, 4, 0, 18), 'LMA': (13, 14, 3, 6, 5, -7, 15), 'TRO': (14, 14, 4, 2, 8, -11, 14), 'STR': (15, 14, 4, 1, 9, -6, 13), 'AUX': (16, 14, 3, 4, 7, -13, 13), 'ANG': (17, 14, 3, 2, 9, -17, 11), 'HAC': (18, 14, 2, 2, 10, -14, 8)})
+RESULTS[('2026-12-13', 'LOR', 'LIL')] = ('2-0', {'PSG': (1, 14, 11, 2, 1, 19, 35), 'OM': (2, 13, 8, 0, 5, 10, 24), 'PFC': (3, 14, 7, 3, 4, 8, 24), 'OL': (4, 13, 7, 2, 4, 6, 23), 'ASM': (5, 13, 6, 5, 2, 5, 23), 'LIL': (6, 14, 6, 4, 4, 3, 22), 'LOR': (7, 14, 6, 4, 4, 3, 22), 'BRE': (8, 14, 6, 3, 5, 6, 21), 'RCL': (9, 14, 6, 2, 6, 5, 20), 'NIC': (10, 14, 6, 2, 6, 3, 20), 'REN': (11, 13, 6, 2, 5, 0, 20), 'TFC': (12, 14, 4, 6, 4, 0, 18), 'LMA': (13, 14, 3, 6, 5, -7, 15), 'TRO': (14, 14, 4, 2, 8, -11, 14), 'STR': (15, 14, 4, 1, 9, -6, 13), 'AUX': (16, 14, 3, 4, 7, -13, 13), 'ANG': (17, 14, 3, 2, 9, -17, 11), 'HAC': (18, 14, 2, 2, 10, -14, 8)})
+DETAILS[('2026-12-13', 'LOR', 'LIL')] = {'ht': '0-0', 'goals': [(84, 'LOR', 'Noah Mbamba', 'Tosin Aiyegun'), (90, 'LOR', 'Gabin Bernardeau (pen)', '')], 'cards': [(18, 'LIL', "Ngal'ayel Mukau", 'Red'), (73, 'LIL', 'Alexsandro', 'Yellow'), (87, 'LIL', 'Isaac Cossier', 'Yellow'), ('90+2', 'LOR', 'Gabin Bernardeau', 'Yellow')], 'subs': [(63, 'LOR', 'Isak Jensen', 'Souleymane Faye'), (63, 'LOR', 'Arsène Kouassi', 'Théo Le Bris'), (64, 'LIL', 'Gaetan Perrin', 'Soriba Diaoune'), (64, 'LIL', 'Dilane Bakwa', 'Hákon Haraldsson'), (74, 'LOR', 'Noah Mbamba', 'Jean-Victor Makengo'), (74, 'LOR', 'Gabin Bernardeau', 'Noah Cadiou'), (78, 'LIL', 'Olivier Giroud', 'Ayase Ueda'), (78, 'LIL', 'Romain Perraud', 'Calvin Verdonk'), (83, 'LOR', 'Tosin Aiyegun', 'Mamadou Koné'), (90, 'LIL', 'Osame Sahraoui', 'Nathan Ngoy')], 'stats': {'Possession %': (53, 47), 'Shots': (34, 7), 'On target': (10, 2), 'Corners': (8, 1), 'Fouls': (13, 6), 'Saves': (2, 8)}}
+BEFORE[('2026-12-13', 'REN', 'ASM')] = ('13 Dec 2026, before REN vs ASM', {'PSG': (1, 14, 11, 2, 1, 19, 35), 'OM': (2, 13, 8, 0, 5, 10, 24), 'PFC': (3, 14, 7, 3, 4, 8, 24), 'OL': (4, 13, 7, 2, 4, 6, 23), 'ASM': (5, 13, 6, 5, 2, 5, 23), 'LIL': (6, 14, 6, 4, 4, 3, 22), 'LOR': (7, 14, 6, 4, 4, 3, 22), 'BRE': (8, 14, 6, 3, 5, 6, 21), 'RCL': (9, 14, 6, 2, 6, 5, 20), 'NIC': (10, 14, 6, 2, 6, 3, 20), 'REN': (11, 13, 6, 2, 5, 0, 20), 'TFC': (12, 14, 4, 6, 4, 0, 18), 'LMA': (13, 14, 3, 6, 5, -7, 15), 'TRO': (14, 14, 4, 2, 8, -11, 14), 'STR': (15, 14, 4, 1, 9, -6, 13), 'AUX': (16, 14, 3, 4, 7, -13, 13), 'ANG': (17, 14, 3, 2, 9, -17, 11), 'HAC': (18, 14, 2, 2, 10, -14, 8)})
+RESULTS[('2026-12-13', 'REN', 'ASM')] = ('4-2', {'PSG': (1, 14, 11, 2, 1, 19, 35), 'OM': (2, 13, 8, 0, 5, 10, 24), 'PFC': (3, 14, 7, 3, 4, 8, 24), 'OL': (4, 13, 7, 2, 4, 6, 23), 'ASM': (5, 14, 6, 5, 3, 3, 23), 'REN': (6, 14, 7, 2, 5, 2, 23), 'LIL': (7, 14, 6, 4, 4, 3, 22), 'LOR': (8, 14, 6, 4, 4, 3, 22), 'BRE': (9, 14, 6, 3, 5, 6, 21), 'RCL': (10, 14, 6, 2, 6, 5, 20), 'NIC': (11, 14, 6, 2, 6, 3, 20), 'TFC': (12, 14, 4, 6, 4, 0, 18), 'LMA': (13, 14, 3, 6, 5, -7, 15), 'TRO': (14, 14, 4, 2, 8, -11, 14), 'STR': (15, 14, 4, 1, 9, -6, 13), 'AUX': (16, 14, 3, 4, 7, -13, 13), 'ANG': (17, 14, 3, 2, 9, -17, 11), 'HAC': (18, 14, 2, 2, 10, -14, 8)})
+DETAILS[('2026-12-13', 'REN', 'ASM')] = {'ht': '2-1', 'goals': [(25, 'REN', 'Eliezer Mayenda', 'Mahamadou Nagida'), (29, 'ASM', 'Folarin Balogun', 'Matthis Abline'), ('45+3', 'REN', 'Esteban Lepaul', 'Mahamadou Nagida'), (67, 'ASM', 'Folarin Balogun', ''), (73, 'REN', 'Arnaud Nordin', 'Mahamadou Nagida'), (78, 'REN', 'Boulaye Dia', 'Esteban Lepaul')], 'cards': [(58, 'REN', 'Eliezer Mayenda', 'Yellow'), (66, 'REN', 'Adrien Thomasson', 'Yellow'), (80, 'ASM', 'Sadibou Sané', 'Yellow'), ('90+1', 'ASM', 'Edan Diop', 'Yellow')], 'subs': [(56, 'ASM', 'Stanis Idumbo', 'Lamine Camara'), (56, 'ASM', 'Názinho', 'Christian Mawissa'), (68, 'REN', 'Arnaud Nordin', 'Eliezer Mayenda'), (76, 'ASM', 'Ansu Fati', 'Matthis Abline'), (76, 'ASM', 'Mamadou Coulibaly', 'Takumi Minamino'), (81, 'REN', 'Elias Legendre', 'Boulaye Dia'), (84, 'ASM', 'Ilies Belmokhtar', 'Denis Zakaria'), (88, 'REN', 'Djaoui Cissé', 'Adrien Thomasson'), (88, 'REN', 'Issa Soumaré', 'Esteban Lepaul')], 'stats': {'Possession %': (57, 43), 'Shots': (30, 8), 'On target': (11, 5), 'Corners': (14, 3), 'Fouls': (13, 13), 'Saves': (3, 7)}, 'attendance': '27,167'}
+BEFORE[('2026-12-13', 'OL', 'OM')] = ('13 Dec 2026, before OL vs OM', {'PSG': (1, 14, 11, 2, 1, 19, 35), 'OM': (2, 13, 8, 0, 5, 10, 24), 'PFC': (3, 14, 7, 3, 4, 8, 24), 'OL': (4, 13, 7, 2, 4, 6, 23), 'ASM': (5, 14, 6, 5, 3, 3, 23), 'REN': (6, 14, 7, 2, 5, 2, 23), 'LIL': (7, 14, 6, 4, 4, 3, 22), 'LOR': (8, 14, 6, 4, 4, 3, 22), 'BRE': (9, 14, 6, 3, 5, 6, 21), 'RCL': (10, 14, 6, 2, 6, 5, 20), 'NIC': (11, 14, 6, 2, 6, 3, 20), 'TFC': (12, 14, 4, 6, 4, 0, 18), 'LMA': (13, 14, 3, 6, 5, -7, 15), 'TRO': (14, 14, 4, 2, 8, -11, 14), 'STR': (15, 14, 4, 1, 9, -6, 13), 'AUX': (16, 14, 3, 4, 7, -13, 13), 'ANG': (17, 14, 3, 2, 9, -17, 11), 'HAC': (18, 14, 2, 2, 10, -14, 8)})
+RESULTS[('2026-12-13', 'OL', 'OM')] = ('1-2', {'PSG': (1, 14, 11, 2, 1, 19, 35), 'OM': (2, 14, 9, 0, 5, 11, 27), 'PFC': (3, 14, 7, 3, 4, 8, 24), 'OL': (4, 14, 7, 2, 5, 5, 23), 'ASM': (5, 14, 6, 5, 3, 3, 23), 'REN': (6, 14, 7, 2, 5, 2, 23), 'LIL': (7, 14, 6, 4, 4, 3, 22), 'LOR': (8, 14, 6, 4, 4, 3, 22), 'BRE': (9, 14, 6, 3, 5, 6, 21), 'RCL': (10, 14, 6, 2, 6, 5, 20), 'NIC': (11, 14, 6, 2, 6, 3, 20), 'TFC': (12, 14, 4, 6, 4, 0, 18), 'LMA': (13, 14, 3, 6, 5, -7, 15), 'TRO': (14, 14, 4, 2, 8, -11, 14), 'STR': (15, 14, 4, 1, 9, -6, 13), 'AUX': (16, 14, 3, 4, 7, -13, 13), 'ANG': (17, 14, 3, 2, 9, -17, 11), 'HAC': (18, 14, 2, 2, 10, -14, 8)})
+DETAILS[('2026-12-13', 'OL', 'OM')] = {'ht': '1-2', 'goals': [(18, 'OM', 'Amine Gouiri', 'Pierre-Emile Højbjerg'), (27, 'OL', 'Zachary Athekame', ''), (35, 'OM', 'Amine Gouiri (pen)', '')], 'cards': [(33, 'OL', 'Nicolás Tagliafico', 'Yellow')], 'subs': [(59, 'OL', 'Noah Nartey', 'Nicolás Tagliafico'), (65, 'OM', 'Alexi Koum', 'Ulisses Garcia'), (71, 'OL', 'Kail Boudache', 'Ernest Nuamah'), (71, 'OL', 'Ruben Kluivert', 'Felix Bacher'), (83, 'OL', 'Rémi Himbert', 'Khalis Merah'), (88, 'OM', 'Kelyann Bezahaf', 'Amine Harit')], 'stats': {'Possession %': (61, 39), 'Shots': (27, 6), 'On target': (7, 3), 'Corners': (11, 2), 'Fouls': (11, 13), 'Saves': (1, 6)}}
+H2H[frozenset({'ASM', 'NIC'})] = [('08 Feb 2026', 'NIC', 0, 0, 'ASM', 'French Ligue 1'), ('05 Oct 2025', 'ASM', 2, 2, 'NIC', 'French Ligue 1'), ('29 Mar 2025', 'ASM', 2, 1, 'NIC', 'French Ligue 1'), ('27 Oct 2024', 'NIC', 2, 1, 'ASM', 'French Ligue 1'), ('11 Feb 2024', 'NIC', 2, 3, 'ASM', 'French Ligue 1')]
+H2H[frozenset({'BRE', 'OM'})] = [('20 Feb 2026', 'BRE', 2, 0, 'OM', 'French Ligue 1'), ('08 Nov 2025', 'OM', 3, 0, 'BRE', 'French Ligue 1'), ('27 Apr 2025', 'OM', 4, 1, 'BRE', 'French Ligue 1'), ('17 Aug 2024', 'BRE', 1, 5, 'OM', 'French Ligue 1'), ('18 Feb 2024', 'BRE', 1, 0, 'OM', 'French Ligue 1')]
+H2H[frozenset({'LIL', 'STR'})] = [('25 Jan 2026', 'LIL', 1, 4, 'STR', 'French Ligue 1'), ('09 Nov 2025', 'STR', 2, 0, 'LIL', 'French Ligue 1'), ('25 Jan 2025', 'STR', 2, 1, 'LIL', 'French Ligue 1'), ('21 Sep 2024', 'LIL', 3, 3, 'STR', 'French Ligue 1'), ('21 Apr 2024', 'LIL', 1, 0, 'STR', 'French Ligue 1')]
+H2H[frozenset({'LMA', 'OL'})] = []
+H2H[frozenset({'LOR', 'AUX'})] = [('01 Mar 2026', 'LOR', 2, 2, 'AUX', 'French Ligue 1'), ('17 Aug 2025', 'AUX', 1, 0, 'LOR', 'French Ligue 1'), ('26 Feb 2023', 'LOR', 0, 1, 'AUX', 'French Ligue 1'), ('16 Sep 2022', 'AUX', 1, 3, 'LOR', 'French Ligue 1'), ('13 Dec 2019', 'LOR', 1, 0, 'AUX', 'French Ligue 2')]
+H2H[frozenset({'PFC', 'HAC'})] = [('22 Mar 2026', 'PFC', 3, 2, 'HAC', 'French Ligue 1'), ('07 Dec 2025', 'HAC', 0, 0, 'PFC', 'French Ligue 1'), ('03 Feb 2023', 'HAC', 0, 0, 'PFC', 'French Ligue 2'), ('30 Dec 2022', 'PFC', 0, 0, 'HAC', 'French Ligue 2'), ('17 Jan 2022', 'PFC', 2, 2, 'HAC', 'French Ligue 2')]
+H2H[frozenset({'RCL', 'PSG'})] = [('16 Aug 2026', 'RCL', 1, 0, 'PSG', 'French Trophee des Champions'), ('13 May 2026', 'RCL', 0, 2, 'PSG', 'French Ligue 1'), ('14 Sep 2025', 'PSG', 2, 0, 'RCL', 'French Ligue 1'), ('18 Jan 2025', 'RCL', 1, 2, 'PSG', 'French Ligue 1'), ('22 Dec 2024', 'RCL', 1, 1, 'PSG', 'Coupe de France')]
+H2H[frozenset({'TFC', 'ANG'})] = [('08 Feb 2026', 'ANG', 1, 0, 'TFC', 'French Ligue 1'), ('10 Jan 2026', 'ANG', 1, 1, 'TFC', 'Coupe de France'), ('23 Nov 2025', 'TFC', 0, 1, 'ANG', 'French Ligue 1'), ('02 Mar 2025', 'ANG', 0, 4, 'TFC', 'French Ligue 1'), ('20 Oct 2024', 'TFC', 1, 1, 'ANG', 'French Ligue 1')]
+H2H[frozenset({'TRO', 'REN'})] = [('15 Jan 2025', 'TRO', 1, 0, 'REN', 'Coupe de France'), ('14 May 2023', 'REN', 4, 0, 'TRO', 'French Ligue 1'), ('04 Sep 2022', 'TRO', 1, 1, 'REN', 'French Ligue 1'), ('20 Feb 2022', 'REN', 4, 1, 'TRO', 'French Ligue 1'), ('31 Oct 2021', 'TRO', 2, 2, 'REN', 'French Ligue 1')]
+
 TBC_RAW = """
 2027-02-06|AUX|ASM|19 2027-02-06|HAC|TFC|19 2027-02-06|RCL|ANG|19 2027-02-06|LOR|LMA|19 2027-02-06|NIC|BRE|19
-2027-02-06|PSG|OM|19 2027-02-06|REN|OL|19 2027-02-06|STR|PFC|19 2027-02-06|TRO|LIL|19 2027-02-13|AUX|STR|20
+ 2027-02-06|REN|OL|19 2027-02-06|STR|PFC|19 2027-02-06|TRO|LIL|19 2027-02-13|AUX|STR|20
 2027-02-13|BRE|REN|20 2027-02-13|LMA|PSG|20 2027-02-13|LIL|NIC|20 2027-02-13|LOR|HAC|20 2027-02-13|OL|RCL|20
 2027-02-13|OM|ANG|20 2027-02-13|PFC|TRO|20 2027-02-13|TFC|ASM|20 2027-02-20|ANG|PFC|21 2027-02-20|HAC|OL|21
 2027-02-20|LIL|LOR|21 2027-02-20|ASM|LMA|21 2027-02-20|NIC|AUX|21 2027-02-20|PSG|BRE|21 2027-02-20|REN|TFC|21
 2027-02-20|STR|OM|21 2027-02-20|RCL|TRO|21 2027-02-27|AUX|LIL|22 2027-02-27|BRE|ASM|22 2027-02-27|LMA|PFC|22
-2027-02-27|LOR|ANG|22 2027-02-27|OL|TFC|22 2027-02-27|OM|REN|22 2027-02-27|PSG|RCL|22 2027-02-27|STR|HAC|22
+2027-02-27|LOR|ANG|22 2027-02-27|OL|TFC|22 2027-02-27|OM|REN|22  2027-02-27|STR|HAC|22
 2027-02-27|TRO|NIC|22 2027-03-06|ANG|AUX|23 2027-03-06|HAC|NIC|23 2027-03-06|RCL|STR|23 2027-03-06|LIL|OM|23
 2027-03-06|ASM|OL|23 2027-03-06|PFC|BRE|23 2027-03-06|REN|PSG|23 2027-03-06|TFC|LMA|23 2027-03-06|TRO|LOR|23
 2027-03-13|AUX|PSG|24 2027-03-13|BRE|LIL|24 2027-03-13|HAC|RCL|24 2027-03-13|LMA|REN|24 2027-03-13|OL|TRO|24

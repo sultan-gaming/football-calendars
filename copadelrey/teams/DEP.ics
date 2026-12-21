@@ -12,25 +12,44 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-CDM-DEP@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:❤️🖤 CDM vs DEP 💙🤍 - CDR (R32)
 LOCATION:CD Mirandés
+DESCRIPTION:FT: CDM 1-2 DEP  (HT 0-0)\n\nGOALS\n  67'  CDM   Raúl Martí
+ nez Moreno\n  73'  DEP   Adama Traoré (assist: Adrià Altimira)\n90+1'  
+ DEP   Bil Nsongo (assist: Luismi Cruz)\n\nCARDS\n  33'  DEP   Arnau Comas
+  - Yellow\n  35'  DEP   Ximo Navarro - Yellow\n  51'  CDM   Jorge Gonzál
+ ez - Yellow\n  52'  DEP   Luismi Cruz - Yellow\n  87'  CDM   Iker Unzueta
+  - Yellow\n\nSUBSTITUTIONS\n  45'  CDM   Miguel Auría Olazábal on\, Ari
+ tz Arambarri off\n  54'  DEP   Bil Nsongo on\, Zakaria Eddahchouri off\n 
+  54'  DEP   Adrià Altimira on\, Ximo Navarro off\n  58'  CDM   Iker Unzu
+ eta on\, Jorge González off\n  58'  CDM   Nico Espinosa on\, Ricardo de 
+ Moraes off\n  66'  DEP   Jonathan Asp Jensen on\, Yeremay Hernández off\
+ n  71'  CDM   Marcos Gracia on\, David De La Iglesia Rey off\n  81'  CDM 
+   Hodei Arrillaga on\, Carlos Navarro off\n  82'  DEP   Mario Soriano Car
+ reno on\, Riki Rodríguez off\n  82'  DEP   Giacomo Quagliata on\, Angeli
+ ño off\n\nSTATS              CDM   DEP\nPossession %        49    51\nSh
+ ots               11    19\nOn target            6     8\nCorners        
+       6     6\nFouls                9    15\nSaves                6     5
+ \n\nAttendance: 1\,121
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+UID:copadelrey-2026-27-ATH-DEP@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:❤️🖤 ATH vs DEP 💙🤍 - CDR (R16)
+LOCATION:Bilbao
+DESCRIPTION:HEAD TO HEAD (last 1 meeting)\n  13 Dec 2026  DEP 1-1 ATH  (L
+ aLiga)\n  ATH 0 wins · 1 draw · DEP 0 wins\n  Only 1 competitive meetin
+ g so far.
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

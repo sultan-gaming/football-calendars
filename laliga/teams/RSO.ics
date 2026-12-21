@@ -12,38 +12,64 @@ X-WR-CALDESC:LaLiga fixtures with standings\, updated after each matchday
  g.github.io/football-calendars/laliga/
 BEGIN:VEVENT
 UID:laliga-2026-27-BAR-RSO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:❤️💙 BAR vs RSO 💙🤍 - LaLiga (MD 17)
 LOCATION:Barcelona
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  1  BAR    17 16  0  1  +50   48\n  6  RSO    17  8  1  8   -6 
-   25\n\nStandings as of 14 Dec 2026\, after Matchday 16 (Espanyol v Celta
-  to play).
+DESCRIPTION:FT: BAR 3-0 RSO  (HT 2-0)\n\nGOALS\n   1'  BAR   Raphinha (as
+ sist: Rodri)\n   5'  BAR   Raphinha\n  51'  BAR   João Cancelo (assist: 
+ Raphinha)\n\nCARDS\n  38'  BAR   Gerard Martín - Red\n  67'  RSO   Jon M
+ artín - Yellow\n\nSUBSTITUTIONS\n  45'  BAR   João Cancelo on\, Karim A
+ deyemi off\n  45'  RSO   Yangel Herrera on\, Jon Gorrotxategi off\n  56' 
+  RSO   Orri Óskarsson on\, Takefusa Kubo off\n  63'  BAR   Dominik Livak
+ ovic on\, Joan García off\n  72'  BAR   Xavi Espart on\, Raphinha off\n 
+  72'  BAR   Pedri on\, Dani Olmo off\n  72'  RSO   Arsen Zakharyan on\, B
+ eñat Turrientes off\n  79'  RSO   Daniel Díaz on\, Gonçalo Guedes off\
+ n  82'  BAR   Gabriel Jesus on\, Fermín López off\n  90'  RSO   Ibai Ag
+ uirre on\, Mikel Oyarzabal off\n  90'  BAR   Gavi on\, Anthony Gordon off
+ \n  90'  RSO   Jon Aramburu on\, Héctor Fort off\n\nSTATS              B
+ AR   RSO\nPossession %        61    39\nShots               20    11\nOn 
+ target            7     4\nCorners              6     4\nFouls           
+      8    12\nSaves                4     4\n\nFULL TABLE\nPos  Team    P 
+  W  D  L   GD  Pts\n---------------------------------\n  1  BAR    18 17 
+  0  1  +53   51\n  2  RMA    17 13  1  3  +30   40\n  3  ATM    17 11  2 
+  4  +15   35\n  4  BET    16  9  4  3   +5   31\n  5  SEV    17  8  5  4 
+   +9   29\n  6  VIL    17  8  3  6   +8   27\n  7  RSO    18  8  1  9   -
+ 9   25\n  8  ATH    16  6  6  4   +9   24\n  9  ESP    17  5  6  6   +2  
+  21\n 10  ALA    16  5  6  5   +1   21\n 11  RAC    17  6  3  8  -15   21
+ \n 12  DEP    16  4  7  5   -4   19\n 13  OSA    17  5  4  8  -15   19\n 
+ 14  RAY    16  5  3  8  -12   18\n 15  VAL    17  4  5  8  -10   17\n 16 
+  CEL    16  2  8  6   -5   14\n 17  LEV    16  2  7  7   -8   13\n 18  GE
+ T    16  3  4  9  -18   13\n 19  ELC    16  2  6  8   -9   12\n 20  MAL  
+   16  0  5 11  -27    5\n\nFull LaLiga table after BAR 3-0 RSO.
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-RSO-OSA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270102T173000Z
 DTEND:20270102T193000Z
 SUMMARY:💙🤍 RSO vs OSA ❤️💙 - LaLiga (MD 18)
 LOCATION:San Sebastián
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  7  RSO    18  8  1  9   -9   25\n 14  OSA    17  5  4  8  -15 
+   19\n\nStandings as of 20 Dec 2026\, after DEP 0-3 RMA (ATH v BET to pla
+ y).\n\nHEAD TO HEAD (last 5 meetings)\n  15 Mar 2026  RSO 3-1 OSA  (LaLig
+ a)\n  13 Jan 2026  RSO 2-2 OSA  (Copa del Rey)\n  22 Nov 2025  OSA 1-3 RS
+ O  (LaLiga)\n  06 Feb 2025  RSO 2-0 OSA  (Copa del Rey)\n  02 Feb 2025  O
+ SA 2-1 RSO  (LaLiga)\n  RSO 3 wins · 1 draw · OSA 1 win
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-ALA-RSO@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270110T130000Z
+DTEND:20270110T150000Z
 SUMMARY:💙💙 ALA vs RSO 💙🤍 - LaLiga (MD 19)
 LOCATION:Vitoria-Gasteiz
-DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
- utomatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-ATM-RSO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
@@ -54,7 +80,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-RSO-MAL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
@@ -65,7 +91,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-LEV-RSO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -76,7 +102,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-RSO-BET@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -87,7 +113,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-DEP-RSO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -98,7 +124,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-RSO-ELC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -109,7 +135,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-SEV-RSO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -120,7 +146,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-GET-RSO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -131,7 +157,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-RSO-ALA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -142,7 +168,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-RSO-VAL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -153,7 +179,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-RAY-RSO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -164,7 +190,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-RSO-RAC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -175,7 +201,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-ESP-RSO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -186,7 +212,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-RSO-ATH@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -197,7 +223,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-OSA-RSO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -208,7 +234,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-RSO-BAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -219,7 +245,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-CEL-RSO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -230,7 +256,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-RSO-VIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

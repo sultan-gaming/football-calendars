@@ -12,27 +12,55 @@ X-WR-CALDESC:Serie A fixtures with standings\, updated after each matchda
  ng.github.io/football-calendars/seriea/
 BEGIN:VEVENT
 UID:seriea-2026-27-GEN-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
 SUMMARY:💙❤️ GEN vs UDI 🖤🤍 - SA (MD 16)
 LOCATION:Stadio Ferraris\, Genoa
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n 11  GEN    14  5  2  7   -7   17\n 19  UDI    15  2  3 10  -17 
-    9\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 15 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: GEN 0-2 UDI  (HT 0-0)\n\nGOALS\n  68'  UDI   Oier Zarraga
+  (assist: Jurgen Ekkelenkamp)\n  77'  UDI   Idrissa Gueye (assist: Hassan
+ e Kamara)\n\nCARDS\n  83'  UDI   Oier Zarraga - Yellow\n90+4'  UDI   Enzo
+  Ebosse - Yellow\n90+4'  GEN   Vitinha - Yellow\n\nSUBSTITUTIONS\n  59'  
+ GEN   Tommaso Baldanzi on\, Junior Messias off\n  61'  UDI   Oier Zarraga
+  on\, Sandi Lovric off\n  73'  GEN   Stephan El Shaarawy on\, Mikael Elle
+ rtsson off\n  73'  GEN   Lorenzo Venturino on\, Djibril Sow off\n  76'  U
+ DI   Idrissa Gueye on\, Bayo Youssouf off\n  81'  GEN   Vitinha on\, Hame
+ d Traoré off\n  81'  GEN   Samuel Wiafe on\, Morten Frendrup off\n  85' 
+  UDI   David Alaba on\, Hassane Kamara off\n  85'  UDI   Enzo Ebosse on\,
+  Nicolò Zaniolo off\n\nSTATS              GEN   UDI\nPossession %       
+  57    43\nShots                9    13\nOn target            2     8\nCo
+ rners              3     4\nFouls               15    12\nSaves          
+       6     2\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n---------
+ ------------------------\n  1  LAZ    16 13  3  0  +25   42\n  2  INT    
+ 16 11  4  1  +23   37\n  3  MIL    16 10  5  1  +16   35\n  4  ROM    16 
+ 10  3  3  +24   33\n  5  COM    16 10  3  3  +12   33\n  6  JUV    16  8 
+  3  5  +10   27\n  7  FRO    16  8  3  5   +5   27\n  8  BOL    16  7  4 
+  5   +4   25\n  9  ATA    15  6  4  5   +1   22\n 10  NAP    15  5  5  5 
+   +4   20\n 11  TOR    16  5  4  7   -3   19\n 12  MON    16  6  1  9   -
+ 5   19\n 13  CAG    16  5  2  9  -11   17\n 14  GEN    16  5  2  9  -12  
+  17\n 15  SAS    16  4  3  9  -12   15\n 16  LEC    16  4  1 11  -18   13
+ \n 17  FIO    16  3  3 10  -13   12\n 18  UDI    16  3  3 10  -15   12\n 
+ 19  VEN    16  3  2 11  -17   11\n 20  PAR    16  3  2 11  -18   11\n\nFu
+ ll Serie A table after GEN 0-2 UDI.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-ATA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270103T140000Z
 DTEND:20270103T160000Z
 SUMMARY:🖤🤍 UDI vs ATA 🖤💙 - SA (MD 17)
 LOCATION:Bluenergy Stadium\, Udine
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  9  ATA    16  6  5  5   +1   23\n 18  UDI    16  3  3 10  -15 
+   12\n\nStandings as of 20 Dec 2026\, after ATA 2-2 NAP.\n\nHEAD TO HEAD 
+ (last 5 meetings)\n  07 Mar 2026  ATA 2-2 UDI  (Italian Serie A)\n  01 No
+ v 2025  UDI 1-0 ATA  (Italian Serie A)\n  11 Jan 2025  UDI 0-0 ATA  (Ital
+ ian Serie A)\n  10 Nov 2024  ATA 2-1 UDI  (Italian Serie A)\n  27 Jan 202
+ 4  ATA 2-0 UDI  (Italian Serie A)\n  UDI 1 win · 2 draws · ATA 2 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270107T173000Z
 DTEND:20270107T193000Z
 SUMMARY:💚🖤 SAS vs UDI 🖤🤍 - SA (MD 18)
@@ -40,7 +68,7 @@ LOCATION:Mapei Stadium\, Reggio Emilia
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270111T194500Z
 DTEND:20270111T214500Z
 SUMMARY:🖤🤍 UDI vs NAP 🩵🩵 - SA (MD 19)
@@ -48,31 +76,23 @@ LOCATION:Bluenergy Stadium\, Udine
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-UDI@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270117T113000Z
+DTEND:20270117T133000Z
 SUMMARY:💛❤️ LEC vs UDI 🖤🤍 - SA (MD 20)
 LOCATION:Stadio Via del Mare\, Lecce
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-UDI@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270123T194500Z
+DTEND:20270123T214500Z
 SUMMARY:❤️🧡 ROM vs UDI 🖤🤍 - SA (MD 21)
 LOCATION:Stadio Olimpico\, Rome
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -84,7 +104,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -96,7 +116,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -108,7 +128,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -120,7 +140,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -132,7 +152,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -144,7 +164,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -156,7 +176,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-TOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -168,7 +188,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -180,7 +200,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -192,7 +212,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -204,7 +224,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -216,7 +236,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -228,7 +248,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -240,7 +260,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -252,7 +272,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -264,7 +284,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

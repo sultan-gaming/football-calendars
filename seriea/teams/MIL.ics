@@ -12,35 +12,87 @@ X-WR-CALDESC:Serie A fixtures with standings\, updated after each matchda
  ng.github.io/football-calendars/seriea/
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261213T194500Z
 DTEND:20261213T214500Z
 SUMMARY:🩵🩵 NAP vs MIL ❤️🖤 - SA (MD 15)
 LOCATION:Stadio Maradona\, Naples
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  4  MIL    14 10  3  1  +16   33\n  9  NAP    14  5  4  5   +4 
-   19\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 15 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: NAP 1-1 MIL  (HT 0-0)\n\nGOALS\n  46'  MIL   Christian Pu
+ lisic\n  52'  NAP   Scott McTominay (assist: Kevin De Bruyne)\n\nCARDS\n 
+  73'  NAP   Mathías Olivera - Yellow\n90+2'  MIL   Luka Modric - Yellow\
+ n90+4'  MIL   Gonçalo Ramos - Yellow\n\nSUBSTITUTIONS\n  21'  NAP   Beno
+ ît Badiashile on\, Sam Beukema off\n  45'  NAP   Matteo Politano on\, Gi
+ ovane off\n  61'  NAP   Frank Anguissa on\, Kevin De Bruyne off\n  66'  M
+ IL   Alphadjo Cissè on\, Omari Hutchinson off\n  66'  MIL   Davide Barte
+ saghi on\, Fikayo Tomori off\n  72'  NAP   Alisson Santos on\, Noa Lang o
+ ff\n  72'  NAP   Stanislav Lobotka on\, Billy Gilmour off\n  80'  MIL   S
+ ankhoun Diawara on\, Mario Gila off\n  80'  MIL   Ardon Jashari on\, Yunu
+ s Musah off\n\nSTATS              NAP   MIL\nPossession %        52    48
+ \nShots               13    13\nOn target            8     7\nCorners    
+           3     5\nFouls                8     6\nSaves                6  
+    7\n\nAttendance: 45\,000\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  
+ Pts\n---------------------------------\n  1  LAZ    15 12  3  0  +21   39
+ \n  2  INT    15 10  4  1  +19   34\n  3  MIL    15 10  4  1  +16   34\n 
+  4  ROM    15 10  3  2  +27   33\n  5  COM    15 10  2  3  +12   32\n  6 
+  FRO    15  8  3  4   +9   27\n  7  JUV    14  7  3  4   +8   24\n  8  BO
+ L    15  6  4  5   +2   22\n  9  NAP    15  5  5  5   +4   20\n 10  ATA  
+   14  5  4  5   -2   19\n 11  GEN    14  5  2  7   -7   17\n 12  CAG    1
+ 5  5  2  8  -10   17\n 13  TOR    15  4  4  7   -4   16\n 14  MON    14  
+ 4  1  9   -7   13\n 15  LEC    15  4  1 10  -14   13\n 16  FIO    15  3  
+ 3  9  -11   12\n 17  SAS    15  3  3  9  -15   12\n 18  PAR    15  3  2 1
+ 0  -15   11\n 19  VEN    15  3  2 10  -16   11\n 20  UDI    15  2  3 10  
+ -17    9\n\nFull Serie A table after NAP 1-1 MIL.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-COM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
 SUMMARY:❤️🖤 MIL vs COM 💙🤍 - SA (MD 16)
 LOCATION:San Siro\, Milan
+DESCRIPTION:FT: MIL 1-1 COM  (HT 1-0)\n\nGOALS\n  40'  MIL   Christian Pu
+ lisic (assist: Fikayo Tomori)\n  62'  COM   Nico Paz\n\nSUBSTITUTIONS\n  
+ 27'  MIL   Fikayo Tomori on\, Mario Gila off\n  60'  COM   Yan Couto on\,
+  Maxence Caqueret off\n  60'  COM   Luis Milla on\, Marc-Oliver Kempf off
+ \n  66'  MIL   Ardon Jashari on\, Davide Bartesaghi off\n  78'  COM   Iva
+ n Smolcic on\, Assane Diao off\n  85'  MIL   Sankhoun Diawara on\, Strahi
+ nja Pavlovic off\n  85'  MIL   Omari Hutchinson on\, Alphadjo Cissè off\
+ n  85'  MIL   Francesco Camarda on\, Gonçalo Ramos off\n  86'  COM   Sam
+ uele Ricci on\, Máximo Perrone off\n  86'  COM   Kaiki on\, Álex Valle 
+ off\n\nSTATS              MIL   COM\nPossession %        51    49\nShots 
+               17    13\nOn target            4     3\nCorners            
+   7     5\nFouls               16    11\nSaves                2     3\n\n
+ FULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  1  LAZ    16 13  3  0  +25   42\n  2  INT    16 11  4  1  +23 
+   37\n  3  MIL    16 10  5  1  +16   35\n  4  ROM    15 10  3  2  +27   3
+ 3\n  5  COM    16 10  3  3  +12   33\n  6  FRO    16  8  3  5   +5   27\n
+   7  JUV    15  7  3  5   +7   24\n  8  BOL    15  6  4  5   +2   22\n  9
+   ATA    15  6  4  5   +1   22\n 10  NAP    15  5  5  5   +4   20\n 11  C
+ AG    15  5  2  8  -10   17\n 12  GEN    15  5  2  8  -10   17\n 13  TOR 
+    15  4  4  7   -4   16\n 14  MON    15  5  1  9   -6   16\n 15  SAS    
+ 16  4  3  9  -12   15\n 16  LEC    16  4  1 11  -18   13\n 17  FIO    15 
+  3  3  9  -11   12\n 18  VEN    15  3  2 10  -16   11\n 19  PAR    16  3 
+  2 11  -18   11\n 20  UDI    15  2  3 10  -17    9\n\nFull Serie A table 
+ after MIL 1-1 COM.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270102T194500Z
 DTEND:20270102T214500Z
 SUMMARY:❤️🤍 MON vs MIL ❤️🖤 - SA (MD 17)
 LOCATION:U-Power Stadium\, Monza
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  3  MIL    16 10  5  1  +16   35\n 12  MON    16  6  1  9   -5 
+   19\n\nStandings as of 20 Dec 2026\, after ATA 2-2 NAP.\n\nHEAD TO HEAD 
+ (last 5 meetings)\n  24 May 2025  MIL 2-0 MON  (Italian Serie A)\n  02 No
+ v 2024  MON 0-1 MIL  (Italian Serie A)\n  18 Feb 2024  MON 4-2 MIL  (Ital
+ ian Serie A)\n  17 Dec 2023  MIL 3-0 MON  (Italian Serie A)\n  18 Feb 202
+ 3  MON 0-1 MIL  (Italian Serie A)\n  MON 1 win · 0 draws · MIL 4 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270105T194500Z
 DTEND:20270105T214500Z
 SUMMARY:❤️🖤 MIL vs FIO 💜🤍 - SA (MD 18)
@@ -48,7 +100,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270109T170000Z
 DTEND:20270109T190000Z
 SUMMARY:❤️🧡 ROM vs MIL ❤️🖤 - SA (MD 19)
@@ -56,31 +108,23 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-TOR@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270117T170000Z
+DTEND:20270117T190000Z
 SUMMARY:❤️🖤 MIL vs TOR 🤎🤍 - SA (MD 20)
 LOCATION:San Siro\, Milan
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-MIL@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270124T170000Z
+DTEND:20270124T190000Z
 SUMMARY:💛💙 FRO vs MIL ❤️🖤 - SA (MD 21)
 LOCATION:Stadio Stirpe\, Frosinone
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -92,7 +136,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -104,7 +148,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -116,7 +160,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -128,7 +172,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -140,7 +184,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-CAG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -152,7 +196,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -164,7 +208,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -176,7 +220,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -188,7 +232,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -200,7 +244,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -212,7 +256,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -224,7 +268,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-LAZ@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -236,7 +280,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -248,7 +292,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -260,7 +304,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -272,7 +316,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

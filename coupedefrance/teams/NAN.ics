@@ -12,26 +12,30 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-VER-NAN@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261218T194500Z
+DTEND:20261218T214500Z
 SUMMARY:🤍🤍 VER vs NAN 💛💚 - CDF (R64)
 LOCATION:FC Versailles
+DESCRIPTION:FT: VER 3-0 NAN  (HT 2-0)\n\nGOALS\n  11'  VER   Cedric Odzou
+ mo\n  41'  VER   Shelton Guillaume\n  64'  VER   Maxime Dupé (own goal)\
+ n\nCARDS\n  16'  VER   Abdourahmane Barry - Yellow\n  37'  NAN   Johann L
+ epenant - Yellow\n  58'  VER   Emric Goumot - Yellow\n  68'  NAN   Ibrahi
+ ma Sissoko - Yellow\n\nSUBSTITUTIONS\n  45'  NAN   Kilian Corredor on\, F
+ odé Doucouré off\n  55'  VER   Djibril Khouma on\, Bilal Cissé off\n  
+ 71'  NAN   Loan Merrifield on\, Dehmaine Tabibou off\n  72'  NAN   Antoin
+ e Joujou on\, Mathieu Cafaro off\n  72'  NAN   Louis Leroux on\, Johann L
+ epenant off\n  74'  VER   Kenny Rocha on\, Romain Basque off\n  74'  VER 
+   Alexis Kabamba on\, Jérémi Santini off\n  81'  NAN   Wilitty Younouss
+ a on\, Frédéric Guilbert off\n  86'  VER   Simon Cara on\, Cedric Odzou
+ mo off\n  86'  VER   Jawad Kalai on\, Ali Ouchen off\n\nSTATS            
+   VER   NAN\nPossession %        38    62\nShots               14    10\n
+ On target            6     4\nCorners              2     3\nFouls        
+        12    17\nSaves                4     4
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +44,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +54,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +64,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

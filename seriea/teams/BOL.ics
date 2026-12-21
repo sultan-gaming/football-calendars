@@ -12,27 +12,60 @@ X-WR-CALDESC:Serie A fixtures with standings\, updated after each matchda
  ng.github.io/football-calendars/seriea/
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
 SUMMARY:💜🤍 FIO vs BOL ❤️💙 - SA (MD 16)
 LOCATION:Stadio Franchi\, Florence
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  8  BOL    15  6  4  5   +2   22\n 16  FIO    14  3  3  8  -10 
-   12\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 15 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: FIO 1-3 BOL  (HT 1-0)\n\nGOALS\n  12'  FIO   Mateo Pelleg
+ rino (assist: Álex Jiménez)\n  51'  BOL   Matteo Darmian (assist: Rober
+ to Piccoli)\n  66'  BOL   Roberto Piccoli (pen)\n  87'  BOL   Jens Odgaar
+ d (assist: Samuel Mbangula)\n\nCARDS\n  19'  FIO   Radu Dragusin - Yellow
+ \n  34'  BOL   Oussama El Azzouzi - Yellow\n  37'  FIO   Viery - Yellow\n
+   41'  BOL   Nadir Zortea - Yellow\n  45'  FIO   Christ Inao Oulaï - Yel
+ low\n  54'  FIO   Christ Inao Oulaï - Red\n  59'  BOL   Matteo Darmian -
+  Yellow\n  79'  BOL   Juan Miranda - Yellow\n\nSUBSTITUTIONS\n  13'  FIO 
+   Joao Victor on\, Pedro Gonçalves off\n  45'  BOL   Roberto Piccoli on\
+ , Oussama El Azzouzi off\n  45'  BOL   Mikel Amondarain on\, Nadir Zortea
+  off\n  60'  FIO   Beto on\, Mateo Pellegrino off\n  60'  FIO   Cher Ndou
+ r on\, Wilfried Gnonto off\n  62'  BOL   Torbjørn Heggem on\, Matteo Dar
+ mian off\n  73'  FIO   Nicolò Fagioli on\, Álex Jiménez off\n  74'  FI
+ O   Franco Mastantuono on\, Joao Victor off\n  81'  BOL   Federico Bernar
+ deschi on\, Nikola Moro off\n  88'  BOL   Eivind Helland on\, Samuel Mban
+ gula off\n\nSTATS              FIO   BOL\nPossession %        48    52\nS
+ hots               13    12\nOn target            7     7\nCorners       
+        5     5\nFouls               13    13\nSaves                4     
+ 7\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n---------------------
+ ------------\n  1  LAZ    16 13  3  0  +25   42\n  2  INT    16 11  4  1 
+  +23   37\n  3  MIL    16 10  5  1  +16   35\n  4  ROM    16 10  3  3  +2
+ 4   33\n  5  COM    16 10  3  3  +12   33\n  6  JUV    16  8  3  5  +10  
+  27\n  7  FRO    16  8  3  5   +5   27\n  8  BOL    16  7  4  5   +4   25
+ \n  9  ATA    15  6  4  5   +1   22\n 10  NAP    15  5  5  5   +4   20\n 
+ 11  CAG    15  5  2  8  -10   17\n 12  GEN    15  5  2  8  -10   17\n 13 
+  TOR    15  4  4  7   -4   16\n 14  MON    15  5  1  9   -6   16\n 15  SA
+ S    16  4  3  9  -12   15\n 16  LEC    16  4  1 11  -18   13\n 17  FIO  
+   16  3  3 10  -13   12\n 18  VEN    15  3  2 10  -16   11\n 19  PAR    1
+ 6  3  2 11  -18   11\n 20  UDI    15  2  3 10  -17    9\n\nFull Serie A t
+ able after FIO 1-3 BOL.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270103T194500Z
 DTEND:20270103T214500Z
 SUMMARY:❤️💙 BOL vs JUV 🤍🖤 - SA (MD 17)
 LOCATION:Stadio Dall'Ara\, Bologna
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  6  JUV    16  8  3  5  +10   27\n  8  BOL    16  7  4  5   +4 
+   25\n\nStandings as of 20 Dec 2026\, after ATA 2-2 NAP.\n\nHEAD TO HEAD 
+ (last 5 meetings)\n  19 Apr 2026  JUV 2-0 BOL  (Italian Serie A)\n  14 De
+ c 2025  BOL 0-1 JUV  (Italian Serie A)\n  04 May 2025  BOL 1-1 JUV  (Ital
+ ian Serie A)\n  07 Dec 2024  JUV 2-2 BOL  (Italian Serie A)\n  20 May 202
+ 4  BOL 3-3 JUV  (Italian Serie A)\n  BOL 0 wins · 3 draws · JUV 2 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270106T140000Z
 DTEND:20270106T160000Z
 SUMMARY:💛💙 FRO vs BOL ❤️💙 - SA (MD 18)
@@ -40,7 +73,7 @@ LOCATION:Stadio Stirpe\, Frosinone
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270109T194500Z
 DTEND:20270109T214500Z
 SUMMARY:❤️💙 BOL vs GEN 💙❤️ - SA (MD 19)
@@ -48,31 +81,23 @@ LOCATION:Stadio Dall'Ara\, Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-BOL@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270116T170000Z
+DTEND:20270116T190000Z
 SUMMARY:🩵🤍 LAZ vs BOL ❤️💙 - SA (MD 20)
 LOCATION:Stadio Olimpico\, Rome
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-ATA@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270122T194500Z
+DTEND:20270122T214500Z
 SUMMARY:❤️💙 BOL vs ATA 🖤💙 - SA (MD 21)
 LOCATION:Stadio Dall'Ara\, Bologna
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -84,7 +109,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -96,7 +121,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-COM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -108,7 +133,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -120,7 +145,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -132,7 +157,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -144,7 +169,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -156,7 +181,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -168,7 +193,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -180,7 +205,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -192,7 +217,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-CAG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -204,7 +229,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -216,7 +241,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -228,7 +253,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -240,7 +265,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -252,7 +277,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-GEN-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -264,7 +289,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

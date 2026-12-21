@@ -12,25 +12,42 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-REA-BAR@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:🤍💙 REA vs BAR ❤️💙 - CDR (R32)
 LOCATION:Real Zaragoza
+DESCRIPTION:FT: REA 0-3 BAR  (HT 0-3)\n\nGOALS\n   7'  BAR   Gabriel Jesu
+ s (assist: João Cancelo)\n  12'  BAR   Karim Adeyemi (assist: João Canc
+ elo)\n  42'  BAR   Gabriel Jesus (assist: João Cancelo)\n\nCARDS\n  10' 
+  REA   Yussif Saidu - Yellow\n  43'  REA   Diego González - Yellow\n  48
+ '  REA   Jaime Tobajas - Yellow\n  63'  BAR   Alejandro Balde - Yellow\n 
+  66'  BAR   João Cancelo - Red\n  69'  REA   Iker Vadillo - Yellow\n\nSU
+ BSTITUTIONS\n  45'  BAR   Anthony Gordon on\, Karim Adeyemi off\n  45'  B
+ AR   Orian Goren on\, Dani Olmo off\n  45'  REA   Iker Vadillo on\, Pau S
+ ans off\n  45'  REA   Diego Monzón on\, Peter Ademo off\n  60'  REA   Ed
+ u Espiau on\, Hugo Pinilla off\n  60'  REA   Rubén Díez Adán on\, Jaim
+ e Tobajas off\n  74'  BAR   Gerard Martín on\, Gavi off\n  76'  REA   Ja
+ ume Jardi on\, Marcos Cuenca off\n  82'  BAR   Álex Campos on\, Brian Fa
+ riñas off\n  83'  BAR   Fermín López on\, Alejandro Balde off\n\nSTATS
+               REA   BAR\nPossession %        34    66\nShots             
+   14     9\nOn target            3     6\nCorners              7     5\nF
+ ouls               12    14\nSaves                3     3
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+UID:copadelrey-2026-27-RE1-BAR@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:❤️🤍 RE1 vs BAR ❤️💙 - CDR (R16)
+LOCATION:Real Sporting de Gijón
+DESCRIPTION:HEAD TO HEAD (last 0 meetings)\n  RE1 0 wins · 0 draws · BA
+ R 0 wins\n  Only 0 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

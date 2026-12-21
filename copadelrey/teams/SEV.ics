@@ -12,25 +12,44 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-CAR-SEV@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:🖤🤍 CAR vs SEV 🤍🤍 - CDR (R32)
 LOCATION:FC Cartagena
+DESCRIPTION:FT: CAR 1-1 (0-2 pens) SEV  (HT 0-1)\n\nGOALS\n  42'  SEV   M
+ anu Bueno (assist: Peque)\n  85'  CAR   Ibán (assist: Marcos Moreno)\n\n
+ CARDS\n  23'  SEV   Nico Guillén - Yellow\n  40'  CAR   Luca Löhr - Yel
+ low\n  59'  CAR   Imanol Baz - Yellow\n  79'  SEV   Arouna Sangante - Yel
+ low\n 103'  CAR   Jean Jules Sepp Mvondo - Yellow\n 115'  CAR   Álex Gut
+ iérrez - Yellow\n 119'  SEV   Manu Bueno - Yellow\n 120'  CAR   Daniel P
+ erejón - Yellow\n\nSUBSTITUTIONS\n  45'  SEV   Felix Correia on\, Peque 
+ off\n  60'  CAR   Marcos Moreno on\, Javier Ajenjo Hyjek off\n  60'  CAR 
+   Ibán on\, Marcelo dos Santos off\n  63'  SEV   Giorgi Kochorashvili on
+ \, Nico Guillén off\n  64'  SEV   Lucas Stassin on\, Jon Guridi off\n  6
+ 8'  CAR   Pablo de Blasis on\, Clavería off\n  69'  CAR   Álex Gutiérr
+ ez on\, Rubén Richarte Lacida off\n  72'  SEV   Youssouf Fofana on\, Rob
+ bie Ure off\n90+4'  SEV   Juan Iglesias on\, Adrián Pérez off\n  96'  S
+ EV   Andrés Castrín on\, Arouna Sangante off\n 103'  CAR   Toni Villa o
+ n\, Raúl Dacosta off\n\nSTATS              CAR   SEV\nPossession %      
+   41    59\nShots               17    31\nOn target            5    12\nC
+ orners              4     7\nFouls               23    18\nSaves         
+        9     4
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+UID:copadelrey-2026-27-CDT-SEV@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:💙🤍 CDT vs SEV 🤍🤍 - CDR (R16)
+LOCATION:CD Tenerife
+DESCRIPTION:HEAD TO HEAD (last 0 meetings)\n  CDT 0 wins · 0 draws · SE
+ V 0 wins\n  Only 0 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

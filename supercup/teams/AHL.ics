@@ -12,20 +12,25 @@ X-WR-CALDESC:Saudi Super Cup fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/supercup/
 BEGIN:VEVENT
 UID:supercup-2026-27-QAD-AHL@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
 SUMMARY:❤️💛 QAD vs AHL 💚🤍 - SSC (Semi-final)
 LOCATION:Jaber Al-Ahmad International Stadium\, Kuwait City
+DESCRIPTION:FT: QAD 0-2 AHL\n\nGOALS\n  34'  AHL   Abubakar Sidi Kinteh\n
+   78'  AHL   Ivan Toney (assist: Ziyad Al-Johani)
 END:VEVENT
 BEGIN:VEVENT
-UID:supercup-2026-27-ko0-2026-12-23@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261224
-TRANSP:TRANSPARENT
-SUMMARY:🏆 SSC FINAL · winners of the two semi-finals (kick-off TBC)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+UID:supercup-2026-27-NSR-AHL@claude
+DTSTAMP:20261221T131738Z
+DTSTART:20261223T160000Z
+DTEND:20261223T180000Z
+SUMMARY:💛💙 NSR vs AHL 💚🤍 - SSC (Final)
+LOCATION:Jaber Al-Ahmad International Stadium\, Kuwait City
+DESCRIPTION:HEAD TO HEAD (last 5 meetings)\n  20 Nov 2026  AHL 3-1 NSR  (
+ Saudi Pro League)\n  29 Apr 2026  NSR 2-0 AHL  (Saudi Pro League)\n  02 J
+ an 2026  AHL 3-2 NSR  (Saudi Pro League)\n  23 Aug 2025  NSR 2-2 AHL  (Sa
+ udi Super Cup final\, AHL won on penalties)\n  13 Feb 2025  AHL 2-3 NSR  
+ (Saudi Pro League)\n  NSR 2 wins · 1 draw · AHL 2 wins
 END:VEVENT
 END:VCALENDAR

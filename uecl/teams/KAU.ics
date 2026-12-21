@@ -12,19 +12,49 @@ X-WR-CALDESC:Conference League fixtures with standings\, updated after ea
  ultan-gaming.github.io/football-calendars/uecl/
 BEGIN:VEVENT
 UID:uecl-2026-27-KAU-SCF@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261217T200000Z
 DTEND:20261217T220000Z
 SUMMARY:💚🤍 KAU vs SCF 🖤❤️ - UECL (MD 6)
 LOCATION:Kaunas
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  4  SCF     5  4  0  1   +1   12\n 35  KAU     5  1  0  4  -10 
-    3\n\nStandings as of 14 Dec 2026\, after Matchday 5 (Matchday 6 on 17 
- Dec).
+DESCRIPTION:FT: KAU 0-3 SCF  (HT 0-2)\n\nGOALS\n  43'  SCF   Matthias Gin
+ ter (assist: Vincenzo Grifo)\n45+5'  SCF   Vincenzo Grifo (assist: Matthi
+ as Ginter)\n90+3'  SCF   Max Rosenfelder (assist: Rihito Yamamoto)\n\nCAR
+ DS\n  53'  SCF   Yuito Suzuki - Yellow\n  89'  KAU   Renan Oliveira - Yel
+ low\n\nSUBSTITUTIONS\n  13'  KAU   Deividas Mikelionis on\, Tomas Svedkau
+ skas off\n  30'  KAU   Leon Krekovic on\, Motiejus Burba off\n  45'  KAU 
+   Renan Oliveira on\, Gabriel Debeljuh off\n  57'  SCF   Keisuke Goto on\
+ , Yuito Suzuki off\n  57'  SCF   Christian Günter on\, Jordy Makengo off
+ \n  57'  SCF   Lukas Kübler on\, Philipp Treu off\n  67'  SCF   Rihito Y
+ amamoto on\, Lucas Höler off\n  77'  KAU   Marko Konatar on\, Nosa Iyobo
+ sa Edokpolor off\n  77'  KAU   Gratas Sirgedas on\, Anthony Kalik off\n  
+ 77'  SCF   Niklas Beste on\, Vincenzo Grifo off\n\nSTATS              KAU
+    SCF\nPossession %        29    71\nShots                6    10\nOn ta
+ rget            1     3\nCorners              2     7\nFouls             
+   10    11\nSaves                1     2\n\nFULL TABLE\nPos  Team    P  W
+   D  L   GD  Pts\n---------------------------------\n  1  ASM     6  5  1
+   0  +13   16\n  2  SCF     6  5  0  1   +4   15\n  3  ATA     6  4  1  1
+   +10   13\n  4  LUG     6  4  1  1   +7   13\n  5  STV     6  4  1  1   
+ +5   13\n  6  BHA     6  3  3  0   +9   12\n  7  TRA     6  4  0  2   +5 
+   12\n  8  TWE     6  4  0  2   +5   12\n  9  FCN     6  3  2  1   +7   1
+ 1\n 10  FCK     6  3  2  1   +5   11\n 11  CZV     6  3  2  1   +2   11\n
+  12  GNT     6  3  2  1   +2   11\n 13  PAO     6  3  1  2   +4   10\n 14
+   SCB     6  3  1  2   +4   10\n 15  BRA     6  3  1  2   +0   10\n 16  C
+ RA     6  3  1  2   +0   10\n 17  AJA     6  3  0  3   +7    9\n 18  AGF 
+     6  2  3  1   +3    9\n 19  FCM     6  2  2  2   +0    8\n 20  JAB    
+  6  2  2  2   +0    8\n 21  EGN     6  2  2  2   -1    8\n 22  CSK     6 
+  2  1  3   +1    7\n 23  GET     6  2  1  3   -1    7\n 24  HEA     6  2 
+  1  3   -2    7\n 25  MJA     6  2  1  3   -2    7\n 26  HAJ     6  2  1 
+  3   -5    7\n 27  RIG     6  1  3  2   -1    6\n 28  KAI     6  1  2  3 
+   -7    5\n 29  IBE     6  1  1  4   -4    4\n 30  INE     6  1  1  4   -
+ 6    4\n 31  PAF     6  1  1  4   -7    4\n 32  THU     6  1  0  5   -8  
+   3\n 33  BOR     6  1  0  5   -9    3\n 34  KAU     6  1  0  5  -13    3
+ \n 35  LRI     6  1  0  5  -14    3\n 36  KUP     6  0  1  5  -13    1\n\
+ nFull league phase table after KAU 0-3 SCF.
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-02-18@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270218T200000Z
 DTEND:20270218T220000Z
 SUMMARY:🏆 UECL Knockout play-offs · 1st legs
@@ -33,7 +63,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-02-25@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270225T200000Z
 DTEND:20270225T220000Z
 SUMMARY:🏆 UECL Knockout play-offs · 2nd legs
@@ -42,7 +72,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-03-11@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270311T200000Z
 DTEND:20270311T220000Z
 SUMMARY:🏆 UECL Round of 16 · 1st legs
@@ -51,7 +81,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-03-18@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270318T200000Z
 DTEND:20270318T220000Z
 SUMMARY:🏆 UECL Round of 16 · 2nd legs
@@ -60,7 +90,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-04-08@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270408T190000Z
 DTEND:20270408T210000Z
 SUMMARY:🏆 UECL Quarter-finals · 1st legs
@@ -69,7 +99,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-04-15@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270415T190000Z
 DTEND:20270415T210000Z
 SUMMARY:🏆 UECL Quarter-finals · 2nd legs
@@ -78,7 +108,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-04-29@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270429T190000Z
 DTEND:20270429T210000Z
 SUMMARY:🏆 UECL Semi-finals · 1st legs
@@ -87,7 +117,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-05-06@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270506T190000Z
 DTEND:20270506T210000Z
 SUMMARY:🏆 UECL Semi-finals · 2nd legs
@@ -96,7 +126,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-06-02@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270602T190000Z
 DTEND:20270602T210000Z
 SUMMARY:🏆 UECL FINAL · Beşiktaş Stadium\, Istanbul

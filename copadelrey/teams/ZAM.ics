@@ -12,25 +12,30 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-ZAM-BET@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
 SUMMARY:🤍🤍 ZAM vs BET 💚🤍 - CDR (R32)
 LOCATION:Zamora CF
+DESCRIPTION:FT: ZAM 0-3 BET  (HT 0-1)\n\nGOALS\n  33'  BET   Álvaro Fida
+ lgo (assist: Marc Bartra)\n  69'  BET   Aitor Ruibal\n  86'  BET   Iker L
+ osada (assist: Cucho Hernández)\n\nCARDS\n  38'  ZAM   Unai Dufur - Yell
+ ow\n  49'  BET   Diego Llorente - Yellow\n  55'  BET   Facundo Bernal - Y
+ ellow\n\nSUBSTITUTIONS\n  59'  BET   Rodrigo Riquelme on\, José Morante 
+ off\n  60'  BET   Cucho Hernández on\, Troy Parrott off\n  60'  ZAM   Ja
+ vier Carbonell on\, Pau Mascaró off\n  60'  ZAM   Diego Moreno on\, Guil
+ lem Rodríguez off\n  70'  ZAM   Mauro Costa on\, Izan Yurrieta off\n  70
+ '  BET   Isco on\, Facundo Bernal off\n  70'  ZAM   Isaiah Navarro on\, C
+ arlos Ramos Blanco off\n  82'  ZAM   Eric Gómez on\, Eudald Vergés off\
+ n  83'  BET   Marc Roca on\, Aitor Ruibal off\n  83'  BET   Iker Losada o
+ n\, Álvaro Fidalgo off\n\nSTATS              ZAM   BET\nPossession %    
+     42    58\nShots               16    13\nOn target            3     5\
+ nCorners              8     5\nFouls               15    12\nSaves       
+          2     3
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

@@ -12,16 +12,20 @@ X-WR-CALDESC:FA Cup fixtures with standings\, updated after each matchday
  g.github.io/football-calendars/facup/
 BEGIN:VEVENT
 UID:facup-2026-27-BL1-QUE@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270109T150000Z
+DTEND:20270109T170000Z
 SUMMARY:🤍🤍 BL1 vs QUE 💙🤍 - FAC (Round 3)
 LOCATION:Blackpool
+DESCRIPTION:HEAD TO HEAD (last 4 meetings)\n  14 Mar 2023  BL1 6-1 QUE  (
+ League Championship)\n  16 Aug 2022  QUE 0-1 BL1  (League Championship)\n
+   23 Feb 2022  QUE 2-1 BL1  (League Championship)\n  06 Nov 2021  BL1 1-1
+  QUE  (League Championship)\n  BL1 2 wins · 1 draw · QUE 1 win\n  Only 
+ 4 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-2026-27-ko0-2027-02-13@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 TRANSP:TRANSPARENT

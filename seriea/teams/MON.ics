@@ -12,35 +12,94 @@ X-WR-CALDESC:Serie A fixtures with standings\, updated after each matchda
  ng.github.io/football-calendars/seriea/
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261214T194500Z
 DTEND:20261214T214500Z
 SUMMARY:🤍🖤 JUV vs MON ❤️🤍 - SA (MD 15)
 LOCATION:Allianz Stadium\, Turin
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  7  JUV    14  7  3  4   +8   24\n 14  MON    14  4  1  9   -7 
-   13\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 15 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: JUV 1-2 MON  (HT 1-0)\n\nGOALS\n  35'  JUV   Nick Woltema
+ de (assist: Weston McKennie)\n  77'  MON   Idrissa Touré (assist: Andrea
+  Carboni)\n  87'  MON   Federico Gatti (own goal)\n\nCARDS\n   5'  JUV   
+ Kerim Alajbegovic - Yellow\n  15'  MON   Jan Ziólkowski - Yellow\n  40' 
+  MON   Jay Robinson - Yellow\n\nSUBSTITUTIONS\n  63'  MON   Patrick Cutro
+ ne on\, Jay Robinson off\n  64'  MON   Exequiel Zeballos on\, Dany Mota o
+ ff\n  65'  JUV   Nico González on\, Francisco Conceição off\n  65'  JU
+ V   Federico Gatti on\, Pierre Kalulu off\n  75'  JUV   Jérémie Boga on
+ \, Kerim Alajbegovic off\n  84'  MON   Ebenezer Akinsanmiro on\, Leonardo
+  Colombo off\n  84'  MON   Saba Goglichidze on\, Eddy Kouadio off\n  86' 
+  JUV   Jeff Ekhator on\, Zeki Çelik off\n  86'  JUV   Kenan Yildiz on\, 
+ Andrea Cambiaso off\n  89'  MON   Manga Foe Ondoa on\, Gustavo Varela off
+ \n\nSTATS              JUV   MON\nPossession %        55    45\nShots    
+            13     5\nOn target            3     2\nCorners              3
+      2\nFouls                7     9\nSaves                1     2\n\nFUL
+ L TABLE\nPos  Team    P  W  D  L   GD  Pts\n-----------------------------
+ ----\n  1  LAZ    15 12  3  0  +21   39\n  2  INT    15 10  4  1  +19   3
+ 4\n  3  MIL    15 10  4  1  +16   34\n  4  ROM    15 10  3  2  +27   33\n
+   5  COM    15 10  2  3  +12   32\n  6  FRO    15  8  3  4   +9   27\n  7
+   JUV    15  7  3  5   +7   24\n  8  BOL    15  6  4  5   +2   22\n  9  A
+ TA    15  6  4  5   +1   22\n 10  NAP    15  5  5  5   +4   20\n 11  CAG 
+    15  5  2  8  -10   17\n 12  GEN    15  5  2  8  -10   17\n 13  TOR    
+ 15  4  4  7   -4   16\n 14  MON    15  5  1  9   -6   16\n 15  LEC    15 
+  4  1 10  -14   13\n 16  FIO    15  3  3  9  -11   12\n 17  SAS    15  3 
+  3  9  -15   12\n 18  PAR    15  3  2 10  -15   11\n 19  VEN    15  3  2 
+ 10  -16   11\n 20  UDI    15  2  3 10  -17    9\n\nFull Serie A table aft
+ er JUV 1-2 MON.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
 SUMMARY:🖤🧡 VEN vs MON ❤️🤍 - SA (MD 16)
 LOCATION:Stadio Penzo\, Venice
+DESCRIPTION:FT: VEN 1-2 MON  (HT 1-1)\n\nGOALS\n  21'  VEN   Akor Adams (
+ assist: Gianluca Busio)\n  28'  MON   Ebenezer Akinsanmiro (assist: Matte
+ o Pessina)\n  63'  MON   Gustavo Varela\n\nCARDS\n  27'  VEN   Antoine Ha
+ inaut - Yellow\n  35'  MON   Leonardo Colombo - Yellow\n  45'  VEN   Akor
+  Adams - Yellow\n  63'  MON   Gustavo Varela - Yellow\n  63'  VEN   Filip
+  Stankovic - Yellow\n  81'  VEN   Juan Jesus - Yellow\n\nSUBSTITUTIONS\n 
+  52'  VEN   Andrea Adorante on\, Toni Fernández off\n  53'  MON   Dany M
+ ota on\, Ebenezer Akinsanmiro off\n  74'  MON   Exequiel Zeballos on\, Ja
+ y Robinson off\n  74'  MON   Manga Foe Ondoa on\, Leonardo Colombo off\n 
+  74'  VEN   Pasquale Mazzocchi on\, Antoine Hainaut off\n  74'  VEN   Tho
+ rir Johann Helgason on\, Matteo Dagasso off\n  82'  VEN   Thierry Correia
+  on\, Matías Moreno off\n  82'  VEN   Albion Rrahmani on\, Gianluca Busi
+ o off\n  85'  MON   Adam Bakoune on\, Gustavo Varela off\n  85'  MON   Sa
+ ba Goglichidze on\, Andrea Carboni off\n\nSTATS              VEN   MON\nP
+ ossession %        53    47\nShots                6    17\nOn target     
+        3     4\nCorners              2     3\nFouls                4     
+ 7\nSaves                2     2\n\nAttendance: 10\,400\n\nFULL TABLE\nPos
+   Team    P  W  D  L   GD  Pts\n---------------------------------\n  1  L
+ AZ    16 13  3  0  +25   42\n  2  INT    16 11  4  1  +23   37\n  3  MIL 
+    16 10  5  1  +16   35\n  4  ROM    16 10  3  3  +24   33\n  5  COM    
+ 16 10  3  3  +12   33\n  6  JUV    16  8  3  5  +10   27\n  7  FRO    16 
+  8  3  5   +5   27\n  8  BOL    16  7  4  5   +4   25\n  9  ATA    15  6 
+  4  5   +1   22\n 10  NAP    15  5  5  5   +4   20\n 11  TOR    16  5  4 
+  7   -3   19\n 12  MON    16  6  1  9   -5   19\n 13  GEN    15  5  2  8 
+  -10   17\n 14  CAG    16  5  2  9  -11   17\n 15  SAS    16  4  3  9  -1
+ 2   15\n 16  LEC    16  4  1 11  -18   13\n 17  FIO    16  3  3 10  -13  
+  12\n 18  VEN    16  3  2 11  -17   11\n 19  PAR    16  3  2 11  -18   11
+ \n 20  UDI    15  2  3 10  -17    9\n\nFull Serie A table after VEN 1-2 M
+ ON.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270102T194500Z
 DTEND:20270102T214500Z
 SUMMARY:❤️🤍 MON vs MIL ❤️🖤 - SA (MD 17)
 LOCATION:U-Power Stadium\, Monza
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  3  MIL    16 10  5  1  +16   35\n 12  MON    16  6  1  9   -5 
+   19\n\nStandings as of 20 Dec 2026\, after ATA 2-2 NAP.\n\nHEAD TO HEAD 
+ (last 5 meetings)\n  24 May 2025  MIL 2-0 MON  (Italian Serie A)\n  02 No
+ v 2024  MON 0-1 MIL  (Italian Serie A)\n  18 Feb 2024  MON 4-2 MIL  (Ital
+ ian Serie A)\n  17 Dec 2023  MIL 3-0 MON  (Italian Serie A)\n  18 Feb 202
+ 3  MON 0-1 MIL  (Italian Serie A)\n  MON 1 win · 0 draws · MIL 4 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-GEN-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270105T173000Z
 DTEND:20270105T193000Z
 SUMMARY:💙❤️ GEN vs MON ❤️🤍 - SA (MD 18)
@@ -48,7 +107,7 @@ LOCATION:Stadio Ferraris\, Genoa
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270109T140000Z
 DTEND:20270109T160000Z
 SUMMARY:❤️🤍 MON vs FRO 💛💙 - SA (MD 19)
@@ -56,31 +115,23 @@ LOCATION:U-Power Stadium\, Monza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-MON@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270117T140000Z
+DTEND:20270117T160000Z
 SUMMARY:💚🖤 SAS vs MON ❤️🤍 - SA (MD 20)
 LOCATION:Mapei Stadium\, Reggio Emilia
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-LAZ@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270125T194500Z
+DTEND:20270125T214500Z
 SUMMARY:❤️🤍 MON vs LAZ 🩵🤍 - SA (MD 21)
 LOCATION:U-Power Stadium\, Monza
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -92,7 +143,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -104,7 +155,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -116,7 +167,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -128,7 +179,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -140,7 +191,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -152,7 +203,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -164,7 +215,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -176,7 +227,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -188,7 +239,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -200,7 +251,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -212,7 +263,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -224,7 +275,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -236,7 +287,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -248,7 +299,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -260,7 +311,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -272,7 +323,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-TOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

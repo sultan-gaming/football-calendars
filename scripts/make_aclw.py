@@ -102,23 +102,23 @@ TABLE = {
 # (date YYYY-MM-DD, kick-off "HH:MM" UTC or None if TBC, home, away, matchday)
 # Matches with None are shown as all-day "time TBC" events until UEFA sets the time.
 FIX = [
-    ("2026-12-27", "17:00", "NSR", "WAS", 6),
-    ("2027-02-08", "14:45", "PAK", "EST", 7),
-    ("2027-02-08", "17:00", "AIN", "QAD", 7),
-    ("2027-02-08", "17:00", "TRC", "SAD", 7),
-    ("2027-02-08", "19:15", "NSR", "SHM", 7),
-    ("2027-02-08", "19:15", "ITT", "GHA", 7),
-    ("2027-02-08", "19:15", "QWJ", "SAH", 7),
-    ("2027-02-09", "14:45", "NEF", "AHL", 7),
-    ("2027-02-09", "17:00", "WAS", "HIL", 7),
-    ("2027-02-15", "19:15", "AHL", "AIN", 8),
-    ("2027-02-15", "19:15", "HIL", "PAK", 8),
-    ("2027-02-15", "19:15", "QAD", "NEF", 8),
-    ("2027-02-15", "19:15", "SAD", "ITT", 8),
-    ("2027-02-15", "19:15", "EST", "WAS", 8),
-    ("2027-02-15", "19:15", "GHA", "TRC", 8),
-    ("2027-02-15", "19:15", "SAH", "NSR", 8),
-    ("2027-02-15", "19:15", "SHM", "QWJ", 8),
+    ("2026-12-27", "16:00", "NSR", "WAS", 6),
+    ("2027-02-08", "13:45", "PAK", "EST", 7),
+    ("2027-02-08", "16:00", "AIN", "QAD", 7),
+    ("2027-02-08", "16:00", "TRC", "SAD", 7),
+    ("2027-02-08", "18:15", "NSR", "SHM", 7),
+    ("2027-02-08", "18:15", "ITT", "GHA", 7),
+    ("2027-02-08", "18:15", "QWJ", "SAH", 7),
+    ("2027-02-09", "13:45", "NEF", "AHL", 7),
+    ("2027-02-09", "16:00", "WAS", "HIL", 7),
+    ("2027-02-15", "18:15", "AHL", "AIN", 8),
+    ("2027-02-15", "18:15", "HIL", "PAK", 8),
+    ("2027-02-15", "18:15", "QAD", "NEF", 8),
+    ("2027-02-15", "18:15", "SAD", "ITT", 8),
+    ("2027-02-15", "18:15", "EST", "WAS", 8),
+    ("2027-02-15", "18:15", "GHA", "TRC", 8),
+    ("2027-02-15", "18:15", "SAH", "NSR", 8),
+    ("2027-02-15", "18:15", "SHM", "QWJ", 8),
 ]
 # FIX_TBC is appended below from the published season list (dates set, times not yet).
 FIX_TBC = []  # filled by _load_tbc()
@@ -129,6 +129,18 @@ DETAILS = {}   # (date, home, away) -> dict(ht, goals, cards, subs, stats, potm,
 
 # Head to head (next match only). frozenset({A, B}) -> [(date, home, hg, ag, away, comp), ...]
 H2H = {}   # filled by the daily update for each club's next match
+
+
+# ---- update 2026-12-21 (results, tables, head to head)
+H2H[frozenset({'AIN', 'QAD'})] = []
+H2H[frozenset({'ITT', 'GHA'})] = [('10 Feb 2026', 'ITT', 7, 0, 'GHA', 'AFC Champions League Elite')]
+H2H[frozenset({'NEF', 'AHL'})] = []
+H2H[frozenset({'NSR', 'SHM'})] = []
+H2H[frozenset({'NSR', 'WAS'})] = [('19 Apr 2026', 'WAS', 0, 4, 'NSR', 'AFC Champions League Two'), ('03 Feb 2025', 'NSR', 4, 0, 'WAS', 'AFC Champions League Elite'), ('07 May 2019', 'NSR', 3, 1, 'WAS', 'AFC Champions League Elite'), ('04 Mar 2019', 'WAS', 1, 0, 'NSR', 'AFC Champions League Elite')]
+H2H[frozenset({'PAK', 'EST'})] = [('25 Nov 2024', 'EST', 0, 0, 'PAK', 'AFC Champions League Elite'), ('26 Sep 2020', 'PAK', 2, 1, 'EST', 'AFC Champions League Elite')]
+H2H[frozenset({'QWJ', 'SAH'})] = []
+H2H[frozenset({'TRC', 'SAD'})] = [('10 Feb 2026', 'TRC', 0, 2, 'SAD', 'AFC Champions League Elite')]
+H2H[frozenset({'WAS', 'HIL'})] = [('18 Feb 2025', 'WAS', 0, 2, 'HIL', 'AFC Champions League Elite')]
 
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 

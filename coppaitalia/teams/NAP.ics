@@ -12,27 +12,40 @@ X-WR-CALDESC:Coppa Italia fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/coppaitalia/
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-NAP-FIO@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:🩵🩵 NAP vs FIO 💜🤍 - CI (R16)
 LOCATION:Stadio Maradona\, Naples
+DESCRIPTION:FT: NAP 1-1 (4-5 pens) FIO  (HT 0-1)\n\nGOALS\n  24'  FIO   A
+ lieu Njie (assist: Beto)\n  72'  NAP   Costantino Favasuli\n\nCARDS\n  38
+ '  FIO   Beto - Yellow\n90+6'  NAP   Scott McTominay - Red\n90+6'  FIO   
+ Viery - Red\n\nSUBSTITUTIONS\n  44'  NAP   Matteo Politano on\, Giovane o
+ ff\n  45'  NAP   Scott McTominay on\, Luca Marianucci off\n  45'  FIO   J
+ oao Victor on\, Alieu Njie off\n  45'  NAP   Rasmus Højlund on\, Lorenzo
+  Lucca off\n  58'  NAP   Costantino Favasuli on\, Leonardo Spinazzola off
+ \n  64'  FIO   Cher Ndour on\, Arthur Atta off\n  76'  FIO   Christ Inao 
+ Oulaï on\, Nicolò Fagioli off\n  76'  FIO   Mateo Pellegrino on\, Beto 
+ off\n  81'  NAP   Billy Gilmour on\, Frank Anguissa off\n90+3'  FIO   Ped
+ ro Gonçalves on\, Álex Jiménez off\n\nSTATS              NAP   FIO\nPo
+ ssession %        60    40\nShots               22    18\nOn target      
+       7     6\nCorners             10     4\nFouls                5     4
+ \nSaves                5     6
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-ko0-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
-SUMMARY:🇮🇹 CI Quarter-finals (3–10 Feb · Inter v Bologna/Palermo
- \, Milan/Monza v Como/Cremonese\, Roma/Verona v Juventus/Sassuolo\, Atala
- nta/Udinese v Napoli/Fiorentina)
+SUMMARY:🇮🇹 CI Quarter-finals (3–10 Feb · Milan/Monza v Cremonese
+ \, Roma/Verona v Juventus\, Atalanta/Udinese v Fiorentina)
 DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-ko1-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -42,7 +55,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-ko2-2027-03-24@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 TRANSP:TRANSPARENT
@@ -52,7 +65,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-ko3-2027-05-19@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 TRANSP:TRANSPARENT

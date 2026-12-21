@@ -12,27 +12,58 @@ X-WR-CALDESC:Ligue 1 fixtures with standings\, updated after each matchda
  ng.github.io/football-calendars/ligue1/
 BEGIN:VEVENT
 UID:ligue1-2026-27-REN-ASM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261213T161500Z
 DTEND:20261213T181500Z
 SUMMARY:❤️🖤 REN vs ASM ❤️🤍 - L1 (MD 14)
 LOCATION:Roazhon Park\, Rennes
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  5  ASM    13  6  5  2   +5   23\n 10  REN    13  6  2  5   +0 
-   20\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 14 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: REN 4-2 ASM  (HT 2-1)\n\nGOALS\n  25'  REN   Eliezer Maye
+ nda (assist: Mahamadou Nagida)\n  29'  ASM   Folarin Balogun (assist: Mat
+ this Abline)\n45+3'  REN   Esteban Lepaul (assist: Mahamadou Nagida)\n  6
+ 7'  ASM   Folarin Balogun\n  73'  REN   Arnaud Nordin (assist: Mahamadou 
+ Nagida)\n  78'  REN   Boulaye Dia (assist: Esteban Lepaul)\n\nCARDS\n  58
+ '  REN   Eliezer Mayenda - Yellow\n  66'  REN   Adrien Thomasson - Yellow
+ \n  80'  ASM   Sadibou Sané - Yellow\n90+1'  ASM   Edan Diop - Yellow\n\
+ nSUBSTITUTIONS\n  56'  ASM   Stanis Idumbo on\, Lamine Camara off\n  56' 
+  ASM   Názinho on\, Christian Mawissa off\n  68'  REN   Arnaud Nordin on
+ \, Eliezer Mayenda off\n  76'  ASM   Ansu Fati on\, Matthis Abline off\n 
+  76'  ASM   Mamadou Coulibaly on\, Takumi Minamino off\n  81'  REN   Elia
+ s Legendre on\, Boulaye Dia off\n  84'  ASM   Ilies Belmokhtar on\, Denis
+  Zakaria off\n  88'  REN   Djaoui Cissé on\, Adrien Thomasson off\n  88'
+   REN   Issa Soumaré on\, Esteban Lepaul off\n\nSTATS              REN  
+  ASM\nPossession %        57    43\nShots               30     8\nOn targ
+ et           11     5\nCorners             14     3\nFouls               
+ 13    13\nSaves                3     7\n\nAttendance: 27\,167\n\nFULL TAB
+ LE\nPos  Team    P  W  D  L   GD  Pts\n---------------------------------\
+ n  1  PSG    14 11  2  1  +19   35\n  2  OM     13  8  0  5  +10   24\n  
+ 3  PFC    14  7  3  4   +8   24\n  4  OL     13  7  2  4   +6   23\n  5  
+ ASM    14  6  5  3   +3   23\n  6  REN    14  7  2  5   +2   23\n  7  LIL
+     14  6  4  4   +3   22\n  8  LOR    14  6  4  4   +3   22\n  9  BRE   
+  14  6  3  5   +6   21\n 10  RCL    14  6  2  6   +5   20\n 11  NIC    14
+   6  2  6   +3   20\n 12  TFC    14  4  6  4   +0   18\n 13  LMA    14  3
+   6  5   -7   15\n 14  TRO    14  4  2  8  -11   14\n 15  STR    14  4  1
+   9   -6   13\n 16  AUX    14  3  4  7  -13   13\n 17  ANG    14  3  2  9
+   -17   11\n 18  HAC    14  2  2 10  -14    8\n\nFull Ligue 1 table after
+  REN 4-2 ASM.
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-TRO-REN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270102T200000Z
 DTEND:20270102T220000Z
 SUMMARY:💙🤍 TRO vs REN ❤️🖤 - L1 (MD 15)
 LOCATION:Stade de l'Aube\, Troyes
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  6  REN    14  7  2  5   +2   23\n 14  TRO    14  4  2  8  -11 
+   14\n\nStandings as of 13 Dec 2026\, after OL 1-2 OM.\n\nHEAD TO HEAD (l
+ ast 5 meetings)\n  15 Jan 2025  TRO 1-0 REN  (Coupe de France)\n  14 May 
+ 2023  REN 4-0 TRO  (French Ligue 1)\n  04 Sep 2022  TRO 1-1 REN  (French 
+ Ligue 1)\n  20 Feb 2022  REN 4-1 TRO  (French Ligue 1)\n  31 Oct 2021  TR
+ O 2-2 REN  (French Ligue 1)\n  TRO 1 win · 2 draws · REN 2 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-REN-RCL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270116T194500Z
 DTEND:20270116T214500Z
 SUMMARY:❤️🖤 REN vs RCL ❤️💛 - L1 (MD 16)
@@ -40,7 +71,7 @@ LOCATION:Roazhon Park\, Rennes
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-HAC-REN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270124T140000Z
 DTEND:20270124T160000Z
 SUMMARY:🩵💙 HAC vs REN ❤️🖤 - L1 (MD 17)
@@ -48,7 +79,7 @@ LOCATION:Stade Océane\, Le Havre
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-REN-LOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270131T140000Z
 DTEND:20270131T160000Z
 SUMMARY:❤️🖤 REN vs LOR 🧡🖤 - L1 (MD 18)
@@ -56,7 +87,7 @@ LOCATION:Roazhon Park\, Rennes
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-REN-OL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 TRANSP:TRANSPARENT
@@ -68,7 +99,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-BRE-REN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 TRANSP:TRANSPARENT
@@ -80,7 +111,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-REN-TFC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 TRANSP:TRANSPARENT
@@ -92,7 +123,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-OM-REN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
@@ -104,7 +135,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-REN-PSG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 TRANSP:TRANSPARENT
@@ -116,7 +147,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-LMA-REN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -128,7 +159,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-REN-PFC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -140,7 +171,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-LIL-REN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 TRANSP:TRANSPARENT
@@ -152,7 +183,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-ASM-REN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -164,7 +195,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-REN-TRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
@@ -176,7 +207,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-STR-REN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -188,7 +219,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-REN-NIC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
@@ -200,7 +231,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-REN-HAC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
@@ -212,7 +243,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-AUX-REN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -224,7 +255,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-RCL-REN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 TRANSP:TRANSPARENT
@@ -236,7 +267,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-REN-ANG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 TRANSP:TRANSPARENT

@@ -12,26 +12,30 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-SAI-TRO@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
 SUMMARY:🤍🤍 SAI vs TRO 💙🤍 - CDF (R64)
 LOCATION:Saint-Paul-en-Jarez
+DESCRIPTION:FT: SAI 0-7 TRO  (HT 0-3)\n\nGOALS\n  12'  TRO   Lucas Maronn
+ ier\n  13'  TRO   Hugo Picard\n  41'  TRO   Christ Batola\n  47'  TRO   I
+ drissa Soukouna\n  51'  TRO   Idrissa Soukouna\n  61'  TRO   Christ Batol
+ a\n  75'  TRO   Christ Batola\n\nCARDS\n  55'  TRO   Lassana Simakha - Ye
+ llow\n  69'  TRO   Naël-Badice Betka - Yellow\n\nSUBSTITUTIONS\n  52'  T
+ RO   Naël-Badice Betka on\, Anis Ouzenadji off\n  52'  TRO   Enisio Carn
+ eiro on\, Lucas Maronnier off\n  62'  TRO   Yanis Kharbouch on\, Mouhamed
+  Diop off\n  62'  TRO   Antoine Mille on\, Merwan Ifnaoui off\n  66'  SAI
+    André Ele Ada on\, Corentin Duchamp off\n  66'  SAI   Enzo Mayo on\, 
+ Rémi Giffey off\n  72'  TRO   Timothé Nkada on\, Hugo Picard off\n  82'
+   SAI   Tony Fargettas on\, Alexis Dupon off\n  87'  SAI   Evann Lepape o
+ n\, Matthias Louat off\n  88'  SAI   Redane Remmaz on\, Sébastien Trouil
+ ler off\n\nSTATS              SAI   TRO\nPossession %        27    73\nSh
+ ots                5    34\nOn target            1    15\nCorners        
+       0    11\nFouls                7    10\nSaves                8     1
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +44,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +54,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +64,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

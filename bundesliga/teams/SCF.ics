@@ -12,35 +12,93 @@ X-WR-CALDESC:Bundesliga fixtures with standings\, updated after each matc
  aming.github.io/football-calendars/bundesliga/
 BEGIN:VEVENT
 UID:bundesliga-2026-27-M05-SCF@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20261213T143000Z
 DTEND:20261213T163000Z
 SUMMARY:❤️❤️ M05 vs SCF 🖤❤️ - BL (MD 13)
 LOCATION:Mewa Arena\, Mainz
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  4  SCF    12  7  3  2  +11   24\n 12  M05    12  5  1  6   +0 
-   16\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 13 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: M05 1-4 SCF  (HT 1-2)\n\nGOALS\n   1'  M05   Ransford-Yeb
+ oah Königsdörffer (assist: Stefan Posch)\n   8'  SCF   Igor Matanovic (
+ assist: Niklas Beste)\n  35'  SCF   Igor Matanovic (assist: Lukas Kübler
+ )\n  79'  SCF   Niklas Beste\n  86'  SCF   Yuito Suzuki (assist: Vincenzo
+  Grifo)\n\nCARDS\n  37'  SCF   Philipp Lienhart - Yellow\n  39'  M05   Na
+ diem Amiri - Yellow\n  42'  M05   Silvan Widmer - Yellow\n  48'  M05   Fa
+ bio Gruber - Yellow\n  77'  M05   Anthony Caci - Yellow\n\nSUBSTITUTIONS\
+ n  60'  M05   Sheraldo Becker on\, Ransford-Yeboah Königsdörffer off\n 
+  72'  SCF   Keisuke Goto on\, Igor Matanovic off\n  72'  M05   Phillipp M
+ wene on\, Silvan Widmer off\n  72'  M05   Paul Nebel on\, Danny da Costa 
+ off\n  81'  M05   Lee Jae-Sung on\, Kaishu Sano off\n  81'  M05   Benedic
+ t Hollerbach on\, Phillip Tietz off\n  81'  SCF   Vincenzo Grifo on\, Luc
+ as Höler off\n  82'  SCF   Max Rosenfelder on\, Lukas Kübler off\n90+1'
+   SCF   Rihito Yamamoto on\, Yuito Suzuki off\n90+1'  SCF   Cyriaque Iri
+ é on\, Niklas Beste off\n\nSTATS              M05   SCF\nPossession %   
+      45    55\nShots               11    13\nOn target            6     9
+ \nCorners              6     3\nFouls               15     3\nSaves      
+           5     5\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n-----
+ ----------------------------\n  1  BVB    13  9  3  1  +12   30\n  2  SCF
+     13  8  3  2  +14   27\n  3  FCB    12  7  5  0  +21   26\n  4  B04   
+  12  8  1  3  +10   25\n  5  RBL    13  7  1  5  +13   22\n  6  SGE    13
+   5  5  3   -3   20\n  7  SVW    12  5  4  3   +5   19\n  8  SVE    13  6
+   1  6   -1   19\n  9  FCA    13  5  3  5   +6   18\n 10  VFB    13  5  2
+   6   -2   17\n 11  KOE    13  4  4  5   +2   16\n 12  M05    13  5  1  7
+    -3   16\n 13  HSV    13  5  1  7  -15   16\n 14  SCP    13  3  4  6   
+ -4   13\n 15  TSG    12  4  1  7   -6   13\n 16  S04    13  2  4  7  -12 
+   10\n 17  FCU    13  1  4  8  -21    7\n 18  BMG    13  1  3  9  -16    
+ 6\n\nFull Bundesliga table after M05 1-4 SCF.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCF-VFB@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20261220T143000Z
 DTEND:20261220T163000Z
 SUMMARY:🖤❤️ SCF vs VFB 🤍❤️ - BL (MD 14)
 LOCATION:Europa-Park Stadion\, Freiburg
+DESCRIPTION:FT: SCF 2-1 VFB  (HT 1-0)\n\nGOALS\n  16'  SCF   Yuito Suzuki
+  (assist: Lukas Kübler)\n  48'  VFB   Maximilian Mittelstädt (assist: C
+ hris Führich)\n90+4'  SCF   Keisuke Goto (assist: Yannick Engelhardt)\n\
+ nCARDS\n  36'  VFB   Angelo Stiller - Yellow\n  89'  VFB   Angelo Stiller
+  - Red\n\nSUBSTITUTIONS\n  65'  SCF   Igor Matanovic on\, Lucas Höler of
+ f\n  65'  SCF   Max Rosenfelder on\, Niklas Beste off\n  70'  VFB   Deniz
+  Undav on\, Ermedin Demirovic off\n  70'  VFB   Dan-Axel Zagadou on\, Luc
+ a Jaquez off\n  70'  VFB   Dzenan Pejcinovic on\, Tiago Tomás off\n  80'
+   SCF   Christian Günter on\, Lukas Kübler off\n  86'  SCF   Cyriaque I
+ rié on\, Vincenzo Grifo off\n  87'  SCF   Keisuke Goto on\, Yuito Suzuki
+  off\n90+2'  VFB   Grischa Prömel on\, Bilal El Khannouss off\n90+2'  VF
+ B   Jamie Leweling on\, Chris Führich off\n\nSTATS              SCF   VF
+ B\nPossession %        48    52\nShots               20    14\nOn target 
+            8     5\nCorners              5     9\nFouls                6 
+     5\nSaves                4     6\n\nAttendance: 34\,700\n\nFULL TABLE\
+ nPos  Team    P  W  D  L   GD  Pts\n---------------------------------\n  
+ 1  B04    14 10  1  3  +16   31\n  2  SCF    14  9  3  2  +15   30\n  3  
+ BVB    14  9  3  2  +10   30\n  4  FCB    14  8  5  1  +21   29\n  5  RBL
+     14  8  1  5  +15   25\n  6  FCA    14  6  3  5   +7   21\n  7  SVE   
+  14  6  2  6   -1   20\n  8  SGE    14  5  5  4   -6   20\n  9  SVW    14
+   5  4  5   +0   19\n 10  KOE    14  4  5  5   +2   17\n 11  M05    14  5
+   2  7   -3   17\n 12  VFB    14  5  2  7   -3   17\n 13  HSV    14  5  2
+   7  -15   17\n 14  TSG    13  5  1  7   -4   16\n 15  SCP    14  3  4  7
+    -5   13\n 16  S04    13  2  4  7  -12   10\n 17  FCU    13  1  4  8  -
+ 21    7\n 18  BMG    13  1  3  9  -16    6\n\nFull Bundesliga table after
+  SCF 2-1 VFB.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-KOE-SCF@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270109T143000Z
 DTEND:20270109T163000Z
 SUMMARY:❤️🤍 KOE vs SCF 🖤❤️ - BL (MD 15)
 LOCATION:RheinEnergieStadion\, Cologne
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  2  SCF    14  9  3  2  +15   30\n 11  KOE    14  4  5  5   +2 
+   17\n\nStandings as of 20 Dec 2026\, after S04 2-1 BMG.\n\nHEAD TO HEAD 
+ (last 5 meetings)\n  25 Jan 2026  SCF 2-1 KOE  (German Bundesliga)\n  31 
+ Aug 2025  KOE 4-1 SCF  (German Bundesliga)\n  04 May 2024  KOE 0-0 SCF  (
+ German Bundesliga)\n  17 Dec 2023  SCF 2-0 KOE  (German Bundesliga)\n  29
+  Apr 2023  KOE 0-1 SCF  (German Bundesliga)\n  KOE 1 win · 1 draw · SCF
+  3 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCF-HSV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270113T193000Z
 DTEND:20270113T213000Z
 SUMMARY:🖤❤️ SCF vs HSV 🤍💙 - BL (MD 16)
@@ -48,7 +106,7 @@ LOCATION:Europa-Park Stadion\, Freiburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-BVB-SCF@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270116T143000Z
 DTEND:20270116T163000Z
 SUMMARY:💛🖤 BVB vs SCF 🖤❤️ - BL (MD 17)
@@ -56,7 +114,7 @@ LOCATION:Signal Iduna Park\, Dortmund
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-SCF@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270122T193000Z
 DTEND:20270122T213000Z
 SUMMARY:💚🤍 SVW vs SCF 🖤❤️ - BL (MD 18)
@@ -64,55 +122,39 @@ LOCATION:Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCF-SCP@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270130T143000Z
+DTEND:20270130T163000Z
 SUMMARY:🖤❤️ SCF vs SCP 💙🖤 - BL (MD 19)
 LOCATION:Europa-Park Stadion\, Freiburg
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-BMG-SCF@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270206T143000Z
+DTEND:20270206T163000Z
 SUMMARY:🤍💚 BMG vs SCF 🖤❤️ - BL (MD 20)
 LOCATION:Borussia-Park\, Mönchengladbach
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCF-SGE@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270214T163000Z
+DTEND:20270214T183000Z
 SUMMARY:🖤❤️ SCF vs SGE 🖤🤍 - BL (MD 21)
 LOCATION:Europa-Park Stadion\, Freiburg
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-S04-SCF@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270219T193000Z
+DTEND:20270219T213000Z
 SUMMARY:💙💙 S04 vs SCF 🖤❤️ - BL (MD 22)
 LOCATION:Veltins-Arena\, Gelsenkirchen
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCF-B04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
@@ -124,7 +166,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCB-SCF@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 TRANSP:TRANSPARENT
@@ -136,7 +178,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCF-FCA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 TRANSP:TRANSPARENT
@@ -148,7 +190,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCU-SCF@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -160,7 +202,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCF-SVE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -172,7 +214,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-RBL-SCF@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 TRANSP:TRANSPARENT
@@ -184,7 +226,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-TSG-SCF@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -196,7 +238,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCF-M05@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
@@ -208,7 +250,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-VFB-SCF@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -220,7 +262,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCF-KOE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
@@ -232,7 +274,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-HSV-SCF@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
@@ -244,7 +286,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCF-BVB@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 TRANSP:TRANSPARENT

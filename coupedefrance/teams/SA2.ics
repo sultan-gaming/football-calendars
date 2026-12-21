@@ -12,26 +12,40 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-PON-SA2@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261218T200000Z
+DTEND:20261218T220000Z
 SUMMARY:🤍🤍 PON vs SA2 💚🤍 - CDF (R64)
 LOCATION:Pontarlier
+DESCRIPTION:FT: PON 1-2 SA2  (HT 0-1)\n\nGOALS\n  45'  SA2   Ben Old\n  8
+ 4'  PON   Valentin Helfer-Lebert\n  85'  SA2   Ben Old\n\nCARDS\n  18'  P
+ ON   Virgile Piechocki - Yellow\n  24'  PON   Jordan Renaudin - Yellow\n 
+  30'  SA2   Ben Old - Yellow\n  58'  SA2   Maxime Bernauer - Yellow\n  61
+ '  PON   Julien Chapit - Yellow\n  73'  PON   Lucas Buisson - Yellow\n90+
+ 1'  SA2   Jakob Breum - Yellow\n\nSUBSTITUTIONS\n  67'  PON   Maxime Bonn
+ et on\, Thomas Rota off\n  70'  SA2   Áron Csongvai on\, Mahmoud Jaber o
+ ff\n  70'  SA2   Joshua Duffus on\, Etienne Mendy off\n  75'  PON   Hugo 
+ Vegran on\, Quentin Deniaud off\n  75'  PON   Valentin Helfer-Lebert on\,
+  Jordan Renaudin off\n  88'  PON   Mathieu Dufeal on\, Emilien Monney off
+ \n90+2'  SA2   Adam Baallal on\, Zuriko Davitashvili off\n\nSTATS        
+       PON   SA2\nPossession %        26    74\nShots                6    
+ 19\nOn target            1     6\nCorners              2     8\nFouls    
+            15    17\nSaves                4     0
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-RA1-SA2@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:🤍🤍 RA1 vs SA2 💚🤍 - CDF (R32)
+LOCATION:Racing Besançon
+DESCRIPTION:HEAD TO HEAD (last 0 meetings)\n  RA1 0 wins · 0 draws · SA
+ 2 0 wins\n  Only 0 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +54,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +64,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +74,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

@@ -12,19 +12,50 @@ X-WR-CALDESC:Conference League fixtures with standings\, updated after ea
  ultan-gaming.github.io/football-calendars/uecl/
 BEGIN:VEVENT
 UID:uecl-2026-27-BOR-RIG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261217T200000Z
 DTEND:20261217T220000Z
 SUMMARY:❤️💙 BOR vs RIG 💙🤍 - UECL (MD 6)
 LOCATION:Banja Luka
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n 30  BOR     5  1  0  4   -3    3\n 33  RIG     5  0  3  2   -7 
-    3\n\nStandings as of 14 Dec 2026\, after Matchday 5 (Matchday 6 on 17 
- Dec).
+DESCRIPTION:FT: BOR 0-6 RIG  (HT 0-1)\n\nGOALS\n   5'  RIG   Orlando Galo
+  (assist: Meissa Diop)\n  49'  RIG   Muhammed Badamosi (pen)\n  53'  RIG 
+   Caio Martins (assist: Iago Siqueira)\n  60'  RIG   Samuel Pedro (assist
+ : Muhammed Badamosi)\n  71'  RIG   Meissa Diop (assist: Ahmed Ankrah)\n  
+ 81'  RIG   Ahmed Ankrah\n\nCARDS\n   4'  RIG   Andrés Salazar - Yellow\n
+   10'  BOR   Branimir Cipetic - Yellow\n  16'  BOR   Erik Riđan - Yellow
+ \n  38'  RIG   Samuel Pedro - Yellow\n\nSUBSTITUTIONS\n  45'  RIG   Caio 
+ Martins on\, Orlando Galo off\n  45'  RIG   Baba Musah on\, Paulo off\n  
+ 57'  BOR   Srdjan Grahovac on\, David Vukovic off\n  67'  BOR   Amar Mila
+ k on\, Omar Sijaric off\n  72'  BOR   Sandi Ogrinec on\, Matej Deket off\
+ n  72'  BOR   Daniel Romera on\, Ante Roguljic off\n  72'  RIG   Reginald
+ o Ramires on\, Muhammed Badamosi off\n  77'  RIG   Raivis Andris Jurkovsk
+ is on\, Andrés Salazar off\n  77'  RIG   Coli Saco on\, Iago Siqueira of
+ f\n\nSTATS              BOR   RIG\nPossession %        44    56\nShots   
+              9    18\nOn target            5     9\nCorners              
+ 3     8\nFouls               18    24\nSaves                3     4\n\nFU
+ LL TABLE\nPos  Team    P  W  D  L   GD  Pts\n----------------------------
+ -----\n  1  ASM     6  5  1  0  +13   16\n  2  ATA     6  4  1  1  +10   
+ 13\n  3  LUG     6  4  1  1   +7   13\n  4  STV     6  4  1  1   +5   13\
+ n  5  BHA     6  3  3  0   +9   12\n  6  TRA     6  4  0  2   +5   12\n  
+ 7  TWE     6  4  0  2   +5   12\n  8  SCF     5  4  0  1   +1   12\n  9  
+ CZV     6  3  2  1   +2   11\n 10  GNT     6  3  2  1   +2   11\n 11  PAO
+      6  3  1  2   +4   10\n 12  SCB     6  3  1  2   +4   10\n 13  CRA   
+   5  3  1  1   +3   10\n 14  BRA     6  3  1  2   +0   10\n 15  AJA     6
+   3  0  3   +7    9\n 16  AGF     5  2  2  1   +3    8\n 17  FCN     5  2
+   2  1   +3    8\n 18  FCK     5  2  2  1   +2    8\n 19  FCM     6  2  2
+   2   +0    8\n 20  EGN     6  2  2  2   -1    8\n 21  GET     6  2  1  3
+    -1    7\n 22  HEA     6  2  1  3   -2    7\n 23  MJA     6  2  1  3   
+ -2    7\n 24  HAJ     6  2  1  3   -5    7\n 25  RIG     6  1  3  2   -1 
+    6\n 26  JAB     5  1  2  2   -1    5\n 27  KAI     6  1  2  3   -7    
+ 5\n 28  CSK     5  1  1  3   -2    4\n 29  IBE     5  1  1  3   -3    4\n
+  30  PAF     6  1  1  4   -7    4\n 31  THU     5  1  0  4   -5    3\n 32
+   INE     5  1  0  4   -6    3\n 33  BOR     6  1  0  5   -9    3\n 34  K
+ AU     5  1  0  4  -10    3\n 35  LRI     6  1  0  5  -14    3\n 36  KUP 
+     5  0  1  4   -9    1\n\nFull league phase table after BOR 0-6 RIG.
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-02-18@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270218T200000Z
 DTEND:20270218T220000Z
 SUMMARY:🏆 UECL Knockout play-offs · 1st legs
@@ -33,7 +64,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-02-25@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270225T200000Z
 DTEND:20270225T220000Z
 SUMMARY:🏆 UECL Knockout play-offs · 2nd legs
@@ -42,7 +73,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-03-11@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270311T200000Z
 DTEND:20270311T220000Z
 SUMMARY:🏆 UECL Round of 16 · 1st legs
@@ -51,7 +82,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-03-18@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270318T200000Z
 DTEND:20270318T220000Z
 SUMMARY:🏆 UECL Round of 16 · 2nd legs
@@ -60,7 +91,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-04-08@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270408T190000Z
 DTEND:20270408T210000Z
 SUMMARY:🏆 UECL Quarter-finals · 1st legs
@@ -69,7 +100,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-04-15@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270415T190000Z
 DTEND:20270415T210000Z
 SUMMARY:🏆 UECL Quarter-finals · 2nd legs
@@ -78,7 +109,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-04-29@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270429T190000Z
 DTEND:20270429T210000Z
 SUMMARY:🏆 UECL Semi-finals · 1st legs
@@ -87,7 +118,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-05-06@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270506T190000Z
 DTEND:20270506T210000Z
 SUMMARY:🏆 UECL Semi-finals · 2nd legs
@@ -96,7 +127,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-06-02@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270602T190000Z
 DTEND:20270602T210000Z
 SUMMARY:🏆 UECL FINAL · Beşiktaş Stadium\, Istanbul

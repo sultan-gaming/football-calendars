@@ -12,52 +12,81 @@ X-WR-CALDESC:Saudi Pro League fixtures with standings\, updated after eac
  ltan-gaming.github.io/football-calendars/spl/
 BEGIN:VEVENT
 UID:spl-2026-27-AHL-ETT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261215T183000Z
 DTEND:20261215T203000Z
 SUMMARY:💚🤍 AHL vs ETT 💚❤️ - SPL (MD 16)
 LOCATION:King Abdullah Sports City\, Jeddah
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  4  AHL    15 10  1  4  +14   31\n  7  ETT    15  6  4  5   -1 
-   22\n\nStandings as of 14 Dec 2026\, after Matchday 15.
+DESCRIPTION:FT: AHL 3-1 ETT  (HT 2-1)\n\nGOALS\n  19'  AHL   Matheus Gon
+ çalves\n  41'  AHL   Galeno\n45+1'  ETT   Jack Hendry\n90+2'  AHL   Ivan
+  Toney (pen)\n\nCARDS\n  43'  AHL   Naif Masoud - Yellow\n  59'  AHL   Ed
+ uard Spertsyan - Yellow\n  71'  AHL   Merih Demiral - Yellow\n  83'  ETT 
+   Jack Hendry - Yellow\n90+1'  ETT   Marek Rodák - Yellow\n90+3'  AHL   
+ Ivan Toney - Yellow\n\nSUBSTITUTIONS\n  65'  ETT   Turki Al Madani on\, R
+ adhi Al-Otaibi off\n  69'  AHL   Mohammed Sulaiman on\, Roger Ibañez off
+ \n  69'  AHL   Waheb Saleh on\, Naif Masoud off\n  70'  ETT   Sultan Ali 
+ Harun on\, Khalid Al-Ghannam off\n  75'  AHL   Feras Al-Brikan on\, Franc
+ isco Trincão off\n  80'  AHL   Saad Balobaid on\, Zakaria Al Hawsawi off
+ \n  80'  ETT   Abdulelah Hawsawi on\, Ondrej Duda off\n  81'  ETT   Wafi 
+ Sheikh Sharif Mohamed on\, Yasir Shammari off\n\nSTATS              AHL  
+  ETT\nPossession %        49    51\nShots               27     6\nOn targ
+ et           12     3\nCorners              7     1\nFouls               
+ 14     5\nSaves                2     9\n\nFULL TABLE\nPos  Team    P  W  
+ D  L   GD  Pts\n---------------------------------\n  1  HIL    14 12  1  
+ 1  +28   37\n  2  QAD    16 12  1  3  +27   37\n  3  NSR    15 12  1  2  
+ +18   37\n  4  AHL    16 11  1  4  +16   34\n  5  ITT    14  8  5  1  +11
+    29\n  6  NEO    15  7  2  6   +5   23\n  7  ETT    16  6  4  6   -3   
+ 22\n  8  SHB    14  5  5  4   +6   20\n  9  KHO    15  5  5  5   -6   20\
+ n 10  DIR    15  4  5  6   -6   17\n 11  KHA    15  3  7  5   -8   16\n 1
+ 2  FAY    15  3  6  6   -4   15\n 13  FAI    15  3  5  7  -10   14\n 14  
+ HAZ    16  3  4  9   -9   13\n 15  RIY    14  3  4  7  -19   13\n 16  TAA
+     15  1  6  8  -15    9\n 17  FAT    15  2  3 10  -17    9\n 18  ABH   
+  15  0  5 10  -14    5\n\nFull Saudi Pro League table after AHL 3-1 ETT.
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-NEO-AHL@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270101T150000Z
-DTEND:20270101T170000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270101T140000Z
+DTEND:20270101T160000Z
 SUMMARY:💙🖤 NEO vs AHL 💚🤍 - SPL (MD 17)
 LOCATION:Neom
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  4  AHL    16 11  1  4  +16   34\n  7  NEO    16  7  2  7   +3 
+   23\n\nStandings as of 18 Dec 2026\, after TAA 2-0 FAI (RIY v HIL\, ITT 
+ v SHB to play).\n\nHEAD TO HEAD (last 2 meetings)\n  24 Jan 2026  NEO 0-3
+  AHL  (Saudi Pro League)\n  28 Aug 2025  AHL 1-0 NEO  (Saudi Pro League)\
+ n  NEO 0 wins · 0 draws · AHL 2 wins\n  Only 2 competitive meetings so 
+ far.
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-AHL-DIR@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270108T183000Z
-DTEND:20270108T203000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270108T170000Z
+DTEND:20270108T190000Z
 SUMMARY:💚🤍 AHL vs DIR 🤍💛 - SPL (MD 18)
 LOCATION:King Abdullah Sports City\, Jeddah
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-ABH-AHL@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270114T140000Z
-DTEND:20270114T160000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270114T130000Z
+DTEND:20270114T150000Z
 SUMMARY:💚🤍 ABH vs AHL 💚🤍 - SPL (MD 19)
 LOCATION:Prince Sultan bin Abdul Aziz Stadium\, Abha
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-AHL-HIL@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270121T155500Z
-DTEND:20270121T175500Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270122T170000Z
+DTEND:20270122T190000Z
 SUMMARY:💚🤍 AHL vs HIL 💙🤍 - SPL (MD 20)
 LOCATION:King Abdullah Sports City\, Jeddah
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-AHL-KHO@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270128T183000Z
-DTEND:20270128T203000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270128T170000Z
+DTEND:20270128T190000Z
 SUMMARY:💚🤍 AHL vs KHO ❤️🖤 - SPL (MD 21)
 LOCATION:King Abdullah Sports City\, Jeddah
 END:VEVENT

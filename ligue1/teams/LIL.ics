@@ -12,27 +12,55 @@ X-WR-CALDESC:Ligue 1 fixtures with standings\, updated after each matchda
  ng.github.io/football-calendars/ligue1/
 BEGIN:VEVENT
 UID:ligue1-2026-27-LOR-LIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
 SUMMARY:🧡🖤 LOR vs LIL ❤️💙 - L1 (MD 14)
 LOCATION:Stade du Moustoir\, Lorient
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  6  LIL    13  6  4  3   +5   22\n 11  LOR    13  5  4  4   +1 
-   19\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 14 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: LOR 2-0 LIL  (HT 0-0)\n\nGOALS\n  84'  LOR   Noah Mbamba 
+ (assist: Tosin Aiyegun)\n  90'  LOR   Gabin Bernardeau (pen)\n\nCARDS\n  
+ 18'  LIL   Ngal'ayel Mukau - Red\n  73'  LIL   Alexsandro - Yellow\n  87'
+   LIL   Isaac Cossier - Yellow\n90+2'  LOR   Gabin Bernardeau - Yellow\n\
+ nSUBSTITUTIONS\n  63'  LOR   Isak Jensen on\, Souleymane Faye off\n  63' 
+  LOR   Arsène Kouassi on\, Théo Le Bris off\n  64'  LIL   Gaetan Perrin
+  on\, Soriba Diaoune off\n  64'  LIL   Dilane Bakwa on\, Hákon Haraldsso
+ n off\n  74'  LOR   Noah Mbamba on\, Jean-Victor Makengo off\n  74'  LOR 
+   Gabin Bernardeau on\, Noah Cadiou off\n  78'  LIL   Olivier Giroud on\,
+  Ayase Ueda off\n  78'  LIL   Romain Perraud on\, Calvin Verdonk off\n  8
+ 3'  LOR   Tosin Aiyegun on\, Mamadou Koné off\n  90'  LIL   Osame Sahrao
+ ui on\, Nathan Ngoy off\n\nSTATS              LOR   LIL\nPossession %    
+     53    47\nShots               34     7\nOn target           10     2\
+ nCorners              8     1\nFouls               13     6\nSaves       
+          2     8\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n------
+ ---------------------------\n  1  PSG    14 11  2  1  +19   35\n  2  OM  
+    13  8  0  5  +10   24\n  3  PFC    14  7  3  4   +8   24\n  4  OL     
+ 13  7  2  4   +6   23\n  5  ASM    13  6  5  2   +5   23\n  6  LIL    14 
+  6  4  4   +3   22\n  7  LOR    14  6  4  4   +3   22\n  8  BRE    14  6 
+  3  5   +6   21\n  9  RCL    14  6  2  6   +5   20\n 10  NIC    14  6  2 
+  6   +3   20\n 11  REN    13  6  2  5   +0   20\n 12  TFC    14  4  6  4 
+   +0   18\n 13  LMA    14  3  6  5   -7   15\n 14  TRO    14  4  2  8  -1
+ 1   14\n 15  STR    14  4  1  9   -6   13\n 16  AUX    14  3  4  7  -13  
+  13\n 17  ANG    14  3  2  9  -17   11\n 18  HAC    14  2  2 10  -14    8
+ \n\nFull Ligue 1 table after LOR 2-0 LIL.
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-LIL-STR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270103T161500Z
 DTEND:20270103T181500Z
 SUMMARY:❤️💙 LIL vs STR 💙💙 - L1 (MD 15)
 LOCATION:Stade Pierre-Mauroy\, Lille
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  7  LIL    14  6  4  4   +3   22\n 15  STR    14  4  1  9   -6 
+   13\n\nStandings as of 13 Dec 2026\, after OL 1-2 OM.\n\nHEAD TO HEAD (l
+ ast 5 meetings)\n  25 Jan 2026  LIL 1-4 STR  (French Ligue 1)\n  09 Nov 2
+ 025  STR 2-0 LIL  (French Ligue 1)\n  25 Jan 2025  STR 2-1 LIL  (French L
+ igue 1)\n  21 Sep 2024  LIL 3-3 STR  (French Ligue 1)\n  21 Apr 2024  LIL
+  1-0 STR  (French Ligue 1)\n  LIL 1 win · 1 draw · STR 3 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-OM-LIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270115T194500Z
 DTEND:20270115T214500Z
 SUMMARY:🤍🩵 OM vs LIL ❤️💙 - L1 (MD 16)
@@ -40,7 +68,7 @@ LOCATION:Vélodrome\, Marseille
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-LIL-PFC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270123T161500Z
 DTEND:20270123T181500Z
 SUMMARY:❤️💙 LIL vs PFC 💙🩵 - L1 (MD 17)
@@ -48,7 +76,7 @@ LOCATION:Stade Pierre-Mauroy\, Lille
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-OL-LIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270131T194500Z
 DTEND:20270131T214500Z
 SUMMARY:🤍❤️ OL vs LIL ❤️💙 - L1 (MD 18)
@@ -56,7 +84,7 @@ LOCATION:Groupama Stadium\, Lyon
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-TRO-LIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 TRANSP:TRANSPARENT
@@ -68,7 +96,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-LIL-NIC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 TRANSP:TRANSPARENT
@@ -80,7 +108,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-LIL-LOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 TRANSP:TRANSPARENT
@@ -92,7 +120,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-AUX-LIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
@@ -104,7 +132,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-LIL-OM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 TRANSP:TRANSPARENT
@@ -116,7 +144,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-BRE-LIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -128,7 +156,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-RCL-LIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -140,7 +168,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-LIL-REN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 TRANSP:TRANSPARENT
@@ -152,7 +180,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-LIL-TFC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -164,7 +192,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-PSG-LIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
@@ -176,7 +204,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-LIL-ASM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -188,7 +216,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-STR-LIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
@@ -200,7 +228,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-PFC-LIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
@@ -212,7 +240,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-LIL-ANG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -224,7 +252,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-HAC-LIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 TRANSP:TRANSPARENT
@@ -236,7 +264,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:ligue1-2026-27-LIL-LMA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270530
 TRANSP:TRANSPARENT

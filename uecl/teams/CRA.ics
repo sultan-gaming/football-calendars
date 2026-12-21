@@ -12,19 +12,49 @@ X-WR-CALDESC:Conference League fixtures with standings\, updated after ea
  ultan-gaming.github.io/football-calendars/uecl/
 BEGIN:VEVENT
 UID:uecl-2026-27-CRA-FCK@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261217T200000Z
 DTEND:20261217T220000Z
 SUMMARY:💙🤍 CRA vs FCK 🤍💙 - UECL (MD 6)
 LOCATION:Craiova
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  8  CRA     5  3  1  1   +3   10\n 15  FCK     5  2  2  1   +2 
-    8\n\nStandings as of 14 Dec 2026\, after Matchday 5 (Matchday 6 on 17 
- Dec).
+DESCRIPTION:FT: CRA 0-3 FCK  (HT 0-1)\n\nGOALS\n  26'  FCK   Thapelo Mase
+ ko\n  50'  FCK   Robert (assist: William Clem)\n  71'  FCK   Mohamed Elyo
+ unoussi (assist: Felix Beijmo)\n\nCARDS\n  34'  FCK   Mohamed Elyounoussi
+  - Yellow\n  45'  CRA   Carlos Mora - Yellow\n  58'  FCK   Thapelo Maseko
+  - Yellow\n  66'  CRA   Adrian Rus - Yellow\n  78'  CRA   Tudor Baluta - 
+ Yellow\n\nSUBSTITUTIONS\n  31'  FCK   Marcos López on\, Birger Meling of
+ f\n  58'  CRA   Monday Etim on\, David Matei off\n  65'  CRA   Simon Elis
+ or on\, Assad Al-Hamlawi off\n  65'  CRA   Teles on\, Carlos Mora off\n  
+ 67'  FCK   Marvin Nasnas on\, Thapelo Maseko off\n  72'  FCK   Thomas Del
+ aney on\, William Clem off\n  72'  FCK   Alex Král on\, Robert off\n  79
+ '  CRA   Luca Basceanu on\, Stefan Baiaram off\n  79'  CRA   João Lameir
+ a on\, Alexandru Cicaldau off\n\nSTATS              CRA   FCK\nPossession
+  %        52    48\nShots               12    10\nOn target            0 
+     5\nCorners              3     3\nFouls               14    13\nSaves 
+                2     0\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n
+ ---------------------------------\n  1  ASM     6  5  1  0  +13   16\n  2
+   ATA     6  4  1  1  +10   13\n  3  LUG     6  4  1  1   +7   13\n  4  S
+ TV     6  4  1  1   +5   13\n  5  BHA     6  3  3  0   +9   12\n  6  TRA 
+     6  4  0  2   +5   12\n  7  TWE     6  4  0  2   +5   12\n  8  SCF    
+  5  4  0  1   +1   12\n  9  FCK     6  3  2  1   +5   11\n 10  CZV     6 
+  3  2  1   +2   11\n 11  GNT     6  3  2  1   +2   11\n 12  PAO     6  3 
+  1  2   +4   10\n 13  SCB     6  3  1  2   +4   10\n 14  BRA     6  3  1 
+  2   +0   10\n 15  CRA     6  3  1  2   +0   10\n 16  AJA     6  3  0  3 
+   +7    9\n 17  AGF     5  2  2  1   +3    8\n 18  FCN     5  2  2  1   +
+ 3    8\n 19  FCM     6  2  2  2   +0    8\n 20  EGN     6  2  2  2   -1  
+   8\n 21  GET     6  2  1  3   -1    7\n 22  HEA     6  2  1  3   -2    7
+ \n 23  MJA     6  2  1  3   -2    7\n 24  HAJ     6  2  1  3   -5    7\n 
+ 25  RIG     6  1  3  2   -1    6\n 26  JAB     5  1  2  2   -1    5\n 27 
+  KAI     6  1  2  3   -7    5\n 28  CSK     5  1  1  3   -2    4\n 29  IB
+ E     5  1  1  3   -3    4\n 30  PAF     6  1  1  4   -7    4\n 31  THU  
+    5  1  0  4   -5    3\n 32  INE     5  1  0  4   -6    3\n 33  BOR     
+ 6  1  0  5   -9    3\n 34  KAU     5  1  0  4  -10    3\n 35  LRI     6  
+ 1  0  5  -14    3\n 36  KUP     5  0  1  4   -9    1\n\nFull league phase
+  table after CRA 0-3 FCK.
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-02-18@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270218T200000Z
 DTEND:20270218T220000Z
 SUMMARY:🏆 UECL Knockout play-offs · 1st legs
@@ -33,7 +63,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-02-25@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270225T200000Z
 DTEND:20270225T220000Z
 SUMMARY:🏆 UECL Knockout play-offs · 2nd legs
@@ -42,7 +72,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-03-11@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270311T200000Z
 DTEND:20270311T220000Z
 SUMMARY:🏆 UECL Round of 16 · 1st legs
@@ -51,7 +81,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-03-18@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270318T200000Z
 DTEND:20270318T220000Z
 SUMMARY:🏆 UECL Round of 16 · 2nd legs
@@ -60,7 +90,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-04-08@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270408T190000Z
 DTEND:20270408T210000Z
 SUMMARY:🏆 UECL Quarter-finals · 1st legs
@@ -69,7 +99,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-04-15@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270415T190000Z
 DTEND:20270415T210000Z
 SUMMARY:🏆 UECL Quarter-finals · 2nd legs
@@ -78,7 +108,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-04-29@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270429T190000Z
 DTEND:20270429T210000Z
 SUMMARY:🏆 UECL Semi-finals · 1st legs
@@ -87,7 +117,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-05-06@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270506T190000Z
 DTEND:20270506T210000Z
 SUMMARY:🏆 UECL Semi-finals · 2nd legs
@@ -96,7 +126,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:uecl-2026-27-ko-2027-06-02@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270602T190000Z
 DTEND:20270602T210000Z
 SUMMARY:🏆 UECL FINAL · Beşiktaş Stadium\, Istanbul

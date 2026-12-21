@@ -70,10 +70,10 @@ TABLE = {
 # (date YYYY-MM-DD, kick-off "HH:MM" UTC or None if TBC, home, away, matchday)
 # Matches with None are shown as all-day "time TBC" events until UEFA sets the time.
 FIX = [
-    ("2027-02-02", None, "FCA", "FCB", "QF"),
-    ("2027-02-02", None, "SVD", "RBL", "QF"),
-    ("2027-02-02", None, "HOL", "VFB", "QF"),
-    ("2027-02-02", None, "SGE", "SCF", "QF"),
+    ("2027-02-03", "19:45", "FCA", "FCB", "QF"),
+    ("2027-02-10", "19:45", "SVD", "RBL", "QF"),
+    ("2027-02-09", "19:45", "HOL", "VFB", "QF"),
+    ("2027-02-02", "19:45", "SGE", "SCF", "QF"),
 ]
 # FIX_TBC is appended below from the published season list (dates set, times not yet).
 FIX_TBC = []  # filled by _load_tbc()
@@ -84,6 +84,13 @@ DETAILS = {}   # (date, home, away) -> dict(ht, goals, cards, subs, stats, potm,
 
 # Head to head (next match only). frozenset({A, B}) -> [(date, home, hg, ag, away, comp), ...]
 H2H = {}   # filled by the daily update for each club's next match
+
+
+# ---- update 2026-12-21 (results, tables, head to head)
+H2H[frozenset({'FCA', 'FCB'})] = [('10 Oct 2026', 'FCA', 2, 2, 'FCB', 'German Bundesliga'), ('24 Jan 2026', 'FCB', 1, 2, 'FCA', 'German Bundesliga'), ('30 Aug 2025', 'FCA', 2, 3, 'FCB', 'German Bundesliga'), ('04 Apr 2025', 'FCA', 1, 3, 'FCB', 'German Bundesliga'), ('22 Nov 2024', 'FCB', 3, 0, 'FCA', 'German Bundesliga')]
+H2H[frozenset({'HOL', 'VFB'})] = [('04 Feb 2026', 'HOL', 0, 3, 'VFB', 'German Cup'), ('08 Mar 2025', 'HOL', 2, 2, 'VFB', 'German Bundesliga'), ('26 Oct 2024', 'VFB', 2, 1, 'HOL', 'German Bundesliga'), ('24 May 2020', 'HOL', 3, 2, 'VFB', 'German 2. Bundesliga'), ('20 Oct 2019', 'VFB', 0, 1, 'HOL', 'German 2. Bundesliga')]
+H2H[frozenset({'SGE', 'SCF'})] = [('19 Sep 2026', 'SGE', 2, 2, 'SCF', 'German Bundesliga'), ('01 Mar 2026', 'SGE', 2, 0, 'SCF', 'German Bundesliga'), ('19 Oct 2025', 'SCF', 2, 2, 'SGE', 'German Bundesliga'), ('17 May 2025', 'SCF', 1, 3, 'SGE', 'German Bundesliga'), ('14 Jan 2025', 'SGE', 4, 1, 'SCF', 'German Bundesliga')]
+H2H[frozenset({'SVD', 'RBL'})] = [('09 Mar 2024', 'RBL', 2, 0, 'SVD', 'German Bundesliga'), ('21 Oct 2023', 'SVD', 1, 3, 'RBL', 'German Bundesliga')]
 
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 

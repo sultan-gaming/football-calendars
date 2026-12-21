@@ -12,25 +12,30 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-CEE-MAL@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
 SUMMARY:🤍🤍 CEE vs MAL 🩵🤍 - CDR (R32)
 LOCATION:CE Europa
+DESCRIPTION:FT: CEE 1-0 MAL  (HT 0-0)\n\nGOALS\n  81'  CEE   Khalid Noure
+ ddine (assist: Joan Mascaró Amer)\n\nCARDS\n  32'  MAL   Juani - Yellow\
+ n  44'  CEE   Joan Mascaró Amer - Yellow\n  68'  CEE   Marcel Sgró - Ye
+ llow\n  85'  MAL   Fernando Calero - Yellow\n90+1'  CEE   Arnau Campeny -
+  Yellow\n\nSUBSTITUTIONS\n  62'  MAL   Joaquín Muñoz on\, Haitam Abaida
+  off\n  62'  MAL   Juan Cruz on\, Juani off\n  70'  CEE   Albert Tolosa o
+ n\, Teto off\n  71'  CEE   Flavio André Ribeiro Guimaraes on\, Guillem C
+ ardelus off\n  73'  MAL   Rafa Rodríguez on\, Jens Cajuste off\n  83'  C
+ EE   Joel Cadenas Fernández on\, Youssef Zayzoun off\n  83'  CEE   Adri
+ án Expósito López on\, Joan Mascaró Amer off\n  83'  MAL   Chupete on
+ \, Eneko Jauregui off\n  83'  MAL   Adrián Niño on\, José Salinas off\
+ n  90'  CEE   Pablo García Villalba on\, Adrià López Padillo off\n\nST
+ ATS              CEE   MAL\nPossession %        47    53\nShots          
+      20    14\nOn target            5     3\nCorners              6     5
+ \nFouls               14    11\nSaves                2     4
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

@@ -12,26 +12,41 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-FLE-USC@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
 SUMMARY:🤍🤍 FLE vs USC 🤍🤍 - CDF (R64)
 LOCATION:Fleury
+DESCRIPTION:FT: FLE 1-2 USC  (HT 0-1)\n\nGOALS\n  11'  USC   Kaïs Benabd
+ elouahed\n  74'  FLE   Kevin Farade (pen)\n  85'  USC   Flavio Da Silva\n
+ \nCARDS\n  28'  USC   Raimane Daou - Red\n  55'  FLE   Cyril Khetir - Yel
+ low\n  63'  FLE   Antoine Petit - Yellow\n  67'  USC   Flavio Da Silva - 
+ Yellow\n  73'  USC   Pierre Patron - Yellow\n  87'  FLE   Yoann Le Mehaut
+ e - Yellow\n\nSUBSTITUTIONS\n  45'  USC   Flavio Da Silva on\, Aly Sidib
+ é off\n  61'  FLE   Valentin Lavigne on\, Cheikhou Cissé off\n  61'  FL
+ E   Kevin Farade on\, Souleymane Anne off\n  61'  FLE   Heraba Gassama on
+ \, Cyril Khetir off\n  75'  FLE   Jovanie Tchouatcha on\, Jean-Pierre Mor
+ gan off\n  76'  USC   Jules Varvat on\, Stan Janno off\n  76'  USC   Garl
+ and Gbelle on\, Nabil Homssa off\n  82'  USC   Théïs Caro on\, Baptiste
+  Macon off\n  88'  FLE   Jonathan Rivas Marouani on\, Yoann Le Mehaute of
+ f\n\nSTATS              FLE   USC\nPossession %        67    33\nShots   
+             13     7\nOn target            5     4\nCorners              
+ 4     5\nFouls               22    12\nSaves                2     5
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-USC-PSG@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:🤍🤍 USC vs PSG 💙❤️ - CDF (R32)
+LOCATION:US Concarneau
+DESCRIPTION:HEAD TO HEAD (last 0 meetings)\n  USC 0 wins · 0 draws · PS
+ G 0 wins\n  Only 0 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +55,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +65,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +75,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

@@ -12,44 +12,72 @@ X-WR-CALDESC:Saudi Pro League fixtures with standings\, updated after eac
  ltan-gaming.github.io/football-calendars/spl/
 BEGIN:VEVENT
 UID:spl-2026-27-FAY-NSR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261216T183000Z
 DTEND:20261216T203000Z
 SUMMARY:🧡💙 FAY vs NSR 💛💙 - SPL (MD 16)
 LOCATION:Al Majma'ah Sports City\, Al Majma'ah
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  2  NSR    15 12  1  2  +18   37\n 12  FAY    15  3  6  6   -4 
-   15\n\nStandings as of 14 Dec 2026\, after Matchday 15.
+DESCRIPTION:FT: FAY 2-4 NSR  (HT 1-2)\n\nGOALS\n   8'  NSR   Mohamed Sima
+ kan\n  35'  NSR   Samú Costa\n45+1'  FAY   Lázaro\n  66'  NSR   Cristia
+ no Ronaldo\n  73'  FAY   Alfa Semedo\n  82'  NSR   Cristiano Ronaldo\n\nC
+ ARDS\n  57'  FAY   Alfa Semedo - Yellow\n  78'  FAY   Mohammed Al Baqawi 
+ - Yellow\n\nSUBSTITUTIONS\n  36'  NSR   Aiman Yahya on\, Nader Al Sharari
+  off\n  78'  NSR   Abdullah Al-Hamdan on\, Ângelo Gabriel off\n  81'  FA
+ Y   Nawaf Al-Harthi on\, Ali Al Hussain off\n  86'  NSR   Sami Al-Najei o
+ n\, João Félix off\n  86'  NSR   Abdullah Al-Khaibari on\, Samú Costa 
+ off\n  86'  NSR   Abdulrahman Ghareeb on\, Rakan Al Ghamdi off\n\nSTATS  
+             FAY   NSR\nPossession %        40    60\nShots               
+  8    21\nOn target            3     9\nCorners              2    17\nFou
+ ls                6     9\nSaves                5     1\n\nFULL TABLE\nPo
+ s  Team    P  W  D  L   GD  Pts\n---------------------------------\n  1  
+ NSR    16 13  1  2  +20   40\n  2  HIL    14 12  1  1  +28   37\n  3  QAD
+     16 12  1  3  +27   37\n  4  AHL    16 11  1  4  +16   34\n  5  ITT   
+  14  8  5  1  +11   29\n  6  SHB    15  6  5  4   +8   23\n  7  NEO    16
+   7  2  7   +3   23\n  8  KHO    16  6  5  5   -5   23\n  9  ETT    16  6
+   4  6   -3   22\n 10  DIR    15  4  5  6   -6   17\n 11  KHA    15  3  7
+   5   -8   16\n 12  FAY    16  3  6  7   -6   15\n 13  FAI    15  3  5  7
+   -10   14\n 14  HAZ    16  3  4  9   -9   13\n 15  RIY    14  3  4  7  -
+ 19   13\n 16  TAA    15  1  6  8  -15    9\n 17  FAT    16  2  3 11  -18 
+    9\n 18  ABH    15  0  5 10  -14    5\n\nFull Saudi Pro League table af
+ ter FAY 2-4 NSR.
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-ETT-FAY@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20261231T141000Z
-DTEND:20261231T161000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20261231T131000Z
+DTEND:20261231T151000Z
 SUMMARY:💚❤️ ETT vs FAY 🧡💙 - SPL (MD 17)
 LOCATION:EGO Stadium\, Dammam
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  9  ETT    16  6  4  6   -3   22\n 12  FAY    16  3  6  7   -6 
+   15\n\nStandings as of 18 Dec 2026\, after TAA 2-0 FAI (RIY v HIL\, ITT 
+ v SHB to play).\n\nHEAD TO HEAD (last 5 meetings)\n  13 Mar 2026  FAY 1-0
+  ETT  (Saudi Pro League)\n  22 Nov 2025  ETT 3-2 FAY  (Saudi Pro League)\
+ n  15 Mar 2025  ETT 0-2 FAY  (Saudi Pro League)\n  26 Oct 2024  FAY 1-1 E
+ TT  (Saudi Pro League)\n  03 May 2024  ETT 1-2 FAY  (Saudi Pro League)\n 
+  ETT 1 win · 1 draw · FAY 3 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-FAY-NEO@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270107T143500Z
-DTEND:20270107T163500Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270107T133500Z
+DTEND:20270107T153500Z
 SUMMARY:🧡💙 FAY vs NEO 💙🖤 - SPL (MD 18)
 LOCATION:Al Majma'ah Sports City\, Al Majma'ah
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-HIL-FAY@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270116T183000Z
-DTEND:20270116T203000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270116T163000Z
+DTEND:20270116T183000Z
 SUMMARY:💙🤍 HIL vs FAY 🧡💙 - SPL (MD 19)
 LOCATION:Kingdom Arena\, Riyadh
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-FAY-TAA@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270122T134000Z
-DTEND:20270122T154000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270122T124000Z
+DTEND:20270122T144000Z
 SUMMARY:🧡💙 FAY vs TAA 💛💙 - SPL (MD 20)
 LOCATION:Al Majma'ah Sports City\, Al Majma'ah
 END:VEVENT

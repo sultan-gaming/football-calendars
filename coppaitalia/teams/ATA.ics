@@ -12,27 +12,31 @@ X-WR-CALDESC:Coppa Italia fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/coppaitalia/
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-ATA-UDI@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270126T200000Z
 DTEND:20270126T220000Z
 SUMMARY:🖤💙 ATA vs UDI 🖤🤍 - CI (R16)
 LOCATION:Gewiss Stadium\, Bergamo
+DESCRIPTION:HEAD TO HEAD (last 5 meetings)\n  07 Mar 2026  ATA 2-2 UDI  (
+ Italian Serie A)\n  01 Nov 2025  UDI 1-0 ATA  (Italian Serie A)\n  11 Jan
+  2025  UDI 0-0 ATA  (Italian Serie A)\n  10 Nov 2024  ATA 2-1 UDI  (Itali
+ an Serie A)\n  27 Jan 2024  ATA 2-0 UDI  (Italian Serie A)\n  ATA 2 wins 
+ · 2 draws · UDI 1 win
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-ko0-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
-SUMMARY:🇮🇹 CI Quarter-finals (3–10 Feb · Inter v Bologna/Palermo
- \, Milan/Monza v Como/Cremonese\, Roma/Verona v Juventus/Sassuolo\, Atala
- nta/Udinese v Napoli/Fiorentina)
+SUMMARY:🇮🇹 CI Quarter-finals (3–10 Feb · Milan/Monza v Cremonese
+ \, Roma/Verona v Juventus\, Atalanta/Udinese v Fiorentina)
 DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-ko1-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -42,7 +46,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-ko2-2027-03-24@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 TRANSP:TRANSPARENT
@@ -52,7 +56,7 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
 END:VEVENT
 BEGIN:VEVENT
 UID:coppaitalia-2026-27-ko3-2027-05-19@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270520
 TRANSP:TRANSPARENT

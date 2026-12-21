@@ -12,25 +12,43 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-GIR-ALA@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:❤️🤍 GIR vs ALA 💙💙 - CDR (R32)
 LOCATION:Girona FC
+DESCRIPTION:FT: GIR 0-3 ALA  (HT 0-2)\n\nGOALS\n   6'  ALA   Miguel Rodr
+ íguez\n45+2'  ALA   Carles Aleñá (assist: Miguel Rodríguez)\n  54'  A
+ LA   Carles Aleñá\n\nCARDS\n  45'  GIR   Ivan Ruiz Morante - Yellow\n  
+ 49'  ALA   Abde Rebbach - Yellow\n  75'  GIR   Unai Hernandez - Yellow\n 
+  76'  ALA   Carlos Protesoni - Yellow\n\nSUBSTITUTIONS\n  31'  ALA   Áng
+ el Pérez on\, Hugo Novoa off\n  58'  GIR   Bryan Gil on\, Carles Pérez 
+ off\n  58'  GIR   Unai Hernandez on\, Portu off\n  65'  ALA   Aitor Maña
+ s on\, Toni Martínez off\n  65'  ALA   Youssef Lekhedim on\, Abde Rebbac
+ h off\n  70'  GIR   Javier Sarasa on\, Lancinet Kourouma off\n  70'  GIR 
+   Izan González on\, Abel Ruiz off\n  72'  ALA   Denis Suárez on\, Migu
+ el Rodríguez off\n  72'  ALA   Selu Diallo on\, Pablo Ibáñez off\n  76
+ '  GIR   Mateu Morey on\, Javier Boñar off\n\nSTATS              GIR   A
+ LA\nPossession %        49    51\nShots                5    13\nOn target
+             3     5\nCorners              3     0\nFouls               14
+     24\nSaves                2     3\n\nAttendance: 5\,803
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+UID:copadelrey-2026-27-VAL-ALA@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:🤍🖤 VAL vs ALA 💙💙 - CDR (R16)
+LOCATION:Valencia
+DESCRIPTION:HEAD TO HEAD (last 5 meetings)\n  15 Sep 2026  ALA 0-1 VAL  (
+ LaLiga)\n  08 Mar 2026  VAL 3-2 ALA  (LaLiga)\n  20 Oct 2025  ALA 0-0 VAL
+   (LaLiga)\n  14 May 2025  ALA 1-0 VAL  (LaLiga)\n  22 Dec 2024  VAL 2-2 
+ ALA  (LaLiga)\n  VAL 2 wins · 2 draws · ALA 1 win
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

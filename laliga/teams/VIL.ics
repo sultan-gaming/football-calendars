@@ -12,38 +12,68 @@ X-WR-CALDESC:LaLiga fixtures with standings\, updated after each matchday
  g.github.io/football-calendars/laliga/
 BEGIN:VEVENT
 UID:laliga-2026-27-OSA-VIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261219T173000Z
 DTEND:20261219T193000Z
 SUMMARY:❤️💙 OSA vs VIL 💛💛 - LaLiga (MD 17)
 LOCATION:Pamplona
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  8  VIL    16  7  3  6   +6   24\n 12  OSA    16  5  4  7  -13 
-   19\n\nStandings as of 14 Dec 2026\, after Matchday 16 (Espanyol v Celta
-  to play).
+DESCRIPTION:FT: OSA 1-3 VIL  (HT 1-3)\n\nGOALS\n   5'  OSA   Aimar Oroz\n
+    8'  VIL   Carlos Romero\n  31'  VIL   Georges Mikautadze (assist: Nico
+ las Pépé)\n  35'  VIL   Georges Mikautadze (assist: Sergi Cardona)\n\nC
+ ARDS\n  18'  OSA   Ante Budimir - Yellow\n  20'  VIL   Santi Comesaña - 
+ Yellow\n  30'  VIL   Logan Costa - Yellow\n  45'  OSA   Aimar Oroz - Yell
+ ow\n45+5'  OSA   Enzo Boyomo - Red\n45+8'  VIL   Nicolas Pépé - Yellow\
+ n45+8'  OSA   Jon Moncayola - Yellow\n  69'  VIL   Alex Freeman - Yellow\
+ n  69'  OSA   Diego Rico - Yellow\n\nSUBSTITUTIONS\n  45'  OSA   Jorge He
+ rrando on\, Moi Gómez off\n  58'  VIL   Gerard Moreno on\, Nicolas Pép
+ é off\n  58'  VIL   Ayoze Pérez on\, Carlos Romero off\n  67'  VIL   Ni
+ zar El Jmili on\, Alberto Moleiro off\n  67'  VIL   Carlos Macià on\, Sa
+ nti Comesaña off\n  71'  OSA   Enrique Barja on\, Raúl Moro off\n  71' 
+  OSA   Lucas Torró on\, Rubén García off\n  83'  OSA   Iñigo Arguibid
+ e on\, Jon Moncayola off\n  83'  OSA   Raúl García on\, Ante Budimir of
+ f\n  86'  VIL   Juan Foyth on\, Alex Freeman off\n\nSTATS              OS
+ A   VIL\nPossession %        35    65\nShots               15    15\nOn t
+ arget            6     6\nCorners              3     5\nFouls            
+    11    17\nSaves                3     5\n\nAttendance: 18\,359\n\nFULL 
+ TABLE\nPos  Team    P  W  D  L   GD  Pts\n-------------------------------
+ --\n  1  BAR    17 16  0  1  +50   48\n  2  RMA    17 13  1  3  +30   40\
+ n  3  ATM    17 11  2  4  +15   35\n  4  BET    16  9  4  3   +5   31\n  
+ 5  SEV    17  8  5  4   +9   29\n  6  VIL    17  8  3  6   +8   27\n  7  
+ RSO    17  8  1  8   -6   25\n  8  ATH    16  6  6  4   +9   24\n  9  ESP
+     17  5  6  6   +2   21\n 10  ALA    16  5  6  5   +1   21\n 11  RAC   
+  17  6  3  8  -15   21\n 12  DEP    16  4  7  5   -4   19\n 13  OSA    17
+   5  4  8  -15   19\n 14  RAY    16  5  3  8  -12   18\n 15  VAL    17  4
+   5  8  -10   17\n 16  CEL    16  2  8  6   -5   14\n 17  LEV    16  2  7
+   7   -8   13\n 18  GET    16  3  4  9  -18   13\n 19  ELC    16  2  6  8
+    -9   12\n 20  MAL    16  0  5 11  -27    5\n\nFull LaLiga table after 
+ OSA 1-3 VIL.
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-VIL-SEV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270103T130000Z
 DTEND:20270103T150000Z
 SUMMARY:💛💛 VIL vs SEV 🤍🤍 - LaLiga (MD 18)
 LOCATION:Villarreal
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  5  SEV    17  8  5  4   +9   29\n  6  VIL    17  8  3  6   +8 
+   27\n\nStandings as of 20 Dec 2026\, after DEP 0-3 RMA (ATH v BET to pla
+ y).\n\nHEAD TO HEAD (last 5 meetings)\n  13 May 2026  VIL 2-3 SEV  (LaLig
+ a)\n  23 Sep 2025  SEV 1-2 VIL  (LaLiga)\n  25 May 2025  VIL 4-2 SEV  (La
+ Liga)\n  23 Aug 2024  SEV 1-2 VIL  (LaLiga)\n  11 May 2024  VIL 3-2 SEV  
+ (LaLiga)\n  VIL 4 wins · 0 draws · SEV 1 win
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-ATH-VIL@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270110T173000Z
+DTEND:20270110T193000Z
 SUMMARY:❤️🖤 ATH vs VIL 💛💛 - LaLiga (MD 19)
 LOCATION:Bilbao
-DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
- utomatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-VIL-ALA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 TRANSP:TRANSPARENT
@@ -54,7 +84,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-ESP-VIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 TRANSP:TRANSPARENT
@@ -65,7 +95,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-VIL-RAC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -76,7 +106,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-GET-VIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -87,7 +117,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-VIL-BAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -98,7 +128,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-VIL-VAL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -109,7 +139,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-BET-VIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -120,7 +150,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-VIL-RMA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -131,7 +161,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-ELC-VIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -142,7 +172,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-VIL-MAL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -153,7 +183,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-DEP-VIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -164,7 +194,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-VIL-ATH@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -175,7 +205,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-LEV-VIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -186,7 +216,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-VIL-ATM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -197,7 +227,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-RAY-VIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -208,7 +238,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-VIL-CEL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -219,7 +249,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-SEV-VIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -230,7 +260,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-VIL-OSA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -241,7 +271,7 @@ DESCRIPTION:Kick-off time to be confirmed by LaLiga. This event updates a
 END:VEVENT
 BEGIN:VEVENT
 UID:laliga-2026-27-RSO-VIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

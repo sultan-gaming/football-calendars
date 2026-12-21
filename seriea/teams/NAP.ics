@@ -12,35 +12,89 @@ X-WR-CALDESC:Serie A fixtures with standings\, updated after each matchda
  ng.github.io/football-calendars/seriea/
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261213T194500Z
 DTEND:20261213T214500Z
 SUMMARY:🩵🩵 NAP vs MIL ❤️🖤 - SA (MD 15)
 LOCATION:Stadio Maradona\, Naples
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  4  MIL    14 10  3  1  +16   33\n  9  NAP    14  5  4  5   +4 
-   19\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 15 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: NAP 1-1 MIL  (HT 0-0)\n\nGOALS\n  46'  MIL   Christian Pu
+ lisic\n  52'  NAP   Scott McTominay (assist: Kevin De Bruyne)\n\nCARDS\n 
+  73'  NAP   Mathías Olivera - Yellow\n90+2'  MIL   Luka Modric - Yellow\
+ n90+4'  MIL   Gonçalo Ramos - Yellow\n\nSUBSTITUTIONS\n  21'  NAP   Beno
+ ît Badiashile on\, Sam Beukema off\n  45'  NAP   Matteo Politano on\, Gi
+ ovane off\n  61'  NAP   Frank Anguissa on\, Kevin De Bruyne off\n  66'  M
+ IL   Alphadjo Cissè on\, Omari Hutchinson off\n  66'  MIL   Davide Barte
+ saghi on\, Fikayo Tomori off\n  72'  NAP   Alisson Santos on\, Noa Lang o
+ ff\n  72'  NAP   Stanislav Lobotka on\, Billy Gilmour off\n  80'  MIL   S
+ ankhoun Diawara on\, Mario Gila off\n  80'  MIL   Ardon Jashari on\, Yunu
+ s Musah off\n\nSTATS              NAP   MIL\nPossession %        52    48
+ \nShots               13    13\nOn target            8     7\nCorners    
+           3     5\nFouls                8     6\nSaves                6  
+    7\n\nAttendance: 45\,000\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  
+ Pts\n---------------------------------\n  1  LAZ    15 12  3  0  +21   39
+ \n  2  INT    15 10  4  1  +19   34\n  3  MIL    15 10  4  1  +16   34\n 
+  4  ROM    15 10  3  2  +27   33\n  5  COM    15 10  2  3  +12   32\n  6 
+  FRO    15  8  3  4   +9   27\n  7  JUV    14  7  3  4   +8   24\n  8  BO
+ L    15  6  4  5   +2   22\n  9  NAP    15  5  5  5   +4   20\n 10  ATA  
+   14  5  4  5   -2   19\n 11  GEN    14  5  2  7   -7   17\n 12  CAG    1
+ 5  5  2  8  -10   17\n 13  TOR    15  4  4  7   -4   16\n 14  MON    14  
+ 4  1  9   -7   13\n 15  LEC    15  4  1 10  -14   13\n 16  FIO    15  3  
+ 3  9  -11   12\n 17  SAS    15  3  3  9  -15   12\n 18  PAR    15  3  2 1
+ 0  -15   11\n 19  VEN    15  3  2 10  -16   11\n 20  UDI    15  2  3 10  
+ -17    9\n\nFull Serie A table after NAP 1-1 MIL.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261220T194500Z
 DTEND:20261220T214500Z
 SUMMARY:🖤💙 ATA vs NAP 🩵🩵 - SA (MD 16)
 LOCATION:Gewiss Stadium\, Bergamo
+DESCRIPTION:FT: ATA 2-2 NAP  (HT 1-2)\n\nGOALS\n  15'  NAP   Rasmus Højl
+ und (assist: Matteo Politano)\n  40'  ATA   Franck Kessié (pen)\n45+1'  
+ NAP   Scott McTominay (assist: Giovanni Di Lorenzo)\n  65'  ATA   Nikola 
+ Krstovic (assist: Nicola Zalewski)\n\nCARDS\n  55'  ATA   Franck Kessié 
+ - Yellow\n\nSUBSTITUTIONS\n  45'  NAP   Leonardo Spinazzola on\, Giovanni
+  Di Lorenzo off\n  59'  ATA   Jon Rowe on\, Eljif Elmas off\n  59'  ATA  
+  Éderson on\, Franck Kessié off\n  67'  NAP   Stanislav Lobotka on\, Bi
+ lly Gilmour off\n  67'  NAP   Alisson Santos on\, Matteo Politano off\n  
+ 71'  NAP   Frank Anguissa on\, Noa Lang off\n  72'  ATA   Gianluca Gaetan
+ o on\, Nicola Zalewski off\n  79'  ATA   Sead Kolasinac on\, Charles De K
+ etelaere off\n  79'  ATA   Gianluca Scamacca on\, Nikola Krstovic off\n  
+ 87'  NAP   David Neres on\, Rasmus Højlund off\n\nSTATS              ATA
+    NAP\nPossession %        54    46\nShots               11    18\nOn ta
+ rget            4     5\nCorners              1     7\nFouls             
+    7     9\nSaves                4     2\n\nFULL TABLE\nPos  Team    P  W
+   D  L   GD  Pts\n---------------------------------\n  1  LAZ    16 13  3
+   0  +25   42\n  2  INT    16 11  4  1  +23   37\n  3  MIL    16 10  5  1
+   +16   35\n  4  ROM    16 10  3  3  +24   33\n  5  COM    16 10  3  3  +
+ 12   33\n  6  JUV    16  8  3  5  +10   27\n  7  FRO    16  8  3  5   +5 
+   27\n  8  BOL    16  7  4  5   +4   25\n  9  ATA    16  6  5  5   +1   2
+ 3\n 10  NAP    16  5  6  5   +4   21\n 11  TOR    16  5  4  7   -3   19\n
+  12  MON    16  6  1  9   -5   19\n 13  CAG    16  5  2  9  -11   17\n 14
+   GEN    16  5  2  9  -12   17\n 15  SAS    16  4  3  9  -12   15\n 16  L
+ EC    16  4  1 11  -18   13\n 17  FIO    16  3  3 10  -13   12\n 18  UDI 
+    16  3  3 10  -15   12\n 19  VEN    16  3  2 11  -17   11\n 20  PAR    
+ 16  3  2 11  -18   11\n\nFull Serie A table after ATA 2-2 NAP.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270103T170000Z
 DTEND:20270103T190000Z
 SUMMARY:💛💙 PAR vs NAP 🩵🩵 - SA (MD 17)
 LOCATION:Stadio Tardini\, Parma
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n 10  NAP    16  5  6  5   +4   21\n 20  PAR    16  3  2 11  -18 
+   11\n\nStandings as of 20 Dec 2026\, after ATA 2-2 NAP.\n\nHEAD TO HEAD 
+ (last 5 meetings)\n  12 Apr 2026  PAR 1-1 NAP  (Italian Serie A)\n  14 Ja
+ n 2026  NAP 0-0 PAR  (Italian Serie A)\n  18 May 2025  PAR 0-0 NAP  (Ital
+ ian Serie A)\n  31 Aug 2024  NAP 2-1 PAR  (Italian Serie A)\n  31 Jan 202
+ 1  NAP 2-0 PAR  (Italian Serie A)\n  PAR 0 wins · 3 draws · NAP 2 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-CAG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270107T194500Z
 DTEND:20270107T214500Z
 SUMMARY:🩵🩵 NAP vs CAG ❤️💙 - SA (MD 18)
@@ -48,7 +102,7 @@ LOCATION:Stadio Maradona\, Naples
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270111T194500Z
 DTEND:20270111T214500Z
 SUMMARY:🖤🤍 UDI vs NAP 🩵🩵 - SA (MD 19)
@@ -56,31 +110,23 @@ LOCATION:Bluenergy Stadium\, Udine
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-FIO@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270116T194500Z
+DTEND:20270116T214500Z
 SUMMARY:🩵🩵 NAP vs FIO 💜🤍 - SA (MD 20)
 LOCATION:Stadio Maradona\, Naples
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-NAP@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
 SUMMARY:💙🤍 COM vs NAP 🩵🩵 - SA (MD 21)
 LOCATION:Stadio Sinigaglia\, Como
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -92,7 +138,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -104,7 +150,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -116,7 +162,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -128,7 +174,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -140,7 +186,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -152,7 +198,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -164,7 +210,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -176,7 +222,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -188,7 +234,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -200,7 +246,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -212,7 +258,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -224,7 +270,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -236,7 +282,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -248,7 +294,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -260,7 +306,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -272,7 +318,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-ATA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

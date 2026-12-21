@@ -12,26 +12,42 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-CHA-BRE@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
 SUMMARY:🤍🤍 CHA vs BRE ❤️❤️ - CDF (R64)
 LOCATION:Châteaubriant
+DESCRIPTION:FT: CHA 0-1 BRE  (HT 0-0)\n\nGOALS\n90+1'  BRE   Mama Baldé\
+ n\nCARDS\n  17'  CHA   Lemouya Goudiaby - Yellow\n  60'  BRE   Lucas Tous
+ art - Yellow\n  69'  CHA   Cheick Abdou Khadry Konate - Yellow\n  75'  BR
+ E   Pathé Mboup - Red\n  76'  BRE   Brendan Chardonnet - Yellow\n  87'  
+ CHA   Clément Milon - Yellow\n90+1'  CHA   Noah Grégoire - Yellow\n\nSU
+ BSTITUTIONS\n  69'  BRE   Mama Baldé on\, Djylian N'Guessan off\n  71'  
+ CHA   Assadillahi Ahamada on\, Clarence Kegongo off\n  82'  BRE   Ibrahim
+  Kanté on\, Giovani Versini off\n  82'  BRE   Samba Hane Diop on\, Noah 
+ Edjouma off\n  82'  CHA   Godwin-Kobby Bentil on\, Babacar Gueye Sène of
+ f\n  88'  BRE   Luc Zogbe on\, Justin Bourgault off\n\nSTATS             
+  CHA   BRE\nPossession %        31    69\nShots                6    19\nO
+ n target            3     4\nCorners              5     9\nFouls         
+       12    12\nSaves                4     3
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-BRE-REN@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:❤️❤️ BRE vs REN ❤️🖤 - CDF (R32)
+LOCATION:Stade Francis-Le Blé\, Brest
+DESCRIPTION:HEAD TO HEAD (last 5 meetings)\n  06 Dec 2026  REN 4-3 BRE  (
+ French Ligue 1)\n  04 Apr 2026  BRE 3-4 REN  (French Ligue 1)\n  13 Dec 2
+ 025  REN 3-1 BRE  (French Ligue 1)\n  18 Jan 2025  REN 1-2 BRE  (French L
+ igue 1)\n  19 Oct 2024  BRE 1-1 REN  (French Ligue 1)\n  BRE 1 win · 1 d
+ raw · REN 3 wins
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +56,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +66,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +76,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

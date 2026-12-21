@@ -12,35 +12,92 @@ X-WR-CALDESC:Serie A fixtures with standings\, updated after each matchda
  ng.github.io/football-calendars/seriea/
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261214T194500Z
 DTEND:20261214T214500Z
 SUMMARY:🤍🖤 JUV vs MON ❤️🤍 - SA (MD 15)
 LOCATION:Allianz Stadium\, Turin
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  7  JUV    14  7  3  4   +8   24\n 14  MON    14  4  1  9   -7 
-   13\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 15 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: JUV 1-2 MON  (HT 1-0)\n\nGOALS\n  35'  JUV   Nick Woltema
+ de (assist: Weston McKennie)\n  77'  MON   Idrissa Touré (assist: Andrea
+  Carboni)\n  87'  MON   Federico Gatti (own goal)\n\nCARDS\n   5'  JUV   
+ Kerim Alajbegovic - Yellow\n  15'  MON   Jan Ziólkowski - Yellow\n  40' 
+  MON   Jay Robinson - Yellow\n\nSUBSTITUTIONS\n  63'  MON   Patrick Cutro
+ ne on\, Jay Robinson off\n  64'  MON   Exequiel Zeballos on\, Dany Mota o
+ ff\n  65'  JUV   Nico González on\, Francisco Conceição off\n  65'  JU
+ V   Federico Gatti on\, Pierre Kalulu off\n  75'  JUV   Jérémie Boga on
+ \, Kerim Alajbegovic off\n  84'  MON   Ebenezer Akinsanmiro on\, Leonardo
+  Colombo off\n  84'  MON   Saba Goglichidze on\, Eddy Kouadio off\n  86' 
+  JUV   Jeff Ekhator on\, Zeki Çelik off\n  86'  JUV   Kenan Yildiz on\, 
+ Andrea Cambiaso off\n  89'  MON   Manga Foe Ondoa on\, Gustavo Varela off
+ \n\nSTATS              JUV   MON\nPossession %        55    45\nShots    
+            13     5\nOn target            3     2\nCorners              3
+      2\nFouls                7     9\nSaves                1     2\n\nFUL
+ L TABLE\nPos  Team    P  W  D  L   GD  Pts\n-----------------------------
+ ----\n  1  LAZ    15 12  3  0  +21   39\n  2  INT    15 10  4  1  +19   3
+ 4\n  3  MIL    15 10  4  1  +16   34\n  4  ROM    15 10  3  2  +27   33\n
+   5  COM    15 10  2  3  +12   32\n  6  FRO    15  8  3  4   +9   27\n  7
+   JUV    15  7  3  5   +7   24\n  8  BOL    15  6  4  5   +2   22\n  9  A
+ TA    15  6  4  5   +1   22\n 10  NAP    15  5  5  5   +4   20\n 11  CAG 
+    15  5  2  8  -10   17\n 12  GEN    15  5  2  8  -10   17\n 13  TOR    
+ 15  4  4  7   -4   16\n 14  MON    15  5  1  9   -6   16\n 15  LEC    15 
+  4  1 10  -14   13\n 16  FIO    15  3  3  9  -11   12\n 17  SAS    15  3 
+  3  9  -15   12\n 18  PAR    15  3  2 10  -15   11\n 19  VEN    15  3  2 
+ 10  -16   11\n 20  UDI    15  2  3 10  -17    9\n\nFull Serie A table aft
+ er JUV 1-2 MON.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261219T194500Z
 DTEND:20261219T214500Z
 SUMMARY:❤️🧡 ROM vs JUV 🤍🖤 - SA (MD 16)
 LOCATION:Stadio Olimpico\, Rome
+DESCRIPTION:FT: ROM 0-3 JUV  (HT 0-2)\n\nGOALS\n  18'  JUV   Randal Kolo 
+ Muani (assist: Jhon Lucumí)\n  42'  JUV   Nick Woltemade (pen)\n  79'  J
+ UV   Francisco Conceição\n\nCARDS\n  39'  ROM   Matìas Soulè - Yellow
+ \n  44'  ROM   Marten de Roon - Yellow\n  63'  ROM   Evan Ndicka - Yellow
+ \n  67'  JUV   Teun Koopmeiners - Yellow\n\nSUBSTITUTIONS\n  45'  ROM   N
+ iccolò Pisilli on\, Devyne Rensch off\n  45'  ROM   Manu Koné on\, Mart
+ en de Roon off\n  66'  JUV   Francisco Conceição on\, Nico González of
+ f\n  67'  ROM   Daniele Ghilardi on\, Emanuele Lulli off\n  76'  ROM   Ro
+ drigo Mora on\, Paulo Dybala off\n  80'  ROM   Santiago Castro on\, Donye
+ ll Malen off\n  80'  JUV   Pape Matar Sarr on\, Weston McKennie off\n  80
+ '  JUV   Federico Gatti on\, Andrea Cambiaso off\n  88'  JUV   Lloyd Kell
+ y on\, Jhon Lucumí off\n  88'  JUV   Kerim Alajbegovic on\, Randal Kolo 
+ Muani off\n\nSTATS              ROM   JUV\nPossession %        65    35\n
+ Shots               13    16\nOn target            5    10\nCorners      
+         8     3\nFouls                9    12\nSaves                7    
+  6\n\nAttendance: 65\,559\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pt
+ s\n---------------------------------\n  1  LAZ    16 13  3  0  +25   42\n
+   2  INT    16 11  4  1  +23   37\n  3  MIL    16 10  5  1  +16   35\n  4
+   ROM    16 10  3  3  +24   33\n  5  COM    16 10  3  3  +12   33\n  6  J
+ UV    16  8  3  5  +10   27\n  7  FRO    16  8  3  5   +5   27\n  8  BOL 
+    15  6  4  5   +2   22\n  9  ATA    15  6  4  5   +1   22\n 10  NAP    
+ 15  5  5  5   +4   20\n 11  CAG    15  5  2  8  -10   17\n 12  GEN    15 
+  5  2  8  -10   17\n 13  TOR    15  4  4  7   -4   16\n 14  MON    15  5 
+  1  9   -6   16\n 15  SAS    16  4  3  9  -12   15\n 16  LEC    16  4  1 
+ 11  -18   13\n 17  FIO    15  3  3  9  -11   12\n 18  VEN    15  3  2 10 
+  -16   11\n 19  PAR    16  3  2 11  -18   11\n 20  UDI    15  2  3 10  -1
+ 7    9\n\nFull Serie A table after ROM 0-3 JUV.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270103T194500Z
 DTEND:20270103T214500Z
 SUMMARY:❤️💙 BOL vs JUV 🤍🖤 - SA (MD 17)
 LOCATION:Stadio Dall'Ara\, Bologna
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  6  JUV    16  8  3  5  +10   27\n  8  BOL    16  7  4  5   +4 
+   25\n\nStandings as of 20 Dec 2026\, after ATA 2-2 NAP.\n\nHEAD TO HEAD 
+ (last 5 meetings)\n  19 Apr 2026  JUV 2-0 BOL  (Italian Serie A)\n  14 De
+ c 2025  BOL 0-1 JUV  (Italian Serie A)\n  04 May 2025  BOL 1-1 JUV  (Ital
+ ian Serie A)\n  07 Dec 2024  JUV 2-2 BOL  (Italian Serie A)\n  20 May 202
+ 4  BOL 3-3 JUV  (Italian Serie A)\n  BOL 0 wins · 3 draws · JUV 2 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-TOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270106T113000Z
 DTEND:20270106T133000Z
 SUMMARY:🤍🖤 JUV vs TOR 🤎🤍 - SA (MD 18)
@@ -48,7 +105,7 @@ LOCATION:Allianz Stadium\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270110T194500Z
 DTEND:20270110T214500Z
 SUMMARY:💙🖤 INT vs JUV 🤍🖤 - SA (MD 19)
@@ -56,31 +113,23 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-GEN@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270117T194500Z
+DTEND:20270117T214500Z
 SUMMARY:🤍🖤 JUV vs GEN 💙❤️ - SA (MD 20)
 LOCATION:Allianz Stadium\, Turin
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-CAG@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270124T194500Z
+DTEND:20270124T214500Z
 SUMMARY:🤍🖤 JUV vs CAG ❤️💙 - SA (MD 21)
 LOCATION:Allianz Stadium\, Turin
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -92,7 +141,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -104,7 +153,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -116,7 +165,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -128,7 +177,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -140,7 +189,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -152,7 +201,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -164,7 +213,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-COM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -176,7 +225,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -188,7 +237,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -200,7 +249,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -212,7 +261,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -224,7 +273,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -236,7 +285,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -248,7 +297,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -260,7 +309,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -272,7 +321,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

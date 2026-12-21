@@ -12,27 +12,59 @@ X-WR-CALDESC:Premier League fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/epl/
 BEGIN:VEVENT
 UID:epl-2026-27-LEE-FUL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261219T150000Z
 DTEND:20261219T170000Z
 SUMMARY:🤍🤍 LEE vs FUL 🤍🖤 - PL (MW 16)
 LOCATION:Elland Road\, Leeds
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  6  LEE    15  6  6  3   +7   24\n 16  FUL    15  2  7  6   -5 
-   13\n\nStandings as of 14 Dec 2026\, after Sunday's matches (Hull v Spur
- s to play).
+DESCRIPTION:FT: LEE 3-0 FUL  (HT 0-0)\n\nGOALS\n  78'  LEE   Dominic Calv
+ ert-Lewin\n  86'  LEE   Daniel James (assist: Harry Wilson)\n90+2'  LEE  
+  Dominic Calvert-Lewin (assist: Daniel James)\n\nCARDS\n   9'  LEE   Nico
+  Elvedi - Yellow\n  32'  FUL   Antonee Robinson - Yellow\n45+3'  FUL   An
+ tonee Robinson - Red\n  61'  FUL   Shea Charles - Yellow\n  70'  LEE   Et
+ han Ampadu - Yellow\n  90'  LEE   Sean Longstaff - Yellow\n\nSUBSTITUTION
+ S\n  45'  FUL   Gonzalo García on\, Tom Cairney off\n  62'  LEE   Melvin
+  Bard on\, Gabriel Gudmundsson off\n  62'  LEE   Anton Stach on\, Ao Tana
+ ka off\n  62'  LEE   Daniel James on\, James Justin off\n  68'  FUL   Man
+ uel Ángel on\, Alex Iwobi off\n  68'  FUL   Joachim Andersen on\, Rodrig
+ o Muniz off\n  82'  FUL   Macauley Zepa on\, Timothy Castagne off\n  82' 
+  FUL   Kevin on\, David Affengruber off\n  88'  LEE   Lukas Nmecha on\, H
+ arry Wilson off\n90+4'  LEE   Jean-Mattéo Bahoya on\, Dominic Calvert-Le
+ win off\n\nSTATS              LEE   FUL\nPossession %        54    46\nSh
+ ots               15     5\nOn target            7     2\nCorners        
+       5     1\nFouls                8    11\nSaves                2     4
+ \n\nAttendance: 36\,151\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\
+ n---------------------------------\n  1  ARS    15 10  4  1  +13   34\n  
+ 2  MCI    15  8  4  3  +10   28\n  3  BHA    15  8  3  4  +17   27\n  4  
+ LEE    16  7  6  3  +10   27\n  5  LIV    15  7  5  3   +6   26\n  6  BRE
+     16  6  7  3  +12   25\n  7  NEW    16  7  4  5   +4   25\n  8  HUL   
+  15  6  6  3   +7   24\n  9  CHE    15  7  2  6   +3   23\n 10  BOU    16
+   6  5  5   +0   23\n 11  AVL    15  5  7  3   +4   22\n 12  TOT    15  5
+   5  5   +1   20\n 13  EVE    15  4  6  5   -4   18\n 14  COV    16  5  1
+  10  -17   16\n 15  NFO    15  3  6  6   -5   15\n 16  FUL    16  2  7  7
+    -8   13\n 17  SUN    15  3  4  8  -11   13\n 18  IPS    15  3  3  9  -
+ 13   12\n 19  MUN    15  2  5  8  -13   11\n 20  CRY    15  3  2 10  -16 
+   11\n\nFull Premier League table after LEE 3-0 FUL.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-BHA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261226T150000Z
 DTEND:20261226T170000Z
 SUMMARY:🤍🖤 FUL vs BHA 💙🤍 - PL (MW 17)
 LOCATION:Craven Cottage\, London
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  3  BHA    16  9  3  4  +21   30\n 17  FUL    16  2  7  7   -8 
+   13\n\nStandings as of 20 Dec 2026\, after ARS 3-2 MUN (CHE v AVL to pla
+ y).\n\nHEAD TO HEAD (last 5 meetings)\n  24 Jan 2026  FUL 2-1 BHA  (Premi
+ er League)\n  16 Aug 2025  BHA 1-1 FUL  (Premier League)\n  08 Mar 2025  
+ BHA 2-1 FUL  (Premier League)\n  05 Dec 2024  FUL 3-1 BHA  (Premier Leagu
+ e)\n  02 Mar 2024  FUL 3-0 BHA  (Premier League)\n  FUL 3 wins · 1 draw 
+ · BHA 1 win
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-ARS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261230T193000Z
 DTEND:20261230T213000Z
 SUMMARY:🤍🖤 FUL vs ARS ❤️🤍 - PL (MW 18)
@@ -40,7 +72,7 @@ LOCATION:Craven Cottage\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-NFO-FUL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270102T150000Z
 DTEND:20270102T170000Z
 SUMMARY:❤️🤍 NFO vs FUL 🤍🖤 - PL (MW 19)
@@ -48,7 +80,7 @@ LOCATION:City Ground\, Nottingham
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270106T193000Z
 DTEND:20270106T213000Z
 SUMMARY:🤍🖤 FUL vs TOT 🤍💙 - PL (MW 20)
@@ -56,7 +88,7 @@ LOCATION:Craven Cottage\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-NEW-FUL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270116T150000Z
 DTEND:20270116T170000Z
 SUMMARY:🖤🤍 NEW vs FUL 🤍🖤 - PL (MW 21)
@@ -64,7 +96,7 @@ LOCATION:St James' Park\, Newcastle
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-AVL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270123T150000Z
 DTEND:20270123T170000Z
 SUMMARY:🤍🖤 FUL vs AVL ❤️🩵 - PL (MW 22)
@@ -72,7 +104,7 @@ LOCATION:Craven Cottage\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-BOU-FUL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270131T140000Z
 DTEND:20270131T160000Z
 SUMMARY:🖤❤️ BOU vs FUL 🤍🖤 - PL (MW 23)
@@ -80,51 +112,39 @@ LOCATION:Vitality Stadium\, Bournemouth
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-MCI@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
 SUMMARY:🤍🖤 FUL vs MCI 🩵🤍 - PL (MW 24)
 LOCATION:Craven Cottage\, London
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-NFO@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
 SUMMARY:🤍🖤 FUL vs NFO ❤️🤍 - PL (MW 25)
 LOCATION:Craven Cottage\, London
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-FUL@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
 SUMMARY:❤️🤍 ARS vs FUL 🤍🖤 - PL (MW 26)
 LOCATION:Emirates Stadium\, London
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-LEE@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
 SUMMARY:🤍🖤 FUL vs LEE 🤍🤍 - PL (MW 27)
 LOCATION:Craven Cottage\, London
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-BHA-FUL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -135,7 +155,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-CRY-FUL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -146,7 +166,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-LIV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -157,7 +177,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-CHE-FUL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -168,7 +188,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-SUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
@@ -179,7 +199,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-BRE-FUL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -190,7 +210,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-EVE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
@@ -201,7 +221,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-IPS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
@@ -212,7 +232,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-HUL-FUL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
@@ -223,7 +243,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-COV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -234,7 +254,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-MUN-FUL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

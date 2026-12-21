@@ -12,27 +12,60 @@ X-WR-CALDESC:Premier League fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/epl/
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-MUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261220T163000Z
 DTEND:20261220T183000Z
 SUMMARY:❤️🤍 ARS vs MUN ❤️🖤 - PL (MW 16)
 LOCATION:Emirates Stadium\, London
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  1  ARS    15 10  4  1  +13   34\n 19  MUN    15  2  5  8  -13 
-   11\n\nStandings as of 14 Dec 2026\, after Sunday's matches (Hull v Spur
- s to play).
+DESCRIPTION:FT: ARS 3-2 MUN  (HT 2-1)\n\nGOALS\n   7'  ARS   Christos Tzo
+ lis (assist: Gabriel Magalhães)\n  32'  ARS   Piero Hincapié (assist: B
+ en White)\n45+4'  MUN   Bruno Fernandes (pen)\n  49'  ARS   Kai Havertz (
+ assist: Ben White)\n  52'  MUN   Bruno Fernandes (assist: Marcus Rashford
+ )\n\nCARDS\n  35'  MUN   Mason Mount - Yellow\n45+1'  ARS   Christos Tzol
+ is - Yellow\n45+2'  ARS   Gabriel Magalhães - Yellow\n  64'  MUN   Andre
+ y Santos - Yellow\n  74'  MUN   Marcus Rashford - Yellow\n  83'  MUN   No
+ ussair Mazraoui - Yellow\n\nSUBSTITUTIONS\n  45'  MUN   Patrick Dorgu on\
+ , Mason Mount off\n  66'  MUN   Youri Tielemans on\, Andrey Santos off\n 
+  75'  ARS   Jurriën Timber on\, Ben White off\n  75'  ARS   Eberechi Eze
+  on\, Noni Madueke off\n  78'  MUN   Shea Lacey on\, Bryan Mbeumo off\n  
+ 79'  MUN   Matheus Cunha on\, Kobbie Mainoo off\n  83'  ARS   Martín Zub
+ imendi on\, Bruno Guimarães off\n  83'  ARS   Mikel Merino on\, Martin 
+ Ødegaard off\n  89'  MUN   Joshua Zirkzee on\, Noussair Mazraoui off\n\n
+ STATS              ARS   MUN\nPossession %        49    51\nShots        
+        11    16\nOn target            6     6\nCorners              4    
+  6\nFouls               11    12\nSaves                4     3\n\nAttenda
+ nce: 60\,259\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n----------
+ -----------------------\n  1  ARS    16 11  4  1  +14   37\n  2  MCI    1
+ 6  9  4  3  +11   31\n  3  BHA    16  9  3  4  +21   30\n  4  LIV    16  
+ 8  5  3   +7   29\n  5  LEE    16  7  6  3  +10   27\n  6  BRE    16  6  
+ 7  3  +12   25\n  7  NEW    16  7  4  5   +4   25\n  8  HUL    16  6  6  
+ 4   +6   24\n  9  CHE    15  7  2  6   +3   23\n 10  BOU    16  6  5  5  
+  +0   23\n 11  AVL    15  5  7  3   +4   22\n 12  TOT    16  5  5  6   +0
+    20\n 13  NFO    16  4  6  6   -4   18\n 14  EVE    16  4  6  6   -5   
+ 18\n 15  COV    16  5  1 10  -17   16\n 16  SUN    16  3  5  8  -11   14\
+ n 17  FUL    16  2  7  7   -8   13\n 18  CRY    16  3  3 10  -16   12\n 1
+ 9  IPS    16  3  3 10  -17   12\n 20  MUN    16  2  5  9  -14   11\n\nFul
+ l Premier League table after ARS 3-2 MUN.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-CRY-ARS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261227T190000Z
 DTEND:20261227T210000Z
 SUMMARY:❤️💙 CRY vs ARS ❤️🤍 - PL (MW 17)
 LOCATION:Selhurst Park\, London
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  1  ARS    16 11  4  1  +14   37\n 18  CRY    16  3  3 10  -16 
+   12\n\nStandings as of 20 Dec 2026\, after ARS 3-2 MUN (CHE v AVL to pla
+ y).\n\nHEAD TO HEAD (last 5 meetings)\n  24 May 2026  CRY 1-2 ARS  (Premi
+ er League)\n  23 Dec 2025  ARS 1-1 CRY  (Carabao Cup)\n  26 Oct 2025  ARS
+  1-0 CRY  (Premier League)\n  23 Apr 2025  ARS 2-2 CRY  (Premier League)\
+ n  21 Dec 2024  CRY 1-5 ARS  (Premier League)\n  CRY 0 wins · 2 draws ·
+  ARS 3 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-ARS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261230T193000Z
 DTEND:20261230T213000Z
 SUMMARY:🤍🖤 FUL vs ARS ❤️🤍 - PL (MW 18)
@@ -40,7 +73,7 @@ LOCATION:Craven Cottage\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-IPS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270102T150000Z
 DTEND:20270102T170000Z
 SUMMARY:❤️🤍 ARS vs IPS 💙🤍 - PL (MW 19)
@@ -48,7 +81,7 @@ LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-BRE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270105T193000Z
 DTEND:20270105T213000Z
 SUMMARY:❤️🤍 ARS vs BRE 🤍❤️ - PL (MW 20)
@@ -56,7 +89,7 @@ LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-HUL-ARS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270116T150000Z
 DTEND:20270116T170000Z
 SUMMARY:🧡🖤 HUL vs ARS ❤️🤍 - PL (MW 21)
@@ -64,7 +97,7 @@ LOCATION:MKM Stadium\, Hull
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-NEW@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270123T173000Z
 DTEND:20270123T193000Z
 SUMMARY:❤️🤍 ARS vs NEW 🖤🤍 - PL (MW 22)
@@ -72,7 +105,7 @@ LOCATION:Emirates Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-MCI-ARS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270131T163000Z
 DTEND:20270131T183000Z
 SUMMARY:🩵🤍 MCI vs ARS ❤️🤍 - PL (MW 23)
@@ -80,51 +113,39 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-LIV@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
 SUMMARY:❤️🤍 ARS vs LIV ❤️❤️ - PL (MW 24)
 LOCATION:Emirates Stadium\, London
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-IPS-ARS@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
 SUMMARY:💙🤍 IPS vs ARS ❤️🤍 - PL (MW 25)
 LOCATION:Portman Road\, Ipswich
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-FUL@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
 SUMMARY:❤️🤍 ARS vs FUL 🤍🖤 - PL (MW 26)
 LOCATION:Emirates Stadium\, London
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-MUN-ARS@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
 SUMMARY:❤️🖤 MUN vs ARS ❤️🤍 - PL (MW 27)
 LOCATION:Old Trafford\, Manchester
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-CRY@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -135,7 +156,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-CHE-ARS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -146,7 +167,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-SUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -157,7 +178,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-COV-ARS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -168,7 +189,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-AVL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
@@ -179,7 +200,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-BOU-ARS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -190,7 +211,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
@@ -201,7 +222,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LEE-ARS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
@@ -212,7 +233,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-NFO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
@@ -223,7 +244,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-EVE-ARS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -234,7 +255,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-BHA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

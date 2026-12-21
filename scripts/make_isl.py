@@ -1,23 +1,23 @@
 """Build ISL fixtures .ics with a 2-team standings table in each event."""
 from datetime import datetime, timedelta, timezone
 
-AS_OF = "17 Dec 2026, after BFC 3-3 EBFC (SC Delhi 6th as reported)"
+AS_OF = "20 Dec 2026, after OFC 0-0 KBFC (MCFC v IKFC to play)"
 
 # Pos, P, W, D, L, GD, Pts  (official ISL standings)
 TABLE = {
-    "BFC":   (1, 8, 6, 2, 0, 8, 20),
-    "MBSG":  (2, 10, 6, 2, 2, 4, 20),
+    "BFC": (1, 8, 6, 2, 0, 8, 20),
+    "MBSG": (2, 10, 6, 2, 2, 4, 20),
     "NEUFC": (3, 10, 5, 3, 2, 10, 18),
-    "CFC":   (4, 10, 5, 3, 2, 9, 18),
-    "FCG":   (5, 9, 4, 3, 2, 4, 15),
-    "SCD":   (6, 9, 3, 4, 2, 3, 13),
-    "KBFC":  (7, 8, 3, 4, 1, 3, 13),
-    "PFC":   (8, 8, 3, 3, 2, -1, 12),
-    "EBFC":  (9, 8, 3, 2, 3, 6, 11),
-    "CHB":   (10, 9, 2, 1, 6, -13, 7),
-    "MCFC":  (11, 9, 0, 3, 6, -10, 3),
-    "OFC":   (12, 7, 0, 2, 5, -6, 2),
-    "IKFC":  (13, 9, 0, 2, 7, -17, 2),
+    "CFC": (4, 10, 5, 3, 2, 9, 18),
+    "FCG": (5, 9, 4, 3, 2, 4, 15),
+    "KBFC": (6, 9, 3, 5, 1, 3, 14),
+    "SCD": (7, 10, 3, 4, 3, 2, 13),
+    "PFC": (8, 8, 3, 3, 2, -1, 12),
+    "EBFC": (9, 8, 3, 2, 3, 6, 11),
+    "CHB": (10, 10, 3, 1, 6, -12, 10),
+    "OFC": (11, 8, 0, 3, 5, -6, 3),
+    "MCFC": (12, 9, 0, 3, 6, -10, 3),
+    "IKFC": (13, 9, 0, 2, 7, -17, 2),
 }
 
 CLUBS = {
@@ -53,8 +53,8 @@ FIX = [
     ("2026-12-17", "14:00", "BFC", "EBFC", 11, "Sree Kanteerava Stadium, Bengaluru"),
     ("2026-12-20", "11:30", "SCD", "CHB", 11, "JLN Stadium, New Delhi"),
     ("2026-12-20", "14:00", "OFC", "KBFC", 11, "Kalinga Stadium, Bhubaneswar"),
-    ("2026-12-21", "11:30", "MCFC", "IKFC", 11, "Mumbai Football Arena, Mumbai"),
-    ("2026-12-21", "14:00", "EBFC", "NEUFC", 12, "VYBK (Salt Lake), Kolkata"),
+    ("2026-12-21", "14:00", "MCFC", "IKFC", 11, "Mumbai Football Arena, Mumbai"),
+    # EBFC v NEUFC (12, VYBK Kolkata), planned 21 Dec 14:00 UTC, was POSTPONED; add it back when the ISL sets a new date.
     ("2026-12-22", "11:30", "BFC", "PFC", 12, "Sree Kanteerava Stadium, Bengaluru"),
     ("2026-12-22", "14:00", "FCG", "MBSG", 12, "Fatorda Stadium, Goa"),
     ("2027-01-03", "11:30", "EBFC", "OFC", 12, "VYBK (Salt Lake), Kolkata"),
@@ -87,7 +87,7 @@ FIX = [
     ('2027-02-05', '11:30', 'PFC', 'EBFC', 16, 'JLN Stadium, New Delhi'),
     ('2027-02-05', '14:00', 'BFC', 'CHB', 16, 'Sree Kanteerava Stadium, Bengaluru'),
     ('2027-02-06', '11:30', 'MBSG', 'SCD', 17, 'VYBK (Salt Lake), Kolkata'),
-    ('2027-02-06', '14:00', 'MCFC', 'CFC', 17, 'Mumbai Football Arena, Mumbai'),
+    ('2027-02-06', '11:30', 'MCFC', 'CFC', 17, 'Mumbai Football Arena, Mumbai'),
     ('2027-02-07', '11:30', 'KBFC', 'IKFC', 17, 'JLN Stadium, Kochi'),
     ('2027-02-07', '14:00', 'FCG', 'NEUFC', 17, 'Bambolim Stadium, Goa'),
     ('2027-02-09', '14:00', 'SCD', 'EBFC', 17, 'JLN Stadium, New Delhi'),
@@ -312,6 +312,20 @@ DETAILS[("2026-12-17", "BFC", "EBFC")] = dict(
     stats={"Possession %": (68, 32), "Shots": (17, 5), "On target": (7, 4), "Corners": (10, 4)})
 
 
+
+
+# ---- update 2026-12-21 (results, tables, head to head)
+BEFORE[('2026-12-20', 'SCD', 'CHB')] = ('20 Dec 2026, before SCD vs CHB', {'BFC': (1, 8, 6, 2, 0, 8, 20), 'MBSG': (2, 10, 6, 2, 2, 4, 20), 'NEUFC': (3, 10, 5, 3, 2, 10, 18), 'CFC': (4, 10, 5, 3, 2, 9, 18), 'FCG': (5, 9, 4, 3, 2, 4, 15), 'SCD': (6, 9, 3, 4, 2, 3, 13), 'KBFC': (7, 8, 3, 4, 1, 3, 13), 'PFC': (8, 8, 3, 3, 2, -1, 12), 'EBFC': (9, 8, 3, 2, 3, 6, 11), 'CHB': (10, 9, 2, 1, 6, -13, 7), 'MCFC': (11, 9, 0, 3, 6, -10, 3), 'OFC': (12, 7, 0, 2, 5, -6, 2), 'IKFC': (13, 9, 0, 2, 7, -17, 2)})
+RESULTS[('2026-12-20', 'SCD', 'CHB')] = ('1-2', {'BFC': (1, 8, 6, 2, 0, 8, 20), 'MBSG': (2, 10, 6, 2, 2, 4, 20), 'NEUFC': (3, 10, 5, 3, 2, 10, 18), 'CFC': (4, 10, 5, 3, 2, 9, 18), 'FCG': (5, 9, 4, 3, 2, 4, 15), 'KBFC': (6, 8, 3, 4, 1, 3, 13), 'SCD': (7, 10, 3, 4, 3, 2, 13), 'PFC': (8, 8, 3, 3, 2, -1, 12), 'EBFC': (9, 8, 3, 2, 3, 6, 11), 'CHB': (10, 10, 3, 1, 6, -12, 10), 'MCFC': (11, 9, 0, 3, 6, -10, 3), 'OFC': (12, 7, 0, 2, 5, -6, 2), 'IKFC': (13, 9, 0, 2, 7, -17, 2)})
+DETAILS[('2026-12-20', 'SCD', 'CHB')] = {'ht': '0-1', 'goals': [(23, 'CHB', 'Bogdan Mandić', ''), (74, 'SCD', 'Rodriguinho', ''), ('90+6', 'CHB', 'Sebastián Gutiérrez (pen)', '')], 'cards': [(5, 'CHB', 'Dramane Salou', 'Yellow'), (68, 'CHB', 'Trijoy Dias', 'Yellow'), (80, 'CHB', 'Lalremruata Ralte', 'Yellow'), (84, 'SCD', 'Rodriguinho', 'Yellow'), ('90+5', 'SCD', 'Nora Fernandes', 'Yellow')], 'subs': [(45, 'SCD', 'Clarence Savio', 'Lamgoulen Gou Hangshing'), (66, 'CHB', 'Wahengbam Angousana Luwang', 'Kingslee Fernandes'), (71, 'SCD', 'Akshat Mehra', 'Lalrinliana Hnamte'), (78, 'CHB', 'Wayde Lekay', 'Bogdan Mandić'), (78, 'CHB', 'Phijam Sanathoi Meetei', 'Trijoy Dias'), (88, 'CHB', 'Stendly Teotonio Fernandes', 'Vincy Barretto')], 'stats': {'Possession %': (55, 45), 'Shots': (12, 20), 'On target': (3, 8), 'Corners': (2, 7), 'Fouls': (18, 14), 'Saves': (6, 2)}}
+BEFORE[('2026-12-20', 'OFC', 'KBFC')] = ('20 Dec 2026, before OFC vs KBFC', {'BFC': (1, 8, 6, 2, 0, 8, 20), 'MBSG': (2, 10, 6, 2, 2, 4, 20), 'NEUFC': (3, 10, 5, 3, 2, 10, 18), 'CFC': (4, 10, 5, 3, 2, 9, 18), 'FCG': (5, 9, 4, 3, 2, 4, 15), 'KBFC': (6, 8, 3, 4, 1, 3, 13), 'SCD': (7, 10, 3, 4, 3, 2, 13), 'PFC': (8, 8, 3, 3, 2, -1, 12), 'EBFC': (9, 8, 3, 2, 3, 6, 11), 'CHB': (10, 10, 3, 1, 6, -12, 10), 'MCFC': (11, 9, 0, 3, 6, -10, 3), 'OFC': (12, 7, 0, 2, 5, -6, 2), 'IKFC': (13, 9, 0, 2, 7, -17, 2)})
+RESULTS[('2026-12-20', 'OFC', 'KBFC')] = ('0-0', {'BFC': (1, 8, 6, 2, 0, 8, 20), 'MBSG': (2, 10, 6, 2, 2, 4, 20), 'NEUFC': (3, 10, 5, 3, 2, 10, 18), 'CFC': (4, 10, 5, 3, 2, 9, 18), 'FCG': (5, 9, 4, 3, 2, 4, 15), 'KBFC': (6, 9, 3, 5, 1, 3, 14), 'SCD': (7, 10, 3, 4, 3, 2, 13), 'PFC': (8, 8, 3, 3, 2, -1, 12), 'EBFC': (9, 8, 3, 2, 3, 6, 11), 'CHB': (10, 10, 3, 1, 6, -12, 10), 'OFC': (11, 8, 0, 3, 5, -6, 3), 'MCFC': (12, 9, 0, 3, 6, -10, 3), 'IKFC': (13, 9, 0, 2, 7, -17, 2)})
+DETAILS[('2026-12-20', 'OFC', 'KBFC')] = {'cards': [(58, 'KBFC', 'Amey Ranawade', 'Yellow'), (68, 'OFC', 'Nandha Kumar Sekar', 'Yellow'), (73, 'OFC', 'Thoiba Singh Moirangthem', 'Yellow'), (90, 'OFC', 'Stephen Eze', 'Yellow'), ('90+5', 'OFC', 'Jeremy Zohminghlua', 'Yellow'), ('90+6', 'KBFC', 'Fallou Ndiaye', 'Yellow')], 'subs': [(55, 'KBFC', 'Vibin Mohanan', 'Ms Sreekuttan'), (67, 'OFC', 'Mahmoud Eid', 'Éverton Nascimento De Mendonça'), (67, 'OFC', 'Nandha Kumar Sekar', 'Nihal Sudeesh'), (72, 'KBFC', 'Ebindas Yesudasan', 'Mohammed Sanan K'), (84, 'KBFC', 'Korou Singh', 'Andre Green'), (88, 'OFC', 'Lalrinfela Khiangte', 'Rahul Kannoly'), ('90+6', 'OFC', 'Ritwik Das', 'Rahim Ali')], 'stats': {'Possession %': (49, 51), 'Shots': (15, 10), 'On target': (6, 3), 'Corners': (6, 5), 'Fouls': (17, 14), 'Saves': (3, 6)}, 'attendance': '3,480'}
+H2H[frozenset({'BFC', 'KBFC'})] = [('11 Apr 2026', 'BFC', 1, 2, 'KBFC', 'Indian Super League'), ('07 Dec 2024', 'BFC', 4, 2, 'KBFC', 'Indian Super League'), ('25 Oct 2024', 'KBFC', 1, 3, 'BFC', 'Indian Super League'), ('02 Mar 2024', 'BFC', 1, 0, 'KBFC', 'Indian Super League'), ('21 Sep 2023', 'KBFC', 2, 1, 'BFC', 'Indian Super League')]
+H2H[frozenset({'CHB', 'BFC'})] = []
+H2H[frozenset({'EBFC', 'OFC'})] = [('28 Apr 2026', 'EBFC', 3, 0, 'OFC', 'Indian Super League'), ('12 Dec 2024', 'EBFC', 1, 2, 'OFC', 'Indian Super League'), ('22 Oct 2024', 'OFC', 2, 1, 'EBFC', 'Indian Super League'), ('29 Feb 2024', 'OFC', 2, 1, 'EBFC', 'Indian Super League'), ('22 Dec 2023', 'EBFC', 0, 0, 'OFC', 'Indian Super League')]
+H2H[frozenset({'MCFC', 'NEUFC'})] = [('01 Mar 2026', 'MCFC', 1, 1, 'NEUFC', 'Indian Super League'), ('07 Feb 2025', 'NEUFC', 0, 2, 'MCFC', 'Indian Super League'), ('30 Dec 2024', 'MCFC', 0, 3, 'NEUFC', 'Indian Super League'), ('12 Mar 2024', 'MCFC', 4, 1, 'NEUFC', 'Indian Super League'), ('24 Sep 2023', 'NEUFC', 1, 2, 'MCFC', 'Indian Super League')]
+H2H[frozenset({'SCD', 'PFC'})] = [('02 May 2026', 'SCD', 0, 0, 'PFC', 'Indian Super League')]
 
 def report(date, h, a, score):
     d = DETAILS.get((date, h, a), {})

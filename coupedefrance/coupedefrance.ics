@@ -11,368 +11,845 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
   matchday. Add once: it keeps working every season.\nPreview: https://sul
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-LIM-ANN@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 LIM vs ANN ❤️🤍 - CDF (R64)
-LOCATION:Limonest
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-END-BO1@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 END vs BO1 🤍🤍 - CDF (R64)
-LOCATION:Endoume
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-RIV-ASM@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 RIV vs ASM ❤️🤍 - CDF (R64)
-LOCATION:Riviera FC
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-LAT-MO1@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 LAT vs MO1 🧡💙 - CDF (R64)
-LOCATION:La Tamponnaise
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-SAI-TRO@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 SAI vs TRO 💙🤍 - CDF (R64)
-LOCATION:Saint-Paul-en-Jarez
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-SA1-USO@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 SA1 vs USO 🤍🤍 - CDF (R64)
-LOCATION:Saint-Pryvé Saint-Hilaire
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-CAS-OM@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 CAS vs OM 🤍🩵 - CDF (R64)
-LOCATION:Castanet
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
 UID:coupedefrance-2026-27-NIC-TFC@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261218T170000Z
+DTEND:20261218T190000Z
 SUMMARY:🖤❤️ NIC vs TFC 💜🤍 - CDF (R64)
 LOCATION:Allianz Riviera\, Nice
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-COS-AUX@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 COS vs AUX 🤍💙 - CDF (R64)
-LOCATION:Cosne
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-PON-SA2@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 PON vs SA2 💚🤍 - CDF (R64)
-LOCATION:Pontarlier
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
+DESCRIPTION:FT: NIC 3-1 TFC  (HT 1-0)\n\nGOALS\n  41'  NIC   Sofiane Diop
+ \n  69'  TFC   Sion Oppong\n  71'  NIC   Ali Abdi\n90+3'  NIC   Nathan N'
+ Goumou\n\nSUBSTITUTIONS\n  45'  TFC   Rafik Messali on\, Ismail Diallo of
+ f\n  60'  TFC   Mathis Amougou on\, Alexis Vossah off\n  60'  TFC   Sion 
+ Oppong on\, Santiago Hidalgo off\n  68'  NIC   Axel Witsel on\, Morgan Sa
+ nson off\n  70'  TFC   Jacen Russell-Rowe on\, Aron Donnum off\n  76'  NI
+ C   Niels Nkounkou on\, Ali Abdi off\n  77'  NIC   Gauthier Hein on\, Sof
+ iane Diop off\n  83'  NIC   Hamza Koutoune on\, Alidu Seidu off\n  83'  N
+ IC   Nathan N'Goumou on\, Elye Wahi off\n\nSTATS              NIC   TFC\n
+ Possession %        55    45\nShots               13     9\nOn target    
+         6     7\nCorners              5     5\nFouls               11    
+ 12\nSaves                6     3
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-NIM-ASC@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261218T170000Z
+DTEND:20261218T190000Z
 SUMMARY:🤍🤍 NIM vs ASC 🤍🤍 - CDF (R64)
 LOCATION:Nîmes Olympique
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
+DESCRIPTION:FT: NIM 1-1 (8-7 pens) ASC  (HT 1-0)\n\nGOALS\n   1'  NIM   C
+ harif Benhamza\n  56'  ASC   Raphael Gerbeaud\n\nCARDS\n   3'  ASC   Chei
+ kh N'Doye - Yellow\n  13'  ASC   Malhory Noc - Yellow\n  13'  NIM   Chari
+ f Benhamza - Yellow\n  29'  ASC   Loup Hervieu - Yellow\n90+1'  NIM   Max
+ ime Corain - Yellow\n\nSUBSTITUTIONS\n  45'  ASC   Cédric Goncalves on\,
+  Julien Lopez off\n  57'  ASC   Almike Moussa N'diaye on\, Cheikh N'Doye 
+ off\n  68'  NIM   Diaby Doucoure on\, Sory Doumbouya off\n  73'  ASC   Ch
+ rist-Samuel Manassé Dié on\, Malhory Noc off\n  74'  ASC   Brice Oggad 
+ on\, Oumar Sidibé off\n  80'  NIM   Maxime Corain on\, Najib Bennour off
+ \n  80'  NIM   Diawoye Diarra on\, Bissourou Touré off\n  80'  ASC   Lea
+ ndro Morante on\, Cédric Makutungu off\n  89'  NIM   Ansoumana Dansokho 
+ on\, Oualid Orinel off\n  89'  NIM   Clément Depres on\, Mouhamed Coulib
+ aly off\n\nSTATS              NIM   ASC\nPossession %        52    48\nSh
+ ots               13    10\nOn target            1     4\nCorners        
+       7     4\nFouls               19    17\nSaves                3     0
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-CHA-BRE@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 CHA vs BRE ❤️❤️ - CDF (R64)
-LOCATION:Châteaubriant
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-LAN-LMA@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 LAN vs LMA 💛❤️ - CDF (R64)
-LOCATION:Lannion
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
+UID:coupedefrance-2026-27-ST1-ROU@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261218T170000Z
+DTEND:20261218T190000Z
+SUMMARY:❤️🤍 ST1 vs ROU 🤍🤍 - CDF (R64)
+LOCATION:Stade de Reims
+DESCRIPTION:FT: ST1 2-2 (5-3 pens) ROU  (HT 0-1)\n\nGOALS\n   5'  ROU   M
+ alik Tchokounte\n  57'  ST1   Ange Tia\n  71'  ROU   Issiaka Kazamoko\n  
+ 77'  ST1   Papus Naser Ouattara\n\nCARDS\n  39'  ROU   Formose Mendy - Ye
+ llow\n  39'  ST1   Youssef El Kachati - Yellow\n  56'  ROU   Salim Diaby 
+ - Yellow\n\nSUBSTITUTIONS\n  45'  ROU   Valentin Fuss on\, Jordy Gaspar o
+ ff\n  45'  ST1   Sambou Soumano on\, Youssef El Kachati off\n  45'  ST1  
+  Yaya Fofana on\, Arone Gadou off\n  54'  ROU   Joël Viana on\, Malik Tc
+ hokounte off\n  71'  ROU   Amara Touré on\, Woobens Pacius off\n  72'  S
+ T1   Papus Naser Ouattara on\, Seydou Dembélé off\n  78'  ROU   Sory Tr
+ aore on\, Melvin Borne off\n  81'  ST1   Jean Mambuku on\, Armel Junior Z
+ ohouri off\n  90'  ST1   John Finn on\, John Otomewo off\n\nSTATS        
+       ST1   ROU\nPossession %        57    43\nShots               17    
+ 17\nOn target            6     8\nCorners              5     6\nFouls    
+            13    11\nSaves                5     4
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-CLE-RED@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261218T194500Z
+DTEND:20261218T214500Z
 SUMMARY:❤️💙 CLE vs RED 💚🤍 - CDF (R64)
 LOCATION:Clermont Foot
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-BR1-GE1@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 BR1 vs GE1 🤍🤍 - CDF (R64)
-LOCATION:Bressuire
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
+DESCRIPTION:FT: CLE 6-1 RED  (HT 2-0)\n\nGOALS\n   2'  CLE   Rominigue Ko
+ uamé\n45+1'  CLE   Abdellah Baallal\n  48'  CLE   Ibrahim Coulibaly\n  5
+ 5'  CLE   Abdellah Baallal\n  70'  RED   Kévin Cabral\n  89'  CLE   Enzo
+  Cantero\n90+3'  CLE   Loïc Kouame\n\nCARDS\n   6'  CLE   Florian Bianch
+ ini - Yellow\n  26'  CLE   Ivan M'Bahia - Yellow\n  39'  CLE   Abdellah B
+ aallal - Yellow\n  39'  RED   Islamdine Halifa - Yellow\n  72'  CLE   Jea
+ n Grillot - Yellow\n  85'  RED   Damien Durand - Yellow\n\nSUBSTITUTIONS\
+ n  45'  CLE   Marouane Admar on\, Rominigue Kouamé off\n  62'  RED   Bra
+ dley Danger on\, Samuel Renel off\n  62'  RED   Idrissa Sabaly on\, Matth
+ ieu Huard off\n  62'  RED   Côme Bianay on\, Ilija Despotovic off\n  75'
+   RED   Cheick Konate on\, Islamdine Halifa off\n  81'  CLE   Enzo Canter
+ o on\, Florian Bianchini off\n  81'  RED   Guilaume Trani on\, Kémo Ciss
+ é off\n  87'  CLE   Loïc Kouame on\, Jean Nyindong Tsamouna off\n  88' 
+  CLE   Junior Sambia on\, Abdellah Baallal off\n\nSTATS              CLE 
+   RED\nPossession %        40    60\nShots               17    13\nOn tar
+ get            9     4\nCorners              6     3\nFouls              
+  10    11\nSaves                3     3
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-AVI-ANG@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261218T194500Z
+DTEND:20261218T214500Z
 SUMMARY:🤍🤍 AVI vs ANG 🖤🤍 - CDF (R64)
 LOCATION:Aviron Bayonnais
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-SAB-REN@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 SAB vs REN ❤️🖤 - CDF (R64)
-LOCATION:Sablé
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
+DESCRIPTION:FT: AVI 3-0 ANG  (HT 0-0)\n\nGOALS\n  50'  AVI   Mario Fortun
+ ato\n  78'  AVI   Youssouf Koné\n  88'  AVI   Mehdi Nfati\n\nCARDS\n  18
+ '  ANG   Lilian Raolisoa - Yellow\n  37'  ANG   Yassin Belkhdim - Yellow\
+ n  37'  ANG   Harouna Djibirin - Yellow\n  45'  AVI   Sacha Inquel - Yell
+ ow\n\nSUBSTITUTIONS\n  62'  ANG   Branco van den Boomen on\, Louis Mouton
+  off\n  62'  ANG   Prosper Peter on\, Anthony Bermont off\n  70'  AVI   N
+ ohan Traore on\, Jibril Othman off\n  70'  AVI   Youssouf Koné on\, Sach
+ a Inquel off\n  73'  ANG   Amine El Ouazzani on\, Harouna Djibirin off\n 
+  73'  ANG   Mamadou Diallo on\, Mamadou Simbakoli off\n  77'  AVI   Tim R
+ ey on\, Mario Fortunato off\n  77'  AVI   Noa Savignac on\, Nail Kheroua 
+ off\n  87'  AVI   Gabriel Andrieu on\, Beimarse Tankiev off\n  88'  ANG  
+  Jules Bouffandeau on\, Yassin Belkhdim off\n\nSTATS              AVI   A
+ NG\nPossession %        45    55\nShots               19    10\nOn target
+             9     4\nCorners              8     1\nFouls               16
+     12\nSaves                4     6
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-VER-NAN@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261218T194500Z
+DTEND:20261218T214500Z
 SUMMARY:🤍🤍 VER vs NAN 💛💚 - CDF (R64)
 LOCATION:FC Versailles
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
+DESCRIPTION:FT: VER 3-0 NAN  (HT 2-0)\n\nGOALS\n  11'  VER   Cedric Odzou
+ mo\n  41'  VER   Shelton Guillaume\n  64'  VER   Maxime Dupé (own goal)\
+ n\nCARDS\n  16'  VER   Abdourahmane Barry - Yellow\n  37'  NAN   Johann L
+ epenant - Yellow\n  58'  VER   Emric Goumot - Yellow\n  68'  NAN   Ibrahi
+ ma Sissoko - Yellow\n\nSUBSTITUTIONS\n  45'  NAN   Kilian Corredor on\, F
+ odé Doucouré off\n  55'  VER   Djibril Khouma on\, Bilal Cissé off\n  
+ 71'  NAN   Loan Merrifield on\, Dehmaine Tabibou off\n  72'  NAN   Antoin
+ e Joujou on\, Mathieu Cafaro off\n  72'  NAN   Louis Leroux on\, Johann L
+ epenant off\n  74'  VER   Kenny Rocha on\, Romain Basque off\n  74'  VER 
+   Alexis Kabamba on\, Jérémi Santini off\n  81'  NAN   Wilitty Younouss
+ a on\, Frédéric Guilbert off\n  86'  VER   Simon Cara on\, Cedric Odzou
+ mo off\n  86'  VER   Jawad Kalai on\, Ali Ouchen off\n\nSTATS            
+   VER   NAN\nPossession %        38    62\nShots               14    10\n
+ On target            6     4\nCorners              2     3\nFouls        
+        12    17\nSaves                4     4
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-STA-LOR@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261218T194500Z
+DTEND:20261218T214500Z
 SUMMARY:🤍🤍 STA vs LOR 🧡🖤 - CDF (R64)
 LOCATION:Stade Bordelais
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
+DESCRIPTION:FT: STA 1-5 LOR  (HT 0-3)\n\nGOALS\n  22'  LOR   Isak Jensen\
+ n  30'  LOR   Mamadou Koné\n  42'  LOR   Mamadou Koné\n  62'  LOR   Gab
+ in Bernardeau\n  68'  LOR   Tosin Aiyegun\n  70'  STA   Robin Lavignette\
+ n\nCARDS\n   7'  STA   Gaëtan Lacroix - Yellow\n  44'  STA   Yassine Dai
+ fi - Yellow\n\nSUBSTITUTIONS\n  17'  STA   Yassine Daifi on\, Santiago Ci
+ ganda Forni off\n  45'  LOR   Tosin Aiyegun on\, Mamadou Koné off\n  45'
+   STA   Timéo Pepion on\, Gaëtan Lacroix off\n  45'  LOR   Lucas Leauda
+ is on\, Isaak Touré off\n  45'  STA   Jordan Pinol on\, Thomas Inizan of
+ f\n  64'  LOR   Samir Said Haribou on\, Noah Mbamba off\n  64'  STA   Lou
+ ka Goubert on\, Mathieu Blasco off\n  64'  LOR   Panos Katseris on\, Thé
+ o Le Bris off\n  75'  LOR   Souleymane Faye on\, Isak Jensen off\n  75'  
+ STA   Thao Garban on\, Omar Sané off\n\nSTATS              STA   LOR\nPo
+ ssession %        34    66\nShots               13    13\nOn target      
+       5     7\nCorners              3     8\nFouls               19    14
+ \nSaves                1     4
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-FLE-USC@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 FLE vs USC 🤍🤍 - CDF (R64)
-LOCATION:Fleury
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
+UID:coupedefrance-2026-27-OBE-STR@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261218T194500Z
+DTEND:20261218T214500Z
+SUMMARY:🤍🤍 OBE vs STR 💙💙 - CDF (R64)
+LOCATION:Oberlauterbach
+DESCRIPTION:FT: OBE 0-8 STR  (HT 0-4)\n\nGOALS\n  19'  STR   Sebastian Na
+ nasi (pen)\n  23'  STR   Martial Godo\n  29'  STR   Jacobo Ortega Conde\n
+   36'  STR   Sebastian Nanasi\n  55'  STR   Jacobo Ortega Conde\n  60'  S
+ TR   Jacobo Ortega Conde\n  67'  STR   Jacobo Ortega Conde\n  85'  STR   
+ Yoann Becker\n\nSUBSTITUTIONS\n  45'  STR   Diogo Sousa on\, Samir El Mou
+ rabet off\n  45'  STR   Benjamin Brantlind on\, Sebastian Nanasi off\n  5
+ 6'  STR   Omari Kellyman on\, Martial Godo off\n  56'  STR   Mateo Del Bl
+ anco on\, Oso off\n  60'  OBE   Julien Patou on\, Léo Renckert off\n  62
+ '  STR   Yoann Becker on\, Karim Coulibaly off\n  72'  OBE   Youri Pinto 
+ on\, Corentin Albenesius off\n  75'  OBE   Thomas Muller on\, Joris Ursch
+  off\n\nSTATS              OBE   STR\nPossession %        28    72\nShots
+                 4    32\nOn target            1    14\nCorners           
+    1    12\nFouls               10    20\nSaves                6     1
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-SA3-PSG@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 SA3 vs PSG 💙❤️ - CDF (R64)
-LOCATION:Saint-Pierre Milizac
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
+UID:coupedefrance-2026-27-PON-SA2@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261218T200000Z
+DTEND:20261218T220000Z
+SUMMARY:🤍🤍 PON vs SA2 💚🤍 - CDF (R64)
+LOCATION:Pontarlier
+DESCRIPTION:FT: PON 1-2 SA2  (HT 0-1)\n\nGOALS\n  45'  SA2   Ben Old\n  8
+ 4'  PON   Valentin Helfer-Lebert\n  85'  SA2   Ben Old\n\nCARDS\n  18'  P
+ ON   Virgile Piechocki - Yellow\n  24'  PON   Jordan Renaudin - Yellow\n 
+  30'  SA2   Ben Old - Yellow\n  58'  SA2   Maxime Bernauer - Yellow\n  61
+ '  PON   Julien Chapit - Yellow\n  73'  PON   Lucas Buisson - Yellow\n90+
+ 1'  SA2   Jakob Breum - Yellow\n\nSUBSTITUTIONS\n  67'  PON   Maxime Bonn
+ et on\, Thomas Rota off\n  70'  SA2   Áron Csongvai on\, Mahmoud Jaber o
+ ff\n  70'  SA2   Joshua Duffus on\, Etienne Mendy off\n  75'  PON   Hugo 
+ Vegran on\, Quentin Deniaud off\n  75'  PON   Valentin Helfer-Lebert on\,
+  Jordan Renaudin off\n  88'  PON   Mathieu Dufeal on\, Emilien Monney off
+ \n90+2'  SA2   Adam Baallal on\, Zuriko Davitashvili off\n\nSTATS        
+       PON   SA2\nPossession %        26    74\nShots                6    
+ 19\nOn target            1     6\nCorners              2     8\nFouls    
+            15    17\nSaves                4     0
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-LES-SA5@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T120000Z
+DTEND:20261219T140000Z
+SUMMARY:🤍🤍 LES vs SA5 🤍🤍 - CDF (R64)
+LOCATION:Les Ulis
+DESCRIPTION:FT: LES 1-0 SA5  (HT 1-0)\n\nGOALS\n   2'  LES   Coumada Dole
+ \n\nCARDS\n  81'  SA5   Mady Yatabaré - Yellow\n  90'  SA5   Benoît Ona
+ mbélé Baulay - Yellow\n\nSUBSTITUTIONS\n  33'  LES   Ahmed Kapend Mabob
+ o on\, Tibaut Oberson off\n  58'  SA5   Benoît Onambélé Baulay on\, An
+ ess Touhami off\n  67'  SA5   Manuel Semedo Da Veiga on\, Jason Jacqueray
+  off\n  68'  SA5   Eliot Mbengi on\, Diégo Pineiro off\n  70'  LES   Nic
+ olas Brafine on\, Mathis Marinho off\n  83'  SA5   Mickael Lautone on\, M
+ oussa Dieng off\n  84'  LES   Daniel Maketa Kongo on\, Nicolas Brafine of
+ f\n  84'  LES   Ilyes Bouhardi on\, Bénito Manene Lukasi off\n\nSTATS   
+            LES   SA5\nPossession %        37    63\nShots                
+ 7    11\nOn target            2     1\nCorners              4     7\nFoul
+ s               10    10\nSaves                1     1
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-LIM-ANN@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
+SUMMARY:🤍🤍 LIM vs ANN ❤️🤍 - CDF (R64)
+LOCATION:Limonest
+DESCRIPTION:FT: LIM 1-1 (2-4 pens) ANN  (HT 0-1)\n\nGOALS\n  18'  ANN   C
+ lément Billemaz\n  49'  LIM   Théo Braillon\n\nCARDS\n  37'  ANN   Soul
+ eymane Fofana - Yellow\n\nSUBSTITUTIONS\n  64'  ANN   Thibault Rambaud on
+ \, Souleymane Fofana off\n  64'  ANN   Adam Yahi on\, Alan Mondesir off\n
+   64'  ANN   Antoine Larose on\, Zepiqueno Redmond off\n  75'  LIM   Mouh
+ amadou Singoura on\, Marwane Benhmida off\n  79'  ANN   Kilyan Veniere on
+ \, Clément Billemaz off\n  84'  LIM   Davis Abanda Mfomo on\, Théo Brai
+ llon off\n90+2'  LIM   Ilyas Hinane on\, Maxime Blanc off\n\nSTATS       
+        LIM   ANN\nPossession %        38    62\nShots               13   
+  13\nOn target            7     6\nCorners              5     7\nFouls   
+             15    12\nSaves                5     6
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-MO1-LAT@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
+SUMMARY:🧡💙 MO1 vs LAT 🤍🤍 - CDF (R64)
+LOCATION:Montpellier HSC
+DESCRIPTION:FT: MO1 4-2 LAT
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-SA1-USO@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
+SUMMARY:🤍🤍 SA1 vs USO 🤍🤍 - CDF (R64)
+LOCATION:Saint-Pryvé Saint-Hilaire
+DESCRIPTION:FT: SA1 1-1 (3-1 pens) USO  (HT 0-1)\n\nGOALS\n45+1'  USO   R
+ obin Legendre (pen)\n90+2'  SA1   Carnejy Antoine (pen)\n\nCARDS\n  27'  
+ SA1   Thibault Lemesle - Red\n  45'  SA1   Younesse Sabri - Yellow\n  52'
+   USO   Mamadou Sylla - Yellow\n  60'  SA1   Thomas Colléaux - Yellow\n 
+  60'  USO   Mehdi Baaloudj - Yellow\n90+4'  USO   Abou Ba - Yellow\n\nSUB
+ STITUTIONS\n  16'  USO   Fei Faham on\, Stéphan Moussima off\n  32'  USO
+    Theo Ndicka Matam on\, Johann Obiang off\n  68'  SA1   Antoine Bernasq
+ ue on\, Thomas Colléaux off\n  76'  USO   Adham Ribeiro on\, Mehdi Baalo
+ udj off\n  76'  USO   Hugo Alain Bernard Aubourg on\, Mamadou Diako off\n
+   76'  USO   Mathéo Guiheneuf on\, César Obongo off\n  81'  SA1   Bryan
+  Bantsimba Locko on\, Alexandre Fernandes off\n  88'  SA1   Mody Doucour
+ é on\, Yanis Bousseaden off\n  88'  SA1   Moussa Kaba on\, Diedie Traore
+  off\n\nSTATS              SA1   USO\nPossession %        34    66\nShots
+                12    17\nOn target            4     5\nCorners           
+    7     0\nFouls               11    11\nSaves                4     3
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-THA-USQ@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
 SUMMARY:🤍🤍 THA vs USQ 🤍🤍 - CDF (R64)
 LOCATION:Thaon
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-REI-RCL@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 REI vs RCL ❤️💛 - CDF (R64)
-LOCATION:Reipertswiller
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
+DESCRIPTION:FT: THA 2-1 USQ  (HT 0-1)\n\nGOALS\n   2'  USQ   Djibril Sarr
+ \n  53'  THA   Thibaut Barbason\n  62'  THA   Matt Condi\n\nCARDS\n  23' 
+  USQ   Billal El Kaddouri - Yellow\n  37'  THA   Diego Alves - Yellow\n  
+ 37'  USQ   Gabin Capuano - Yellow\n  37'  USQ   Mathys Jean-Marie - Red\n
+   46'  THA   Alexandre Leroy - Yellow\n90+1'  THA   Théo Florentin - Yel
+ low\n90+1'  USQ   Youssef Gazzaoui - Yellow\n\nSUBSTITUTIONS\n  29'  USQ 
+   Samuel Ruiz on\, Billal El Kaddouri off\n  45'  THA   Pierre-Ange Omomb
+ é Epoyo on\, Tom Condi off\n  73'  USQ   Djibi Seck on\, Ricardo Coutinh
+ o Da Silva off\n  77'  THA   Antoine Claudot on\, Marouane Fatmi off\n  8
+ 2'  USQ   Warren Tchimbembé on\, Djibril Sarr off\n  83'  USQ   Youssef 
+ Gazzaoui on\, Marius Ros off\n  89'  THA   Théo Florentin on\, Thibaut B
+ arbason off\n90+3'  THA   Baptiste Sadak on\, Loris Petitpain off\n\nSTAT
+ S              THA   USQ\nPossession %        50    50\nShots            
+    10    11\nOn target            4     2\nCorners              5     3\n
+ Fouls               20    15\nSaves                1     2
 END:VEVENT
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-CH1-SAE@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T143000Z
+DTEND:20261219T163000Z
 SUMMARY:🤍🤍 CH1 vs SAE 🤍🤍 - CDF (R64)
+LOCATION:FC Chambly
+DESCRIPTION:FT: CH1 4-0 SAE  (HT 2-0)\n\nGOALS\n  45'  CH1   Anthony Geor
+ ge\n45+1'  CH1   Jared Khasa\n  61'  CH1   Leon Delpech\n  74'  CH1   Ant
+ hony George\n\nCARDS\n  28'  CH1   Théo Trinker - Yellow\n  35'  CH1   A
+ babacar Paye - Yellow\n  52'  CH1   Anderson Goncalves - Yellow\n  52'  S
+ AE   Milan Corvino - Yellow\n  63'  SAE   Lenny Nangis - Yellow\n  66'  C
+ H1   Andrea Marques - Yellow\n  77'  SAE   Adel Mahamoud - Yellow\n\nSUBS
+ TITUTIONS\n  59'  CH1   Andrea Marques on\, Ababacar Paye off\n  59'  CH1
+    Pierre Lavenant on\, Théo Trinker off\n  60'  SAE   Lenny Nangis on\,
+  Naïm Bouresas off\n  60'  SAE   Adel Mahamoud on\, Saïd Saber off\n  6
+ 0'  SAE   Victor Glaentzlin on\, Youssouf Tandia off\n  69'  CH1   Yanis 
+ Klitim on\, Anderson Goncalves off\n  78'  SAE   Cerene Traoré on\, Enzo
+  Daoud off\n  78'  SAE   Angel Benard on\, Madi Correa off\n  78'  CH1   
+ Noah Randazzo on\, Jared Khasa off\n  78'  CH1   Kemy Amiche on\, Anthony
+  George off\n\nSTATS              CH1   SAE\nPossession %        46    54
+ \nShots               13     5\nOn target            7     1\nCorners    
+           6     5\nFouls               18    11\nSaves                1  
+    3
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-SAI-TRO@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:🤍🤍 SAI vs TRO 💙🤍 - CDF (R64)
+LOCATION:Saint-Paul-en-Jarez
+DESCRIPTION:FT: SAI 0-7 TRO  (HT 0-3)\n\nGOALS\n  12'  TRO   Lucas Maronn
+ ier\n  13'  TRO   Hugo Picard\n  41'  TRO   Christ Batola\n  47'  TRO   I
+ drissa Soukouna\n  51'  TRO   Idrissa Soukouna\n  61'  TRO   Christ Batol
+ a\n  75'  TRO   Christ Batola\n\nCARDS\n  55'  TRO   Lassana Simakha - Ye
+ llow\n  69'  TRO   Naël-Badice Betka - Yellow\n\nSUBSTITUTIONS\n  52'  T
+ RO   Naël-Badice Betka on\, Anis Ouzenadji off\n  52'  TRO   Enisio Carn
+ eiro on\, Lucas Maronnier off\n  62'  TRO   Yanis Kharbouch on\, Mouhamed
+  Diop off\n  62'  TRO   Antoine Mille on\, Merwan Ifnaoui off\n  66'  SAI
+    André Ele Ada on\, Corentin Duchamp off\n  66'  SAI   Enzo Mayo on\, 
+ Rémi Giffey off\n  72'  TRO   Timothé Nkada on\, Hugo Picard off\n  82'
+   SAI   Tony Fargettas on\, Alexis Dupon off\n  87'  SAI   Evann Lepape o
+ n\, Matthias Louat off\n  88'  SAI   Redane Remmaz on\, Sébastien Trouil
+ ler off\n\nSTATS              SAI   TRO\nPossession %        27    73\nSh
+ ots                5    34\nOn target            1    15\nCorners        
+       0    11\nFouls                7    10\nSaves                8     1
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-COS-AUX@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:🤍🤍 COS vs AUX 🤍💙 - CDF (R64)
+LOCATION:Cosne
+DESCRIPTION:FT: COS 0-0 (4-5 pens) AUX\n\nCARDS\n  41'  COS   Noa Hurtaul
+ t - Yellow\n  57'  AUX   Rayan Mandengue - Yellow\n\nSUBSTITUTIONS\n  59'
+   AUX   Mamoudou Cissokho on\, Lamfia Dioubaté off\n  59'  AUX   Marvin 
+ Senaya on\, Bryan Okoh off\n  71'  AUX   Fredrik Oppegard on\, Rayan Mand
+ engue off\n  71'  COS   Ali Youssouf on\, Raoul Brossard off\n  79'  AUX 
+   Youssef Khoudda on\, Aristide Zossou off\n  81'  COS   Kevin Balakesa o
+ n\, Noa Hurtault off\n90+2'  COS   William Amalensie on\, Antoine Desmerg
+ ee off\n\nSTATS              COS   AUX\nPossession %        24    76\nSho
+ ts                6    10\nOn target            2     2\nCorners         
+      4     5\nFouls               10    16\nSaves                2     2
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-CHA-BRE@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:🤍🤍 CHA vs BRE ❤️❤️ - CDF (R64)
+LOCATION:Châteaubriant
+DESCRIPTION:FT: CHA 0-1 BRE  (HT 0-0)\n\nGOALS\n90+1'  BRE   Mama Baldé\
+ n\nCARDS\n  17'  CHA   Lemouya Goudiaby - Yellow\n  60'  BRE   Lucas Tous
+ art - Yellow\n  69'  CHA   Cheick Abdou Khadry Konate - Yellow\n  75'  BR
+ E   Pathé Mboup - Red\n  76'  BRE   Brendan Chardonnet - Yellow\n  87'  
+ CHA   Clément Milon - Yellow\n90+1'  CHA   Noah Grégoire - Yellow\n\nSU
+ BSTITUTIONS\n  69'  BRE   Mama Baldé on\, Djylian N'Guessan off\n  71'  
+ CHA   Assadillahi Ahamada on\, Clarence Kegongo off\n  82'  BRE   Ibrahim
+  Kanté on\, Giovani Versini off\n  82'  BRE   Samba Hane Diop on\, Noah 
+ Edjouma off\n  82'  CHA   Godwin-Kobby Bentil on\, Babacar Gueye Sène of
+ f\n  88'  BRE   Luc Zogbe on\, Justin Bourgault off\n\nSTATS             
+  CHA   BRE\nPossession %        31    69\nShots                6    19\nO
+ n target            3     4\nCorners              5     9\nFouls         
+       12    12\nSaves                4     3
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-LAN-LMA@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:🤍🤍 LAN vs LMA 💛❤️ - CDF (R64)
+LOCATION:Lannion
+DESCRIPTION:FT: LAN 0-2 LMA  (HT 0-0)\n\nGOALS\n  52'  LMA   William Harh
+ ouz\n  78'  LMA   Dame Guèye\n\nCARDS\n  37'  LAN   Enzo Herpe - Yellow\
+ n  88'  LMA   Daouda Traoré - Yellow\n\nSUBSTITUTIONS\n  73'  LMA   Dame
+  Guèye on\, Habib Diallo off\n  73'  LMA   Daouda Traoré on\, Antoine R
+ abillard off\n  73'  LMA   Jean Vercruysse on\, Adnane Hamza Kharroubi of
+ f\n  73'  LAN   Sullyan Poha on\, Romain Le Méhauté off\n  74'  LAN   A
+ ristide Bureau on\, Steve Devaux off\n  79'  LAN   Alexandre Normand on\,
+  Enzo Herpe off\n  79'  LAN   Alexi Boucaud on\, Quentin Tamic off\n  83'
+   LAN   Mattéo Morin on\, Théo Boucaud off\n  85'  LMA   Lenny Videira 
+ on\, Alexandre Lauray off\n  85'  LMA   Mohamed Ediman on\, Lucas Buades 
+ off\n\nSTATS              LAN   LMA\nPossession %        28    72\nShots 
+                2    19\nOn target            0     8\nCorners            
+   1     8\nFouls                7    15\nSaves                6     0
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-RA2-HAC@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:🤍🤍 RA2 vs HAC 🩵💙 - CDF (R64)
+LOCATION:Racing CF 92
+DESCRIPTION:FT: RA2 1-2 HAC
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-SA3-PSG@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T200000Z
+DTEND:20261219T220000Z
+SUMMARY:🤍🤍 SA3 vs PSG 💙❤️ - CDF (R64)
+LOCATION:Saint-Pierre Milizac
+DESCRIPTION:FT: SA3 0-6 PSG  (HT 0-2)\n\nGOALS\n  15'  PSG   Maghnes Akli
+ ouche\n  36'  PSG   Maghnes Akliouche\n  54'  PSG   Quentin Ndjantou\n  8
+ 2'  PSG   Ferran Torres\n  86'  PSG   Younes Idder\n  89'  PSG   Senny Ma
+ yulu\n\nSUBSTITUTIONS\n  45'  SA3   Yanis Héry on\, Nzaba Lungituka off\
+ n  56'  PSG   Senny Mayulu on\, Warren Zaïre-Emery off\n  64'  SA3   Mat
+ his Delannay on\, Maxime Dagorn off\n  64'  SA3   Nathan Rogel on\, Ilan 
+ Ettori off\n  64'  PSG   Ferran Torres on\, Dro Fernández off\n  67'  SA
+ 3   Romain Toanen on\, Cheikh Diao Serigne off\n  75'  SA3   Titouan Quel
+ lec on\, Yoann Vardin off\n  78'  PSG   Younes Idder on\, Quentin Ndjanto
+ u off\n\nSTATS              SA3   PSG\nPossession %        29    71\nShot
+ s                4    31\nOn target            0    16\nCorners          
+     1     7\nFouls               11    12\nSaves               10     0
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-CAS-OM@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T134500Z
+DTEND:20261220T154500Z
+SUMMARY:🤍🤍 CAS vs OM 🤍🩵 - CDF (R64)
+LOCATION:Castanet
+DESCRIPTION:FT: CAS 0-5 OM  (HT 0-2)\n\nGOALS\n  21'  OM    Igor Paixão\
+ n  31'  OM    Amine Harit\n  47'  OM    Alexi Koum\n  51'  OM    Amine Go
+ uiri\n  57'  OM    Amine Gouiri\n\nCARDS\n  86'  OM    Alexi Koum - Yello
+ w\n\nSUBSTITUTIONS\n  58'  CAS   Hugo Oukoukes Jammes on\, Tijany Atallah
+  off\n  58'  CAS   Benoït Commère on\, Maxence Villaescusa off\n  58'  
+ CAS   Remi Vaysse on\, Matis Tait off\n  61'  OM    Keyliane Abdallah on\
+ , Amine Harit off\n  61'  OM    Neal Maupay on\, Tochukwu Nnadi off\n  61
+ '  OM    Bamo Meïté on\, Nayef Aguerd off\n  68'  CAS   Loris Tait on\,
+  Thomas Mirouze off\n  76'  OM    Emerson on\, Pierre-Emile Højbjerg off
+ \n  76'  OM    Geoffrey Kondogbia on\, Igor Paixão off\n  76'  CAS   Ann
+ is Aouladchaib on\, Yassine Amara off\n\nSTATS              CAS    OM\nPo
+ ssession %        32    68\nShots                9    14\nOn target      
+       3     8\nCorners              1     5\nFouls               11    12
+ \nSaves                3     3
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-SAB-REN@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T134500Z
+DTEND:20261220T154500Z
+SUMMARY:🤍🤍 SAB vs REN ❤️🖤 - CDF (R64)
+LOCATION:Sablé
+DESCRIPTION:FT: SAB 0-6 REN  (HT 0-4)\n\nGOALS\n  23'  REN   Mahamadou Na
+ gida\n  28'  REN   Esteban Lepaul (pen)\n  32'  REN   Boulaye Dia\n45+2' 
+  REN   Esteban Lepaul\n  61'  REN   Esteban Lepaul\n  72'  REN   Issa Sou
+ maré\n\nCARDS\n  28'  SAB   Baptiste Foucault - Yellow\n  31'  SAB   Enz
+ o Bellouti - Yellow\n  41'  REN   Djaoui Cissé - Yellow\n  69'  REN   Pr
+ zemyslaw Frankowski - Yellow\n\nSUBSTITUTIONS\n  62'  REN   Ludovic Blas 
+ on\, Djaoui Cissé off\n  62'  REN   Mousa Al-Tamari on\, Eliezer Mayenda
+  off\n  62'  REN   Issa Soumaré on\, Boulaye Dia off\n  64'  SAB   Dymil
+ an Selbonne on\, Enzo Bellouti off\n  64'  SAB   Antoine Bretonnière on\
+ , Hamet Coulibaly off\n  73'  REN   Abdelhamid Aït Boudlal on\, Anthony 
+ Rouault off\n  73'  REN   Elias Legendre on\, Esteban Lepaul off\n  75'  
+ SAB   Florian Deschamps on\, Tom Voirin off\n  86'  SAB   Andy Junior Kad
+ idi N'Sumbi on\, Florian Monnier off\n\nSTATS              SAB   REN\nPos
+ session %        38    62\nShots                3    24\nOn target       
+      0    12\nCorners              0     5\nFouls               12    11\
+ nSaves                6     0
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-OL-ASN@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T134500Z
+DTEND:20261220T154500Z
+SUMMARY:🤍❤️ OL vs ASN ❤️🤍 - CDF (R64)
+LOCATION:Groupama Stadium\, Lyon
+DESCRIPTION:FT: OL 2-2 (4-1 pens) ASN  (HT 2-1)\n\nGOALS\n  13'  ASN   En
+ zo Tacafred\n  25'  OL    Ruben Kluivert\n45+1'  OL    Keito Nakamura\n90
+ +2'  ASN   Lucas Schnepp\n\nCARDS\n  42'  ASN   Nordine Kandil - Yellow\n
+   43'  OL    Khalis Merah - Yellow\n  43'  OL    Kail Boudache - Yellow\n
+   44'  OL    Noah Nartey - Yellow\n  49'  ASN   El Hadary Raheriniaina - 
+ Yellow\n  73'  OL    Zachary Athekame - Yellow\n  84'  OL    Rémi Himber
+ t - Yellow\n\nSUBSTITUTIONS\n  45'  ASN   Ilyes Housni on\, Nordine Kandi
+ l off\n  45'  ASN   Chafik El Hansar on\, Mamadou Fofana off\n  69'  OL  
+   Rémi Himbert on\, Noah Nartey off\n  76'  ASN   Sidi Cissé on\, Nicho
+ las Saint-Ruf off\n  82'  OL    Julien Duranville on\, Kail Boudache off\
+ n  82'  OL    Steeve Kango on\, Zachary Athekame off\n  82'  ASN   Issam 
+ Bouaoune on\, Zakaria Fdaouch off\n  86'  ASN   Lucas Schnepp on\, Walid 
+ Bouabdelli off\n\nSTATS               OL   ASN\nPossession %        58   
+  42\nShots               11    23\nOn target            4     7\nCorners 
+              5     6\nFouls               14    14\nSaves                
+ 4     2
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-VA1-LIL@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T134500Z
+DTEND:20261220T154500Z
+SUMMARY:🤍🤍 VA1 vs LIL ❤️💙 - CDF (R64)
+LOCATION:Valenciennes FC
+DESCRIPTION:FT: VA1 1-3 LIL  (HT 0-1)\n\nGOALS\n   6'  LIL   Olivier Giro
+ ud\n  52'  LIL   Olivier Giroud (pen)\n  62'  VA1   Thibault Maréchal\n9
+ 0+6'  LIL   Ayase Ueda\n\nCARDS\n  60'  LIL   Isaac Cossier - Yellow\n\nS
+ UBSTITUTIONS\n  69'  VA1   Assue Rayane Jean Christophe Ekra on\, Zaid Am
+ ir off\n  69'  LIL   Nabil Bentaleb on\, Benjamin André off\n  69'  VA1 
+   Luka Boiteau on\, Mabrouk Rouai off\n  70'  LIL   Dilane Bakwa on\, Eth
+ an Mbappé off\n  70'  LIL   Ayase Ueda on\, Olivier Giroud off\n  70'  L
+ IL   Basar Önal on\, Gaetan Perrin off\n  81'  VA1   Derrick Abu on\, Vi
+ ncent Marcel off\n  81'  VA1   Junior Ndiaye on\, Célestin Emmanuel Nyem
+ b off\n  82'  LIL   Osame Sahraoui on\, Hákon Haraldsson off\n  90'  VA1
+    Charles Abi on\, Samir Belloumou off\n\nSTATS              VA1   LIL\n
+ Possession %        38    62\nShots               11    15\nOn target    
+         2     7\nCorners              4     3\nFouls               10    
+  9\nSaves                4     1
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-PFC-SOC@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T134500Z
+DTEND:20261220T154500Z
+SUMMARY:💙🩵 PFC vs SOC 💛💙 - CDF (R64)
+LOCATION:Stade Jean-Bouin\, Paris
+DESCRIPTION:FT: PFC 2-3 SOC  (HT 1-0)\n\nGOALS\n  11'  PFC   Lassine Sina
+ yoko\n  52'  SOC   Benjamin Gomel\n  64'  SOC   Kapitbafan Djoco\n  69'  
+ SOC   Kapitbafan Djoco\n  78'  PFC   Jean-Phillipe Krasso\n\nCARDS\n  82'
+   PFC   Lassine Sinayoko - Yellow\n\nSUBSTITUTIONS\n  59'  PFC   Ilan Keb
+ bal on\, Jonathan Ikoné off\n  59'  PFC   Omar Sissoko on\, Moses Simon 
+ off\n  63'  SOC   Kapitbafan Djoco on\, Benjamin Gomel off\n  73'  SOC   
+ Louicius Deedson on\, Yohan Demoncy off\n  73'  SOC   Benjaloud Youssouf 
+ on\, Noa Kotto Kotto Mouyema off\n  74'  PFC   Jean-Phillipe Krasso on\, 
+ Zabi Gueu off\n  74'  PFC   Nhoa Sangui on\, Moustapha Mbow off\n  74'  P
+ FC   Hamari Traoré on\, Rudy Matondo off\n90+4'  SOC   Dalangunypole Gom
+ is on\, David Tebili Koukougnon off\n\nSTATS              PFC   SOC\nPoss
+ ession %        72    28\nShots               21     5\nOn target        
+     6     3\nCorners              8     0\nFouls               10     6\n
+ Saves                0     6
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-END-BO1@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
+SUMMARY:🤍🤍 END vs BO1 🤍🤍 - CDF (R64)
+LOCATION:Endoume
+DESCRIPTION:FT: END 1-0 BO1  (HT 0-0)\n\nGOALS\n  90'  END   Alexandre Ma
+ ngoni\n\nCARDS\n  61'  END   Taoufik El Faqyh - Yellow\n\nSUBSTITUTIONS\n
+   39'  BO1   Mounir El Hajjami on\, Thibaut-André Ehling off\n  70'  END
+    Alexandre Mangoni on\, Samih Hadji off\n  88'  END   Gabriel Dutertre 
+ on\, Dylan Sylvain Devadoss off\n\nSTATS              END   BO1\nPossessi
+ on %        39    61\nShots               10    14\nOn target            
+ 3     2\nCorners              6     3\nFouls                9    16\nSave
+ s                2     2
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-RIV-ASM@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
+SUMMARY:🤍🤍 RIV vs ASM ❤️🤍 - CDF (R64)
+LOCATION:Riviera FC
+DESCRIPTION:FT: RIV 0-6 ASM  (HT 0-5)\n\nGOALS\n  17'  ASM   Ilies Belmok
+ htar\n  26'  ASM   Matthis Abline\n  30'  ASM   Folarin Balogun\n  37'  A
+ SM   Sadibou Sané\n45+3'  ASM   Folarin Balogun\n  78'  ASM   Ansu Fati\
+ n\nCARDS\n  31'  RIV   Davidson Guéguen - Yellow\n  40'  RIV   Hatmen Re
+ ibec - Yellow\n  60'  ASM   Mathys Detourbet - Yellow\n\nSUBSTITUTIONS\n 
+  45'  ASM   Mamadou Coulibaly on\, Lamine Camara off\n  45'  ASM   Ilane 
+ Touré on\, Eric Dier off\n  45'  RIV   Zakaria Grich on\, Davidson Guég
+ uen off\n  58'  ASM   Ansu Fati on\, Matthis Abline off\n  58'  ASM   Ale
+ ksandr Golovin on\, Edan Diop off\n  64'  RIV   Loïc Guilvic Gagnon on\,
+  Akram El Mardi off\n  64'  RIV   Wassim Mohamed Felfoul on\, Maxime Bert
+ in off\n  69'  ASM   Takumi Minamino on\, Folarin Balogun off\n  71'  RIV
+    Enzo Baglieri on\, Enzo Peirano off\n  81'  RIV   Youssef Ajroud on\, 
+ Florian Baranik off\n\nSTATS              RIV   ASM\nPossession %        
+ 30    70\nShots               12    16\nOn target            5    11\nCor
+ ners              6     4\nFouls               11    12\nSaves           
+      5     5
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-BR1-GE1@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
+SUMMARY:🤍🤍 BR1 vs GE1 🤍🤍 - CDF (R64)
+LOCATION:Bressuire
+DESCRIPTION:FT: BR1 2-3 GE1  (HT 1-2)\n\nGOALS\n  36'  GE1   Jimmy Estèv
+ e\n  41'  BR1   Anatole Dabin (pen)\n  45'  GE1   Loan Husson\n  66'  GE1
+    Jimmy Estève\n90+4'  BR1   Ali Babouzid Larbas\n\nCARDS\n  44'  BR1  
+  Axel Babonneau - Yellow\n  73'  BR1   Mehoue Traore - Yellow\n  76'  BR1
+    Louison Billeau - Yellow\n\nSUBSTITUTIONS\n  59'  BR1   David Charif o
+ n\, Jordan Battais off\n  60'  BR1   Maxime Bacle on\, Mathurin Maudet of
+ f\n  70'  GE1   Ibrahim Taounti on\, Valentin Picoulet Sonder off\n  78' 
+  BR1   Ali Babouzid Larbas on\, Mehoue Traore off\n  83'  BR1   Emilien B
+ odin Paulet on\, Romain Robert off\n  83'  BR1   Noah Liaigre on\, Enzo B
+ arreira off\n90+4'  GE1   Malick Diane Gastdorf on\, Loan Husson off\n\nS
+ TATS              BR1   GE1\nPossession %        42    58\nShots         
+        9    14\nOn target            4     8\nCorners              0     
+ 8\nFouls               20    10\nSaves                4     2
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-FLE-USC@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
+SUMMARY:🤍🤍 FLE vs USC 🤍🤍 - CDF (R64)
+LOCATION:Fleury
+DESCRIPTION:FT: FLE 1-2 USC  (HT 0-1)\n\nGOALS\n  11'  USC   Kaïs Benabd
+ elouahed\n  74'  FLE   Kevin Farade (pen)\n  85'  USC   Flavio Da Silva\n
+ \nCARDS\n  28'  USC   Raimane Daou - Red\n  55'  FLE   Cyril Khetir - Yel
+ low\n  63'  FLE   Antoine Petit - Yellow\n  67'  USC   Flavio Da Silva - 
+ Yellow\n  73'  USC   Pierre Patron - Yellow\n  87'  FLE   Yoann Le Mehaut
+ e - Yellow\n\nSUBSTITUTIONS\n  45'  USC   Flavio Da Silva on\, Aly Sidib
+ é off\n  61'  FLE   Valentin Lavigne on\, Cheikhou Cissé off\n  61'  FL
+ E   Kevin Farade on\, Souleymane Anne off\n  61'  FLE   Heraba Gassama on
+ \, Cyril Khetir off\n  75'  FLE   Jovanie Tchouatcha on\, Jean-Pierre Mor
+ gan off\n  76'  USC   Jules Varvat on\, Stan Janno off\n  76'  USC   Garl
+ and Gbelle on\, Nabil Homssa off\n  82'  USC   Théïs Caro on\, Baptiste
+  Macon off\n  88'  FLE   Jonathan Rivas Marouani on\, Yoann Le Mehaute of
+ f\n\nSTATS              FLE   USC\nPossession %        67    33\nShots   
+             13     7\nOn target            5     4\nCorners              
+ 4     5\nFouls               22    12\nSaves                2     5
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-SA4-RA1@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
+SUMMARY:🤍🤍 SA4 vs RA1 🤍🤍 - CDF (R64)
+LOCATION:Saint-Omer
+DESCRIPTION:FT: SA4 1-3 RA1  (HT 1-2)\n\nGOALS\n   5'  RA1   Alexis Chail
+ let\n  18'  RA1   Alexis Chaillet\n  41'  SA4   Enzo Hairion\n  65'  RA1 
+   Alexis Chaillet\n\nCARDS\n  11'  SA4   Asik Hasib - Yellow\n\nSUBSTITUT
+ IONS\n  59'  RA1   Maxence Verquin on\, Maramadou-Lamine Kaba off\n  59' 
+  RA1   Victor Tilliez on\, Naïm-Karim Cissokho off\n  61'  SA4   Louis B
+ eaucamp on\, Asik Hasib off\n  63'  RA1   Kalpi Ouattara on\, Maka Gakou 
+ off\n  70'  SA4   Argjend Mernica on\, Luca Strobbe off\n  70'  SA4   Ré
+ mi Lebigot on\, Gregor Geru off\n  80'  RA1   Dariel Alberto Bernal Madru
+ ga on\, Alexis Chaillet off\n  82'  SA4   Julien Perrault on\, Raphaël F
+ lahaut off\n  82'  SA4   Hugo Dubreucq on\, Lucas Telliez off\n\nSTATS   
+            SA4   RA1\nPossession %        50    50\nShots                
+ 9     9\nOn target            3     4\nCorners              7     0\nFoul
+ s               20    12\nSaves                1     2
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-REI-RCL@claude
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:🤍🤍 REI vs RCL ❤️💛 - CDF (R64)
+LOCATION:Reipertswiller
+DESCRIPTION:FT: REI 0-2 RCL
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-THA-OM@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:🤍🤍 THA vs OM 🤍🩵 - CDF (R32)
+LOCATION:Thaon
+DESCRIPTION:HEAD TO HEAD (last 0 meetings)\n  THA 0 wins · 0 draws · OM
+  0 wins\n  Only 0 competitive meetings so far.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-STR-HAC@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:💙💙 STR vs HAC 🩵💙 - CDF (R32)
+LOCATION:Stade de la Meinau\, Strasbourg
+DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
+ automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-BRE-REN@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:❤️❤️ BRE vs REN ❤️🖤 - CDF (R32)
+LOCATION:Stade Francis-Le Blé\, Brest
+DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
+ automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-CH1-ASM@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:🤍🤍 CH1 vs ASM ❤️🤍 - CDF (R32)
 LOCATION:FC Chambly
 DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
  automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-SA4-RA1@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:coupedefrance-2026-27-NIM-MO1@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 SA4 vs RA1 🤍🤍 - CDF (R64)
-LOCATION:Saint-Omer
+SUMMARY:🤍🤍 NIM vs MO1 🧡💙 - CDF (R32)
+LOCATION:Nîmes Olympique
 DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
  automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ST1-ROU@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:coupedefrance-2026-27-SA1-SOC@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:❤️🤍 ST1 vs ROU 🤍🤍 - CDF (R64)
-LOCATION:Stade de Reims
+SUMMARY:🤍🤍 SA1 vs SOC 💛💙 - CDF (R32)
+LOCATION:Saint-Pryvé Saint-Hilaire
 DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
  automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-OL-ASN@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:coupedefrance-2026-27-GE1-ANN@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:🤍❤️ OL vs ASN ❤️🤍 - CDF (R64)
-LOCATION:Groupama Stadium\, Lyon
+SUMMARY:🤍🤍 GE1 vs ANN ❤️🤍 - CDF (R32)
+LOCATION:Genêts d'Anglet
 DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
  automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-RA2-HAC@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:coupedefrance-2026-27-RCL-AUX@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 RA2 vs HAC 🩵💙 - CDF (R64)
-LOCATION:Racing CF 92
+SUMMARY:❤️💛 RCL vs AUX 🤍💙 - CDF (R32)
+LOCATION:Stade Bollaert-Delelis\, Lens
 DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
  automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-LES-SA5@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
+UID:coupedefrance-2026-27-LES-LOR@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 LES vs SA5 🤍🤍 - CDF (R64)
+SUMMARY:🤍🤍 LES vs LOR 🧡🖤 - CDF (R32)
 LOCATION:Les Ulis
 DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
  automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-VA1-LIL@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 VA1 vs LIL ❤️💙 - CDF (R64)
-LOCATION:Valenciennes FC
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-OBE-STR@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:🤍🤍 OBE vs STR 💙💙 - CDF (R64)
-LOCATION:Oberlauterbach
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-PFC-SOC@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
-SUMMARY:💙🩵 PFC vs SOC 💛💙 - CDF (R64)
-LOCATION:Stade Jean-Bouin\, Paris
-DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
- automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-AVI-NIC@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:🤍🤍 AVI vs NIC 🖤❤️ - CDF (R32)
+LOCATION:Aviron Bayonnais
+DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
+ automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-USC-PSG@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:🤍🤍 USC vs PSG 💙❤️ - CDF (R32)
+LOCATION:US Concarneau
+DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
+ automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-END-OL@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:🤍🤍 END vs OL 🤍❤️ - CDF (R32)
+LOCATION:Endoume
+DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
+ automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-CLE-LMA@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:❤️💙 CLE vs LMA 💛❤️ - CDF (R32)
+LOCATION:Clermont Foot
+DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
+ automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-ST1-VER@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:❤️🤍 ST1 vs VER 🤍🤍 - CDF (R32)
+LOCATION:Stade de Reims
+DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
+ automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-RA1-SA2@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:🤍🤍 RA1 vs SA2 💚🤍 - CDF (R32)
+LOCATION:Racing Besançon
+DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
+ automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-LIL-TRO@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:❤️💙 LIL vs TRO 💙🤍 - CDF (R32)
+LOCATION:Stade Pierre-Mauroy\, Lille
+DESCRIPTION:Kick-off time to be confirmed by the FFF. This event updates 
+ automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -381,8 +858,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -391,8 +868,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -401,8 +878,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

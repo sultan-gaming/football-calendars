@@ -12,27 +12,56 @@ X-WR-CALDESC:Premier League fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/epl/
 BEGIN:VEVENT
 UID:epl-2026-27-LIV-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261219T173000Z
 DTEND:20261219T193000Z
 SUMMARY:❤️❤️ LIV vs TOT 🤍💙 - PL (MW 16)
 LOCATION:Anfield\, Liverpool
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  4  LIV    15  7  5  3   +6   26\n 12  TOT    14  5  5  4   +3 
-   20\n\nStandings as of 14 Dec 2026\, after Sunday's matches (Hull v Spur
- s to play).
+DESCRIPTION:FT: LIV 2-1 TOT  (HT 1-0)\n\nGOALS\n  37'  LIV   Cody Gakpo (
+ assist: Florian Wirtz)\n  55'  TOT   James Maddison (assist: Mohammed Kud
+ us)\n  83'  LIV   Cody Gakpo (assist: Bradley Barcola)\n\nCARDS\n  35'  L
+ IV   Milos Kerkez - Yellow\n  48'  LIV   Jérémy Jacquet - Yellow\n  59'
+   TOT   Mohammed Kudus - Yellow\n  61'  TOT   Mateus Fernandes - Yellow\n
+   70'  TOT   Mathys Tel - Yellow\n  76'  LIV   Alisson Becker - Yellow\n 
+  77'  LIV   Ronald Araujo - Yellow\n\nSUBSTITUTIONS\n  71'  TOT   Omar Ma
+ rmoush on\, Mathys Tel off\n  71'  TOT   Destiny Udogie on\, Andy Roberts
+ on off\n  77'  LIV   Víctor Muñoz on\, Alexander Isak off\n  78'  LIV  
+  Jeremie Frimpong on\, Dominik Szoboszlai off\n  88'  LIV   Rio Ngumoha o
+ n\, Cody Gakpo off\n  88'  LIV   Joe Gomez on\, Bradley Barcola off\n  89
+ '  TOT   Dejan Kulusevski on\, Dominic Solanke off\n  89'  TOT   Lucas Be
+ rgvall on\, Pedro Porro off\n90+6'  LIV   James McConnell on\, Florian Wi
+ rtz off\n\nSTATS              LIV   TOT\nPossession %        47    53\nSh
+ ots               21    18\nOn target            7     7\nCorners        
+       7     5\nFouls               13    13\nSaves                6     5
+ \n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n----------------------
+ -----------\n  1  ARS    15 10  4  1  +13   34\n  2  MCI    16  9  4  3  
+ +11   31\n  3  LIV    16  8  5  3   +7   29\n  4  BHA    15  8  3  4  +17
+    27\n  5  LEE    16  7  6  3  +10   27\n  6  BRE    16  6  7  3  +12   
+ 25\n  7  NEW    16  7  4  5   +4   25\n  8  HUL    16  6  6  4   +6   24\
+ n  9  CHE    15  7  2  6   +3   23\n 10  BOU    16  6  5  5   +0   23\n 1
+ 1  AVL    15  5  7  3   +4   22\n 12  TOT    16  5  5  6   +0   20\n 13  
+ EVE    15  4  6  5   -4   18\n 14  COV    16  5  1 10  -17   16\n 15  NFO
+     15  3  6  6   -5   15\n 16  FUL    16  2  7  7   -8   13\n 17  SUN   
+  15  3  4  8  -11   13\n 18  IPS    15  3  3  9  -13   12\n 19  MUN    15
+   2  5  8  -13   11\n 20  CRY    15  3  2 10  -16   11\n\nFull Premier Le
+ ague table after LIV 2-1 TOT.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-HUL-LIV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261226T173000Z
 DTEND:20261226T193000Z
 SUMMARY:🧡🖤 HUL vs LIV ❤️❤️ - PL (MW 17)
 LOCATION:MKM Stadium\, Hull
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  4  LIV    16  8  5  3   +7   29\n  8  HUL    16  6  6  4   +6 
+   24\n\nStandings as of 20 Dec 2026\, after ARS 3-2 MUN (CHE v AVL to pla
+ y).\n\nHEAD TO HEAD (last 0 meetings)\n  HUL 0 wins · 0 draws · LIV 0 w
+ ins\n  Only 0 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-AVL-LIV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261230T201500Z
 DTEND:20261230T221500Z
 SUMMARY:❤️🩵 AVL vs LIV ❤️❤️ - PL (MW 18)
@@ -40,7 +69,7 @@ LOCATION:Villa Park\, Birmingham
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LIV-COV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270102T150000Z
 DTEND:20270102T170000Z
 SUMMARY:❤️❤️ LIV vs COV 🩵🩵 - PL (MW 19)
@@ -48,7 +77,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-SUN-LIV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270105T201500Z
 DTEND:20270105T221500Z
 SUMMARY:❤️🤍 SUN vs LIV ❤️❤️ - PL (MW 20)
@@ -56,7 +85,7 @@ LOCATION:Stadium of Light\, Sunderland
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LIV-CRY@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270116T150000Z
 DTEND:20270116T170000Z
 SUMMARY:❤️❤️ LIV vs CRY ❤️💙 - PL (MW 21)
@@ -64,7 +93,7 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-MUN-LIV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270124T163000Z
 DTEND:20270124T183000Z
 SUMMARY:❤️🖤 MUN vs LIV ❤️❤️ - PL (MW 22)
@@ -72,7 +101,7 @@ LOCATION:Old Trafford\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LIV-EVE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270130T123000Z
 DTEND:20270130T143000Z
 SUMMARY:❤️❤️ LIV vs EVE 💙🤍 - PL (MW 23)
@@ -80,51 +109,39 @@ LOCATION:Anfield\, Liverpool
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-LIV@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
 SUMMARY:❤️🤍 ARS vs LIV ❤️❤️ - PL (MW 24)
 LOCATION:Emirates Stadium\, London
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-COV-LIV@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
 SUMMARY:🩵🩵 COV vs LIV ❤️❤️ - PL (MW 25)
 LOCATION:Coventry Building Society Arena\, Coventry
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LIV-HUL@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
 SUMMARY:❤️❤️ LIV vs HUL 🧡🖤 - PL (MW 26)
 LOCATION:Anfield\, Liverpool
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-TOT-LIV@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
 SUMMARY:🤍💙 TOT vs LIV ❤️❤️ - PL (MW 27)
 LOCATION:Tottenham Hotspur Stadium\, London
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LIV-AVL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -135,7 +152,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LIV-IPS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -146,7 +163,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-LIV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -157,7 +174,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LIV-NEW@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -168,7 +185,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-NFO-LIV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
@@ -179,7 +196,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LEE-LIV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -190,7 +207,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LIV-CHE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
@@ -201,7 +218,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-MCI-LIV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
@@ -212,7 +229,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LIV-BRE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
@@ -223,7 +240,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-BHA-LIV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -234,7 +251,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LIV-BOU@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

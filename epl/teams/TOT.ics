@@ -12,39 +12,95 @@ X-WR-CALDESC:Premier League fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/epl/
 BEGIN:VEVENT
 UID:epl-2026-27-HUL-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261214T200000Z
 DTEND:20261214T220000Z
 SUMMARY:🧡🖤 HUL vs TOT 🤍💙 - PL (MW 15)
 LOCATION:MKM Stadium\, Hull
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n 11  HUL    14  5  6  3   +5   21\n 12  TOT    14  5  5  4   +3 
-   20\n\nStandings as of 14 Dec 2026\, after Sunday's matches (Hull v Spur
- s to play).\n\nHEAD TO HEAD (last 5 meetings)\n  21 May 2017  HUL 1-7 TOT
-   (Premier League)\n  14 Dec 2016  TOT 3-0 HUL  (Premier League)\n  16 Ma
- y 2015  TOT 2-0 HUL  (Premier League)\n  23 Nov 2014  HUL 1-2 TOT  (Premi
- er League)\n  01 Feb 2014  HUL 1-1 TOT  (Premier League)\n  HUL 0 wins ·
-  1 draw · TOT 4 wins
+DESCRIPTION:FT: HUL 2-0 TOT  (HT 2-0)\n\nGOALS\n  10'  HUL   Antonín Kin
+ sky (own goal)\n  21'  HUL   Oliver McBurnie (pen)\n\nCARDS\n  12'  HUL  
+  Matt Crooks - Yellow\n  21'  HUL   Oliver McBurnie - Yellow\n  31'  HUL 
+   John Egan - Yellow\n  51'  HUL   Ryan Giles - Yellow\n  54'  TOT   Marc
+ os Senesi - Yellow\n90+1'  TOT   Rodrigo Bentancur - Yellow\n90+7'  TOT  
+  Pedro Porro - Yellow\n\nSUBSTITUTIONS\n  45'  TOT   Marcos Senesi on\, T
+ osin Adarabioyo off\n  56'  HUL   Ilyas Ansah on\, Oliver McBurnie off\n 
+  68'  HUL   Mohamed Belloumi on\, Ryan Giles off\n  69'  HUL   Brooke Nor
+ ton-Cuffy on\, Sorba Thomas off\n  71'  TOT   Destiny Udogie on\, Andy Ro
+ bertson off\n  72'  TOT   Mathys Tel on\, Luca Williams-Barnett off\n  78
+ '  HUL   Lucas Herrington on\, Lewie Coyle off\n  78'  HUL   Jens Hjerto 
+ Dahl on\, Matt Crooks off\n  80'  TOT   Dejan Kulusevski on\, Archie Gray
+  off\n  80'  TOT   Omar Marmoush on\, James Maddison off\n\nSTATS        
+       HUL   TOT\nPossession %        20    80\nShots               11    
+ 21\nOn target            5     6\nCorners              5    12\nFouls    
+            14     9\nSaves                5     5\n\nAttendance: 24\,466\
+ n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n-----------------------
+ ----------\n  1  ARS    15 10  4  1  +13   34\n  2  MCI    15  8  4  3  +
+ 10   28\n  3  BHA    15  8  3  4  +17   27\n  4  LIV    15  7  5  3   +6 
+   26\n  5  BRE    15  6  7  2  +15   25\n  6  HUL    15  6  6  3   +7   2
+ 4\n  7  LEE    15  6  6  3   +7   24\n  8  CHE    15  7  2  6   +3   23\n
+   9  AVL    15  5  7  3   +4   22\n 10  NEW    15  6  4  5   +1   22\n 11
+   BOU    15  6  4  5   +0   22\n 12  TOT    15  5  5  5   +1   20\n 13  E
+ VE    15  4  6  5   -4   18\n 14  NFO    15  3  6  6   -5   15\n 15  COV 
+    15  5  0 10  -17   15\n 16  FUL    15  2  7  6   -5   13\n 17  SUN    
+ 15  3  4  8  -11   13\n 18  IPS    15  3  3  9  -13   12\n 19  MUN    15 
+  2  5  8  -13   11\n 20  CRY    15  3  2 10  -16   11\n\nFull Premier Lea
+ gue table after HUL 2-0 TOT.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-LIV-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261219T173000Z
 DTEND:20261219T193000Z
 SUMMARY:❤️❤️ LIV vs TOT 🤍💙 - PL (MW 16)
 LOCATION:Anfield\, Liverpool
+DESCRIPTION:FT: LIV 2-1 TOT  (HT 1-0)\n\nGOALS\n  37'  LIV   Cody Gakpo (
+ assist: Florian Wirtz)\n  55'  TOT   James Maddison (assist: Mohammed Kud
+ us)\n  83'  LIV   Cody Gakpo (assist: Bradley Barcola)\n\nCARDS\n  35'  L
+ IV   Milos Kerkez - Yellow\n  48'  LIV   Jérémy Jacquet - Yellow\n  59'
+   TOT   Mohammed Kudus - Yellow\n  61'  TOT   Mateus Fernandes - Yellow\n
+   70'  TOT   Mathys Tel - Yellow\n  76'  LIV   Alisson Becker - Yellow\n 
+  77'  LIV   Ronald Araujo - Yellow\n\nSUBSTITUTIONS\n  71'  TOT   Omar Ma
+ rmoush on\, Mathys Tel off\n  71'  TOT   Destiny Udogie on\, Andy Roberts
+ on off\n  77'  LIV   Víctor Muñoz on\, Alexander Isak off\n  78'  LIV  
+  Jeremie Frimpong on\, Dominik Szoboszlai off\n  88'  LIV   Rio Ngumoha o
+ n\, Cody Gakpo off\n  88'  LIV   Joe Gomez on\, Bradley Barcola off\n  89
+ '  TOT   Dejan Kulusevski on\, Dominic Solanke off\n  89'  TOT   Lucas Be
+ rgvall on\, Pedro Porro off\n90+6'  LIV   James McConnell on\, Florian Wi
+ rtz off\n\nSTATS              LIV   TOT\nPossession %        47    53\nSh
+ ots               21    18\nOn target            7     7\nCorners        
+       7     5\nFouls               13    13\nSaves                6     5
+ \n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n----------------------
+ -----------\n  1  ARS    15 10  4  1  +13   34\n  2  MCI    16  9  4  3  
+ +11   31\n  3  LIV    16  8  5  3   +7   29\n  4  BHA    15  8  3  4  +17
+    27\n  5  LEE    16  7  6  3  +10   27\n  6  BRE    16  6  7  3  +12   
+ 25\n  7  NEW    16  7  4  5   +4   25\n  8  HUL    16  6  6  4   +6   24\
+ n  9  CHE    15  7  2  6   +3   23\n 10  BOU    16  6  5  5   +0   23\n 1
+ 1  AVL    15  5  7  3   +4   22\n 12  TOT    16  5  5  6   +0   20\n 13  
+ EVE    15  4  6  5   -4   18\n 14  COV    16  5  1 10  -17   16\n 15  NFO
+     15  3  6  6   -5   15\n 16  FUL    16  2  7  7   -8   13\n 17  SUN   
+  15  3  4  8  -11   13\n 18  IPS    15  3  3  9  -13   12\n 19  MUN    15
+   2  5  8  -13   11\n 20  CRY    15  3  2 10  -16   11\n\nFull Premier Le
+ ague table after LIV 2-1 TOT.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-TOT-BOU@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261226T150000Z
 DTEND:20261226T170000Z
 SUMMARY:🤍💙 TOT vs BOU 🖤❤️ - PL (MW 17)
 LOCATION:Tottenham Hotspur Stadium\, London
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n 10  BOU    16  6  5  5   +0   23\n 12  TOT    16  5  5  6   +0 
+   20\n\nStandings as of 20 Dec 2026\, after ARS 3-2 MUN (CHE v AVL to pla
+ y).\n\nHEAD TO HEAD (last 5 meetings)\n  07 Jan 2026  BOU 3-2 TOT  (Premi
+ er League)\n  30 Aug 2025  TOT 0-1 BOU  (Premier League)\n  09 Mar 2025  
+ TOT 2-2 BOU  (Premier League)\n  05 Dec 2024  BOU 1-0 TOT  (Premier Leagu
+ e)\n  31 Dec 2023  TOT 3-1 BOU  (Premier League)\n  TOT 1 win · 1 draw 
+ · BOU 3 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-TOT-BHA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261229T193000Z
 DTEND:20261229T213000Z
 SUMMARY:🤍💙 TOT vs BHA 💙🤍 - PL (MW 18)
@@ -52,7 +108,7 @@ LOCATION:Tottenham Hotspur Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-MCI-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270103T163000Z
 DTEND:20270103T183000Z
 SUMMARY:🩵🤍 MCI vs TOT 🤍💙 - PL (MW 19)
@@ -60,7 +116,7 @@ LOCATION:Etihad Stadium\, Manchester
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-FUL-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270106T193000Z
 DTEND:20270106T213000Z
 SUMMARY:🤍🖤 FUL vs TOT 🤍💙 - PL (MW 20)
@@ -68,7 +124,7 @@ LOCATION:Craven Cottage\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-TOT-LEE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270117T163000Z
 DTEND:20270117T183000Z
 SUMMARY:🤍💙 TOT vs LEE 🤍🤍 - PL (MW 21)
@@ -76,7 +132,7 @@ LOCATION:Tottenham Hotspur Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-CRY-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270124T140000Z
 DTEND:20270124T160000Z
 SUMMARY:❤️💙 CRY vs TOT 🤍💙 - PL (MW 22)
@@ -84,7 +140,7 @@ LOCATION:Selhurst Park\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-TOT-SUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART:20270131T140000Z
 DTEND:20270131T160000Z
 SUMMARY:🤍💙 TOT vs SUN ❤️🤍 - PL (MW 23)
@@ -92,51 +148,39 @@ LOCATION:Tottenham Hotspur Stadium\, London
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-IPS-TOT@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270206T150000Z
+DTEND:20270206T170000Z
 SUMMARY:💙🤍 IPS vs TOT 🤍💙 - PL (MW 24)
 LOCATION:Portman Road\, Ipswich
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-TOT-MCI@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270210T200000Z
+DTEND:20270210T220000Z
 SUMMARY:🤍💙 TOT vs MCI 🩵🤍 - PL (MW 25)
 LOCATION:Tottenham Hotspur Stadium\, London
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-BHA-TOT@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270220T150000Z
+DTEND:20270220T170000Z
 SUMMARY:💙🤍 BHA vs TOT 🤍💙 - PL (MW 26)
 LOCATION:Amex Stadium\, Brighton
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-TOT-LIV@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270227
-DTEND;VALUE=DATE:20270228
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20270227T150000Z
+DTEND:20270227T170000Z
 SUMMARY:🤍💙 TOT vs LIV ❤️❤️ - PL (MW 27)
 LOCATION:Tottenham Hotspur Stadium\, London
-DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
- lso move to Sunday or Monday. This event updates automatically.
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-BOU-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -147,7 +191,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-TOT-NFO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -158,7 +202,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-EVE-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -169,7 +213,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-TOT-BRE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -180,7 +224,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-NEW-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
@@ -191,7 +235,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-TOT-HUL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -202,7 +246,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-ARS-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 TRANSP:TRANSPARENT
@@ -213,7 +257,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-TOT-CHE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
@@ -224,7 +268,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-COV-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
@@ -235,7 +279,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-TOT-MUN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -246,7 +290,7 @@ DESCRIPTION:Kick-off time to be confirmed (TV selections). The date may a
 END:VEVENT
 BEGIN:VEVENT
 UID:epl-2026-27-AVL-TOT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

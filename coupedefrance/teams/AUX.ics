@@ -12,26 +12,39 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-COS-AUX@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
 SUMMARY:🤍🤍 COS vs AUX 🤍💙 - CDF (R64)
 LOCATION:Cosne
+DESCRIPTION:FT: COS 0-0 (4-5 pens) AUX\n\nCARDS\n  41'  COS   Noa Hurtaul
+ t - Yellow\n  57'  AUX   Rayan Mandengue - Yellow\n\nSUBSTITUTIONS\n  59'
+   AUX   Mamoudou Cissokho on\, Lamfia Dioubaté off\n  59'  AUX   Marvin 
+ Senaya on\, Bryan Okoh off\n  71'  AUX   Fredrik Oppegard on\, Rayan Mand
+ engue off\n  71'  COS   Ali Youssouf on\, Raoul Brossard off\n  79'  AUX 
+   Youssef Khoudda on\, Aristide Zossou off\n  81'  COS   Kevin Balakesa o
+ n\, Noa Hurtault off\n90+2'  COS   William Amalensie on\, Antoine Desmerg
+ ee off\n\nSTATS              COS   AUX\nPossession %        24    76\nSho
+ ts                6    10\nOn target            2     2\nCorners         
+      4     5\nFouls               10    16\nSaves                2     2
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-RCL-AUX@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:❤️💛 RCL vs AUX 🤍💙 - CDF (R32)
+LOCATION:Stade Bollaert-Delelis\, Lens
+DESCRIPTION:HEAD TO HEAD (last 5 meetings)\n  22 Aug 2026  RCL 5-2 AUX  (
+ French Ligue 1)\n  17 Jan 2026  RCL 1-0 AUX  (French Ligue 1)\n  04 Oct 2
+ 025  AUX 1-2 RCL  (French Ligue 1)\n  27 Apr 2025  RCL 0-4 AUX  (French L
+ igue 1)\n  14 Dec 2024  AUX 2-2 RCL  (French Ligue 1)\n  RCL 3 wins · 1 
+ draw · AUX 1 win
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +53,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +63,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +73,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

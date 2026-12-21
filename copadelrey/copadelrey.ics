@@ -12,145 +12,484 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-ZAM-BET@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
 SUMMARY:🤍🤍 ZAM vs BET 💚🤍 - CDR (R32)
 LOCATION:Zamora CF
+DESCRIPTION:FT: ZAM 0-3 BET  (HT 0-1)\n\nGOALS\n  33'  BET   Álvaro Fida
+ lgo (assist: Marc Bartra)\n  69'  BET   Aitor Ruibal\n  86'  BET   Iker L
+ osada (assist: Cucho Hernández)\n\nCARDS\n  38'  ZAM   Unai Dufur - Yell
+ ow\n  49'  BET   Diego Llorente - Yellow\n  55'  BET   Facundo Bernal - Y
+ ellow\n\nSUBSTITUTIONS\n  59'  BET   Rodrigo Riquelme on\, José Morante 
+ off\n  60'  BET   Cucho Hernández on\, Troy Parrott off\n  60'  ZAM   Ja
+ vier Carbonell on\, Pau Mascaró off\n  60'  ZAM   Diego Moreno on\, Guil
+ lem Rodríguez off\n  70'  ZAM   Mauro Costa on\, Izan Yurrieta off\n  70
+ '  BET   Isco on\, Facundo Bernal off\n  70'  ZAM   Isaiah Navarro on\, C
+ arlos Ramos Blanco off\n  82'  ZAM   Eric Gómez on\, Eudald Vergés off\
+ n  83'  BET   Marc Roca on\, Aitor Ruibal off\n  83'  BET   Iker Losada o
+ n\, Álvaro Fidalgo off\n\nSTATS              ZAM   BET\nPossession %    
+     42    58\nShots               16    13\nOn target            3     5\
+ nCorners              8     5\nFouls               15    12\nSaves       
+          2     3
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-CEE-MAL@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261215T180000Z
 DTEND:20261215T200000Z
 SUMMARY:🤍🤍 CEE vs MAL 🩵🤍 - CDR (R32)
 LOCATION:CE Europa
+DESCRIPTION:FT: CEE 1-0 MAL  (HT 0-0)\n\nGOALS\n  81'  CEE   Khalid Noure
+ ddine (assist: Joan Mascaró Amer)\n\nCARDS\n  32'  MAL   Juani - Yellow\
+ n  44'  CEE   Joan Mascaró Amer - Yellow\n  68'  CEE   Marcel Sgró - Ye
+ llow\n  85'  MAL   Fernando Calero - Yellow\n90+1'  CEE   Arnau Campeny -
+  Yellow\n\nSUBSTITUTIONS\n  62'  MAL   Joaquín Muñoz on\, Haitam Abaida
+  off\n  62'  MAL   Juan Cruz on\, Juani off\n  70'  CEE   Albert Tolosa o
+ n\, Teto off\n  71'  CEE   Flavio André Ribeiro Guimaraes on\, Guillem C
+ ardelus off\n  73'  MAL   Rafa Rodríguez on\, Jens Cajuste off\n  83'  C
+ EE   Joel Cadenas Fernández on\, Youssef Zayzoun off\n  83'  CEE   Adri
+ án Expósito López on\, Joan Mascaró Amer off\n  83'  MAL   Chupete on
+ \, Eneko Jauregui off\n  83'  MAL   Adrián Niño on\, José Salinas off\
+ n  90'  CEE   Pablo García Villalba on\, Adrià López Padillo off\n\nST
+ ATS              CEE   MAL\nPossession %        47    53\nShots          
+      20    14\nOn target            5     3\nCorners              6     5
+ \nFouls               14    11\nSaves                2     4
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-ANT-VIL@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:🤍🤍 ANT vs VIL 💛💛 - CDR (R32)
 LOCATION:Antequera CF
+DESCRIPTION:FT: ANT 1-1 (4-2 pens) VIL  (HT 0-1)\n\nGOALS\n  20'  VIL   G
+ erard Moreno\n  61'  ANT   Adrià Gené (assist: Luismi Gutiérrez)\n\nCA
+ RDS\n  10'  ANT   Rafael Diz - Yellow\n  49'  VIL   Sergi Cardona - Yello
+ w\n  56'  ANT   Luismi Gutiérrez - Yellow\n  81'  ANT   Israel Domíngue
+ z - Yellow\n  81'  VIL   Pau Navarro - Yellow\n 115'  VIL   Santi Comesa
+ ña - Yellow\n\nSUBSTITUTIONS\n  64'  VIL   Carlos Romero on\, Sergi Card
+ ona off\n  65'  VIL   Alberto Moleiro on\, Nizar El Jmili off\n  65'  VIL
+    Nicolas Pépé on\, Ilias Akhomach off\n  66'  ANT   Raúl Alarcón on
+ \, David Cuenca Barreno off\n  72'  ANT   Israel Domínguez on\, Adrià G
+ ené off\n  72'  ANT   Moi Parra on\, Cristian Fernández off\n  78'  VIL
+    Georges Mikautadze on\, Ayoze Pérez off\n  98'  VIL   Santi Comesaña
+  on\, Carlos Macià off\n  98'  ANT   Carlos Mangada on\, Rafael Diz off\
+ n 105'  VIL   Logan Costa on\, Pau Navarro off\n 114'  ANT   Pablo Rodrí
+ guez on\, Luismi Gutiérrez off\n 114'  ANT   Samu Almagro on\, Destiny I
+ lahude off\n\nSTATS              ANT   VIL\nPossession %        38    62\
+ nShots               16    22\nOn target            5     6\nCorners     
+          6     5\nFouls               17    24\nSaves                5   
+   4
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-REA-BAR@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:🤍💙 REA vs BAR ❤️💙 - CDR (R32)
 LOCATION:Real Zaragoza
+DESCRIPTION:FT: REA 0-3 BAR  (HT 0-3)\n\nGOALS\n   7'  BAR   Gabriel Jesu
+ s (assist: João Cancelo)\n  12'  BAR   Karim Adeyemi (assist: João Canc
+ elo)\n  42'  BAR   Gabriel Jesus (assist: João Cancelo)\n\nCARDS\n  10' 
+  REA   Yussif Saidu - Yellow\n  43'  REA   Diego González - Yellow\n  48
+ '  REA   Jaime Tobajas - Yellow\n  63'  BAR   Alejandro Balde - Yellow\n 
+  66'  BAR   João Cancelo - Red\n  69'  REA   Iker Vadillo - Yellow\n\nSU
+ BSTITUTIONS\n  45'  BAR   Anthony Gordon on\, Karim Adeyemi off\n  45'  B
+ AR   Orian Goren on\, Dani Olmo off\n  45'  REA   Iker Vadillo on\, Pau S
+ ans off\n  45'  REA   Diego Monzón on\, Peter Ademo off\n  60'  REA   Ed
+ u Espiau on\, Hugo Pinilla off\n  60'  REA   Rubén Díez Adán on\, Jaim
+ e Tobajas off\n  74'  BAR   Gerard Martín on\, Gavi off\n  76'  REA   Ja
+ ume Jardi on\, Marcos Cuenca off\n  82'  BAR   Álex Campos on\, Brian Fa
+ riñas off\n  83'  BAR   Fermín López on\, Alejandro Balde off\n\nSTATS
+               REA   BAR\nPossession %        34    66\nShots             
+   14     9\nOn target            3     6\nCorners              7     5\nF
+ ouls               12    14\nSaves                3     3
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-CAR-SEV@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:🖤🤍 CAR vs SEV 🤍🤍 - CDR (R32)
 LOCATION:FC Cartagena
+DESCRIPTION:FT: CAR 1-1 (0-2 pens) SEV  (HT 0-1)\n\nGOALS\n  42'  SEV   M
+ anu Bueno (assist: Peque)\n  85'  CAR   Ibán (assist: Marcos Moreno)\n\n
+ CARDS\n  23'  SEV   Nico Guillén - Yellow\n  40'  CAR   Luca Löhr - Yel
+ low\n  59'  CAR   Imanol Baz - Yellow\n  79'  SEV   Arouna Sangante - Yel
+ low\n 103'  CAR   Jean Jules Sepp Mvondo - Yellow\n 115'  CAR   Álex Gut
+ iérrez - Yellow\n 119'  SEV   Manu Bueno - Yellow\n 120'  CAR   Daniel P
+ erejón - Yellow\n\nSUBSTITUTIONS\n  45'  SEV   Felix Correia on\, Peque 
+ off\n  60'  CAR   Marcos Moreno on\, Javier Ajenjo Hyjek off\n  60'  CAR 
+   Ibán on\, Marcelo dos Santos off\n  63'  SEV   Giorgi Kochorashvili on
+ \, Nico Guillén off\n  64'  SEV   Lucas Stassin on\, Jon Guridi off\n  6
+ 8'  CAR   Pablo de Blasis on\, Clavería off\n  69'  CAR   Álex Gutiérr
+ ez on\, Rubén Richarte Lacida off\n  72'  SEV   Youssouf Fofana on\, Rob
+ bie Ure off\n90+4'  SEV   Juan Iglesias on\, Adrián Pérez off\n  96'  S
+ EV   Andrés Castrín on\, Arouna Sangante off\n 103'  CAR   Toni Villa o
+ n\, Raúl Dacosta off\n\nSTATS              CAR   SEV\nPossession %      
+   41    59\nShots               17    31\nOn target            5    12\nC
+ orners              4     7\nFouls               23    18\nSaves         
+        9     4
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-GIR-ALA@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:❤️🤍 GIR vs ALA 💙💙 - CDR (R32)
 LOCATION:Girona FC
+DESCRIPTION:FT: GIR 0-3 ALA  (HT 0-2)\n\nGOALS\n   6'  ALA   Miguel Rodr
+ íguez\n45+2'  ALA   Carles Aleñá (assist: Miguel Rodríguez)\n  54'  A
+ LA   Carles Aleñá\n\nCARDS\n  45'  GIR   Ivan Ruiz Morante - Yellow\n  
+ 49'  ALA   Abde Rebbach - Yellow\n  75'  GIR   Unai Hernandez - Yellow\n 
+  76'  ALA   Carlos Protesoni - Yellow\n\nSUBSTITUTIONS\n  31'  ALA   Áng
+ el Pérez on\, Hugo Novoa off\n  58'  GIR   Bryan Gil on\, Carles Pérez 
+ off\n  58'  GIR   Unai Hernandez on\, Portu off\n  65'  ALA   Aitor Maña
+ s on\, Toni Martínez off\n  65'  ALA   Youssef Lekhedim on\, Abde Rebbac
+ h off\n  70'  GIR   Javier Sarasa on\, Lancinet Kourouma off\n  70'  GIR 
+   Izan González on\, Abel Ruiz off\n  72'  ALA   Denis Suárez on\, Migu
+ el Rodríguez off\n  72'  ALA   Selu Diallo on\, Pablo Ibáñez off\n  76
+ '  GIR   Mateu Morey on\, Javier Boñar off\n\nSTATS              GIR   A
+ LA\nPossession %        49    51\nShots                5    13\nOn target
+             3     5\nCorners              3     0\nFouls               14
+     24\nSaves                2     3\n\nAttendance: 5\,803
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-CDC-ALB@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:🖤🤍 CDC vs ALB 🤍🤍 - CDR (R32)
 LOCATION:CD Castellón
+DESCRIPTION:FT: CDC 3-1 ALB  (HT 1-1)\n\nGOALS\n   5'  CDC   Varo (assist
+ : Hamza Bellari)\n  32'  ALB   Ilias Kostis (own goal)\n  49'  CDC   Varo
+ \n  57'  CDC   Ilias Kostis\n\nCARDS\n  21'  CDC   Martín Conde - Red\n 
+  45'  ALB   Fabio Garcia-Moreno - Yellow\n  48'  ALB   Agus Medina - Yell
+ ow\n  68'  ALB   Munir El Haddadi - Yellow\n  82'  ALB   Pepe Sanchez - Y
+ ellow\n  84'  CDC   Amir Saipi - Yellow\n\nSUBSTITUTIONS\n  35'  CDC   Lu
+ cas Alcázar on\, Francisco Castillo off\n  53'  ALB   Munir El Haddadi o
+ n\, Fabio Garcia-Moreno off\n  60'  ALB   Álex Rubio on\, Mario Soberón
+  off\n  60'  ALB   Ortu on\, Agus Medina off\n  66'  CDC   Iñigo Córdob
+ a on\, Antonio Gala off\n  66'  CDC   Pablo Santiago on\, Hamza Bellari o
+ ff\n  73'  ALB   Higinio Marín on\, Roberto González off\n  73'  ALB   
+ Joaquín Domingo on\, José Corpas off\n  79'  CDC   Diego Hernández Bar
+ riuso on\, Raúl Sánchez off\n  79'  CDC   Jaime Pérez on\, Varo off\n\
+ nSTATS              CDC   ALB\nPossession %        45    55\nShots       
+         10    14\nOn target            6     2\nCorners              6   
+   8\nFouls               15    22\nSaves                2     3\n\nAttend
+ ance: 7\,423
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-REU-RSO@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:🤍🤍 REU vs RSO 💙🤍 - CDR (R32)
 LOCATION:Reus FC Reddis
+DESCRIPTION:FT: REU 1-2 RSO  (HT 1-0)\n\nGOALS\n  31'  REU   Pol Fernánd
+ ez (assist: Sergi Casals)\n  50'  RSO   Orri Óskarsson (assist: Pablo Ma
+ rín)\n  65'  RSO   Jon Aramburu\n\nCARDS\n  30'  RSO   Jon Pacheco - Yel
+ low\n  64'  REU   Alya Camara - Yellow\n  82'  RSO   Mamadou Sarr - Yello
+ w\n\nSUBSTITUTIONS\n  72'  RSO   Mamadou Sarr on\, Jon Pacheco off\n  72'
+   RSO   Takefusa Kubo on\, Daniel Díaz off\n  73'  REU   Óscar Jiménez
+  Rodríguez on\, Alya Camara off\n  73'  REU   Vincent Koziello on\, Marc
+  Canteras León off\n  81'  RSO   Job Ochieng on\, Pablo Marín off\n  81
+ '  RSO   Mikel Oyarzabal on\, Beñat Turrientes off\n  87'  REU   Fidel R
+ ey Sanchís on\, Ricardo Vaz off\n  87'  REU   Aitor Serrano on\, Pol Fer
+ nández off\n90+4'  REU   Nacho Nuñez Codoñer on\, Alberto Benito off\n
+ \nSTATS              REU   RSO\nPossession %        44    56\nShots      
+           7    21\nOn target            2     6\nCorners              3  
+    5\nFouls               13    13\nSaves                4     0
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-CDM-DEP@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:❤️🖤 CDM vs DEP 💙🤍 - CDR (R32)
 LOCATION:CD Mirandés
+DESCRIPTION:FT: CDM 1-2 DEP  (HT 0-0)\n\nGOALS\n  67'  CDM   Raúl Martí
+ nez Moreno\n  73'  DEP   Adama Traoré (assist: Adrià Altimira)\n90+1'  
+ DEP   Bil Nsongo (assist: Luismi Cruz)\n\nCARDS\n  33'  DEP   Arnau Comas
+  - Yellow\n  35'  DEP   Ximo Navarro - Yellow\n  51'  CDM   Jorge Gonzál
+ ez - Yellow\n  52'  DEP   Luismi Cruz - Yellow\n  87'  CDM   Iker Unzueta
+  - Yellow\n\nSUBSTITUTIONS\n  45'  CDM   Miguel Auría Olazábal on\, Ari
+ tz Arambarri off\n  54'  DEP   Bil Nsongo on\, Zakaria Eddahchouri off\n 
+  54'  DEP   Adrià Altimira on\, Ximo Navarro off\n  58'  CDM   Iker Unzu
+ eta on\, Jorge González off\n  58'  CDM   Nico Espinosa on\, Ricardo de 
+ Moraes off\n  66'  DEP   Jonathan Asp Jensen on\, Yeremay Hernández off\
+ n  71'  CDM   Marcos Gracia on\, David De La Iglesia Rey off\n  81'  CDM 
+   Hodei Arrillaga on\, Carlos Navarro off\n  82'  DEP   Mario Soriano Car
+ reno on\, Riki Rodríguez off\n  82'  DEP   Giacomo Quagliata on\, Angeli
+ ño off\n\nSTATS              CDM   DEP\nPossession %        49    51\nSh
+ ots               11    19\nOn target            6     8\nCorners        
+       6     6\nFouls                9    15\nSaves                6     5
+ \n\nAttendance: 1\,121
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-ARO-ATM@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:🤍🤍 ARO vs ATM ❤️🤍 - CDR (R32)
 LOCATION:Arosa SC
+DESCRIPTION:FT: ARO 0-5 ATM  (HT 0-1)\n\nGOALS\n  11'  ATM   Cristian Rom
+ ero (assist: Lee Kang-In)\n  56'  ATM   Arnau Ortiz (assist: Lee Kang-In)
+ \n  60'  ATM   Arnau Ortiz (assist: Jonathan David)\n  74'  ATM   Arnau O
+ rtiz (assist: Rodrigo Mendoza)\n  80'  ATM   Arnau Ortiz (assist: Johnny 
+ Cardoso)\n\nSUBSTITUTIONS\n  45'  ATM   Dávid Hancko on\, Cristian Romer
+ o off\n  45'  ATM   Jorge Castillo on\, Giuliano Simeone off\n  53'  ATM 
+   Koke on\, Morten Hjulmand off\n  58'  ARO   Jorge Maceira González on\
+ , Alejandro Rey Cantero off\n  58'  ARO   Antón Concheiro on\, Mateo Are
+ llano off\n  64'  ARO   José Rivera on\, Marcos Remeseiro off\n  64'  AR
+ O   Martín Diz on\, Inaki Martínez off\n  66'  ATM   Johnny Cardoso on\
+ , Jonathan David off\n  77'  ATM   Obed Vargas on\, Lee Kang-In off\n  81
+ '  ARO   Adrian Lombao Chao on\, Hugo García Fernández off\n\nSTATS    
+           ARO   ATM\nPossession %        36    64\nShots                7
+     20\nOn target            1    10\nCorners              3     4\nFouls
+                11    13\nSaves                5     1
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-RA1-OSA@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:🤍🤍 RA1 vs OSA ❤️💙 - CDR (R32)
 LOCATION:CF Rayo Majadahonda
+DESCRIPTION:FT: RA1 2-1 OSA  (HT 0-0)\n\nGOALS\n  52'  RA1   Jorge Herran
+ do (own goal)\n  58'  RA1   Rubén Quintanilla\n  67'  OSA   Raúl Garcí
+ a (assist: Enrique Barja)\n\nCARDS\n  35'  RA1   Antonio Amaro Mendo - Ye
+ llow\n  44'  RA1   Daniel Gallardo - Yellow\n  57'  OSA   Asier Osambela 
+ - Yellow\n  88'  OSA   Enrique Barja - Yellow\n  90'  RA1   Gonzalo Calç
+ ada - Yellow\n90+1'  RA1   David Del Pozo - Yellow\n\nSUBSTITUTIONS\n  63
+ '  OSA   Raúl Moro on\, Jonathan Dubasin off\n  63'  OSA   Aimar Oroz on
+ \, Asier Osambela off\n  63'  OSA   Ante Budimir on\, Iker Muñoz off\n  
+ 63'  OSA   Jon Moncayola on\, Rubén García off\n  68'  RA1   Yuya Yoshi
+ mura on\, Jeremy Jorge off\n  68'  RA1   Tarsi on\, Antonio Amaro Mendo o
+ ff\n  68'  RA1   Gonzalo Calçada on\, José Cambra off\n  72'  RA1   Dan
+ iel Ramos on\, Daniel Gallardo off\n  78'  RA1   David Del Pozo on\, Mani
+ n Gonzaga off\n  82'  OSA   Valentin Rosier on\, Iñigo Arguibide off\n\n
+ STATS              RA1   OSA\nPossession %        33    67\nShots        
+         6    21\nOn target            2     4\nCorners              3    
+  6\nFouls               12     9\nSaves                3     1
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-UES-VAL@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T200000Z
 DTEND:20261216T220000Z
 SUMMARY:🤍🤍 UES vs VAL 🤍🖤 - CDR (R32)
 LOCATION:UE Sant Andreu
+DESCRIPTION:FT: UES 1-2 VAL  (HT 1-0)\n\nGOALS\n  31'  UES   Alexis Garc
+ ía (assist: Iñaki Álvarez)\n  58'  VAL   Hugo Duro\n90+1'  VAL   Hugo 
+ Duro (pen)\n\nSUBSTITUTIONS\n  45'  VAL   David Otorbi on\, Ryunosuke Sat
+ o off\n  60'  VAL   Umar Sadiq on\, Dani Raba off\n  60'  VAL   Filip Ugr
+ inic on\, Pepelu off\n  60'  VAL   Jesús Vázquez on\, Pablo Maffeo off\
+ n  66'  UES   Álex Bermejo on\, Carles Garrido off\n  66'  UES   Andreu 
+ on\, Javi Gómez off\n  73'  UES   Pablo Agudín on\, Sergi Serrano off\n
+   73'  UES   Oscar Carrasco on\, Pau Darbra off\n  86'  VAL   Luis Rioja 
+ on\, Harvey Elliott off\n90+2'  UES   Sergi Armero on\, Marc Delgado off\
+ n\nSTATS              UES   VAL\nPossession %        40    60\nShots     
+           19    16\nOn target            6     6\nCorners              5 
+     7\nFouls               10    15\nSaves                4     5
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-CAD-RE1@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261217T180000Z
 DTEND:20261217T200000Z
 SUMMARY:💛💙 CAD vs RE1 ❤️🤍 - CDR (R32)
 LOCATION:Cádiz CF
+DESCRIPTION:FT: CAD 2-4 (aet) RE1  (HT 1-0)\n\nGOALS\n  10'  CAD   Garcí
+ a Pascual (assist: Efe Ugiagbe)\n  84'  RE1   Aimar Duñabeitia (assist: 
+ César Gelabert)\n  91'  CAD   Antonio Cordero (assist: Ibon Sánchez)\n 
+  97'  RE1   César Gelabert (assist: Antonio Casas)\n 103'  RE1   Antonio
+  Casas (assist: Diego Sanchez)\n105+1'  RE1   Manuel Rivera Domínguez (o
+ wn goal)\n\nCARDS\n   5'  RE1   Jorge - Yellow\n  41'  CAD   Damián Rodr
+ íguez - Yellow\n  44'  RE1   Aimar Duñabeitia - Yellow\n  53'  CAD   Ga
+ rcía Pascual - Yellow\n  54'  RE1   Pablo Vázquez - Yellow\n  80'  RE1 
+   Diego Sanchez - Yellow\n  82'  RE1   Iker Martínez - Yellow\n  83'  CA
+ D   Borja Vázquez - Red\n105+4'  RE1   Nikita Iosifov - Yellow\n\nSUBSTI
+ TUTIONS\n  45'  RE1   Pablo Vázquez on\, Pablo García off\n  45'  RE1  
+  Nikita Iosifov on\, Jorge off\n  53'  CAD   Marc-Oliver Doué on\, Efe U
+ giagbe off\n  58'  RE1   Juan Otero on\, Enol Prendes off\n  58'  RE1   C
+ ésar Gelabert on\, Bruno Rubio off\n  64'  CAD   Antonio Cordero on\, Go
+ nzalo Petit off\n  64'  CAD   Borja Vázquez on\, Damián Rodríguez off\
+ n  74'  RE1   Antonio Casas on\, Andrés Ferrari off\n  76'  CAD   Vladys
+ lav Kopotun on\, García Pascual off\n  76'  CAD   Dilan Zárate on\, Jan
+ dro Orellana off\n  90'  CAD   Juan Díaz on\, Manuel Fernández off\n  9
+ 0'  RE1   Guillermo Rosas on\, Iker Martínez off\n\nSTATS              C
+ AD   RE1\nPossession %        37    63\nShots               15    26\nOn 
+ target            5    10\nCorners              8     7\nFouls           
+     19    20\nSaves                7     3
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-AND-CDT@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261217T180000Z
 DTEND:20261217T200000Z
 SUMMARY:💙💛 AND vs CDT 💙🤍 - CDR (R32)
 LOCATION:FC Andorra
+DESCRIPTION:FT: AND 1-1 (1-3 pens) CDT  (HT 1-0)\n\nGOALS\n  10'  AND   J
+ ulian Rijkhoff (assist: Jordi Cano)\n  51'  CDT   Christian Gomis (assist
+ : Roko Jureskin)\n\nCARDS\n  22'  CDT   Jorge Moreno - Yellow\n  42'  AND
+    Sergio Molina - Yellow\n  56'  CDT   David Rodríguez Ramos - Yellow\n
+   65'  AND   Randy Schneider - Yellow\n  72'  CDT   Fabricio - Yellow\n  
+ 80'  AND   Stefan Golubović - Yellow\n  88'  CDT   Enric Gallego - Yello
+ w\n90+2'  AND   Lautaro Spatz - Yellow\n 111'  CDT   Christian Gomis - Ye
+ llow\n\nSUBSTITUTIONS\n  45'  CDT   Enric Gallego on\, Jorge Moreno off\n
+   45'  CDT   Juanjo on\, Noel López off\n  45'  CDT   Christian Gomis on
+ \, Martin Pecar off\n  63'  CDT   Iván Chapela on\, Jesús Álvarez off\
+ n  69'  AND   Stefan Golubović on\, Jordi Cano off\n  69'  AND   Enes Sa
+ li on\, Julian Rijkhoff off\n  78'  AND   Marc Domenech on\, Randy Schnei
+ der off\n  79'  AND   Diego Diaz on\, Álex Calvo off\n  83'  AND   Thoma
+ s Carrique on\, Andoni López off\n  86'  CDT   Baba Diocou on\, Sergio F
+ ernández off\n 100'  AND   Tiago Olmedo Vila on\, Sergio Molina off\n 10
+ 9'  CDT   Mauro Pittón on\, Fabricio off\n\nSTATS              AND   CDT
+ \nPossession %        63    37\nShots               26     9\nOn target  
+           8     2\nCorners             10     4\nFouls               16  
+   18\nSaves                1     6
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-GRA-ATH@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261217T200000Z
 DTEND:20261217T220000Z
 SUMMARY:❤️🤍 GRA vs ATH ❤️🖤 - CDR (R32)
 LOCATION:Granada CF
+DESCRIPTION:FT: GRA 0-6 ATH  (HT 0-3)\n\nGOALS\n   8'  ATH   Beñat Geren
+ abarrena (assist: Dani Vivian)\n  28'  ATH   Robert Navarro\n  33'  ATH  
+  Nico Williams (assist: Iñaki Williams)\n  50'  ATH   Jesús Areso (assi
+ st: Mikel Jauregizar)\n  57'  ATH   Robert Navarro (assist: Nico Williams
+ )\n  86'  ATH   Maroan Sannadi (assist: Oihan Sancet)\n\nSUBSTITUTIONS\n 
+  45'  GRA   Owen Emeka on\, Mario Jiménez Gambin off\n  45'  ATH   Jesú
+ s Areso on\, Yuri Berchiche off\n  45'  GRA   Manuel Maza Barranco on\, D
+ ylan Rodríguez Vellisca off\n  63'  ATH   Maroan Sannadi on\, Nico Willi
+ ams off\n  63'  ATH   Christian Imga on\, Iñaki Williams off\n  63'  ATH
+    Aymeric Laporte on\, Dani Vivian off\n  65'  GRA   Sergio López on\, 
+ Diego Hormigo off\n  65'  GRA   Jorge Pascual Medina on\, Kader Bamba off
+ \n  79'  ATH   Oihan Sancet on\, Beñat Gerenabarrena off\n  80'  GRA   P
+ edro Alemañ on\, Chinaza Marvellous Onouha Okonyia off\n\nSTATS         
+      GRA   ATH\nPossession %        41    59\nShots                4    2
+ 6\nOn target            2    15\nCorners              5     8\nFouls     
+           13    15\nSaves                9     2
 END:VEVENT
 BEGIN:VEVENT
 UID:copadelrey-2026-27-RE2-RMA@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261217T200000Z
 DTEND:20261217T220000Z
 SUMMARY:🤍🤍 RE2 vs RMA 🤍💛 - CDR (R32)
 LOCATION:Real Ávila CF
+DESCRIPTION:FT: RE2 1-3 RMA  (HT 0-1)\n\nGOALS\n   5'  RMA   Denzel Dumfr
+ ies (assist: Brahim Díaz)\n  63'  RMA   Carlos Espí (assist: Endrick)\n
+   74'  RMA   Vinícius Júnior (assist: Álvaro Carreras)\n90+1'  RE2   A
+ ndriy Lunin (own goal)\n\nCARDS\n  30'  RE2   Óscar De Frutos - Yellow\n
+   57'  RE2   Boubacar Bonfing Diallo - Yellow\n\nSUBSTITUTIONS\n  45'  RM
+ A   Antonio Rüdiger on\, Aurélien Tchouaméni off\n  55'  RE2   Guiller
+ mo Castrillejo Manso on\, Antonio Molina off\n  64'  RMA   Bernardo Silva
+  on\, Thiago Pitarch off\n  69'  RE2   Luis Forcen on\, Mamadou Sarr off\
+ n  69'  RE2   Darius Fustos on\, Mouhamed Ndiaye Sarr off\n  77'  RMA   
+ Ángel Carvajal on\, Vinícius Júnior off\n  77'  RMA   Ferland Mendy on
+ \, Álvaro Carreras off\n  78'  RE2   Bless Aniekan on\, Diego González 
+ off\n  79'  RE2   Carlos Luengo on\, Óscar De Frutos off\n  86'  RMA   O
+ scar Naasei Oppong on\, Denzel Dumfries off\n\nSTATS              RE2   R
+ MA\nPossession %        31    69\nShots               15    26\nOn target
+             6     9\nCorners              4    11\nFouls               11
+      6\nSaves                6     6
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+UID:copadelrey-2026-27-CEE-RMA@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:🤍🤍 CEE vs RMA 🤍💛 - CDR (R16)
+LOCATION:CE Europa
+DESCRIPTION:HEAD TO HEAD (last 0 meetings)\n  CEE 0 wins · 0 draws · RM
+ A 0 wins\n  Only 0 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-RE1-BAR@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:❤️🤍 RE1 vs BAR ❤️💙 - CDR (R16)
+LOCATION:Real Sporting de Gijón
+DESCRIPTION:Kick-off time to be confirmed by the RFEF. This event updates
+  automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-2026-27-RA1-ATM@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:🤍🤍 RA1 vs ATM ❤️🤍 - CDR (R16)
+LOCATION:CF Rayo Majadahonda
+DESCRIPTION:Kick-off time to be confirmed by the RFEF. This event updates
+  automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-2026-27-ANT-RSO@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:🤍🤍 ANT vs RSO 💙🤍 - CDR (R16)
+LOCATION:Antequera CF
+DESCRIPTION:Kick-off time to be confirmed by the RFEF. This event updates
+  automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-2026-27-CDT-SEV@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:💙🤍 CDT vs SEV 🤍🤍 - CDR (R16)
+LOCATION:CD Tenerife
+DESCRIPTION:Kick-off time to be confirmed by the RFEF. This event updates
+  automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-2026-27-CDC-BET@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:🖤🤍 CDC vs BET 💚🤍 - CDR (R16)
+LOCATION:CD Castellón
+DESCRIPTION:Kick-off time to be confirmed by the RFEF. This event updates
+  automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-2026-27-VAL-ALA@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:🤍🖤 VAL vs ALA 💙💙 - CDR (R16)
+LOCATION:Valencia
+DESCRIPTION:Kick-off time to be confirmed by the RFEF. This event updates
+  automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-2026-27-ATH-DEP@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:❤️🖤 ATH vs DEP 💙🤍 - CDR (R16)
+LOCATION:Bilbao
+DESCRIPTION:Kick-off time to be confirmed by the RFEF. This event updates
+  automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

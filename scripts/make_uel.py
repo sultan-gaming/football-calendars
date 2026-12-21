@@ -229,6 +229,27 @@ DETAILS = {}   # (date, home, away) -> dict(ht, goals, cards, subs, stats, potm,
 # Head to head (next match only). frozenset({A, B}) -> [(date, home, hg, ag, away, comp), ...]
 H2H = {}   # filled by the daily update for each club's next match
 
+
+# ---- update 2026-12-21 (results, tables, head to head)
+H2H[frozenset({'AND', 'SUN'})] = []
+H2H[frozenset({'ARA', 'CEJ'})] = [('11 Aug 2026', 'CEJ', 2, 0, 'ARA', 'UEFA Champions League Qualifying'), ('04 Aug 2026', 'ARA', 2, 1, 'CEJ', 'UEFA Champions League Qualifying'), ('24 Sep 2020', 'ARA', 1, 0, 'CEJ', 'UEFA Europa League Qualifying')]
+H2H[frozenset({'AZ', 'DIN'})] = []
+H2H[frozenset({'B04', 'RBS'})] = [('26 Nov 2024', 'B04', 5, 0, 'RBS', 'UEFA Champions League')]
+H2H[frozenset({'BJK', 'USG'})] = []
+H2H[frozenset({'CEL', 'OM'})] = []
+H2H[frozenset({'CRY', 'SPA'})] = []
+H2H[frozenset({'FTC', 'JUV'})] = [('24 Nov 2020', 'JUV', 2, 1, 'FTC', 'UEFA Champions League'), ('04 Nov 2020', 'FTC', 1, 4, 'JUV', 'UEFA Champions League')]
+H2H[frozenset({'HBS', 'CEV'})] = []
+H2H[frozenset({'JAG', 'OL'})] = []
+H2H[frozenset({'LEV', 'MIL'})] = []
+H2H[frozenset({'LPO', 'TRR'})] = []
+H2H[frozenset({'LSK', 'BOU'})] = []
+H2H[frozenset({'NEC', 'BEN'})] = []
+H2H[frozenset({'OLY', 'TSG'})] = []
+H2H[frozenset({'REN', 'OMO'})] = []
+H2H[frozenset({'RSO', 'PLZ'})] = [('07 Nov 2024', 'PLZ', 2, 1, 'RSO', 'UEFA Europa League')]
+H2H[frozenset({'STU', 'OFI'})] = []
+
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 
 

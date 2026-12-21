@@ -12,27 +12,58 @@ X-WR-CALDESC:Bundesliga fixtures with standings\, updated after each matc
  aming.github.io/football-calendars/bundesliga/
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCA-SCP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20261219T143000Z
 DTEND:20261219T163000Z
 SUMMARY:❤️💚 FCA vs SCP 💙🖤 - BL (MD 14)
 LOCATION:WWK Arena\, Augsburg
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  9  FCA    13  5  3  5   +6   18\n 14  SCP    13  3  4  6   -4 
-   13\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 13 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: FCA 3-2 SCP  (HT 0-1)\n\nGOALS\n  20'  SCP   Steffen Tigg
+ es\n  62'  FCA   Michael Gregoritsch (assist: Alexis Claude-Maurice)\n  7
+ 1'  FCA   Jano Ter Horst (own goal)\n  75'  FCA   Alexis Claude-Maurice\n
+   82'  SCP   Marvin Pieringer (assist: Rayan Philippe)\n\nCARDS\n  51'  S
+ CP   Stefano Marino - Yellow\n  52'  FCA   Han-Noah Massengo - Yellow\n  
+ 85'  FCA   Hennes Behrens - Yellow\n  85'  SCP   Stefano Marino - Red\n\n
+ SUBSTITUTIONS\n  40'  SCP   Marvin Pieringer on\, Steffen Tigges off\n  6
+ 1'  FCA   Robin Fellhauer on\, Han-Noah Massengo off\n  62'  SCP   Oliver
+  Batista Meier on\, Deniz Zeitler off\n  62'  SCP   Gabriel Vidovic on\, 
+ Stefano Marino off\n  78'  FCA   Mert Kömür on\, Alexis Claude-Maurice 
+ off\n  78'  FCA   Seol Young-Woo on\, Marius Wolf off\n  78'  SCP   Rayan
+  Philippe on\, Tom Baack off\n  78'  SCP   Laurin Ulrich on\, Jonah Stick
+ er off\n  86'  FCA   Jeffrey Gouweleeuw on\, Yannik Keitel off\n  86'  FC
+ A   Rodrigo Ribeiro on\, Michael Gregoritsch off\n\nSTATS              FC
+ A   SCP\nPossession %        48    52\nShots               17     9\nOn t
+ arget            6     7\nCorners              6     0\nFouls            
+     4    13\nSaves                5     6\n\nFULL TABLE\nPos  Team    P  
+ W  D  L   GD  Pts\n---------------------------------\n  1  BVB    13  9  
+ 3  1  +12   30\n  2  FCB    14  8  5  1  +21   29\n  3  B04    13  9  1  
+ 3  +13   28\n  4  SCF    13  8  3  2  +14   27\n  5  RBL    13  7  1  5  
+ +13   22\n  6  FCA    14  6  3  5   +7   21\n  7  SVE    14  6  2  6   -1
+    20\n  8  SGE    13  5  5  3   -3   20\n  9  SVW    14  5  4  5   +0   
+ 19\n 10  KOE    14  4  5  5   +2   17\n 11  VFB    13  5  2  6   -2   17\
+ n 12  M05    14  5  2  7   -3   17\n 13  HSV    14  5  2  7  -15   17\n 1
+ 4  TSG    13  5  1  7   -4   16\n 15  SCP    14  3  4  7   -5   13\n 16  
+ S04    13  2  4  7  -12   10\n 17  FCU    13  1  4  8  -21    7\n 18  BMG
+     13  1  3  9  -16    6\n\nFull Bundesliga table after FCA 3-2 SCP.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-VFB-FCA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270109T143000Z
 DTEND:20270109T163000Z
 SUMMARY:🤍❤️ VFB vs FCA ❤️💚 - BL (MD 15)
 LOCATION:MHPArena\, Stuttgart
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  6  FCA    14  6  3  5   +7   21\n 13  VFB    14  5  2  7   -3 
+   17\n\nStandings as of 20 Dec 2026\, after S04 2-1 BMG.\n\nHEAD TO HEAD 
+ (last 5 meetings)\n  22 Mar 2026  FCA 2-5 VFB  (German Bundesliga)\n  09 
+ Nov 2025  VFB 3-2 FCA  (German Bundesliga)\n  11 May 2025  VFB 4-0 FCA  (
+ German Bundesliga)\n  04 Feb 2025  VFB 1-0 FCA  (German Cup)\n  12 Jan 20
+ 25  FCA 0-1 VFB  (German Bundesliga)\n  VFB 5 wins · 0 draws · FCA 0 wi
+ ns
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCA-BMG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270112T193000Z
 DTEND:20270112T213000Z
 SUMMARY:❤️💚 FCA vs BMG 🤍💚 - BL (MD 16)
@@ -40,7 +71,7 @@ LOCATION:WWK Arena\, Augsburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-HSV-FCA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270116T143000Z
 DTEND:20270116T163000Z
 SUMMARY:🤍💙 HSV vs FCA ❤️💚 - BL (MD 17)
@@ -48,7 +79,7 @@ LOCATION:Volksparkstadion\, Hamburg
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-S04-FCA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270123T143000Z
 DTEND:20270123T163000Z
 SUMMARY:💙💙 S04 vs FCA ❤️💚 - BL (MD 18)
@@ -56,55 +87,39 @@ LOCATION:Veltins-Arena\, Gelsenkirchen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCA-SGE@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270129T193000Z
+DTEND:20270129T213000Z
 SUMMARY:❤️💚 FCA vs SGE 🖤🤍 - BL (MD 19)
 LOCATION:WWK Arena\, Augsburg
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-FCA@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270206T143000Z
+DTEND:20270206T163000Z
 SUMMARY:❤️🖤 B04 vs FCA ❤️💚 - BL (MD 20)
 LOCATION:BayArena\, Leverkusen
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCA-SVW@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270214T143000Z
+DTEND:20270214T163000Z
 SUMMARY:❤️💚 FCA vs SVW 💚🤍 - BL (MD 21)
 LOCATION:WWK Arena\, Augsburg
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCB-FCA@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270220T143000Z
+DTEND:20270220T163000Z
 SUMMARY:❤️🤍 FCB vs FCA ❤️💚 - BL (MD 22)
 LOCATION:Allianz Arena\, Munich
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCA-SVE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
@@ -116,7 +131,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCU-FCA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 TRANSP:TRANSPARENT
@@ -128,7 +143,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCF-FCA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 TRANSP:TRANSPARENT
@@ -140,7 +155,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCA-RBL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -152,7 +167,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-M05-FCA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -164,7 +179,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCA-TSG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 TRANSP:TRANSPARENT
@@ -176,7 +191,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-KOE-FCA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -188,7 +203,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCA-BVB@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
@@ -200,7 +215,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCP-FCA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -212,7 +227,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCA-VFB@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
@@ -224,7 +239,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-BMG-FCA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
@@ -236,7 +251,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCA-HSV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 TRANSP:TRANSPARENT

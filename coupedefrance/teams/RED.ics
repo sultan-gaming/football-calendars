@@ -12,26 +12,32 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-CLE-RED@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261218T194500Z
+DTEND:20261218T214500Z
 SUMMARY:❤️💙 CLE vs RED 💚🤍 - CDF (R64)
 LOCATION:Clermont Foot
+DESCRIPTION:FT: CLE 6-1 RED  (HT 2-0)\n\nGOALS\n   2'  CLE   Rominigue Ko
+ uamé\n45+1'  CLE   Abdellah Baallal\n  48'  CLE   Ibrahim Coulibaly\n  5
+ 5'  CLE   Abdellah Baallal\n  70'  RED   Kévin Cabral\n  89'  CLE   Enzo
+  Cantero\n90+3'  CLE   Loïc Kouame\n\nCARDS\n   6'  CLE   Florian Bianch
+ ini - Yellow\n  26'  CLE   Ivan M'Bahia - Yellow\n  39'  CLE   Abdellah B
+ aallal - Yellow\n  39'  RED   Islamdine Halifa - Yellow\n  72'  CLE   Jea
+ n Grillot - Yellow\n  85'  RED   Damien Durand - Yellow\n\nSUBSTITUTIONS\
+ n  45'  CLE   Marouane Admar on\, Rominigue Kouamé off\n  62'  RED   Bra
+ dley Danger on\, Samuel Renel off\n  62'  RED   Idrissa Sabaly on\, Matth
+ ieu Huard off\n  62'  RED   Côme Bianay on\, Ilija Despotovic off\n  75'
+   RED   Cheick Konate on\, Islamdine Halifa off\n  81'  CLE   Enzo Canter
+ o on\, Florian Bianchini off\n  81'  RED   Guilaume Trani on\, Kémo Ciss
+ é off\n  87'  CLE   Loïc Kouame on\, Jean Nyindong Tsamouna off\n  88' 
+  CLE   Junior Sambia on\, Abdellah Baallal off\n\nSTATS              CLE 
+   RED\nPossession %        40    60\nShots               17    13\nOn tar
+ get            9     4\nCorners              6     3\nFouls              
+  10    11\nSaves                3     3
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +46,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +56,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +66,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

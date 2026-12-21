@@ -12,25 +12,31 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-GRA-ATH@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261217T200000Z
 DTEND:20261217T220000Z
 SUMMARY:❤️🤍 GRA vs ATH ❤️🖤 - CDR (R32)
 LOCATION:Granada CF
+DESCRIPTION:FT: GRA 0-6 ATH  (HT 0-3)\n\nGOALS\n   8'  ATH   Beñat Geren
+ abarrena (assist: Dani Vivian)\n  28'  ATH   Robert Navarro\n  33'  ATH  
+  Nico Williams (assist: Iñaki Williams)\n  50'  ATH   Jesús Areso (assi
+ st: Mikel Jauregizar)\n  57'  ATH   Robert Navarro (assist: Nico Williams
+ )\n  86'  ATH   Maroan Sannadi (assist: Oihan Sancet)\n\nSUBSTITUTIONS\n 
+  45'  GRA   Owen Emeka on\, Mario Jiménez Gambin off\n  45'  ATH   Jesú
+ s Areso on\, Yuri Berchiche off\n  45'  GRA   Manuel Maza Barranco on\, D
+ ylan Rodríguez Vellisca off\n  63'  ATH   Maroan Sannadi on\, Nico Willi
+ ams off\n  63'  ATH   Christian Imga on\, Iñaki Williams off\n  63'  ATH
+    Aymeric Laporte on\, Dani Vivian off\n  65'  GRA   Sergio López on\, 
+ Diego Hormigo off\n  65'  GRA   Jorge Pascual Medina on\, Kader Bamba off
+ \n  79'  ATH   Oihan Sancet on\, Beñat Gerenabarrena off\n  80'  GRA   P
+ edro Alemañ on\, Chinaza Marvellous Onouha Okonyia off\n\nSTATS         
+      GRA   ATH\nPossession %        41    59\nShots                4    2
+ 6\nOn target            2    15\nCorners              5     8\nFouls     
+           13    15\nSaves                9     2
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
-TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

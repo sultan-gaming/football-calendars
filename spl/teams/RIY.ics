@@ -12,52 +12,82 @@ X-WR-CALDESC:Saudi Pro League fixtures with standings\, updated after eac
  ltan-gaming.github.io/football-calendars/spl/
 BEGIN:VEVENT
 UID:spl-2026-27-RIY-ITT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261217T154500Z
 DTEND:20261217T174500Z
 SUMMARY:🤍❤️ RIY vs ITT 💛🖤 - SPL (MD 16)
 LOCATION:Prince Faisal bin Fahd Stadium\, Riyadh
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  5  ITT    14  8  5  1  +11   29\n 15  RIY    14  3  4  7  -19 
-   13\n\nStandings as of 14 Dec 2026\, after Matchday 15.
+DESCRIPTION:FT: RIY 0-2 ITT  (HT 0-2)\n\nGOALS\n  11'  ITT   Youssef En-N
+ esyri\n  23'  ITT   Youssef En-Nesyri\n\nCARDS\n  15'  RIY   Trézéguet 
+ - Red\n  74'  ITT   Dion Lopy - Yellow\n  79'  ITT   George Ilenikhena - 
+ Yellow\n  83'  RIY   Hussain Salem - Yellow\n  89'  RIY   Bernard Mensah 
+ - Yellow\n\nSUBSTITUTIONS\n  45'  RIY   Sultan Alessa on\, Awad Dahal off
+ \n  68'  ITT   Ahmed Al-Julaydan on\, Muhannad Al-Shanqiti off\n  68'  IT
+ T   George Ilenikhena on\, Youssef En-Nesyri off\n  68'  RIY   Fahad Al J
+ ayzani on\, Teddy Okou off\n  79'  ITT   Ahmed Al Ghamdi on\, Mukhtar Ali
+  off\n  79'  ITT   Suhaib Al Hawsawi on\, Marwan Al-Sahafi off\n  85'  IT
+ T   Saleh Al-Shehri on\, Houssem Aouar off\n  87'  RIY   Battal Al Harthi
+  on\, Leandro Antunes off\n  87'  RIY   Sulaiman Hazazi on\, Hussain Al S
+ hurafaa off\n\nSTATS              RIY   ITT\nPossession %        28    72
+ \nShots                6    14\nOn target            2     5\nCorners    
+           1     5\nFouls               14    15\nSaves                3  
+    3\n\nAttendance: 4\,359\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  P
+ ts\n---------------------------------\n  1  NSR    16 13  1  2  +20   40\
+ n  2  HIL    14 12  1  1  +28   37\n  3  QAD    16 12  1  3  +27   37\n  
+ 4  AHL    16 11  1  4  +16   34\n  5  ITT    15  9  5  1  +13   32\n  6  
+ SHB    15  6  5  4   +8   23\n  7  NEO    16  7  2  7   +3   23\n  8  KHO
+     16  6  5  5   -5   23\n  9  ETT    16  6  4  6   -3   22\n 10  DIR   
+  15  4  5  6   -6   17\n 11  KHA    15  3  7  5   -8   16\n 12  FAY    16
+   3  6  7   -6   15\n 13  FAI    15  3  5  7  -10   14\n 14  HAZ    16  3
+   4  9   -9   13\n 15  RIY    15  3  4  8  -21   13\n 16  TAA    15  1  6
+   8  -15    9\n 17  FAT    16  2  3 11  -18    9\n 18  ABH    15  0  5 10
+   -14    5\n\nFull Saudi Pro League table after RIY 0-2 ITT.
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-RIY-HIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261221T154500Z
 DTEND:20261221T174500Z
 SUMMARY:🤍❤️ RIY vs HIL 💙🤍 - SPL (MD 15)
 LOCATION:Prince Faisal bin Fahd Stadium\, Riyadh
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  1  HIL    15 13  1  1  +29   40\n 15  RIY    15  3  4  8  -21 
+   13\n\nStandings as of 18 Dec 2026\, after TAA 2-0 FAI (RIY v HIL\, ITT 
+ v SHB to play).\n\nHEAD TO HEAD (last 5 meetings)\n  25 Jan 2026  RIY 1-1
+  HIL  (Saudi Pro League)\n  29 Aug 2025  HIL 2-0 RIY  (Saudi Pro League)\
+ n  14 Feb 2025  HIL 1-1 RIY  (Saudi Pro League)\n  14 Sep 2024  RIY 0-3 H
+ IL  (Saudi Pro League)\n  08 Mar 2024  RIY 1-3 HIL  (Saudi Pro League)\n 
+  RIY 0 wins · 2 draws · HIL 3 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-FAI-RIY@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270102T143000Z
-DTEND:20270102T163000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270102T133000Z
+DTEND:20270102T153000Z
 SUMMARY:🤎💛 FAI vs RIY 🤍❤️ - SPL (MD 17)
 LOCATION:Al Majma'ah Sports City\, Harmah
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-RIY-ETT@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270109T160000Z
-DTEND:20270109T180000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270109T150000Z
+DTEND:20270109T170000Z
 SUMMARY:🤍❤️ RIY vs ETT 💚❤️ - SPL (MD 18)
 LOCATION:Prince Faisal bin Fahd Stadium\, Riyadh
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-NSR-RIY@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270115T160500Z
-DTEND:20270115T180500Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270115T150500Z
+DTEND:20270115T170500Z
 SUMMARY:💛💙 NSR vs RIY 🤍❤️ - SPL (MD 19)
 LOCATION:Al-Awwal Park\, Riyadh
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-RIY-SHB@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270123T161000Z
-DTEND:20270123T181000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270123T151000Z
+DTEND:20270123T171000Z
 SUMMARY:🤍❤️ RIY vs SHB 🤍🖤 - SPL (MD 20)
 LOCATION:Prince Faisal bin Fahd Stadium\, Riyadh
 END:VEVENT

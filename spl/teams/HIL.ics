@@ -12,60 +12,87 @@ X-WR-CALDESC:Saudi Pro League fixtures with standings\, updated after eac
  ltan-gaming.github.io/football-calendars/spl/
 BEGIN:VEVENT
 UID:spl-2026-27-HIL-ABH@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261217T183000Z
 DTEND:20261217T203000Z
 SUMMARY:💙🤍 HIL vs ABH 💚🤍 - SPL (MD 16)
 LOCATION:Kingdom Arena\, Riyadh
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  1  HIL    14 12  1  1  +28   37\n 18  ABH    15  0  5 10  -14 
-    5\n\nStandings as of 14 Dec 2026\, after Matchday 15.
+DESCRIPTION:FT: HIL 1-0 ABH  (HT 0-0)\n\nGOALS\n  88'  HIL   Sergej Milin
+ kovic-Savic\n\nCARDS\n  24'  ABH   Mateo Borrell - Yellow\n  70'  ABH   F
+ aisal Al Sibyani - Yellow\n\nSUBSTITUTIONS\n  45'  ABH   Faisal Al Sibyan
+ i on\, Mateo Borrell off\n  59'  HIL   Crysencio Summerville on\, Salem A
+ l-Dawsari off\n  69'  HIL   Sultan Mandash on\, Hassan Al-Tambakti off\n 
+  72'  ABH   Feras Al Ghamdi on\, Abdullah Al Fahad off\n  80'  ABH   Abdu
+ lkarim Darisi on\, Alimani Gory off\n  86'  HIL   Mohamed Kanno on\, Nass
+ er Al-Dawsari off\n  89'  ABH   Amar Al Yuhaybi on\, Michy Batshuayi off\
+ n\nSTATS              HIL   ABH\nPossession %        66    34\nShots     
+           22     1\nOn target            5     0\nCorners              4 
+     1\nFouls                3    10\nSaves                0     4\n\nFULL
+  TABLE\nPos  Team    P  W  D  L   GD  Pts\n------------------------------
+ ---\n  1  HIL    15 13  1  1  +29   40\n  2  NSR    16 13  1  2  +20   40
+ \n  3  QAD    16 12  1  3  +27   37\n  4  AHL    16 11  1  4  +16   34\n 
+  5  ITT    15  9  5  1  +13   32\n  6  SHB    15  6  5  4   +8   23\n  7 
+  NEO    16  7  2  7   +3   23\n  8  KHO    16  6  5  5   -5   23\n  9  ET
+ T    16  6  4  6   -3   22\n 10  DIR    15  4  5  6   -6   17\n 11  KHA  
+   15  3  7  5   -8   16\n 12  FAY    16  3  6  7   -6   15\n 13  FAI    1
+ 5  3  5  7  -10   14\n 14  HAZ    16  3  4  9   -9   13\n 15  RIY    15  
+ 3  4  8  -21   13\n 16  TAA    15  1  6  8  -15    9\n 17  FAT    16  2  
+ 3 11  -18    9\n 18  ABH    16  0  5 11  -15    5\n\nFull Saudi Pro Leagu
+ e table after HIL 1-0 ABH.
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-RIY-HIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261221T154500Z
 DTEND:20261221T174500Z
 SUMMARY:🤍❤️ RIY vs HIL 💙🤍 - SPL (MD 15)
 LOCATION:Prince Faisal bin Fahd Stadium\, Riyadh
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  1  HIL    15 13  1  1  +29   40\n 15  RIY    15  3  4  8  -21 
+   13\n\nStandings as of 18 Dec 2026\, after TAA 2-0 FAI (RIY v HIL\, ITT 
+ v SHB to play).\n\nHEAD TO HEAD (last 5 meetings)\n  25 Jan 2026  RIY 1-1
+  HIL  (Saudi Pro League)\n  29 Aug 2025  HIL 2-0 RIY  (Saudi Pro League)\
+ n  14 Feb 2025  HIL 1-1 RIY  (Saudi Pro League)\n  14 Sep 2024  RIY 0-3 H
+ IL  (Saudi Pro League)\n  08 Mar 2024  RIY 1-3 HIL  (Saudi Pro League)\n 
+  RIY 0 wins · 2 draws · HIL 3 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-NSR-HIL@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270101T183000Z
-DTEND:20270101T203000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270101T163000Z
+DTEND:20270101T183000Z
 SUMMARY:💛💙 NSR vs HIL 💙🤍 - SPL (MD 17)
 LOCATION:Al-Awwal Park\, Riyadh
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-FAI-HIL@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270108T143500Z
-DTEND:20270108T163500Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270108T133500Z
+DTEND:20270108T153500Z
 SUMMARY:🤎💛 FAI vs HIL 💙🤍 - SPL (MD 18)
 LOCATION:Al Majma'ah Sports City\, Harmah
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-HIL-FAY@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270116T183000Z
-DTEND:20270116T203000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270116T163000Z
+DTEND:20270116T183000Z
 SUMMARY:💙🤍 HIL vs FAY 🧡💙 - SPL (MD 19)
 LOCATION:Kingdom Arena\, Riyadh
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-AHL-HIL@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270121T155500Z
-DTEND:20270121T175500Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270122T170000Z
+DTEND:20270122T190000Z
 SUMMARY:💚🤍 AHL vs HIL 💙🤍 - SPL (MD 20)
 LOCATION:King Abdullah Sports City\, Jeddah
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-HIL-KHA@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270128T161500Z
-DTEND:20270128T181500Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270128T151500Z
+DTEND:20270128T171500Z
 SUMMARY:💙🤍 HIL vs KHA 💚💛 - SPL (MD 21)
 LOCATION:Kingdom Arena\, Riyadh
 END:VEVENT

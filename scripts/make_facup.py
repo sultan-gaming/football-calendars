@@ -294,38 +294,38 @@ TABLE = {
 # (date YYYY-MM-DD, kick-off "HH:MM" UTC or None if TBC, home, away, matchday)
 # Matches with None are shown as all-day "time TBC" events until UEFA sets the time.
 FIX = [
-    ("2027-01-09", None, "BRE", "HUL", "Round 3"),
-    ("2027-01-09", None, "SUN", "MID", "Round 3"),
-    ("2027-01-09", None, "IPS", "BOU", "Round 3"),
-    ("2027-01-09", None, "NFO", "LIV", "Round 3"),
-    ("2027-01-09", None, "WRE", "WAT", "Round 3"),
-    ("2027-01-09", None, "LEE", "CRY", "Round 3"),
-    ("2027-01-09", None, "GRI", "REA", "Round 3"),
-    ("2027-01-09", None, "SHE", "LIN", "Round 3"),
-    ("2027-01-09", None, "WOL", "EVE", "Round 3"),
-    ("2027-01-09", None, "PRE", "WES", "Round 3"),
-    ("2027-01-09", None, "AVL", "BRI", "Round 3"),
-    ("2027-01-09", None, "LUT", "POR", "Round 3"),
-    ("2027-01-09", None, "SOU", "MI1", "Round 3"),
-    ("2027-01-09", None, "LEY", "CH1", "Round 3"),
-    ("2027-01-09", None, "SHR", "BIR", "Round 3"),
-    ("2027-01-09", None, "LEI", "WIG", "Round 3"),
-    ("2027-01-09", None, "BLA", "NEW", "Round 3"),
-    ("2027-01-09", None, "NOR", "DER", "Round 3"),
-    ("2027-01-09", None, "BA1", "YOR", "Round 3"),
-    ("2027-01-09", None, "COV", "BA2", "Round 3"),
-    ("2027-01-09", None, "BL1", "QUE", "Round 3"),
-    ("2027-01-09", None, "MAN", "TOT", "Round 3"),
-    ("2027-01-09", None, "EXE", "MCI", "Round 3"),
-    ("2027-01-09", None, "NE1", "SWA", "Round 3"),
-    ("2027-01-09", None, "BRA", "ARS", "Round 3"),
-    ("2027-01-09", None, "FUL", "BHA", "Round 3"),
-    ("2027-01-09", None, "MI2", "CAR", "Round 3"),
-    ("2027-01-09", None, "CHA", "ROT", "Round 3"),
-    ("2027-01-09", None, "CRE", "GUI", "Round 3"),
-    ("2027-01-09", None, "CHE", "MUN", "Round 3"),
-    ("2027-01-09", None, "WE1", "STO", "Round 3"),
-    ("2027-01-09", None, "BO1", "BUR", "Round 3"),
+    ("2027-01-10", "14:30", "BRE", "HUL", "Round 3"),
+    ("2027-01-09", "12:15", "SUN", "MID", "Round 3"),
+    ("2027-01-09", "15:00", "IPS", "BOU", "Round 3"),
+    ("2027-01-09", "17:15", "NFO", "LIV", "Round 3"),
+    ("2027-01-09", "17:15", "WRE", "WAT", "Round 3"),
+    ("2027-01-09", "17:45", "LEE", "CRY", "Round 3"),
+    ("2027-01-10", "14:30", "GRI", "REA", "Round 3"),
+    ("2027-01-09", "15:00", "SHE", "LIN", "Round 3"),
+    ("2027-01-08", "19:30", "WOL", "EVE", "Round 3"),
+    ("2027-01-10", "14:30", "PRE", "WES", "Round 3"),
+    ("2027-01-09", "17:45", "AVL", "BRI", "Round 3"),
+    ("2027-01-09", "15:00", "LUT", "POR", "Round 3"),
+    ("2027-01-08", "19:30", "SOU", "MI1", "Round 3"),
+    ("2027-01-09", "15:00", "LEY", "CH1", "Round 3"),
+    ("2027-01-09", "12:15", "SHR", "BIR", "Round 3"),
+    ("2027-01-08", "19:30", "LEI", "WIG", "Round 3"),
+    ("2027-01-11", "19:30", "BLA", "NEW", "Round 3"),
+    ("2027-01-10", "14:30", "NOR", "DER", "Round 3"),
+    ("2027-01-09", "15:00", "BA1", "YOR", "Round 3"),
+    ("2027-01-10", "12:00", "COV", "BA2", "Round 3"),
+    ("2027-01-09", "15:00", "BL1", "QUE", "Round 3"),
+    ("2027-01-10", "13:30", "MAN", "TOT", "Round 3"),
+    ("2027-01-09", "20:00", "EXE", "MCI", "Round 3"),
+    ("2027-01-09", "12:15", "NE1", "SWA", "Round 3"),
+    ("2027-01-08", "19:45", "BRA", "ARS", "Round 3"),
+    ("2027-01-09", "15:00", "FUL", "BHA", "Round 3"),
+    ("2027-01-09", "15:00", "MI2", "CAR", "Round 3"),
+    ("2027-01-09", "15:00", "CHA", "ROT", "Round 3"),
+    ("2027-01-09", "15:00", "CRE", "GUI", "Round 3"),
+    ("2027-01-10", "16:30", "CHE", "MUN", "Round 3"),
+    ("2027-01-10", "14:30", "WE1", "STO", "Round 3"),
+    ("2027-01-09", "12:15", "BO1", "BUR", "Round 3"),
 ]
 # FIX_TBC is appended below from the published season list (dates set, times not yet).
 FIX_TBC = []  # filled by _load_tbc()
@@ -336,6 +336,41 @@ DETAILS = {}   # (date, home, away) -> dict(ht, goals, cards, subs, stats, potm,
 
 # Head to head (next match only). frozenset({A, B}) -> [(date, home, hg, ag, away, comp), ...]
 H2H = {}   # filled by the daily update for each club's next match
+
+
+# ---- update 2026-12-21 (results, tables, head to head)
+H2H[frozenset({'AVL', 'BRI'})] = [('24 Sep 2020', 'BRI', 0, 3, 'AVL', 'Carabao Cup')]
+H2H[frozenset({'BA1', 'YOR'})] = [('27 Oct 2026', 'BA1', 3, 1, 'YOR', 'League Two'), ('18 Feb 2025', 'BA1', 3, 1, 'YOR', 'National League'), ('22 Oct 2024', 'YOR', 3, 1, 'BA1', 'National League'), ('24 Feb 2024', 'BA1', 2, 0, 'YOR', 'National League'), ('26 Sep 2023', 'YOR', 2, 4, 'BA1', 'National League')]
+H2H[frozenset({'BL1', 'QUE'})] = [('14 Mar 2023', 'BL1', 6, 1, 'QUE', 'League Championship'), ('16 Aug 2022', 'QUE', 0, 1, 'BL1', 'League Championship'), ('23 Feb 2022', 'QUE', 2, 1, 'BL1', 'League Championship'), ('06 Nov 2021', 'BL1', 1, 1, 'QUE', 'League Championship')]
+H2H[frozenset({'BLA', 'NEW'})] = [('27 Feb 2024', 'BLA', 1, 1, 'NEW', 'FA Cup'), ('15 Sep 2020', 'NEW', 1, 0, 'BLA', 'Carabao Cup')]
+H2H[frozenset({'BO1', 'BUR'})] = []
+H2H[frozenset({'BRA', 'ARS'})] = []
+H2H[frozenset({'BRE', 'HUL'})] = [('25 Oct 2026', 'HUL', 1, 1, 'BRE', 'Premier League'), ('01 Feb 2020', 'HUL', 1, 5, 'BRE', 'League Championship'), ('17 Aug 2019', 'BRE', 1, 1, 'HUL', 'League Championship')]
+H2H[frozenset({'CHA', 'ROT'})] = [('18 Jan 2025', 'ROT', 4, 2, 'CHA', 'League One'), ('07 Sep 2024', 'CHA', 1, 1, 'ROT', 'League One'), ('09 Apr 2022', 'ROT', 0, 1, 'CHA', 'League One'), ('02 Nov 2021', 'CHA', 1, 1, 'ROT', 'League One')]
+H2H[frozenset({'CHE', 'MUN'})] = [('31 Oct 2026', 'CHE', 2, 0, 'MUN', 'Premier League'), ('18 Apr 2026', 'CHE', 0, 1, 'MUN', 'Premier League'), ('20 Sep 2025', 'MUN', 2, 1, 'CHE', 'Premier League'), ('16 May 2025', 'CHE', 1, 0, 'MUN', 'Premier League'), ('03 Nov 2024', 'MUN', 1, 1, 'CHE', 'Premier League')]
+H2H[frozenset({'COV', 'BA2'})] = []
+H2H[frozenset({'CRE', 'GUI'})] = [('24 Jan 2026', 'GUI', 1, 0, 'CRE', 'League Two'), ('27 Sep 2025', 'CRE', 2, 1, 'GUI', 'League Two'), ('22 Mar 2025', 'GUI', 0, 0, 'CRE', 'League Two'), ('16 Nov 2024', 'CRE', 2, 0, 'GUI', 'League Two'), ('24 Feb 2024', 'GUI', 1, 3, 'CRE', 'League Two')]
+H2H[frozenset({'EXE', 'MCI'})] = [('10 Jan 2026', 'MCI', 10, 1, 'EXE', 'FA Cup')]
+H2H[frozenset({'FUL', 'BHA'})] = [('24 Jan 2026', 'FUL', 2, 1, 'BHA', 'Premier League'), ('16 Aug 2025', 'BHA', 1, 1, 'FUL', 'Premier League'), ('08 Mar 2025', 'BHA', 2, 1, 'FUL', 'Premier League'), ('05 Dec 2024', 'FUL', 3, 1, 'BHA', 'Premier League'), ('02 Mar 2024', 'FUL', 3, 0, 'BHA', 'Premier League')]
+H2H[frozenset({'GRI', 'REA'})] = []
+H2H[frozenset({'IPS', 'BOU'})] = [('08 Nov 2026', 'IPS', 1, 2, 'BOU', 'Premier League'), ('02 Apr 2025', 'BOU', 1, 2, 'IPS', 'Premier League'), ('08 Dec 2024', 'IPS', 1, 2, 'BOU', 'Premier League')]
+H2H[frozenset({'LEE', 'CRY'})] = [('20 Sep 2026', 'LEE', 0, 0, 'CRY', 'Premier League'), ('15 Mar 2026', 'CRY', 0, 0, 'LEE', 'Premier League'), ('20 Dec 2025', 'LEE', 4, 1, 'CRY', 'Premier League'), ('09 Apr 2023', 'LEE', 1, 5, 'CRY', 'Premier League'), ('09 Oct 2022', 'CRY', 2, 1, 'LEE', 'Premier League')]
+H2H[frozenset({'LEI', 'WIG'})] = [('27 Oct 2026', 'LEI', 3, 0, 'WIG', 'League One'), ('04 Jan 2020', 'LEI', 2, 0, 'WIG', 'FA Cup')]
+H2H[frozenset({'LEY', 'CH1'})] = [('03 Dec 2023', 'CH1', 1, 0, 'LEY', 'FA Cup')]
+H2H[frozenset({'LUT', 'POR'})] = [('01 Mar 2025', 'LUT', 1, 0, 'POR', 'League Championship'), ('17 Aug 2024', 'POR', 0, 0, 'LUT', 'League Championship')]
+H2H[frozenset({'MAN', 'TOT'})] = []
+H2H[frozenset({'MI2', 'CAR'})] = []
+H2H[frozenset({'NE1', 'SWA'})] = [('05 Sep 2020', 'NE1', 2, 0, 'SWA', 'Carabao Cup')]
+H2H[frozenset({'NFO', 'LIV'})] = [('29 Aug 2026', 'LIV', 2, 2, 'NFO', 'Premier League'), ('22 Feb 2026', 'NFO', 0, 1, 'LIV', 'Premier League'), ('22 Nov 2025', 'LIV', 0, 3, 'NFO', 'Premier League'), ('14 Jan 2025', 'NFO', 1, 1, 'LIV', 'Premier League'), ('14 Sep 2024', 'LIV', 0, 1, 'NFO', 'Premier League')]
+H2H[frozenset({'NOR', 'DER'})] = [('03 Nov 2026', 'DER', 0, 4, 'NOR', 'League Championship'), ('21 Apr 2026', 'NOR', 2, 1, 'DER', 'League Championship'), ('21 Oct 2025', 'DER', 1, 0, 'NOR', 'League Championship'), ('08 Feb 2025', 'NOR', 1, 1, 'DER', 'League Championship'), ('28 Sep 2024', 'DER', 2, 3, 'NOR', 'League Championship')]
+H2H[frozenset({'PRE', 'WES'})] = [('21 Nov 2026', 'WES', 1, 1, 'PRE', 'League Championship')]
+H2H[frozenset({'SHE', 'LIN'})] = [('10 Oct 2026', 'SHE', 3, 0, 'LIN', 'League Championship'), ('30 Aug 2023', 'SHE', 0, 0, 'LIN', 'Carabao Cup')]
+H2H[frozenset({'SHR', 'BIR'})] = [('29 Mar 2025', 'BIR', 4, 1, 'SHR', 'League One'), ('23 Nov 2024', 'SHR', 3, 2, 'BIR', 'League One'), ('08 Oct 2024', 'SHR', 0, 4, 'BIR', 'EFL Trophy')]
+H2H[frozenset({'SOU', 'MI1'})] = [('29 Aug 2026', 'SOU', 5, 1, 'MI1', 'League Championship'), ('01 Jan 2026', 'SOU', 0, 0, 'MI1', 'League Championship'), ('29 Nov 2025', 'MI1', 3, 2, 'SOU', 'League Championship'), ('24 Feb 2024', 'SOU', 1, 2, 'MI1', 'League Championship'), ('04 Nov 2023', 'MI1', 0, 1, 'SOU', 'League Championship')]
+H2H[frozenset({'SUN', 'MID'})] = [('03 Feb 2025', 'MID', 2, 3, 'SUN', 'League Championship'), ('21 Sep 2024', 'SUN', 1, 0, 'MID', 'League Championship'), ('04 Feb 2024', 'MID', 1, 1, 'SUN', 'League Championship'), ('07 Oct 2023', 'SUN', 0, 4, 'MID', 'League Championship'), ('22 Jan 2023', 'SUN', 2, 0, 'MID', 'League Championship')]
+H2H[frozenset({'WE1', 'STO'})] = [('12 Dec 2026', 'STO', 1, 0, 'WE1', 'League Championship'), ('07 Feb 2026', 'WE1', 0, 0, 'STO', 'League Championship'), ('30 Aug 2025', 'STO', 0, 1, 'WE1', 'League Championship'), ('18 Jan 2025', 'WE1', 1, 1, 'STO', 'League Championship'), ('24 Aug 2024', 'STO', 1, 2, 'WE1', 'League Championship')]
+H2H[frozenset({'WOL', 'EVE'})] = [('16 Sep 2026', 'EVE', 1, 0, 'WOL', 'Carabao Cup'), ('07 Jan 2026', 'EVE', 1, 1, 'WOL', 'Premier League'), ('23 Sep 2025', 'WOL', 2, 0, 'EVE', 'Carabao Cup'), ('30 Aug 2025', 'WOL', 2, 3, 'EVE', 'Premier League'), ('08 Mar 2025', 'WOL', 1, 1, 'EVE', 'Premier League')]
+H2H[frozenset({'WRE', 'WAT'})] = [('22 Aug 2026', 'WRE', 1, 1, 'WAT', 'League Championship'), ('17 Mar 2026', 'WAT', 3, 1, 'WRE', 'League Championship'), ('13 Dec 2025', 'WRE', 2, 2, 'WAT', 'League Championship')]
 
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 

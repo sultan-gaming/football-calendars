@@ -12,25 +12,40 @@ X-WR-CALDESC:Copa del Rey fixtures with standings\, updated after each ma
  -gaming.github.io/football-calendars/copadelrey/
 BEGIN:VEVENT
 UID:copadelrey-2026-27-REU-RSO@claude
-DTSTAMP:20261214T202955Z
+DTSTAMP:20261221T131737Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:🤍🤍 REU vs RSO 💙🤍 - CDR (R32)
 LOCATION:Reus FC Reddis
+DESCRIPTION:FT: REU 1-2 RSO  (HT 1-0)\n\nGOALS\n  31'  REU   Pol Fernánd
+ ez (assist: Sergi Casals)\n  50'  RSO   Orri Óskarsson (assist: Pablo Ma
+ rín)\n  65'  RSO   Jon Aramburu\n\nCARDS\n  30'  RSO   Jon Pacheco - Yel
+ low\n  64'  REU   Alya Camara - Yellow\n  82'  RSO   Mamadou Sarr - Yello
+ w\n\nSUBSTITUTIONS\n  72'  RSO   Mamadou Sarr on\, Jon Pacheco off\n  72'
+   RSO   Takefusa Kubo on\, Daniel Díaz off\n  73'  REU   Óscar Jiménez
+  Rodríguez on\, Alya Camara off\n  73'  REU   Vincent Koziello on\, Marc
+  Canteras León off\n  81'  RSO   Job Ochieng on\, Pablo Marín off\n  81
+ '  RSO   Mikel Oyarzabal on\, Beñat Turrientes off\n  87'  REU   Fidel R
+ ey Sanchís on\, Ricardo Vaz off\n  87'  REU   Aitor Serrano on\, Pol Fer
+ nández off\n90+4'  REU   Nacho Nuñez Codoñer on\, Alberto Benito off\n
+ \nSTATS              REU   RSO\nPossession %        44    56\nShots      
+           7    21\nOn target            2     6\nCorners              3  
+    5\nFouls               13    13\nSaves                4     0
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko0-2027-01-13@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270113
-DTEND;VALUE=DATE:20270114
+UID:copadelrey-2026-27-ANT-RSO@claude
+DTSTAMP:20261221T131737Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
 TRANSP:TRANSPARENT
-SUMMARY:👑 CDR Round of 16 (mid-January · draw after the round of 32)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:🤍🤍 ANT vs RSO 💙🤍 - CDR (R16)
+LOCATION:Antequera CF
+DESCRIPTION:HEAD TO HEAD (last 0 meetings)\n  ANT 0 wins · 0 draws · RS
+ O 0 wins\n  Only 0 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
-UID:copadelrey-2026-27-ko1-2027-04-24@claude
-DTSTAMP:20261214T202955Z
+UID:copadelrey-2026-27-ko0-2027-04-24@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT

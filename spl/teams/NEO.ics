@@ -12,44 +12,73 @@ X-WR-CALDESC:Saudi Pro League fixtures with standings\, updated after eac
  ltan-gaming.github.io/football-calendars/spl/
 BEGIN:VEVENT
 UID:spl-2026-27-SHB-NEO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261216T154500Z
 DTEND:20261216T174500Z
 SUMMARY:🤍🖤 SHB vs NEO 💙🖤 - SPL (MD 16)
 LOCATION:Al Shabab Club Stadium\, Riyadh
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  6  NEO    15  7  2  6   +5   23\n  9  SHB    14  5  5  4   +6 
-   20\n\nStandings as of 14 Dec 2026\, after Matchday 15.
+DESCRIPTION:FT: SHB 4-2 NEO  (HT 0-1)\n\nGOALS\n  42'  NEO   Mohannad Abu
+  Taha\n  57'  SHB   Roger Martínez\n  66'  SHB   Yannick Carrasco (pen)\
+ n  73'  NEO   Saïd Benrahma (pen)\n  83'  SHB   Thomas Partey\n  86'  SH
+ B   Yacine Adli\n\nCARDS\n  10'  NEO   Abdulmalik Al Oyayari - Yellow\n  
+ 59'  NEO   Faisal Al-Ghamdi - Yellow\n  60'  NEO   Valentin Vada - Yellow
+ \n\nSUBSTITUTIONS\n  58'  SHB   Mohammed Al Thani on\, Abdullah Al Hawsaw
+ i off\n  67'  NEO   Alexandre Lacazette on\, Haroune Camara off\n  67'  N
+ EO   Abbas Al Hassan on\, Faisal Al-Ghamdi off\n  67'  NEO   Ahmed Al Ana
+ zi on\, Islam Hawsawi off\n  75'  SHB   Thomas Partey on\, Ricardo Mathia
+ s off\n  87'  NEO   Abdulaziz Al Othman on\, Georgios Masouras off\n  90'
+   SHB   Awad Al Nashri on\, Yacine Adli off\n  90'  SHB   Abdullah Saeed 
+ on\, Daniel Podence off\n\nSTATS              SHB   NEO\nPossession %    
+     59    41\nShots               24     7\nOn target           11     4\
+ nCorners              4     1\nFouls               10    10\nSaves       
+          2     6\n\nAttendance: 4\,107\n\nFULL TABLE\nPos  Team    P  W  
+ D  L   GD  Pts\n---------------------------------\n  1  HIL    14 12  1  
+ 1  +28   37\n  2  QAD    16 12  1  3  +27   37\n  3  NSR    15 12  1  2  
+ +18   37\n  4  AHL    16 11  1  4  +16   34\n  5  ITT    14  8  5  1  +11
+    29\n  6  SHB    15  6  5  4   +8   23\n  7  NEO    16  7  2  7   +3   
+ 23\n  8  KHO    16  6  5  5   -5   23\n  9  ETT    16  6  4  6   -3   22\
+ n 10  DIR    15  4  5  6   -6   17\n 11  KHA    15  3  7  5   -8   16\n 1
+ 2  FAY    15  3  6  6   -4   15\n 13  FAI    15  3  5  7  -10   14\n 14  
+ HAZ    16  3  4  9   -9   13\n 15  RIY    14  3  4  7  -19   13\n 16  TAA
+     15  1  6  8  -15    9\n 17  FAT    16  2  3 11  -18    9\n 18  ABH   
+  15  0  5 10  -14    5\n\nFull Saudi Pro League table after SHB 4-2 NEO.
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-NEO-AHL@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270101T150000Z
-DTEND:20270101T170000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270101T140000Z
+DTEND:20270101T160000Z
 SUMMARY:💙🖤 NEO vs AHL 💚🤍 - SPL (MD 17)
 LOCATION:Neom
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  4  AHL    16 11  1  4  +16   34\n  7  NEO    16  7  2  7   +3 
+   23\n\nStandings as of 18 Dec 2026\, after TAA 2-0 FAI (RIY v HIL\, ITT 
+ v SHB to play).\n\nHEAD TO HEAD (last 2 meetings)\n  24 Jan 2026  NEO 0-3
+  AHL  (Saudi Pro League)\n  28 Aug 2025  AHL 1-0 NEO  (Saudi Pro League)\
+ n  NEO 0 wins · 0 draws · AHL 2 wins\n  Only 2 competitive meetings so 
+ far.
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-FAY-NEO@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270107T143500Z
-DTEND:20270107T163500Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270107T133500Z
+DTEND:20270107T153500Z
 SUMMARY:🧡💙 FAY vs NEO 💙🖤 - SPL (MD 18)
 LOCATION:Al Majma'ah Sports City\, Al Majma'ah
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-NEO-FAI@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270116T140000Z
-DTEND:20270116T160000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270116T130000Z
+DTEND:20270116T150000Z
 SUMMARY:💙🖤 NEO vs FAI 🤎💛 - SPL (MD 19)
 LOCATION:Neom
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-QAD-NEO@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270123T183000Z
-DTEND:20270123T203000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270123T163000Z
+DTEND:20270123T183000Z
 SUMMARY:❤️💛 QAD vs NEO 💙🖤 - SPL (MD 20)
 LOCATION:Prince Saud bin Jalawi Stadium\, Khobar
 END:VEVENT

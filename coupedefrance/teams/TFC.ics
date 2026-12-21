@@ -12,26 +12,27 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-NIC-TFC@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261218T170000Z
+DTEND:20261218T190000Z
 SUMMARY:🖤❤️ NIC vs TFC 💜🤍 - CDF (R64)
 LOCATION:Allianz Riviera\, Nice
+DESCRIPTION:FT: NIC 3-1 TFC  (HT 1-0)\n\nGOALS\n  41'  NIC   Sofiane Diop
+ \n  69'  TFC   Sion Oppong\n  71'  NIC   Ali Abdi\n90+3'  NIC   Nathan N'
+ Goumou\n\nSUBSTITUTIONS\n  45'  TFC   Rafik Messali on\, Ismail Diallo of
+ f\n  60'  TFC   Mathis Amougou on\, Alexis Vossah off\n  60'  TFC   Sion 
+ Oppong on\, Santiago Hidalgo off\n  68'  NIC   Axel Witsel on\, Morgan Sa
+ nson off\n  70'  TFC   Jacen Russell-Rowe on\, Aron Donnum off\n  76'  NI
+ C   Niels Nkounkou on\, Ali Abdi off\n  77'  NIC   Gauthier Hein on\, Sof
+ iane Diop off\n  83'  NIC   Hamza Koutoune on\, Alidu Seidu off\n  83'  N
+ IC   Nathan N'Goumou on\, Elye Wahi off\n\nSTATS              NIC   TFC\n
+ Possession %        55    45\nShots               13     9\nOn target    
+         6     7\nCorners              5     5\nFouls               11    
+ 12\nSaves                6     3
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +41,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +51,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +61,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

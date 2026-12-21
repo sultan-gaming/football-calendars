@@ -12,35 +12,86 @@ X-WR-CALDESC:Bundesliga fixtures with standings\, updated after each matc
  aming.github.io/football-calendars/bundesliga/
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-B04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20261213T183000Z
 DTEND:20261213T203000Z
 SUMMARY:💚🤍 SVW vs B04 ❤️🖤 - BL (MD 13)
 LOCATION:Weserstadion\, Bremen
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  3  B04    12  8  1  3  +10   25\n  7  SVW    12  5  4  3   +5 
-   19\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 13 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: SVW 0-3 B04\n\nCARDS\n  24'  B04   Aleix García - Yellow
+ \n  44'  SVW   Marco Friedl - Yellow\n  74'  SVW   Marco Friedl - Red\n  
+ 78'  SVW   Senne Lynen - Yellow\n  78'  B04   Jarell Quansah - Yellow\n\n
+ SUBSTITUTIONS\n  31'  SVW   Senne Lynen on\, Youri Regeer off\n  60'  SVW
+    Cedric Itten on\, Arthur off\n  66'  B04   Nathan Tella on\, Moussa Di
+ aby off\n  82'  SVW   Oskar Wójcik on\, Chuki off\n  82'  SVW   Justin N
+ jinmah on\, Marco Grüll off\n  84'  B04   Malik Tillman on\, Ibrahim Maz
+ a off\n  84'  B04   Guela Doué on\, Jarell Quansah off\n  89'  B04   Mon
+ trell Culbreath on\, Afonso Moreira off\n\nSTATS              SVW   B04\n
+ Possession %        39    61\nShots               10    18\nOn target    
+         3     5\nCorners              3     6\nFouls                9    
+  8\nSaves                2     3\n\nAttendance: 40\,157\n\nFULL TABLE\nPo
+ s  Team    P  W  D  L   GD  Pts\n---------------------------------\n  1  
+ BVB    13  9  3  1  +12   30\n  2  B04    13  9  1  3  +13   28\n  3  SCF
+     13  8  3  2  +14   27\n  4  FCB    13  7  5  1  +19   26\n  5  RBL   
+  13  7  1  5  +13   22\n  6  SGE    13  5  5  3   -3   20\n  7  SVW    13
+   5  4  4   +2   19\n  8  SVE    13  6  1  6   -1   19\n  9  FCA    13  5
+   3  5   +6   18\n 10  VFB    13  5  2  6   -2   17\n 11  KOE    13  4  4
+   5   +2   16\n 12  M05    13  5  1  7   -3   16\n 13  TSG    13  5  1  7
+    -4   16\n 14  HSV    13  5  1  7  -15   16\n 15  SCP    13  3  4  6   
+ -4   13\n 16  S04    13  2  4  7  -12   10\n 17  FCU    13  1  4  8  -21 
+    7\n 18  BMG    13  1  3  9  -16    6\n\nFull Bundesliga table after SV
+ W 0-3 B04.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-SGE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20261219T143000Z
 DTEND:20261219T163000Z
 SUMMARY:❤️🖤 B04 vs SGE 🖤🤍 - BL (MD 14)
 LOCATION:BayArena\, Leverkusen
+DESCRIPTION:FT: B04 4-1 SGE  (HT 1-0)\n\nGOALS\n  11'  B04   Afonso Morei
+ ra (assist: Moussa Diaby)\n  83'  B04   Patrik Schick (pen)\n  88'  B04  
+  Afonso Moreira (assist: Malik Tillman)\n  90'  SGE   Malik Pimpong (assi
+ st: Can Uzun)\n90+2'  B04   Nathan Tella (assist: Ibrahim Maza)\n\nCARDS\
+ n45+2'  B04   Ezequiel Fernández - Yellow\n  56'  SGE   Ritsu Doan - Yel
+ low\n  63'  SGE   Elias Baum - Red\n  81'  SGE   Raphael Onyedika - Yello
+ w\n\nSUBSTITUTIONS\n  71'  SGE   Keita Kosugi on\, Ritsu Doan off\n  71' 
+  B04   Malik Tillman on\, Moussa Diaby off\n  74'  SGE   Ayoube Amaimouni
+  on\, Farès Chaïbi off\n  84'  SGE   Younes Ebnoutalib on\, Jonathan Bu
+ rkardt off\n  84'  SGE   Malik Pimpong on\, Noël Aséko off\n  84'  B04 
+   Christian Kofane on\, Patrik Schick off\n  89'  B04   Nathan Tella on\,
+  Afonso Moreira off\n  89'  B04   Guela Doué on\, Miguel Gutiérrez off\
+ n\nSTATS              B04   SGE\nPossession %        50    50\nShots     
+           15    16\nOn target            7     3\nCorners              7 
+     5\nFouls                5    10\nSaves                2     3\n\nFULL
+  TABLE\nPos  Team    P  W  D  L   GD  Pts\n------------------------------
+ ---\n  1  B04    14 10  1  3  +16   31\n  2  BVB    13  9  3  1  +12   30
+ \n  3  FCB    14  8  5  1  +21   29\n  4  SCF    13  8  3  2  +14   27\n 
+  5  RBL    13  7  1  5  +13   22\n  6  FCA    14  6  3  5   +7   21\n  7 
+  SVE    14  6  2  6   -1   20\n  8  SGE    14  5  5  4   -6   20\n  9  SV
+ W    14  5  4  5   +0   19\n 10  KOE    14  4  5  5   +2   17\n 11  VFB  
+   13  5  2  6   -2   17\n 12  M05    14  5  2  7   -3   17\n 13  HSV    1
+ 4  5  2  7  -15   17\n 14  TSG    13  5  1  7   -4   16\n 15  SCP    14  
+ 3  4  7   -5   13\n 16  S04    13  2  4  7  -12   10\n 17  FCU    13  1  
+ 4  8  -21    7\n 18  BMG    13  1  3  9  -16    6\n\nFull Bundesliga tabl
+ e after B04 4-1 SGE.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-HSV-B04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270110T163000Z
 DTEND:20270110T183000Z
 SUMMARY:🤍💙 HSV vs B04 ❤️🖤 - BL (MD 15)
 LOCATION:Volksparkstadion\, Hamburg
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  1  B04    14 10  1  3  +16   31\n 14  HSV    14  5  2  7  -15 
+   17\n\nStandings as of 20 Dec 2026\, after S04 2-1 BMG.\n\nHEAD TO HEAD 
+ (last 2 meetings)\n  16 May 2026  B04 1-1 HSV  (German Bundesliga)\n  04 
+ Mar 2026  HSV 0-1 B04  (German Bundesliga)\n  HSV 0 wins · 1 draw · B04
+  1 win\n  Only 2 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCB-B04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270113T193000Z
 DTEND:20270113T213000Z
 SUMMARY:❤️🤍 FCB vs B04 ❤️🖤 - BL (MD 16)
@@ -48,7 +99,7 @@ LOCATION:Allianz Arena\, Munich
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-S04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270117T163000Z
 DTEND:20270117T183000Z
 SUMMARY:❤️🖤 B04 vs S04 💙💙 - BL (MD 17)
@@ -56,7 +107,7 @@ LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-SVE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270124T163000Z
 DTEND:20270124T183000Z
 SUMMARY:❤️🖤 B04 vs SVE 🤍🖤 - BL (MD 18)
@@ -64,55 +115,39 @@ LOCATION:BayArena\, Leverkusen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCU-B04@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270131T143000Z
+DTEND:20270131T163000Z
 SUMMARY:❤️💛 FCU vs B04 ❤️🖤 - BL (MD 19)
 LOCATION:Stadion An der Alten Försterei\, Berlin
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-FCA@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270206T143000Z
+DTEND:20270206T163000Z
 SUMMARY:❤️🖤 B04 vs FCA ❤️💚 - BL (MD 20)
 LOCATION:BayArena\, Leverkusen
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-RBL-B04@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270213T143000Z
+DTEND:20270213T163000Z
 SUMMARY:🤍❤️ RBL vs B04 ❤️🖤 - BL (MD 21)
 LOCATION:Red Bull Arena\, Leipzig
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-M05@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270221T183000Z
+DTEND:20270221T203000Z
 SUMMARY:❤️🖤 B04 vs M05 ❤️❤️ - BL (MD 22)
 LOCATION:BayArena\, Leverkusen
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCF-B04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
@@ -124,7 +159,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-TSG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 TRANSP:TRANSPARENT
@@ -136,7 +171,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-VFB-B04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 TRANSP:TRANSPARENT
@@ -148,7 +183,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-KOE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -160,7 +195,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCP-B04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -172,7 +207,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-BVB@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 TRANSP:TRANSPARENT
@@ -184,7 +219,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-BMG-B04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -196,7 +231,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-SVW@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
@@ -208,7 +243,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SGE-B04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -220,7 +255,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-HSV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
@@ -232,7 +267,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-FCB@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
@@ -244,7 +279,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-S04-B04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 TRANSP:TRANSPARENT

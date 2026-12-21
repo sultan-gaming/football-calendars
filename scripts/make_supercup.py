@@ -37,7 +37,7 @@ COLOUR = {
 
 # ---------------------------------------------------------------- standings
 # cup competition: no table (zeros kept only so shared helpers work)
-AS_OF = "—"
+AS_OF = "20 Dec 2026, after NSR 2-0 KHO"
 TABLE = {
     "QAD": (1, 0, 0, 0, 0, 0, 0),
     "AHL": (2, 0, 0, 0, 0, 0, 0),
@@ -51,6 +51,7 @@ TABLE = {
 FIX = [
     ("2026-12-19", "17:00", "QAD", "AHL", "Semi-final"),
     ("2026-12-20", "17:00", "NSR", "KHO", "Semi-final"),
+    ("2026-12-23", "16:00", "NSR", "AHL", "Final"),
 ]
 # FIX_TBC is appended below from the published season list (dates set, times not yet).
 FIX_TBC = []  # filled by _load_tbc()
@@ -61,6 +62,20 @@ DETAILS = {}   # (date, home, away) -> dict(ht, goals, cards, subs, stats, potm,
 
 # Head to head (next match only). frozenset({A, B}) -> [(date, home, hg, ag, away, comp), ...]
 H2H = {}   # filled by the daily update for each club's next match
+
+
+# ---- update 2026-12-21 (semi-final results, final, head to head)
+RESULTS[("2026-12-19", "QAD", "AHL")] = ("0-2", dict(TABLE))
+DETAILS[("2026-12-19", "QAD", "AHL")] = dict(goals=[(34, "AHL", "Abubakar Sidi Kinteh", ""), (78, "AHL", "Ivan Toney", "Ziyad Al-Johani")])
+RESULTS[("2026-12-20", "NSR", "KHO")] = ("2-0", dict(TABLE))
+DETAILS[("2026-12-20", "NSR", "KHO")] = dict(ht="2-0", goals=[(35, "NSR", "João Félix", "Sadio Mané"), (38, "NSR", "Sadio Mané", "Cristiano Ronaldo")])
+H2H[frozenset({"NSR", "AHL"})] = [
+    ("20 Nov 2026", "AHL", 3, 1, "NSR", "Saudi Pro League"),
+    ("29 Apr 2026", "NSR", 2, 0, "AHL", "Saudi Pro League"),
+    ("02 Jan 2026", "AHL", 3, 2, "NSR", "Saudi Pro League"),
+    ("23 Aug 2025", "NSR", 2, 2, "AHL", "Saudi Super Cup final, AHL won on penalties"),
+    ("13 Feb 2025", "AHL", 2, 3, "NSR", "Saudi Pro League"),
+]
 
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 
@@ -182,7 +197,6 @@ def title(f):
 
 # Knockout placeholders (UTC). Replaced by real ties once drawn.
 KNOCKOUT = [
-    ("2026-12-23", None, "🏆 SSC FINAL · winners of the two semi-finals (kick-off TBC)"),
 ]
 
 # ---------------------------------------------------------------- calendars

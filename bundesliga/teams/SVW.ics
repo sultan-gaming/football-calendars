@@ -12,35 +12,82 @@ X-WR-CALDESC:Bundesliga fixtures with standings\, updated after each matc
  aming.github.io/football-calendars/bundesliga/
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-B04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20261213T183000Z
 DTEND:20261213T203000Z
 SUMMARY:💚🤍 SVW vs B04 ❤️🖤 - BL (MD 13)
 LOCATION:Weserstadion\, Bremen
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  3  B04    12  8  1  3  +10   25\n  7  SVW    12  5  4  3   +5 
-   19\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 13 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: SVW 0-3 B04\n\nCARDS\n  24'  B04   Aleix García - Yellow
+ \n  44'  SVW   Marco Friedl - Yellow\n  74'  SVW   Marco Friedl - Red\n  
+ 78'  SVW   Senne Lynen - Yellow\n  78'  B04   Jarell Quansah - Yellow\n\n
+ SUBSTITUTIONS\n  31'  SVW   Senne Lynen on\, Youri Regeer off\n  60'  SVW
+    Cedric Itten on\, Arthur off\n  66'  B04   Nathan Tella on\, Moussa Di
+ aby off\n  82'  SVW   Oskar Wójcik on\, Chuki off\n  82'  SVW   Justin N
+ jinmah on\, Marco Grüll off\n  84'  B04   Malik Tillman on\, Ibrahim Maz
+ a off\n  84'  B04   Guela Doué on\, Jarell Quansah off\n  89'  B04   Mon
+ trell Culbreath on\, Afonso Moreira off\n\nSTATS              SVW   B04\n
+ Possession %        39    61\nShots               10    18\nOn target    
+         3     5\nCorners              3     6\nFouls                9    
+  8\nSaves                2     3\n\nAttendance: 40\,157\n\nFULL TABLE\nPo
+ s  Team    P  W  D  L   GD  Pts\n---------------------------------\n  1  
+ BVB    13  9  3  1  +12   30\n  2  B04    13  9  1  3  +13   28\n  3  SCF
+     13  8  3  2  +14   27\n  4  FCB    13  7  5  1  +19   26\n  5  RBL   
+  13  7  1  5  +13   22\n  6  SGE    13  5  5  3   -3   20\n  7  SVW    13
+   5  4  4   +2   19\n  8  SVE    13  6  1  6   -1   19\n  9  FCA    13  5
+   3  5   +6   18\n 10  VFB    13  5  2  6   -2   17\n 11  KOE    13  4  4
+   5   +2   16\n 12  M05    13  5  1  7   -3   16\n 13  TSG    13  5  1  7
+    -4   16\n 14  HSV    13  5  1  7  -15   16\n 15  SCP    13  3  4  6   
+ -4   13\n 16  S04    13  2  4  7  -12   10\n 17  FCU    13  1  4  8  -21 
+    7\n 18  BMG    13  1  3  9  -16    6\n\nFull Bundesliga table after SV
+ W 0-3 B04.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCB-SVW@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
 SUMMARY:❤️🤍 FCB vs SVW 💚🤍 - BL (MD 14)
 LOCATION:Allianz Arena\, Munich
+DESCRIPTION:FT: FCB 2-0 SVW  (HT 1-0)\n\nGOALS\n  13'  FCB   Luis Díaz (
+ assist: Alphonso Davies)\n  66'  FCB   Dayot Upamecano (assist: Tom Bisch
+ of)\n\nSUBSTITUTIONS\n  68'  SVW   Paul Bright Max Erevbenagie on\, Justi
+ n Njinmah off\n  75'  FCB   Noah Codjo-Evora on\, Serge Gnabry off\n  81'
+   FCB   Bara Sapoko Ndiaye on\, Lennart Karl off\n  85'  FCB   Hiroki Ito
+  on\, Alphonso Davies off\n  86'  SVW   Chuki on\, Eren Dinkci off\n  86'
+   SVW   Felix Agu on\, Arthur off\n\nSTATS              FCB   SVW\nPosses
+ sion %        64    36\nShots               19     7\nOn target          
+   9     4\nCorners              8     1\nFouls                3     4\nSa
+ ves                4     7\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  P
+ ts\n---------------------------------\n  1  BVB    13  9  3  1  +12   30\
+ n  2  FCB    14  8  5  1  +21   29\n  3  B04    13  9  1  3  +13   28\n  
+ 4  SCF    13  8  3  2  +14   27\n  5  RBL    13  7  1  5  +13   22\n  6  
+ SGE    13  5  5  3   -3   20\n  7  SVW    14  5  4  5   +0   19\n  8  SVE
+     13  6  1  6   -1   19\n  9  FCA    13  5  3  5   +6   18\n 10  VFB   
+  13  5  2  6   -2   17\n 11  KOE    13  4  4  5   +2   16\n 12  M05    13
+   5  1  7   -3   16\n 13  TSG    13  5  1  7   -4   16\n 14  HSV    13  5
+   1  7  -15   16\n 15  SCP    13  3  4  6   -4   13\n 16  S04    13  2  4
+   7  -12   10\n 17  FCU    13  1  4  8  -21    7\n 18  BMG    13  1  3  9
+   -16    6\n\nFull Bundesliga table after FCB 2-0 SVW.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-FCU@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270110T143000Z
 DTEND:20270110T163000Z
 SUMMARY:💚🤍 SVW vs FCU ❤️💛 - BL (MD 15)
 LOCATION:Weserstadion\, Bremen
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n 10  SVW    14  5  4  5   +0   19\n 17  FCU    14  1  4  9  -25 
+    7\n\nStandings as of 20 Dec 2026\, after S04 2-1 BMG.\n\nHEAD TO HEAD 
+ (last 5 meetings)\n  08 Mar 2026  FCU 1-4 SVW  (German Bundesliga)\n  24 
+ Oct 2025  SVW 1-0 FCU  (German Bundesliga)\n  03 May 2025  FCU 2-2 SVW  (
+ German Bundesliga)\n  21 Dec 2024  SVW 4-1 FCU  (German Bundesliga)\n  16
+  Mar 2024  FCU 2-1 SVW  (German Bundesliga)\n  SVW 3 wins · 1 draw · FC
+ U 1 win
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-S04-SVW@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270114T193000Z
 DTEND:20270114T213000Z
 SUMMARY:💙💙 S04 vs SVW 💚🤍 - BL (MD 16)
@@ -48,7 +95,7 @@ LOCATION:Veltins-Arena\, Gelsenkirchen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-SVE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270117T143000Z
 DTEND:20270117T163000Z
 SUMMARY:💚🤍 SVW vs SVE 🤍🖤 - BL (MD 17)
@@ -56,7 +103,7 @@ LOCATION:Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-SCF@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART:20270122T193000Z
 DTEND:20270122T213000Z
 SUMMARY:💚🤍 SVW vs SCF 🖤❤️ - BL (MD 18)
@@ -64,55 +111,39 @@ LOCATION:Weserstadion\, Bremen
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-RBL-SVW@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270130T143000Z
+DTEND:20270130T163000Z
 SUMMARY:🤍❤️ RBL vs SVW 💚🤍 - BL (MD 19)
 LOCATION:Red Bull Arena\, Leipzig
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-KOE@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270205T193000Z
+DTEND:20270205T213000Z
 SUMMARY:💚🤍 SVW vs KOE ❤️🤍 - BL (MD 20)
 LOCATION:Weserstadion\, Bremen
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCA-SVW@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270214T143000Z
+DTEND:20270214T163000Z
 SUMMARY:❤️💚 FCA vs SVW 💚🤍 - BL (MD 21)
 LOCATION:WWK Arena\, Augsburg
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-BVB@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131736Z
+DTSTART:20270220T143000Z
+DTEND:20270220T163000Z
 SUMMARY:💚🤍 SVW vs BVB 💛🖤 - BL (MD 22)
 LOCATION:Weserstadion\, Bremen
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SCP-SVW@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 TRANSP:TRANSPARENT
@@ -124,7 +155,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-M05@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
 TRANSP:TRANSPARENT
@@ -136,7 +167,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-TSG-SVW@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 TRANSP:TRANSPARENT
@@ -148,7 +179,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-VFB@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 TRANSP:TRANSPARENT
@@ -160,7 +191,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-HSV-SVW@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 TRANSP:TRANSPARENT
@@ -172,7 +203,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-BMG-SVW@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 TRANSP:TRANSPARENT
@@ -184,7 +215,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-SGE@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 TRANSP:TRANSPARENT
@@ -196,7 +227,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-B04-SVW@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 TRANSP:TRANSPARENT
@@ -208,7 +239,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-FCB@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 TRANSP:TRANSPARENT
@@ -220,7 +251,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-FCU-SVW@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 TRANSP:TRANSPARENT
@@ -232,7 +263,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVW-S04@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT
@@ -244,7 +275,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:bundesliga-2026-27-SVE-SVW@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131736Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 TRANSP:TRANSPARENT

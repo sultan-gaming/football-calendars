@@ -12,26 +12,42 @@ X-WR-CALDESC:Coupe de France fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/coupedefrance/
 BEGIN:VEVENT
 UID:coupedefrance-2026-27-RIV-ASM@claude
-DTSTAMP:20261214T202955Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131737Z
+DTSTART:20261220T163000Z
+DTEND:20261220T183000Z
 SUMMARY:🤍🤍 RIV vs ASM ❤️🤍 - CDF (R64)
 LOCATION:Riviera FC
+DESCRIPTION:FT: RIV 0-6 ASM  (HT 0-5)\n\nGOALS\n  17'  ASM   Ilies Belmok
+ htar\n  26'  ASM   Matthis Abline\n  30'  ASM   Folarin Balogun\n  37'  A
+ SM   Sadibou Sané\n45+3'  ASM   Folarin Balogun\n  78'  ASM   Ansu Fati\
+ n\nCARDS\n  31'  RIV   Davidson Guéguen - Yellow\n  40'  RIV   Hatmen Re
+ ibec - Yellow\n  60'  ASM   Mathys Detourbet - Yellow\n\nSUBSTITUTIONS\n 
+  45'  ASM   Mamadou Coulibaly on\, Lamine Camara off\n  45'  ASM   Ilane 
+ Touré on\, Eric Dier off\n  45'  RIV   Zakaria Grich on\, Davidson Guég
+ uen off\n  58'  ASM   Ansu Fati on\, Matthis Abline off\n  58'  ASM   Ale
+ ksandr Golovin on\, Edan Diop off\n  64'  RIV   Loïc Guilvic Gagnon on\,
+  Akram El Mardi off\n  64'  RIV   Wassim Mohamed Felfoul on\, Maxime Bert
+ in off\n  69'  ASM   Takumi Minamino on\, Folarin Balogun off\n  71'  RIV
+    Enzo Baglieri on\, Enzo Peirano off\n  81'  RIV   Youssef Ajroud on\, 
+ Florian Baranik off\n\nSTATS              RIV   ASM\nPossession %        
+ 30    70\nShots               12    16\nOn target            5    11\nCor
+ ners              6     4\nFouls               11    12\nSaves           
+      5     5
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko0-2027-01-09@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-CH1-ASM@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 TRANSP:TRANSPARENT
-SUMMARY:🇫🇷 CDF Round of 32 (16es · draw after the 32es)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+SUMMARY:🤍🤍 CH1 vs ASM ❤️🤍 - CDF (R32)
+LOCATION:FC Chambly
+DESCRIPTION:HEAD TO HEAD (last 0 meetings)\n  CH1 0 wins · 0 draws · AS
+ M 0 wins\n  Only 0 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko1-2027-02-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko0-2027-02-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 TRANSP:TRANSPARENT
@@ -40,8 +56,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko2-2027-03-03@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko1-2027-03-03@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
@@ -50,8 +66,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko3-2027-04-21@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko2-2027-04-21@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
 TRANSP:TRANSPARENT
@@ -60,8 +76,8 @@ DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
  al matches once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:coupedefrance-2026-27-ko4-2027-05-15@claude
-DTSTAMP:20261214T202955Z
+UID:coupedefrance-2026-27-ko3-2027-05-15@claude
+DTSTAMP:20261221T131737Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 TRANSP:TRANSPARENT

@@ -12,147 +12,589 @@ X-WR-CALDESC:Serie A fixtures with standings\, updated after each matchda
  ng.github.io/football-calendars/seriea/
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261213T113000Z
 DTEND:20261213T133000Z
 SUMMARY:🩵🤍 LAZ vs ROM ❤️🧡 - SA (MD 15)
 LOCATION:Stadio Olimpico\, Rome
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n  1  LAZ    14 11  3  0  +20   36\n  2  ROM    14 10  3  1  +28 
-   33\n\nStandings as of 14 Dec 2026\, after Saturday's Matchday 15 games 
- (Sunday's results added in tonight's update).
+DESCRIPTION:FT: LAZ 2-1 ROM  (HT 1-1)\n\nGOALS\n   4'  LAZ   Tijjani Nosl
+ in (assist: Gustav Isaksen)\n  31'  ROM   Donyell Malen (assist: Bryan Cr
+ istante)\n  73'  LAZ   Mattia Zaccagni (pen)\n\nCARDS\n  39'  ROM   Paulo
+  Dybala - Yellow\n  42'  LAZ   Diogo Leite - Yellow\n45+6'  ROM   Leonard
+ o Balerdi - Yellow\n  46'  ROM   Evan Ndicka - Yellow\n  71'  ROM   Mile 
+ Svilar - Yellow\n  80'  ROM   Mario Hermoso - Yellow\n  84'  LAZ   Oliver
+  Provstgaard - Yellow\n  90'  LAZ   Nicolò Rovella - Yellow\n90+4'  ROM 
+   Santiago Castro - Yellow\n90+4'  LAZ   Luca Pellegrini - Yellow\n\nSUBS
+ TITUTIONS\n  45'  ROM   Daniele Ghilardi on\, Nahuel Molina off\n  45'  L
+ AZ   Danilho Doekhi on\, Diogo Leite off\n  68'  LAZ   Matteo Cancellieri
+  on\, Gustav Isaksen off\n  68'  LAZ   Nicolò Rovella on\, Kenneth Taylo
+ r off\n  78'  LAZ   Luca Pellegrini on\, Nuno Tavares off\n  78'  LAZ   A
+ lbert Gudmundsson on\, Mattia Zaccagni off\n  78'  ROM   Niccolò Pisilli
+  on\, Emanuele Lulli off\n  78'  ROM   Marten de Roon on\, Manu Koné off
+ \n  82'  ROM   Rodrigo Mora on\, Mario Hermoso off\n  86'  ROM   Santiago
+  Castro on\, Paulo Dybala off\n\nSTATS              LAZ   ROM\nPossession
+  %        46    54\nShots                6    18\nOn target            2 
+     2\nCorners              2    13\nFouls               14    19\nSaves 
+                1     0\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n
+ ---------------------------------\n  1  LAZ    15 12  3  0  +21   39\n  2
+   ROM    15 10  3  2  +27   33\n  3  INT    14 10  3  1  +19   33\n  4  M
+ IL    14 10  3  1  +16   33\n  5  COM    15 10  2  3  +12   32\n  6  FRO 
+    15  8  3  4   +9   27\n  7  JUV    14  7  3  4   +8   24\n  8  BOL    
+ 15  6  4  5   +2   22\n  9  NAP    14  5  4  5   +4   19\n 10  ATA    14 
+  5  4  5   -2   19\n 11  GEN    14  5  2  7   -7   17\n 12  CAG    15  5 
+  2  8  -10   17\n 13  TOR    14  4  3  7   -4   15\n 14  MON    14  4  1 
+  9   -7   13\n 15  LEC    15  4  1 10  -14   13\n 16  FIO    14  3  3  8 
+  -10   12\n 17  SAS    15  3  3  9  -15   12\n 18  VEN    15  3  2 10  -1
+ 6   11\n 19  UDI    15  2  3 10  -17    9\n 20  PAR    14  2  2 10  -16  
+   8\n\nFull Serie A table after LAZ 2-1 ROM.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-TOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261213T140000Z
 DTEND:20261213T160000Z
 SUMMARY:💙🖤 INT vs TOR 🤎🤍 - SA (MD 15)
 LOCATION:San Siro\, Milan
+DESCRIPTION:FT: INT 3-3 TOR  (HT 1-2)\n\nGOALS\n   8'  TOR   Ché Adams (
+ assist: Rolando Mandragora)\n  14'  INT   Nicolò Barella (assist: Lautar
+ o Martínez)\n  29'  TOR   Rolando Mandragora (assist: Gvidas Gineitis)\n
+   50'  INT   Lautaro Martínez\n  60'  TOR   Giovanni Simeone (assist: Gv
+ idas Gineitis)\n  89'  INT   Lautaro Martínez (assist: Nicolò Barella)\
+ n\nCARDS\n  62'  TOR   Pietro Comuzzo - Yellow\n  84'  TOR   Pietro Comuz
+ zo - Red\n90+2'  INT   Djed Spence - Yellow\n\nSUBSTITUTIONS\n  45'  INT 
+   Djed Spence on\, Andy Diouf off\n  58'  TOR   Giovanni Simeone on\, Ch
+ é Adams off\n  59'  TOR   Pietro Pellegri on\, Duván Zapata off\n  69' 
+  INT   Henrikh Mkhitaryan on\, Petar Sucic off\n  69'  INT   Curtis Jones
+  on\, Aleksandar Stankovic off\n  75'  TOR   Kian Fitz-Jim on\, Daniel Br
+ agança off\n  78'  INT   Ange-Yoan Bonny on\, Benjamin Pavard off\n  87'
+   TOR   Niccolò Fortini on\, Kian Fitz-Jim off\n  87'  TOR   Eray Cömer
+ t on\, Pietro Pellegri off\n\nSTATS              INT   TOR\nPossession % 
+        67    33\nShots               24    12\nOn target            7    
+  5\nCorners              9     6\nFouls               10    12\nSaves    
+             2     4\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n---
+ ------------------------------\n  1  LAZ    15 12  3  0  +21   39\n  2  I
+ NT    15 10  4  1  +19   34\n  3  ROM    15 10  3  2  +27   33\n  4  MIL 
+    14 10  3  1  +16   33\n  5  COM    15 10  2  3  +12   32\n  6  FRO    
+ 15  8  3  4   +9   27\n  7  JUV    14  7  3  4   +8   24\n  8  BOL    15 
+  6  4  5   +2   22\n  9  NAP    14  5  4  5   +4   19\n 10  ATA    14  5 
+  4  5   -2   19\n 11  GEN    14  5  2  7   -7   17\n 12  CAG    15  5  2 
+  8  -10   17\n 13  TOR    15  4  4  7   -4   16\n 14  MON    14  4  1  9 
+   -7   13\n 15  LEC    15  4  1 10  -14   13\n 16  FIO    14  3  3  8  -1
+ 0   12\n 17  SAS    15  3  3  9  -15   12\n 18  VEN    15  3  2 10  -16  
+  11\n 19  UDI    15  2  3 10  -17    9\n 20  PAR    14  2  2 10  -16    8
+ \n\nFull Serie A table after INT 3-3 TOR.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
 SUMMARY:💛💙 PAR vs FIO 💜🤍 - SA (MD 15)
 LOCATION:Stadio Tardini\, Parma
+DESCRIPTION:FT: PAR 1-0 FIO  (HT 1-0)\n\nGOALS\n  38'  PAR   Nesta Elpheg
+ e (assist: Emanuele Valeri)\n\nCARDS\n  11'  FIO   Álex Jiménez - Yello
+ w\n  43'  FIO   Joao Victor - Yellow\n  44'  PAR   Pontus Almqvist - Yell
+ ow\n  67'  PAR   Abdoulaye Ndiaye - Yellow\n  81'  PAR   Adrián Bernabé
+  - Yellow\n  87'  PAR   José Romero - Yellow\n90+1'  PAR   Emanuele Vale
+ ri - Yellow\n\nSUBSTITUTIONS\n  45'  FIO   Alieu Njie on\, Arthur Atta of
+ f\n  58'  PAR   José Romero on\, Matija Frigan off\n  65'  FIO   Dodô o
+ n\, Joao Victor off\n  65'  FIO   Wilfried Gnonto on\, Cher Ndour off\n  
+ 69'  PAR   Benjamin Cremaschi on\, Pontus Almqvist off\n  69'  PAR   Chri
+ stian Ordoñez on\, Mandela Keita off\n  83'  PAR   Vincent Sierro on\, H
+ ans Nicolussi Caviglia off\n  83'  PAR   Sascha Britschgi on\, Adrián Be
+ rnabé off\n  84'  FIO   Beto on\, Franco Mastantuono off\n\nSTATS       
+        PAR   FIO\nPossession %        44    56\nShots               13   
+  21\nOn target            2     3\nCorners              4     3\nFouls   
+             19    17\nSaves                3     1\n\nAttendance: 14\,229
+ \n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n----------------------
+ -----------\n  1  LAZ    15 12  3  0  +21   39\n  2  INT    15 10  4  1  
+ +19   34\n  3  ROM    15 10  3  2  +27   33\n  4  MIL    14 10  3  1  +16
+    33\n  5  COM    15 10  2  3  +12   32\n  6  FRO    15  8  3  4   +9   
+ 27\n  7  JUV    14  7  3  4   +8   24\n  8  BOL    15  6  4  5   +2   22\
+ n  9  NAP    14  5  4  5   +4   19\n 10  ATA    14  5  4  5   -2   19\n 1
+ 1  GEN    14  5  2  7   -7   17\n 12  CAG    15  5  2  8  -10   17\n 13  
+ TOR    15  4  4  7   -4   16\n 14  MON    14  4  1  9   -7   13\n 15  LEC
+     15  4  1 10  -14   13\n 16  FIO    15  3  3  9  -11   12\n 17  SAS   
+  15  3  3  9  -15   12\n 18  PAR    15  3  2 10  -15   11\n 19  VEN    15
+   3  2 10  -16   11\n 20  UDI    15  2  3 10  -17    9\n\nFull Serie A ta
+ ble after PAR 1-0 FIO.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261213T194500Z
 DTEND:20261213T214500Z
 SUMMARY:🩵🩵 NAP vs MIL ❤️🖤 - SA (MD 15)
 LOCATION:Stadio Maradona\, Naples
+DESCRIPTION:FT: NAP 1-1 MIL  (HT 0-0)\n\nGOALS\n  46'  MIL   Christian Pu
+ lisic\n  52'  NAP   Scott McTominay (assist: Kevin De Bruyne)\n\nCARDS\n 
+  73'  NAP   Mathías Olivera - Yellow\n90+2'  MIL   Luka Modric - Yellow\
+ n90+4'  MIL   Gonçalo Ramos - Yellow\n\nSUBSTITUTIONS\n  21'  NAP   Beno
+ ît Badiashile on\, Sam Beukema off\n  45'  NAP   Matteo Politano on\, Gi
+ ovane off\n  61'  NAP   Frank Anguissa on\, Kevin De Bruyne off\n  66'  M
+ IL   Alphadjo Cissè on\, Omari Hutchinson off\n  66'  MIL   Davide Barte
+ saghi on\, Fikayo Tomori off\n  72'  NAP   Alisson Santos on\, Noa Lang o
+ ff\n  72'  NAP   Stanislav Lobotka on\, Billy Gilmour off\n  80'  MIL   S
+ ankhoun Diawara on\, Mario Gila off\n  80'  MIL   Ardon Jashari on\, Yunu
+ s Musah off\n\nSTATS              NAP   MIL\nPossession %        52    48
+ \nShots               13    13\nOn target            8     7\nCorners    
+           3     5\nFouls                8     6\nSaves                6  
+    7\n\nAttendance: 45\,000\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  
+ Pts\n---------------------------------\n  1  LAZ    15 12  3  0  +21   39
+ \n  2  INT    15 10  4  1  +19   34\n  3  MIL    15 10  4  1  +16   34\n 
+  4  ROM    15 10  3  2  +27   33\n  5  COM    15 10  2  3  +12   32\n  6 
+  FRO    15  8  3  4   +9   27\n  7  JUV    14  7  3  4   +8   24\n  8  BO
+ L    15  6  4  5   +2   22\n  9  NAP    15  5  5  5   +4   20\n 10  ATA  
+   14  5  4  5   -2   19\n 11  GEN    14  5  2  7   -7   17\n 12  CAG    1
+ 5  5  2  8  -10   17\n 13  TOR    15  4  4  7   -4   16\n 14  MON    14  
+ 4  1  9   -7   13\n 15  LEC    15  4  1 10  -14   13\n 16  FIO    15  3  
+ 3  9  -11   12\n 17  SAS    15  3  3  9  -15   12\n 18  PAR    15  3  2 1
+ 0  -15   11\n 19  VEN    15  3  2 10  -16   11\n 20  UDI    15  2  3 10  
+ -17    9\n\nFull Serie A table after NAP 1-1 MIL.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261214T173000Z
 DTEND:20261214T193000Z
 SUMMARY:🖤💙 ATA vs GEN 💙❤️ - SA (MD 15)
 LOCATION:Gewiss Stadium\, Bergamo
+DESCRIPTION:FT: ATA 3-0 GEN  (HT 1-0)\n\nGOALS\n  28'  ATA   Eljif Elmas\
+ n  56'  ATA   Nikola Krstovic\n90+1'  ATA   Gianluca Scamacca (assist: Jo
+ n Rowe)\n\nCARDS\n  31'  GEN   Mario Mitaj - Yellow\n45+1'  ATA   Giorgio
+  Scalvini - Yellow\n\nSUBSTITUTIONS\n  60'  GEN   Stephan El Shaarawy on\
+ , Mikael Ellertsson off\n  66'  ATA   Éderson on\, Charles De Ketelaere 
+ off\n  72'  GEN   Tommaso Baldanzi on\, Djibril Sow off\n  72'  GEN   Lor
+ enzo Venturino on\, Kingsley Ehizibue off\n  75'  ATA   Jon Rowe on\, Elj
+ if Elmas off\n  75'  ATA   Sead Kolasinac on\, Davide Zappacosta off\n  7
+ 5'  ATA   Lazar Samardzic on\, Franck Kessié off\n  84'  GEN   Vitinha o
+ n\, Junior Messias off\n  84'  GEN   Ethan Meichtry on\, Morten Frendrup 
+ off\n  87'  ATA   Gianluca Scamacca on\, Nikola Krstovic off\n\nSTATS    
+           ATA   GEN\nPossession %        49    51\nShots               20
+     12\nOn target            8     3\nCorners              5     3\nFouls
+                10    11\nSaves                3     4\n\nFULL TABLE\nPos 
+  Team    P  W  D  L   GD  Pts\n---------------------------------\n  1  LA
+ Z    15 12  3  0  +21   39\n  2  INT    15 10  4  1  +19   34\n  3  MIL  
+   15 10  4  1  +16   34\n  4  ROM    15 10  3  2  +27   33\n  5  COM    1
+ 5 10  2  3  +12   32\n  6  FRO    15  8  3  4   +9   27\n  7  JUV    14  
+ 7  3  4   +8   24\n  8  BOL    15  6  4  5   +2   22\n  9  ATA    15  6  
+ 4  5   +1   22\n 10  NAP    15  5  5  5   +4   20\n 11  CAG    15  5  2  
+ 8  -10   17\n 12  GEN    15  5  2  8  -10   17\n 13  TOR    15  4  4  7  
+  -4   16\n 14  MON    14  4  1  9   -7   13\n 15  LEC    15  4  1 10  -14
+    13\n 16  FIO    15  3  3  9  -11   12\n 17  SAS    15  3  3  9  -15   
+ 12\n 18  PAR    15  3  2 10  -15   11\n 19  VEN    15  3  2 10  -16   11\
+ n 20  UDI    15  2  3 10  -17    9\n\nFull Serie A table after ATA 3-0 GE
+ N.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261214T194500Z
 DTEND:20261214T214500Z
 SUMMARY:🤍🖤 JUV vs MON ❤️🤍 - SA (MD 15)
 LOCATION:Allianz Stadium\, Turin
+DESCRIPTION:FT: JUV 1-2 MON  (HT 1-0)\n\nGOALS\n  35'  JUV   Nick Woltema
+ de (assist: Weston McKennie)\n  77'  MON   Idrissa Touré (assist: Andrea
+  Carboni)\n  87'  MON   Federico Gatti (own goal)\n\nCARDS\n   5'  JUV   
+ Kerim Alajbegovic - Yellow\n  15'  MON   Jan Ziólkowski - Yellow\n  40' 
+  MON   Jay Robinson - Yellow\n\nSUBSTITUTIONS\n  63'  MON   Patrick Cutro
+ ne on\, Jay Robinson off\n  64'  MON   Exequiel Zeballos on\, Dany Mota o
+ ff\n  65'  JUV   Nico González on\, Francisco Conceição off\n  65'  JU
+ V   Federico Gatti on\, Pierre Kalulu off\n  75'  JUV   Jérémie Boga on
+ \, Kerim Alajbegovic off\n  84'  MON   Ebenezer Akinsanmiro on\, Leonardo
+  Colombo off\n  84'  MON   Saba Goglichidze on\, Eddy Kouadio off\n  86' 
+  JUV   Jeff Ekhator on\, Zeki Çelik off\n  86'  JUV   Kenan Yildiz on\, 
+ Andrea Cambiaso off\n  89'  MON   Manga Foe Ondoa on\, Gustavo Varela off
+ \n\nSTATS              JUV   MON\nPossession %        55    45\nShots    
+            13     5\nOn target            3     2\nCorners              3
+      2\nFouls                7     9\nSaves                1     2\n\nFUL
+ L TABLE\nPos  Team    P  W  D  L   GD  Pts\n-----------------------------
+ ----\n  1  LAZ    15 12  3  0  +21   39\n  2  INT    15 10  4  1  +19   3
+ 4\n  3  MIL    15 10  4  1  +16   34\n  4  ROM    15 10  3  2  +27   33\n
+   5  COM    15 10  2  3  +12   32\n  6  FRO    15  8  3  4   +9   27\n  7
+   JUV    15  7  3  5   +7   24\n  8  BOL    15  6  4  5   +2   22\n  9  A
+ TA    15  6  4  5   +1   22\n 10  NAP    15  5  5  5   +4   20\n 11  CAG 
+    15  5  2  8  -10   17\n 12  GEN    15  5  2  8  -10   17\n 13  TOR    
+ 15  4  4  7   -4   16\n 14  MON    15  5  1  9   -6   16\n 15  LEC    15 
+  4  1 10  -14   13\n 16  FIO    15  3  3  9  -11   12\n 17  SAS    15  3 
+  3  9  -15   12\n 18  PAR    15  3  2 10  -15   11\n 19  VEN    15  3  2 
+ 10  -16   11\n 20  UDI    15  2  3 10  -17    9\n\nFull Serie A table aft
+ er JUV 1-2 MON.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-LAZ@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261218T173000Z
 DTEND:20261218T193000Z
 SUMMARY:💛💙 FRO vs LAZ 🩵🤍 - SA (MD 16)
 LOCATION:Stadio Stirpe\, Frosinone
+DESCRIPTION:FT: FRO 2-6 LAZ  (HT 0-2)\n\nGOALS\n  29'  LAZ   Fisayo Dele-
+ Bashiru (assist: Gustav Isaksen)\n  44'  LAZ   Gustav Isaksen (assist: Fi
+ sayo Dele-Bashiru)\n  46'  LAZ   Nicolò Rovella\n  55'  LAZ   Nicolò Ro
+ vella (assist: Nuno Tavares)\n  63'  LAZ   Mattia Zaccagni (assist: David
+ e Frattesi)\n  64'  LAZ   Davide Frattesi\n  82'  FRO   Antonio Raimondo 
+ (pen)\n  86'  FRO   Romano Schmid (assist: Alessio Zerbin)\n\nCARDS\n   8
+ '  FRO   Tomas Bobcek - Yellow\n  10'  LAZ   Mattia Zaccagni - Yellow\n  
+ 37'  LAZ   Romano Floriani - Yellow\n  58'  LAZ   Manuel Lazzari - Yellow
+ \n  58'  FRO   Giorgio Cittadini - Yellow\n\nSUBSTITUTIONS\n  48'  LAZ   
+ Davide Frattesi on\, Fisayo Dele-Bashiru off\n  48'  LAZ   Manuel Lazzari
+  on\, Romano Floriani off\n  56'  FRO   Antonio Raimondo on\, Giorgi Kver
+ nadze off\n  56'  FRO   Alessio Zerbin on\, Gabriele Bracaglia off\n  65'
+   LAZ   Andrea Pinamonti on\, Mattia Zaccagni off\n  65'  LAZ   Matteo Ca
+ ncellieri on\, Gustav Isaksen off\n  67'  FRO   Enzo Tchato on\, Farès G
+ hedjemis off\n  67'  FRO   Anouar El Azzouzi on\, Giacomo Calo off\n  76'
+   FRO   Aleksa Terzic on\, Tomas Bobcek off\n  76'  LAZ   Albert Gudmunds
+ son on\, Tijjani Noslin off\n\nSTATS              FRO   LAZ\nPossession %
+         49    51\nShots               21    17\nOn target            8   
+  10\nCorners              5     4\nFouls               13    10\nSaves   
+              3     6\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n--
+ -------------------------------\n  1  LAZ    16 13  3  0  +25   42\n  2  
+ INT    15 10  4  1  +19   34\n  3  MIL    15 10  4  1  +16   34\n  4  ROM
+     15 10  3  2  +27   33\n  5  COM    15 10  2  3  +12   32\n  6  FRO   
+  16  8  3  5   +5   27\n  7  JUV    15  7  3  5   +7   24\n  8  BOL    15
+   6  4  5   +2   22\n  9  ATA    15  6  4  5   +1   22\n 10  NAP    15  5
+   5  5   +4   20\n 11  CAG    15  5  2  8  -10   17\n 12  GEN    15  5  2
+   8  -10   17\n 13  TOR    15  4  4  7   -4   16\n 14  MON    15  5  1  9
+    -6   16\n 15  LEC    15  4  1 10  -14   13\n 16  FIO    15  3  3  9  -
+ 11   12\n 17  SAS    15  3  3  9  -15   12\n 18  PAR    15  3  2 10  -15 
+   11\n 19  VEN    15  3  2 10  -16   11\n 20  UDI    15  2  3 10  -17    
+ 9\n\nFull Serie A table after FRO 2-6 LAZ.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261218T194500Z
 DTEND:20261218T214500Z
 SUMMARY:💛❤️ LEC vs INT 💙🖤 - SA (MD 16)
 LOCATION:Stadio Via del Mare\, Lecce
+DESCRIPTION:FT: LEC 1-5 INT  (HT 0-3)\n\nGOALS\n  15'  INT   Pio Esposito
+  (assist: Lautaro Martínez)\n  17'  INT   Nicolò Barella (assist: Feder
+ ico Dimarco)\n  43'  INT   Nicolò Barella (assist: Lautaro Martínez)\n 
+  55'  LEC   Willem Geubbels (assist: Konan N’Dri)\n  64'  INT   Marcus 
+ Thuram (assist: Pio Esposito)\n  83'  INT   Ange-Yoan Bonny (assist: Fede
+ rico Dimarco)\n\nSUBSTITUTIONS\n  45'  LEC   Konan N’Dri on\, Amar Ahme
+ d off\n  45'  LEC   Tiago Gabriel on\, Ali Dembélé off\n  61'  INT   Cu
+ rtis Jones on\, Henrikh Mkhitaryan off\n  62'  INT   Marcus Thuram on\, L
+ autaro Martínez off\n  66'  LEC   Olaf Gorter on\, Lassana Coulibaly off
+ \n  76'  INT   Ange-Yoan Bonny on\, Pio Esposito off\n  76'  INT   Alessa
+ ndro Bastoni on\, Yann Bisseck off\n  76'  LEC   Joel Monteiro on\, Youss
+ ef Maleh off\n  85'  INT   Leonardo Bovio on\, Djed Spence off\n\nSTATS  
+             LEC   INT\nPossession %        32    68\nShots               
+ 18     8\nOn target            8     7\nCorners              8     1\nFou
+ ls               14     8\nSaves                2     7\n\nFULL TABLE\nPo
+ s  Team    P  W  D  L   GD  Pts\n---------------------------------\n  1  
+ LAZ    16 13  3  0  +25   42\n  2  INT    16 11  4  1  +23   37\n  3  MIL
+     15 10  4  1  +16   34\n  4  ROM    15 10  3  2  +27   33\n  5  COM   
+  15 10  2  3  +12   32\n  6  FRO    16  8  3  5   +5   27\n  7  JUV    15
+   7  3  5   +7   24\n  8  BOL    15  6  4  5   +2   22\n  9  ATA    15  6
+   4  5   +1   22\n 10  NAP    15  5  5  5   +4   20\n 11  CAG    15  5  2
+   8  -10   17\n 12  GEN    15  5  2  8  -10   17\n 13  TOR    15  4  4  7
+    -4   16\n 14  MON    15  5  1  9   -6   16\n 15  LEC    16  4  1 11  -
+ 18   13\n 16  FIO    15  3  3  9  -11   12\n 17  SAS    15  3  3  9  -15 
+   12\n 18  PAR    15  3  2 10  -15   11\n 19  VEN    15  3  2 10  -16   1
+ 1\n 20  UDI    15  2  3 10  -17    9\n\nFull Serie A table after LEC 1-5 
+ INT.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261219T140000Z
 DTEND:20261219T160000Z
 SUMMARY:💚🖤 SAS vs PAR 💛💙 - SA (MD 16)
 LOCATION:Mapei Stadium\, Reggio Emilia
+DESCRIPTION:FT: SAS 4-1 PAR  (HT 0-1)\n\nGOALS\n  40'  PAR   Emanuele Val
+ eri (assist: Enrico Del Prato)\n  68'  SAS   Sebastiano Esposito (pen)\n 
+  89'  SAS   Kristian Thorstvedt (assist: Jay Idzes)\n90+1'  SAS   Emanuel
+ e Valeri (own goal)\n90+6'  SAS   Benjamín Domínguez (assist: Kieron Bo
+ wie)\n\nCARDS\n  29'  PAR   Pontus Almqvist - Yellow\n  51'  SAS   Domeni
+ co Berardi - Yellow\n  54'  PAR   Mandela Keita - Yellow\n  59'  PAR   Ne
+ sta Elphege - Yellow\n  72'  PAR   Adrián Bernabé - Yellow\n  76'  PAR 
+   Christian Ordoñez - Yellow\n  79'  SAS   Benjamín Domínguez - Yellow
+ \n  81'  PAR   Vincent Sierro - Yellow\n\nSUBSTITUTIONS\n  31'  PAR   Ous
+ mane Diallo on\, Pontus Almqvist off\n  59'  PAR   Vincent Sierro on\, Ha
+ ns Nicolussi Caviglia off\n  59'  PAR   Christian Ordoñez on\, Adrián B
+ ernabé off\n  60'  PAR   El Bilal Toure on\, Simone Lontani off\n  61'  
+ SAS   Cristian Volpato on\, Domenico Berardi off\n  77'  SAS   Josh Doig 
+ on\, Rafael Obrador off\n  77'  SAS   Benjamín Domínguez on\, Armand La
+ urienté off\n  84'  SAS   Kieron Bowie on\, Sebastiano Esposito off\n  8
+ 5'  SAS   Darryl Bakola on\, Nemanja Matic off\n90+2'  PAR   José Romero
+  on\, Mandela Keita off\n\nSTATS              SAS   PAR\nPossession %    
+     58    42\nShots               24     9\nOn target            8     2\
+ nCorners             10     3\nFouls               12    14\nSaves       
+          1     5\n\nAttendance: 11\,760\n\nFULL TABLE\nPos  Team    P  W 
+  D  L   GD  Pts\n---------------------------------\n  1  LAZ    16 13  3 
+  0  +25   42\n  2  INT    16 11  4  1  +23   37\n  3  MIL    15 10  4  1 
+  +16   34\n  4  ROM    15 10  3  2  +27   33\n  5  COM    15 10  2  3  +1
+ 2   32\n  6  FRO    16  8  3  5   +5   27\n  7  JUV    15  7  3  5   +7  
+  24\n  8  BOL    15  6  4  5   +2   22\n  9  ATA    15  6  4  5   +1   22
+ \n 10  NAP    15  5  5  5   +4   20\n 11  CAG    15  5  2  8  -10   17\n 
+ 12  GEN    15  5  2  8  -10   17\n 13  TOR    15  4  4  7   -4   16\n 14 
+  MON    15  5  1  9   -6   16\n 15  SAS    16  4  3  9  -12   15\n 16  LE
+ C    16  4  1 11  -18   13\n 17  FIO    15  3  3  9  -11   12\n 18  VEN  
+   15  3  2 10  -16   11\n 19  PAR    16  3  2 11  -18   11\n 20  UDI    1
+ 5  2  3 10  -17    9\n\nFull Serie A table after SAS 4-1 PAR.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-COM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
 SUMMARY:❤️🖤 MIL vs COM 💙🤍 - SA (MD 16)
 LOCATION:San Siro\, Milan
+DESCRIPTION:FT: MIL 1-1 COM  (HT 1-0)\n\nGOALS\n  40'  MIL   Christian Pu
+ lisic (assist: Fikayo Tomori)\n  62'  COM   Nico Paz\n\nSUBSTITUTIONS\n  
+ 27'  MIL   Fikayo Tomori on\, Mario Gila off\n  60'  COM   Yan Couto on\,
+  Maxence Caqueret off\n  60'  COM   Luis Milla on\, Marc-Oliver Kempf off
+ \n  66'  MIL   Ardon Jashari on\, Davide Bartesaghi off\n  78'  COM   Iva
+ n Smolcic on\, Assane Diao off\n  85'  MIL   Sankhoun Diawara on\, Strahi
+ nja Pavlovic off\n  85'  MIL   Omari Hutchinson on\, Alphadjo Cissè off\
+ n  85'  MIL   Francesco Camarda on\, Gonçalo Ramos off\n  86'  COM   Sam
+ uele Ricci on\, Máximo Perrone off\n  86'  COM   Kaiki on\, Álex Valle 
+ off\n\nSTATS              MIL   COM\nPossession %        51    49\nShots 
+               17    13\nOn target            4     3\nCorners            
+   7     5\nFouls               16    11\nSaves                2     3\n\n
+ FULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n  1  LAZ    16 13  3  0  +25   42\n  2  INT    16 11  4  1  +23 
+   37\n  3  MIL    16 10  5  1  +16   35\n  4  ROM    15 10  3  2  +27   3
+ 3\n  5  COM    16 10  3  3  +12   33\n  6  FRO    16  8  3  5   +5   27\n
+   7  JUV    15  7  3  5   +7   24\n  8  BOL    15  6  4  5   +2   22\n  9
+   ATA    15  6  4  5   +1   22\n 10  NAP    15  5  5  5   +4   20\n 11  C
+ AG    15  5  2  8  -10   17\n 12  GEN    15  5  2  8  -10   17\n 13  TOR 
+    15  4  4  7   -4   16\n 14  MON    15  5  1  9   -6   16\n 15  SAS    
+ 16  4  3  9  -12   15\n 16  LEC    16  4  1 11  -18   13\n 17  FIO    15 
+  3  3  9  -11   12\n 18  VEN    15  3  2 10  -16   11\n 19  PAR    16  3 
+  2 11  -18   11\n 20  UDI    15  2  3 10  -17    9\n\nFull Serie A table 
+ after MIL 1-1 COM.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261219T194500Z
 DTEND:20261219T214500Z
 SUMMARY:❤️🧡 ROM vs JUV 🤍🖤 - SA (MD 16)
 LOCATION:Stadio Olimpico\, Rome
+DESCRIPTION:FT: ROM 0-3 JUV  (HT 0-2)\n\nGOALS\n  18'  JUV   Randal Kolo 
+ Muani (assist: Jhon Lucumí)\n  42'  JUV   Nick Woltemade (pen)\n  79'  J
+ UV   Francisco Conceição\n\nCARDS\n  39'  ROM   Matìas Soulè - Yellow
+ \n  44'  ROM   Marten de Roon - Yellow\n  63'  ROM   Evan Ndicka - Yellow
+ \n  67'  JUV   Teun Koopmeiners - Yellow\n\nSUBSTITUTIONS\n  45'  ROM   N
+ iccolò Pisilli on\, Devyne Rensch off\n  45'  ROM   Manu Koné on\, Mart
+ en de Roon off\n  66'  JUV   Francisco Conceição on\, Nico González of
+ f\n  67'  ROM   Daniele Ghilardi on\, Emanuele Lulli off\n  76'  ROM   Ro
+ drigo Mora on\, Paulo Dybala off\n  80'  ROM   Santiago Castro on\, Donye
+ ll Malen off\n  80'  JUV   Pape Matar Sarr on\, Weston McKennie off\n  80
+ '  JUV   Federico Gatti on\, Andrea Cambiaso off\n  88'  JUV   Lloyd Kell
+ y on\, Jhon Lucumí off\n  88'  JUV   Kerim Alajbegovic on\, Randal Kolo 
+ Muani off\n\nSTATS              ROM   JUV\nPossession %        65    35\n
+ Shots               13    16\nOn target            5    10\nCorners      
+         8     3\nFouls                9    12\nSaves                7    
+  6\n\nAttendance: 65\,559\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pt
+ s\n---------------------------------\n  1  LAZ    16 13  3  0  +25   42\n
+   2  INT    16 11  4  1  +23   37\n  3  MIL    16 10  5  1  +16   35\n  4
+   ROM    16 10  3  3  +24   33\n  5  COM    16 10  3  3  +12   33\n  6  J
+ UV    16  8  3  5  +10   27\n  7  FRO    16  8  3  5   +5   27\n  8  BOL 
+    15  6  4  5   +2   22\n  9  ATA    15  6  4  5   +1   22\n 10  NAP    
+ 15  5  5  5   +4   20\n 11  CAG    15  5  2  8  -10   17\n 12  GEN    15 
+  5  2  8  -10   17\n 13  TOR    15  4  4  7   -4   16\n 14  MON    15  5 
+  1  9   -6   16\n 15  SAS    16  4  3  9  -12   15\n 16  LEC    16  4  1 
+ 11  -18   13\n 17  FIO    15  3  3  9  -11   12\n 18  VEN    15  3  2 10 
+  -16   11\n 19  PAR    16  3  2 11  -18   11\n 20  UDI    15  2  3 10  -1
+ 7    9\n\nFull Serie A table after ROM 0-3 JUV.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261220T113000Z
 DTEND:20261220T133000Z
 SUMMARY:💜🤍 FIO vs BOL ❤️💙 - SA (MD 16)
 LOCATION:Stadio Franchi\, Florence
+DESCRIPTION:FT: FIO 1-3 BOL  (HT 1-0)\n\nGOALS\n  12'  FIO   Mateo Pelleg
+ rino (assist: Álex Jiménez)\n  51'  BOL   Matteo Darmian (assist: Rober
+ to Piccoli)\n  66'  BOL   Roberto Piccoli (pen)\n  87'  BOL   Jens Odgaar
+ d (assist: Samuel Mbangula)\n\nCARDS\n  19'  FIO   Radu Dragusin - Yellow
+ \n  34'  BOL   Oussama El Azzouzi - Yellow\n  37'  FIO   Viery - Yellow\n
+   41'  BOL   Nadir Zortea - Yellow\n  45'  FIO   Christ Inao Oulaï - Yel
+ low\n  54'  FIO   Christ Inao Oulaï - Red\n  59'  BOL   Matteo Darmian -
+  Yellow\n  79'  BOL   Juan Miranda - Yellow\n\nSUBSTITUTIONS\n  13'  FIO 
+   Joao Victor on\, Pedro Gonçalves off\n  45'  BOL   Roberto Piccoli on\
+ , Oussama El Azzouzi off\n  45'  BOL   Mikel Amondarain on\, Nadir Zortea
+  off\n  60'  FIO   Beto on\, Mateo Pellegrino off\n  60'  FIO   Cher Ndou
+ r on\, Wilfried Gnonto off\n  62'  BOL   Torbjørn Heggem on\, Matteo Dar
+ mian off\n  73'  FIO   Nicolò Fagioli on\, Álex Jiménez off\n  74'  FI
+ O   Franco Mastantuono on\, Joao Victor off\n  81'  BOL   Federico Bernar
+ deschi on\, Nikola Moro off\n  88'  BOL   Eivind Helland on\, Samuel Mban
+ gula off\n\nSTATS              FIO   BOL\nPossession %        48    52\nS
+ hots               13    12\nOn target            7     7\nCorners       
+        5     5\nFouls               13    13\nSaves                4     
+ 7\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n---------------------
+ ------------\n  1  LAZ    16 13  3  0  +25   42\n  2  INT    16 11  4  1 
+  +23   37\n  3  MIL    16 10  5  1  +16   35\n  4  ROM    16 10  3  3  +2
+ 4   33\n  5  COM    16 10  3  3  +12   33\n  6  JUV    16  8  3  5  +10  
+  27\n  7  FRO    16  8  3  5   +5   27\n  8  BOL    16  7  4  5   +4   25
+ \n  9  ATA    15  6  4  5   +1   22\n 10  NAP    15  5  5  5   +4   20\n 
+ 11  CAG    15  5  2  8  -10   17\n 12  GEN    15  5  2  8  -10   17\n 13 
+  TOR    15  4  4  7   -4   16\n 14  MON    15  5  1  9   -6   16\n 15  SA
+ S    16  4  3  9  -12   15\n 16  LEC    16  4  1 11  -18   13\n 17  FIO  
+   16  3  3 10  -13   12\n 18  VEN    15  3  2 10  -16   11\n 19  PAR    1
+ 6  3  2 11  -18   11\n 20  UDI    15  2  3 10  -17    9\n\nFull Serie A t
+ able after FIO 1-3 BOL.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-CAG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
 SUMMARY:🤎🤍 TOR vs CAG ❤️💙 - SA (MD 16)
 LOCATION:Stadio Olimpico Grande Torino\, Turin
+DESCRIPTION:FT: TOR 1-0 CAG  (HT 1-0)\n\nGOALS\n  31'  TOR   Rolando Mand
+ ragora (pen)\n\nCARDS\n  11'  TOR   Nathan Patterson - Yellow\n  30'  CAG
+    Yerry Mina - Yellow\n  83'  TOR   Cesare Casadei - Yellow\n  88'  TOR 
+   Zakaria Aboukhlal - Yellow\n90+1'  TOR   Lucas Perri - Yellow\n\nSUBSTI
+ TUTIONS\n  43'  CAG   Alessandro Romano on\, Yerry Mina off\n  45'  CAG  
+  Alieu Fadera on\, Yukinari Sugawara off\n  51'  TOR   Eray Cömert on\, 
+ Adrian Ismajli off\n  63'  TOR   Alessio Cacciamani on\, Nathan Patterson
+  off\n  63'  TOR   Zakaria Aboukhlal on\, Gaetano Oristanio off\n  66'  C
+ AG   Yanis Massolin on\, Harry Winks off\n  76'  TOR   Pietro Pellegri on
+ \, Ché Adams off\n  77'  TOR   Nikola Vlasic on\, Daniel Bragança off\n
+   79'  CAG   Jacopo Fazzini on\, Michel Adopo off\n  79'  CAG   Alessandr
+ o Sugamele on\, M'Bala Nzola off\n\nSTATS              TOR   CAG\nPossess
+ ion %        52    48\nShots               13    12\nOn target           
+  5     5\nCorners              6     6\nFouls               14    11\nSav
+ es                5     4\n\nAttendance: 21\,602\n\nFULL TABLE\nPos  Team
+     P  W  D  L   GD  Pts\n---------------------------------\n  1  LAZ    
+ 16 13  3  0  +25   42\n  2  INT    16 11  4  1  +23   37\n  3  MIL    16 
+ 10  5  1  +16   35\n  4  ROM    16 10  3  3  +24   33\n  5  COM    16 10 
+  3  3  +12   33\n  6  JUV    16  8  3  5  +10   27\n  7  FRO    16  8  3 
+  5   +5   27\n  8  BOL    16  7  4  5   +4   25\n  9  ATA    15  6  4  5 
+   +1   22\n 10  NAP    15  5  5  5   +4   20\n 11  TOR    16  5  4  7   -
+ 3   19\n 12  GEN    15  5  2  8  -10   17\n 13  CAG    16  5  2  9  -11  
+  17\n 14  MON    15  5  1  9   -6   16\n 15  SAS    16  4  3  9  -12   15
+ \n 16  LEC    16  4  1 11  -18   13\n 17  FIO    16  3  3 10  -13   12\n 
+ 18  VEN    15  3  2 10  -16   11\n 19  PAR    16  3  2 11  -18   11\n 20 
+  UDI    15  2  3 10  -17    9\n\nFull Serie A table after TOR 1-0 CAG.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
 SUMMARY:🖤🧡 VEN vs MON ❤️🤍 - SA (MD 16)
 LOCATION:Stadio Penzo\, Venice
+DESCRIPTION:FT: VEN 1-2 MON  (HT 1-1)\n\nGOALS\n  21'  VEN   Akor Adams (
+ assist: Gianluca Busio)\n  28'  MON   Ebenezer Akinsanmiro (assist: Matte
+ o Pessina)\n  63'  MON   Gustavo Varela\n\nCARDS\n  27'  VEN   Antoine Ha
+ inaut - Yellow\n  35'  MON   Leonardo Colombo - Yellow\n  45'  VEN   Akor
+  Adams - Yellow\n  63'  MON   Gustavo Varela - Yellow\n  63'  VEN   Filip
+  Stankovic - Yellow\n  81'  VEN   Juan Jesus - Yellow\n\nSUBSTITUTIONS\n 
+  52'  VEN   Andrea Adorante on\, Toni Fernández off\n  53'  MON   Dany M
+ ota on\, Ebenezer Akinsanmiro off\n  74'  MON   Exequiel Zeballos on\, Ja
+ y Robinson off\n  74'  MON   Manga Foe Ondoa on\, Leonardo Colombo off\n 
+  74'  VEN   Pasquale Mazzocchi on\, Antoine Hainaut off\n  74'  VEN   Tho
+ rir Johann Helgason on\, Matteo Dagasso off\n  82'  VEN   Thierry Correia
+  on\, Matías Moreno off\n  82'  VEN   Albion Rrahmani on\, Gianluca Busi
+ o off\n  85'  MON   Adam Bakoune on\, Gustavo Varela off\n  85'  MON   Sa
+ ba Goglichidze on\, Andrea Carboni off\n\nSTATS              VEN   MON\nP
+ ossession %        53    47\nShots                6    17\nOn target     
+        3     4\nCorners              2     3\nFouls                4     
+ 7\nSaves                2     2\n\nAttendance: 10\,400\n\nFULL TABLE\nPos
+   Team    P  W  D  L   GD  Pts\n---------------------------------\n  1  L
+ AZ    16 13  3  0  +25   42\n  2  INT    16 11  4  1  +23   37\n  3  MIL 
+    16 10  5  1  +16   35\n  4  ROM    16 10  3  3  +24   33\n  5  COM    
+ 16 10  3  3  +12   33\n  6  JUV    16  8  3  5  +10   27\n  7  FRO    16 
+  8  3  5   +5   27\n  8  BOL    16  7  4  5   +4   25\n  9  ATA    15  6 
+  4  5   +1   22\n 10  NAP    15  5  5  5   +4   20\n 11  TOR    16  5  4 
+  7   -3   19\n 12  MON    16  6  1  9   -5   19\n 13  GEN    15  5  2  8 
+  -10   17\n 14  CAG    16  5  2  9  -11   17\n 15  SAS    16  4  3  9  -1
+ 2   15\n 16  LEC    16  4  1 11  -18   13\n 17  FIO    16  3  3 10  -13  
+  12\n 18  VEN    16  3  2 11  -17   11\n 19  PAR    16  3  2 11  -18   11
+ \n 20  UDI    15  2  3 10  -17    9\n\nFull Serie A table after VEN 1-2 M
+ ON.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-GEN-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261220T170000Z
 DTEND:20261220T190000Z
 SUMMARY:💙❤️ GEN vs UDI 🖤🤍 - SA (MD 16)
 LOCATION:Stadio Ferraris\, Genoa
+DESCRIPTION:FT: GEN 0-2 UDI  (HT 0-0)\n\nGOALS\n  68'  UDI   Oier Zarraga
+  (assist: Jurgen Ekkelenkamp)\n  77'  UDI   Idrissa Gueye (assist: Hassan
+ e Kamara)\n\nCARDS\n  83'  UDI   Oier Zarraga - Yellow\n90+4'  UDI   Enzo
+  Ebosse - Yellow\n90+4'  GEN   Vitinha - Yellow\n\nSUBSTITUTIONS\n  59'  
+ GEN   Tommaso Baldanzi on\, Junior Messias off\n  61'  UDI   Oier Zarraga
+  on\, Sandi Lovric off\n  73'  GEN   Stephan El Shaarawy on\, Mikael Elle
+ rtsson off\n  73'  GEN   Lorenzo Venturino on\, Djibril Sow off\n  76'  U
+ DI   Idrissa Gueye on\, Bayo Youssouf off\n  81'  GEN   Vitinha on\, Hame
+ d Traoré off\n  81'  GEN   Samuel Wiafe on\, Morten Frendrup off\n  85' 
+  UDI   David Alaba on\, Hassane Kamara off\n  85'  UDI   Enzo Ebosse on\,
+  Nicolò Zaniolo off\n\nSTATS              GEN   UDI\nPossession %       
+  57    43\nShots                9    13\nOn target            2     8\nCo
+ rners              3     4\nFouls               15    12\nSaves          
+       6     2\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n---------
+ ------------------------\n  1  LAZ    16 13  3  0  +25   42\n  2  INT    
+ 16 11  4  1  +23   37\n  3  MIL    16 10  5  1  +16   35\n  4  ROM    16 
+ 10  3  3  +24   33\n  5  COM    16 10  3  3  +12   33\n  6  JUV    16  8 
+  3  5  +10   27\n  7  FRO    16  8  3  5   +5   27\n  8  BOL    16  7  4 
+  5   +4   25\n  9  ATA    15  6  4  5   +1   22\n 10  NAP    15  5  5  5 
+   +4   20\n 11  TOR    16  5  4  7   -3   19\n 12  MON    16  6  1  9   -
+ 5   19\n 13  CAG    16  5  2  9  -11   17\n 14  GEN    16  5  2  9  -12  
+  17\n 15  SAS    16  4  3  9  -12   15\n 16  LEC    16  4  1 11  -18   13
+ \n 17  FIO    16  3  3 10  -13   12\n 18  UDI    16  3  3 10  -15   12\n 
+ 19  VEN    16  3  2 11  -17   11\n 20  PAR    16  3  2 11  -18   11\n\nFu
+ ll Serie A table after GEN 0-2 UDI.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261220T194500Z
 DTEND:20261220T214500Z
 SUMMARY:🖤💙 ATA vs NAP 🩵🩵 - SA (MD 16)
 LOCATION:Gewiss Stadium\, Bergamo
+DESCRIPTION:FT: ATA 2-2 NAP  (HT 1-2)\n\nGOALS\n  15'  NAP   Rasmus Højl
+ und (assist: Matteo Politano)\n  40'  ATA   Franck Kessié (pen)\n45+1'  
+ NAP   Scott McTominay (assist: Giovanni Di Lorenzo)\n  65'  ATA   Nikola 
+ Krstovic (assist: Nicola Zalewski)\n\nCARDS\n  55'  ATA   Franck Kessié 
+ - Yellow\n\nSUBSTITUTIONS\n  45'  NAP   Leonardo Spinazzola on\, Giovanni
+  Di Lorenzo off\n  59'  ATA   Jon Rowe on\, Eljif Elmas off\n  59'  ATA  
+  Éderson on\, Franck Kessié off\n  67'  NAP   Stanislav Lobotka on\, Bi
+ lly Gilmour off\n  67'  NAP   Alisson Santos on\, Matteo Politano off\n  
+ 71'  NAP   Frank Anguissa on\, Noa Lang off\n  72'  ATA   Gianluca Gaetan
+ o on\, Nicola Zalewski off\n  79'  ATA   Sead Kolasinac on\, Charles De K
+ etelaere off\n  79'  ATA   Gianluca Scamacca on\, Nikola Krstovic off\n  
+ 87'  NAP   David Neres on\, Rasmus Højlund off\n\nSTATS              ATA
+    NAP\nPossession %        54    46\nShots               11    18\nOn ta
+ rget            4     5\nCorners              1     7\nFouls             
+    7     9\nSaves                4     2\n\nFULL TABLE\nPos  Team    P  W
+   D  L   GD  Pts\n---------------------------------\n  1  LAZ    16 13  3
+   0  +25   42\n  2  INT    16 11  4  1  +23   37\n  3  MIL    16 10  5  1
+   +16   35\n  4  ROM    16 10  3  3  +24   33\n  5  COM    16 10  3  3  +
+ 12   33\n  6  JUV    16  8  3  5  +10   27\n  7  FRO    16  8  3  5   +5 
+   27\n  8  BOL    16  7  4  5   +4   25\n  9  ATA    16  6  5  5   +1   2
+ 3\n 10  NAP    16  5  6  5   +4   21\n 11  TOR    16  5  4  7   -3   19\n
+  12  MON    16  6  1  9   -5   19\n 13  CAG    16  5  2  9  -11   17\n 14
+   GEN    16  5  2  9  -12   17\n 15  SAS    16  4  3  9  -12   15\n 16  L
+ EC    16  4  1 11  -18   13\n 17  FIO    16  3  3 10  -13   12\n 18  UDI 
+    16  3  3 10  -15   12\n 19  VEN    16  3  2 11  -17   11\n 20  PAR    
+ 16  3  2 11  -18   11\n\nFull Serie A table after ATA 2-2 NAP.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270102T113000Z
 DTEND:20270102T133000Z
 SUMMARY:❤️💙 CAG vs GEN 💙❤️ - SA (MD 17)
 LOCATION:Unipol Domus\, Cagliari
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n 13  CAG    16  5  2  9  -11   17\n 14  GEN    16  5  2  9  -12 
+   17\n\nStandings as of 20 Dec 2026\, after ATA 2-2 NAP.\n\nHEAD TO HEAD 
+ (last 5 meetings)\n  12 Jan 2026  GEN 3-0 CAG  (Italian Serie A)\n  22 No
+ v 2025  CAG 3-3 GEN  (Italian Serie A)\n  07 Mar 2025  CAG 1-1 GEN  (Ital
+ ian Serie A)\n  24 Nov 2024  GEN 2-2 CAG  (Italian Serie A)\n  29 Apr 202
+ 4  GEN 3-0 CAG  (Italian Serie A)\n  CAG 0 wins · 3 draws · GEN 2 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-LAZ@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270102T140000Z
 DTEND:20270102T160000Z
 SUMMARY:💜🤍 FIO vs LAZ 🩵🤍 - SA (MD 17)
@@ -160,7 +602,7 @@ LOCATION:Stadio Franchi\, Florence
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270102T140000Z
 DTEND:20270102T160000Z
 SUMMARY:🤎🤍 TOR vs VEN 🖤🧡 - SA (MD 17)
@@ -168,7 +610,7 @@ LOCATION:Stadio Olimpico Grande Torino\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270102T170000Z
 DTEND:20270102T190000Z
 SUMMARY:❤️🧡 ROM vs FRO 💛💙 - SA (MD 17)
@@ -176,7 +618,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270102T194500Z
 DTEND:20270102T214500Z
 SUMMARY:❤️🤍 MON vs MIL ❤️🖤 - SA (MD 17)
@@ -184,7 +626,7 @@ LOCATION:U-Power Stadium\, Monza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270103T113000Z
 DTEND:20270103T133000Z
 SUMMARY:💙🖤 INT vs SAS 💚🖤 - SA (MD 17)
@@ -192,7 +634,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270103T140000Z
 DTEND:20270103T160000Z
 SUMMARY:💙🤍 COM vs LEC 💛❤️ - SA (MD 17)
@@ -200,7 +642,7 @@ LOCATION:Stadio Sinigaglia\, Como
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-ATA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270103T140000Z
 DTEND:20270103T160000Z
 SUMMARY:🖤🤍 UDI vs ATA 🖤💙 - SA (MD 17)
@@ -208,7 +650,7 @@ LOCATION:Bluenergy Stadium\, Udine
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270103T170000Z
 DTEND:20270103T190000Z
 SUMMARY:💛💙 PAR vs NAP 🩵🩵 - SA (MD 17)
@@ -216,7 +658,7 @@ LOCATION:Stadio Tardini\, Parma
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270103T194500Z
 DTEND:20270103T214500Z
 SUMMARY:❤️💙 BOL vs JUV 🤍🖤 - SA (MD 17)
@@ -224,7 +666,7 @@ LOCATION:Stadio Dall'Ara\, Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-GEN-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270105T173000Z
 DTEND:20270105T193000Z
 SUMMARY:💙❤️ GEN vs MON ❤️🤍 - SA (MD 18)
@@ -232,7 +674,7 @@ LOCATION:Stadio Ferraris\, Genoa
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270105T173000Z
 DTEND:20270105T193000Z
 SUMMARY:🖤🧡 VEN vs ROM ❤️🧡 - SA (MD 18)
@@ -240,7 +682,7 @@ LOCATION:Stadio Penzo\, Venice
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270105T194500Z
 DTEND:20270105T214500Z
 SUMMARY:❤️🖤 MIL vs FIO 💜🤍 - SA (MD 18)
@@ -248,7 +690,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-TOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270106T113000Z
 DTEND:20270106T133000Z
 SUMMARY:🤍🖤 JUV vs TOR 🤎🤍 - SA (MD 18)
@@ -256,7 +698,7 @@ LOCATION:Allianz Stadium\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270106T140000Z
 DTEND:20270106T160000Z
 SUMMARY:💛💙 FRO vs BOL ❤️💙 - SA (MD 18)
@@ -264,7 +706,7 @@ LOCATION:Stadio Stirpe\, Frosinone
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270106T140000Z
 DTEND:20270106T160000Z
 SUMMARY:💛❤️ LEC vs PAR 💛💙 - SA (MD 18)
@@ -272,7 +714,7 @@ LOCATION:Stadio Via del Mare\, Lecce
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-COM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270106T170000Z
 DTEND:20270106T190000Z
 SUMMARY:🖤💙 ATA vs COM 💙🤍 - SA (MD 18)
@@ -280,7 +722,7 @@ LOCATION:Gewiss Stadium\, Bergamo
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270106T194500Z
 DTEND:20270106T214500Z
 SUMMARY:🩵🤍 LAZ vs INT 💙🖤 - SA (MD 18)
@@ -288,7 +730,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270107T173000Z
 DTEND:20270107T193000Z
 SUMMARY:💚🖤 SAS vs UDI 🖤🤍 - SA (MD 18)
@@ -296,7 +738,7 @@ LOCATION:Mapei Stadium\, Reggio Emilia
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-CAG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270107T194500Z
 DTEND:20270107T214500Z
 SUMMARY:🩵🩵 NAP vs CAG ❤️💙 - SA (MD 18)
@@ -304,7 +746,7 @@ LOCATION:Stadio Maradona\, Naples
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270109T140000Z
 DTEND:20270109T160000Z
 SUMMARY:❤️🤍 MON vs FRO 💛💙 - SA (MD 19)
@@ -312,7 +754,7 @@ LOCATION:U-Power Stadium\, Monza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270109T170000Z
 DTEND:20270109T190000Z
 SUMMARY:❤️🧡 ROM vs MIL ❤️🖤 - SA (MD 19)
@@ -320,7 +762,7 @@ LOCATION:Stadio Olimpico\, Rome
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270109T194500Z
 DTEND:20270109T214500Z
 SUMMARY:❤️💙 BOL vs GEN 💙❤️ - SA (MD 19)
@@ -328,7 +770,7 @@ LOCATION:Stadio Dall'Ara\, Bologna
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-LAZ@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270110T113000Z
 DTEND:20270110T133000Z
 SUMMARY:💙🤍 COM vs LAZ 🩵🤍 - SA (MD 19)
@@ -336,7 +778,7 @@ LOCATION:Stadio Sinigaglia\, Como
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270110T140000Z
 DTEND:20270110T160000Z
 SUMMARY:💜🤍 FIO vs LEC 💛❤️ - SA (MD 19)
@@ -344,7 +786,7 @@ LOCATION:Stadio Franchi\, Florence
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270110T140000Z
 DTEND:20270110T160000Z
 SUMMARY:💛💙 PAR vs VEN 🖤🧡 - SA (MD 19)
@@ -352,7 +794,7 @@ LOCATION:Stadio Tardini\, Parma
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-ATA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270110T170000Z
 DTEND:20270110T190000Z
 SUMMARY:🤎🤍 TOR vs ATA 🖤💙 - SA (MD 19)
@@ -360,7 +802,7 @@ LOCATION:Stadio Olimpico Grande Torino\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270110T194500Z
 DTEND:20270110T214500Z
 SUMMARY:💙🖤 INT vs JUV 🤍🖤 - SA (MD 19)
@@ -368,7 +810,7 @@ LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270111T173000Z
 DTEND:20270111T193000Z
 SUMMARY:❤️💙 CAG vs SAS 💚🖤 - SA (MD 19)
@@ -376,255 +818,175 @@ LOCATION:Unipol Domus\, Cagliari
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20270111T194500Z
 DTEND:20270111T214500Z
 SUMMARY:🖤🤍 UDI vs NAP 🩵🩵 - SA (MD 19)
 LOCATION:Bluenergy Stadium\, Udine
 END:VEVENT
 BEGIN:VEVENT
+UID:seriea-2026-27-PAR-INT@claude
+DTSTAMP:20261221T131738Z
+DTSTART:20270115T173000Z
+DTEND:20270115T193000Z
+SUMMARY:💛💙 PAR vs INT 💙🖤 - SA (MD 20)
+LOCATION:Stadio Tardini\, Parma
+END:VEVENT
+BEGIN:VEVENT
 UID:seriea-2026-27-ATA-ROM@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270115T194500Z
+DTEND:20270115T214500Z
 SUMMARY:🖤💙 ATA vs ROM ❤️🧡 - SA (MD 20)
 LOCATION:Gewiss Stadium\, Bergamo
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-COM@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270116T140000Z
+DTEND:20270116T160000Z
 SUMMARY:❤️💙 CAG vs COM 💙🤍 - SA (MD 20)
 LOCATION:Unipol Domus\, Cagliari
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
-END:VEVENT
-BEGIN:VEVENT
-UID:seriea-2026-27-JUV-GEN@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
-SUMMARY:🤍🖤 JUV vs GEN 💙❤️ - SA (MD 20)
-LOCATION:Allianz Stadium\, Turin
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-BOL@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270116T170000Z
+DTEND:20270116T190000Z
 SUMMARY:🩵🤍 LAZ vs BOL ❤️💙 - SA (MD 20)
 LOCATION:Stadio Olimpico\, Rome
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
-END:VEVENT
-BEGIN:VEVENT
-UID:seriea-2026-27-LEC-UDI@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
-SUMMARY:💛❤️ LEC vs UDI 🖤🤍 - SA (MD 20)
-LOCATION:Stadio Via del Mare\, Lecce
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
-END:VEVENT
-BEGIN:VEVENT
-UID:seriea-2026-27-MIL-TOR@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
-SUMMARY:❤️🖤 MIL vs TOR 🤎🤍 - SA (MD 20)
-LOCATION:San Siro\, Milan
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-FIO@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270116T194500Z
+DTEND:20270116T214500Z
 SUMMARY:🩵🩵 NAP vs FIO 💜🤍 - SA (MD 20)
 LOCATION:Stadio Maradona\, Naples
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
-UID:seriea-2026-27-PAR-INT@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
-SUMMARY:💛💙 PAR vs INT 💙🖤 - SA (MD 20)
-LOCATION:Stadio Tardini\, Parma
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
+UID:seriea-2026-27-LEC-UDI@claude
+DTSTAMP:20261221T131738Z
+DTSTART:20270117T113000Z
+DTEND:20270117T133000Z
+SUMMARY:💛❤️ LEC vs UDI 🖤🤍 - SA (MD 20)
+LOCATION:Stadio Via del Mare\, Lecce
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-MON@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270117T140000Z
+DTEND:20270117T160000Z
 SUMMARY:💚🖤 SAS vs MON ❤️🤍 - SA (MD 20)
 LOCATION:Mapei Stadium\, Reggio Emilia
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-MIL-TOR@claude
+DTSTAMP:20261221T131738Z
+DTSTART:20270117T170000Z
+DTEND:20270117T190000Z
+SUMMARY:❤️🖤 MIL vs TOR 🤎🤍 - SA (MD 20)
+LOCATION:San Siro\, Milan
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-JUV-GEN@claude
+DTSTAMP:20261221T131738Z
+DTSTART:20270117T194500Z
+DTEND:20270117T214500Z
+SUMMARY:🤍🖤 JUV vs GEN 💙❤️ - SA (MD 20)
+LOCATION:Allianz Stadium\, Turin
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-FRO@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270118T194500Z
+DTEND:20270118T214500Z
 SUMMARY:🖤🧡 VEN vs FRO 💛💙 - SA (MD 20)
 LOCATION:Stadio Penzo\, Venice
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-ATA@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270122T194500Z
+DTEND:20270122T214500Z
 SUMMARY:❤️💙 BOL vs ATA 🖤💙 - SA (MD 21)
 LOCATION:Stadio Dall'Ara\, Bologna
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
-END:VEVENT
-BEGIN:VEVENT
-UID:seriea-2026-27-COM-NAP@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
-SUMMARY:💙🤍 COM vs NAP 🩵🩵 - SA (MD 21)
-LOCATION:Stadio Sinigaglia\, Como
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
-END:VEVENT
-BEGIN:VEVENT
-UID:seriea-2026-27-FIO-SAS@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
-SUMMARY:💜🤍 FIO vs SAS 💚🖤 - SA (MD 21)
-LOCATION:Stadio Franchi\, Florence
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
-END:VEVENT
-BEGIN:VEVENT
-UID:seriea-2026-27-FRO-MIL@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
-SUMMARY:💛💙 FRO vs MIL ❤️🖤 - SA (MD 21)
-LOCATION:Stadio Stirpe\, Frosinone
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
-END:VEVENT
-BEGIN:VEVENT
-UID:seriea-2026-27-GEN-PAR@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
-SUMMARY:💙❤️ GEN vs PAR 💛💙 - SA (MD 21)
-LOCATION:Stadio Ferraris\, Genoa
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
-END:VEVENT
-BEGIN:VEVENT
-UID:seriea-2026-27-INT-VEN@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
-SUMMARY:💙🖤 INT vs VEN 🖤🧡 - SA (MD 21)
-LOCATION:San Siro\, Milan
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
-END:VEVENT
-BEGIN:VEVENT
-UID:seriea-2026-27-JUV-CAG@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
-SUMMARY:🤍🖤 JUV vs CAG ❤️💙 - SA (MD 21)
-LOCATION:Allianz Stadium\, Turin
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-TOR@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270123T140000Z
+DTEND:20270123T160000Z
 SUMMARY:💛❤️ LEC vs TOR 🤎🤍 - SA (MD 21)
 LOCATION:Stadio Via del Mare\, Lecce
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
 END:VEVENT
 BEGIN:VEVENT
-UID:seriea-2026-27-MON-LAZ@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
-SUMMARY:❤️🤍 MON vs LAZ 🩵🤍 - SA (MD 21)
-LOCATION:U-Power Stadium\, Monza
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
+UID:seriea-2026-27-GEN-PAR@claude
+DTSTAMP:20261221T131738Z
+DTSTART:20270123T140000Z
+DTEND:20270123T160000Z
+SUMMARY:💙❤️ GEN vs PAR 💛💙 - SA (MD 21)
+LOCATION:Stadio Ferraris\, Genoa
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-INT-VEN@claude
+DTSTAMP:20261221T131738Z
+DTSTART:20270123T170000Z
+DTEND:20270123T190000Z
+SUMMARY:💙🖤 INT vs VEN 🖤🧡 - SA (MD 21)
+LOCATION:San Siro\, Milan
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-UDI@claude
-DTSTAMP:20261214T202954Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
-TRANSP:TRANSPARENT
+DTSTAMP:20261221T131738Z
+DTSTART:20270123T194500Z
+DTEND:20270123T214500Z
 SUMMARY:❤️🧡 ROM vs UDI 🖤🤍 - SA (MD 21)
 LOCATION:Stadio Olimpico\, Rome
-DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
-  the day may still move within the weekend. This event updates automatica
- lly.
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-FIO-SAS@claude
+DTSTAMP:20261221T131738Z
+DTSTART:20270124T113000Z
+DTEND:20270124T133000Z
+SUMMARY:💜🤍 FIO vs SAS 💚🖤 - SA (MD 21)
+LOCATION:Stadio Franchi\, Florence
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-COM-NAP@claude
+DTSTAMP:20261221T131738Z
+DTSTART:20270124T140000Z
+DTEND:20270124T160000Z
+SUMMARY:💙🤍 COM vs NAP 🩵🩵 - SA (MD 21)
+LOCATION:Stadio Sinigaglia\, Como
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-FRO-MIL@claude
+DTSTAMP:20261221T131738Z
+DTSTART:20270124T170000Z
+DTEND:20270124T190000Z
+SUMMARY:💛💙 FRO vs MIL ❤️🖤 - SA (MD 21)
+LOCATION:Stadio Stirpe\, Frosinone
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-JUV-CAG@claude
+DTSTAMP:20261221T131738Z
+DTSTART:20270124T194500Z
+DTEND:20270124T214500Z
+SUMMARY:🤍🖤 JUV vs CAG ❤️💙 - SA (MD 21)
+LOCATION:Allianz Stadium\, Turin
+END:VEVENT
+BEGIN:VEVENT
+UID:seriea-2026-27-MON-LAZ@claude
+DTSTAMP:20261221T131738Z
+DTSTART:20270125T194500Z
+DTEND:20270125T214500Z
+SUMMARY:❤️🤍 MON vs LAZ 🩵🤍 - SA (MD 21)
+LOCATION:U-Power Stadium\, Monza
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -636,7 +998,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -648,7 +1010,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-GEN-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -660,7 +1022,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -672,7 +1034,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -684,7 +1046,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -696,7 +1058,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -708,7 +1070,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-COM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -720,7 +1082,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -732,7 +1094,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 TRANSP:TRANSPARENT
@@ -744,7 +1106,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-LAZ@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -756,7 +1118,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -768,7 +1130,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -780,7 +1142,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -792,7 +1154,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-CAG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -804,7 +1166,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -816,7 +1178,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -828,7 +1190,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -840,7 +1202,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-TOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -852,7 +1214,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 TRANSP:TRANSPARENT
@@ -864,7 +1226,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-COM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -876,7 +1238,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-LAZ@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -888,7 +1250,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -900,7 +1262,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-GEN-ATA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -912,7 +1274,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -924,7 +1286,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -936,7 +1298,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -948,7 +1310,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -960,7 +1322,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -972,7 +1334,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 TRANSP:TRANSPARENT
@@ -984,7 +1346,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -996,7 +1358,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-TOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -1008,7 +1370,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -1020,7 +1382,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -1032,7 +1394,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -1044,7 +1406,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -1056,7 +1418,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -1068,7 +1430,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -1080,7 +1442,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -1092,7 +1454,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-CAG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 TRANSP:TRANSPARENT
@@ -1104,7 +1466,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -1116,7 +1478,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -1128,7 +1490,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -1140,7 +1502,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -1152,7 +1514,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-GEN-LAZ@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -1164,7 +1526,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-ATA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -1176,7 +1538,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -1188,7 +1550,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -1200,7 +1562,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -1212,7 +1574,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 TRANSP:TRANSPARENT
@@ -1224,7 +1586,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-TOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -1236,7 +1598,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -1248,7 +1610,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -1260,7 +1622,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -1272,7 +1634,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-COM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -1284,7 +1646,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-CAG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -1296,7 +1658,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -1308,7 +1670,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -1320,7 +1682,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -1332,7 +1694,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 TRANSP:TRANSPARENT
@@ -1344,7 +1706,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1356,7 +1718,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1368,7 +1730,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1380,7 +1742,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1392,7 +1754,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-GEN-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1404,7 +1766,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1416,7 +1778,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1428,7 +1790,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1440,7 +1802,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1452,7 +1814,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-ATA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 TRANSP:TRANSPARENT
@@ -1464,7 +1826,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -1476,7 +1838,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -1488,7 +1850,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -1500,7 +1862,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-COM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -1512,7 +1874,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -1524,7 +1886,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -1536,7 +1898,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-LAZ@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -1548,7 +1910,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -1560,7 +1922,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-CAG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -1572,7 +1934,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-TOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 TRANSP:TRANSPARENT
@@ -1584,7 +1946,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1596,7 +1958,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1608,7 +1970,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1620,7 +1982,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-GEN-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1632,7 +1994,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-LAZ@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1644,7 +2006,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1656,7 +2018,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1668,7 +2030,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-ATA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1680,7 +2042,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1692,7 +2054,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 TRANSP:TRANSPARENT
@@ -1704,7 +2066,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1716,7 +2078,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-ATA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1728,7 +2090,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1740,7 +2102,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1752,7 +2114,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1764,7 +2126,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1776,7 +2138,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-TOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1788,7 +2150,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1800,7 +2162,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-COM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1812,7 +2174,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 TRANSP:TRANSPARENT
@@ -1824,7 +2186,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1836,7 +2198,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-CAG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1848,7 +2210,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1860,7 +2222,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1872,7 +2234,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1884,7 +2246,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1896,7 +2258,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-LAZ@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1908,7 +2270,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1920,7 +2282,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1932,7 +2294,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 TRANSP:TRANSPARENT
@@ -1944,7 +2306,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -1956,7 +2318,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -1968,7 +2330,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-GEN-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -1980,7 +2342,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -1992,7 +2354,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -2004,7 +2366,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-COM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -2016,7 +2378,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -2028,7 +2390,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -2040,7 +2402,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-ATA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -2052,7 +2414,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-TOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 TRANSP:TRANSPARENT
@@ -2064,7 +2426,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -2076,7 +2438,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -2088,7 +2450,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -2100,7 +2462,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-CAG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -2112,7 +2474,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-LAZ@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -2124,7 +2486,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -2136,7 +2498,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -2148,7 +2510,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -2160,7 +2522,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -2172,7 +2534,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 TRANSP:TRANSPARENT
@@ -2184,7 +2546,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -2196,7 +2558,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-ATA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -2208,7 +2570,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-GEN-CAG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -2220,7 +2582,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -2232,7 +2594,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -2244,7 +2606,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -2256,7 +2618,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -2268,7 +2630,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -2280,7 +2642,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -2292,7 +2654,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-COM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 TRANSP:TRANSPARENT
@@ -2304,7 +2666,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -2316,7 +2678,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-TOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -2328,7 +2690,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-ATA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -2340,7 +2702,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -2352,7 +2714,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -2364,7 +2726,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -2376,7 +2738,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -2388,7 +2750,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -2400,7 +2762,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -2412,7 +2774,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 TRANSP:TRANSPARENT
@@ -2424,7 +2786,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ATA-LEC@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -2436,7 +2798,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FIO-MON@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -2448,7 +2810,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-FRO-CAG@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -2460,7 +2822,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-GEN-BOL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -2472,7 +2834,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-INT-LAZ@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -2484,7 +2846,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-PAR-JUV@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -2496,7 +2858,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-ROM-COM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -2508,7 +2870,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-TOR-NAP@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -2520,7 +2882,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-UDI-SAS@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -2532,7 +2894,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-VEN-MIL@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 TRANSP:TRANSPARENT
@@ -2544,7 +2906,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-BOL-PAR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -2556,7 +2918,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-CAG-ROM@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -2568,7 +2930,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-COM-GEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -2580,7 +2942,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-JUV-FRO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -2592,7 +2954,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LAZ-FIO@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -2604,7 +2966,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-LEC-VEN@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -2616,7 +2978,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MIL-UDI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -2628,7 +2990,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-MON-TOR@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -2640,7 +3002,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-NAP-ATA@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT
@@ -2652,7 +3014,7 @@ DESCRIPTION:Kick-off time to be confirmed by the league (TV selections)\;
 END:VEVENT
 BEGIN:VEVENT
 UID:seriea-2026-27-SAS-INT@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 TRANSP:TRANSPARENT

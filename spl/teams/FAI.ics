@@ -12,52 +12,78 @@ X-WR-CALDESC:Saudi Pro League fixtures with standings\, updated after eac
  ltan-gaming.github.io/football-calendars/spl/
 BEGIN:VEVENT
 UID:spl-2026-27-TAA-FAI@claude
-DTSTAMP:20261214T202954Z
+DTSTAMP:20261221T131738Z
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
 SUMMARY:💛💙 TAA vs FAI 🤎💛 - SPL (MD 16)
 LOCATION:King Abdullah Sport City\, Buraidah
-DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
- -------\n 13  FAI    15  3  5  7  -10   14\n 16  TAA    15  1  6  8  -15 
-    9\n\nStandings as of 14 Dec 2026\, after Matchday 15.
+DESCRIPTION:FT: TAA 2-0 FAI  (HT 1-0)\n\nGOALS\n  45'  TAA   Younes El Ba
+ hraoui\n  49'  TAA   Younes El Bahraoui\n\nCARDS\n  12'  FAI   Jaime Seoa
+ ne - Yellow\n  15'  TAA   Faris Al Ghamdi - Yellow\n  51'  TAA   Parfait 
+ Guiagon - Yellow\n  52'  TAA   Mohammed Al Hurayji - Red\n\nSUBSTITUTIONS
+ \n  26'  FAI   Abdullah Almogren on\, Christian Bassogog off\n  26'  FAI 
+   Abdullah Subayt on\, Andrei Girotto off\n  58'  TAA   Nasser Al Haleel 
+ on\, Parfait Guiagon off\n  76'  FAI   Yousef Al Shammari on\, Abdulaziz 
+ Al-Bishi off\n  76'  FAI   Abdulrahman Al Sharif on\, Jaime Seoane off\n 
+  79'  TAA   Marin Petkov on\, Mohammed Al Kuwaykibi off\n  83'  FAI   Hus
+ sain Al Zarie on\, Mohammed Al-Shanqiti off\n  87'  TAA   Nedim Bajrami o
+ n\, Younes El Bahraoui off\n\nSTATS              TAA   FAI\nPossession % 
+        44    56\nShots                9    18\nOn target            3    
+  3\nCorners              4     7\nFouls               18     7\nSaves    
+             3     1\n\nFULL TABLE\nPos  Team    P  W  D  L   GD  Pts\n---
+ ------------------------------\n  1  HIL    15 13  1  1  +29   40\n  2  N
+ SR    16 13  1  2  +20   40\n  3  QAD    16 12  1  3  +27   37\n  4  AHL 
+    16 11  1  4  +16   34\n  5  ITT    15  9  5  1  +13   32\n  6  SHB    
+ 15  6  5  4   +8   23\n  7  NEO    16  7  2  7   +3   23\n  8  KHO    16 
+  6  5  5   -5   23\n  9  ETT    16  6  4  6   -3   22\n 10  DIR    16  5 
+  5  6   -2   20\n 11  KHA    16  3  7  6  -12   16\n 12  FAY    16  3  6 
+  7   -6   15\n 13  FAI    16  3  5  8  -12   14\n 14  HAZ    16  3  4  9 
+   -9   13\n 15  RIY    15  3  4  8  -21   13\n 16  TAA    16  2  6  8  -1
+ 3   12\n 17  FAT    16  2  3 11  -18    9\n 18  ABH    16  0  5 11  -15  
+   5\n\nFull Saudi Pro League table after TAA 2-0 FAI.
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-FAI-RIY@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270102T143000Z
-DTEND:20270102T163000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270102T133000Z
+DTEND:20270102T153000Z
 SUMMARY:🤎💛 FAI vs RIY 🤍❤️ - SPL (MD 17)
 LOCATION:Al Majma'ah Sports City\, Harmah
+DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
+ -------\n 13  FAI    16  3  5  8  -12   14\n 15  RIY    15  3  4  8  -21 
+   13\n\nStandings as of 18 Dec 2026\, after TAA 2-0 FAI (RIY v HIL\, ITT 
+ v SHB to play).\n\nHEAD TO HEAD (last 0 meetings)\n  FAI 0 wins · 0 draw
+ s · RIY 0 wins\n  Only 0 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-FAI-HIL@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270108T143500Z
-DTEND:20270108T163500Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270108T133500Z
+DTEND:20270108T153500Z
 SUMMARY:🤎💛 FAI vs HIL 💙🤍 - SPL (MD 18)
 LOCATION:Al Majma'ah Sports City\, Harmah
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-NEO-FAI@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270116T140000Z
-DTEND:20270116T160000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270116T130000Z
+DTEND:20270116T150000Z
 SUMMARY:💙🖤 NEO vs FAI 🤎💛 - SPL (MD 19)
 LOCATION:Neom
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-FAT-FAI@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270121T160000Z
-DTEND:20270121T180000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270121T150000Z
+DTEND:20270121T170000Z
 SUMMARY:💙🤍 FAT vs FAI 🤎💛 - SPL (MD 20)
 LOCATION:Prince Abdullah bin Jalawi Stadium\, Al-Hasa
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-FAI-QAD@claude
-DTSTAMP:20261214T202954Z
-DTSTART:20270128T134000Z
-DTEND:20270128T154000Z
+DTSTAMP:20261221T131738Z
+DTSTART:20270128T124000Z
+DTEND:20270128T144000Z
 SUMMARY:🤎💛 FAI vs QAD ❤️💛 - SPL (MD 21)
 LOCATION:Al Majma'ah Sports City\, Harmah
 END:VEVENT
