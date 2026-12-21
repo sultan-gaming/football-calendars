@@ -12,7 +12,7 @@ X-WR-CALDESC:Saudi Pro League fixtures with standings\, updated after eac
  ltan-gaming.github.io/football-calendars/spl/
 BEGIN:VEVENT
 UID:spl-2026-27-KHA-DIR@claude
-DTSTAMP:20261221T131738Z
+DTSTAMP:20261221T223911Z
 DTSTART:20261218T140000Z
 DTEND:20261218T160000Z
 SUMMARY:💚💛 KHA vs DIR 🤍💛 - SPL (MD 16)
@@ -44,23 +44,22 @@ DESCRIPTION:FT: KHA 1-5 DIR  (HT 0-3)\n\nGOALS\n   2'  DIR   Enzo Millot\
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-QAD-KHA@claude
-DTSTAMP:20261221T131738Z
+DTSTAMP:20261221T223911Z
 DTSTART:20270102T163000Z
 DTEND:20270102T183000Z
 SUMMARY:❤️💛 QAD vs KHA 💚💛 - SPL (MD 17)
 LOCATION:Prince Saud bin Jalawi Stadium\, Khobar
 DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
  -------\n  3  QAD    16 12  1  3  +27   37\n 11  KHA    16  3  7  6  -12 
-   16\n\nStandings as of 18 Dec 2026\, after TAA 2-0 FAI (RIY v HIL\, ITT 
- v SHB to play).\n\nHEAD TO HEAD (last 4 meetings)\n  03 Feb 2026  KHA 0-1
-  QAD  (Saudi Pro League)\n  19 Sep 2025  QAD 2-1 KHA  (Saudi Pro League)\
- n  23 Apr 2025  KHA 1-1 QAD  (Saudi Pro League)\n  29 Nov 2024  QAD 1-0 K
- HA  (Saudi Pro League)\n  QAD 3 wins · 1 draw · KHA 0 wins\n  Only 4 co
- mpetitive meetings so far.
+   16\n\nStandings as of 21 Dec 2026\, after ITT 4-4 SHB.\n\nHEAD TO HEAD 
+ (last 4 meetings)\n  03 Feb 2026  KHA 0-1 QAD  (Saudi Pro League)\n  19 S
+ ep 2025  QAD 2-1 KHA  (Saudi Pro League)\n  23 Apr 2025  KHA 1-1 QAD  (Sa
+ udi Pro League)\n  29 Nov 2024  QAD 1-0 KHA  (Saudi Pro League)\n  QAD 3 
+ wins · 1 draw · KHA 0 wins\n  Only 4 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-KHA-TAA@claude
-DTSTAMP:20261221T131738Z
+DTSTAMP:20261221T223911Z
 DTSTART:20270108T144500Z
 DTEND:20270108T164500Z
 SUMMARY:💚💛 KHA vs TAA 💛💙 - SPL (MD 18)
@@ -68,7 +67,7 @@ LOCATION:Prince Mohamed bin Fahd Stadium\, Dammam
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-SHB-KHA@claude
-DTSTAMP:20261221T131738Z
+DTSTAMP:20261221T223911Z
 DTSTART:20270114T150500Z
 DTEND:20270114T170500Z
 SUMMARY:🤍🖤 SHB vs KHA 💚💛 - SPL (MD 19)
@@ -76,7 +75,7 @@ LOCATION:Al Shabab Club Stadium\, Riyadh
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-KHA-ABH@claude
-DTSTAMP:20261221T131738Z
+DTSTAMP:20261221T223911Z
 DTSTART:20270121T145500Z
 DTEND:20270121T165500Z
 SUMMARY:💚💛 KHA vs ABH 💚🤍 - SPL (MD 20)
@@ -84,7 +83,7 @@ LOCATION:Prince Mohamed bin Fahd Stadium\, Dammam
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-HIL-KHA@claude
-DTSTAMP:20261221T131738Z
+DTSTAMP:20261221T223911Z
 DTSTART:20270128T151500Z
 DTEND:20270128T171500Z
 SUMMARY:💙🤍 HIL vs KHA 💚💛 - SPL (MD 21)

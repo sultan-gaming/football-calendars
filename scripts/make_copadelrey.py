@@ -166,14 +166,14 @@ TABLE = {
 # (date YYYY-MM-DD, kick-off "HH:MM" UTC or None if TBC, home, away, matchday)
 # Matches with None are shown as all-day "time TBC" events until UEFA sets the time.
 FIX = [
-    ("2027-01-06", None, "CEE", "RMA", "R16"),
-    ("2027-01-06", None, "RE1", "BAR", "R16"),
-    ("2027-01-06", None, "RA1", "ATM", "R16"),
-    ("2027-01-06", None, "ANT", "RSO", "R16"),
-    ("2027-01-06", None, "CDT", "SEV", "R16"),
-    ("2027-01-06", None, "CDC", "BET", "R16"),
-    ("2027-01-06", None, "VAL", "ALA", "R16"),
-    ("2027-01-06", None, "ATH", "DEP", "R16"),
+    ("2027-01-06", "20:00", "CEE", "RMA", "R16"),
+    ("2027-01-07", "20:00", "RE1", "BAR", "R16"),
+    ("2027-01-05", "20:00", "RA1", "ATM", "R16"),
+    ("2027-01-06", "15:30", "ANT", "RSO", "R16"),
+    ("2027-01-07", "19:00", "CDT", "SEV", "R16"),
+    ("2027-01-07", "18:00", "CDC", "BET", "R16"),
+    ("2027-01-07", "20:00", "VAL", "ALA", "R16"),
+    ("2027-01-06", "17:45", "ATH", "DEP", "R16"),
     ("2026-12-15", "18:00", "ZAM", "BET", "R32"),
     ("2026-12-15", "18:00", "CEE", "MAL", "R32"),
     ("2026-12-15", "20:00", "ANT", "VIL", "R32"),

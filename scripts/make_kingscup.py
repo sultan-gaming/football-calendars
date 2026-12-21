@@ -120,6 +120,12 @@ DETAILS = {}   # (date, home, away) -> dict(ht, goals, cards, subs, stats, potm,
 
 # Head to head (next match only). frozenset({A, B}) -> [(date, home, hg, ag, away, comp), ...]
 H2H = {}   # filled by the daily update for each club's next match
+H2H[frozenset({"ORO", "OKH"})] = [('04 Apr 2025', 'ORO', 0, 1, 'OKH', 'Saudi Pro League'), ('31 Oct 2024', 'OKH', 4, 0, 'ORO', 'Saudi Pro League')]
+H2H[frozenset({"RIY", "FAY"})] = [('11 Oct 2026', 'FAY', 1, 1, 'RIY', 'Saudi Pro League'), ('04 May 2026', 'FAY', 4, 2, 'RIY', 'Saudi Pro League'), ('10 Jan 2026', 'RIY', 1, 1, 'FAY', 'Saudi Pro League'), ('26 Feb 2025', 'RIY', 0, 0, 'FAY', 'Saudi Pro League'), ('29 Sep 2024', 'FAY', 2, 0, 'RIY', 'Saudi Pro League')]
+H2H[frozenset({"HIL", "HAZ"})] = [('19 Oct 2026', 'HIL', 1, 0, 'HAZ', 'Saudi Pro League'), ('02 May 2026', 'HAZ', 0, 3, 'HIL', 'Saudi Pro League'), ('08 Jan 2026', 'HIL', 3, 0, 'HAZ', 'Saudi Pro League'), ('11 May 2024', 'HIL', 4, 1, 'HAZ', 'Saudi Pro League'), ('25 Nov 2023', 'HAZ', 0, 9, 'HIL', 'Saudi Pro League')]
+H2H[frozenset({"TAA", "WEH"})] = [('19 Apr 2025', 'TAA', 0, 2, 'WEH', 'Saudi Pro League'), ('23 Nov 2024', 'WEH', 1, 0, 'TAA', 'Saudi Pro League'), ('29 Feb 2024', 'WEH', 3, 3, 'TAA', 'Saudi Pro League'), ('31 Oct 2023', 'TAA', 2, 0, 'WEH', "Saudi King's Cup"), ('02 Sep 2023', 'TAA', 4, 1, 'WEH', 'Saudi Pro League')]
+H2H[frozenset({"NSR", "KHO"})] = [('20 Dec 2026', 'NSR', 2, 0, 'KHO', 'Saudi Super Cup'), ('29 Oct 2026', 'NSR', 5, 3, 'KHO', 'Saudi Pro League'), ('30 Jan 2026', 'KHO', 0, 3, 'NSR', 'Saudi Pro League'), ('14 Sep 2025', 'NSR', 2, 0, 'KHO', 'Saudi Pro League'), ('14 Mar 2025', 'NSR', 3, 1, 'KHO', 'Saudi Pro League')]
+H2H[frozenset({"QAD", "NEO"})] = [('24 Aug 2026', 'NEO', 0, 2, 'QAD', 'Saudi Pro League'), ('12 Feb 2026', 'QAD', 1, 0, 'NEO', 'Saudi Pro League'), ('19 Oct 2025', 'NEO', 1, 3, 'QAD', 'Saudi Pro League')]
 
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 

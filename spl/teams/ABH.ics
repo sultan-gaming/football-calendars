@@ -12,7 +12,7 @@ X-WR-CALDESC:Saudi Pro League fixtures with standings\, updated after eac
  ltan-gaming.github.io/football-calendars/spl/
 BEGIN:VEVENT
 UID:spl-2026-27-HIL-ABH@claude
-DTSTAMP:20261221T131738Z
+DTSTAMP:20261221T223911Z
 DTSTART:20261217T183000Z
 DTEND:20261217T203000Z
 SUMMARY:💙🤍 HIL vs ABH 💚🤍 - SPL (MD 16)
@@ -42,23 +42,22 @@ DESCRIPTION:FT: HIL 1-0 ABH  (HT 0-0)\n\nGOALS\n  88'  HIL   Sergej Milin
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-ABH-FAT@claude
-DTSTAMP:20261221T131738Z
+DTSTAMP:20261221T223911Z
 DTSTART:20270101T125000Z
 DTEND:20270101T145000Z
 SUMMARY:💚🤍 ABH vs FAT 💙🤍 - SPL (MD 17)
 LOCATION:Prince Sultan bin Abdul Aziz Stadium\, Abha
 DESCRIPTION:Pos  Team    P  W  D  L   GD  Pts\n--------------------------
  -------\n 17  FAT    16  2  3 11  -18    9\n 18  ABH    16  0  5 11  -15 
-    5\n\nStandings as of 18 Dec 2026\, after TAA 2-0 FAI (RIY v HIL\, ITT 
- v SHB to play).\n\nHEAD TO HEAD (last 4 meetings)\n  07 Apr 2024  ABH 2-1
-  FAT  (Saudi Pro League)\n  20 Oct 2023  FAT 4-1 ABH  (Saudi Pro League)\
- n  10 Mar 2023  ABH 2-2 FAT  (Saudi Pro League)\n  02 Oct 2022  FAT 3-0 A
- BH  (Saudi Pro League)\n  ABH 1 win · 1 draw · FAT 2 wins\n  Only 4 com
- petitive meetings so far.
+    5\n\nStandings as of 21 Dec 2026\, after ITT 4-4 SHB.\n\nHEAD TO HEAD 
+ (last 4 meetings)\n  07 Apr 2024  ABH 2-1 FAT  (Saudi Pro League)\n  20 O
+ ct 2023  FAT 4-1 ABH  (Saudi Pro League)\n  10 Mar 2023  ABH 2-2 FAT  (Sa
+ udi Pro League)\n  02 Oct 2022  FAT 3-0 ABH  (Saudi Pro League)\n  ABH 1 
+ win · 1 draw · FAT 2 wins\n  Only 4 competitive meetings so far.
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-HAZ-ABH@claude
-DTSTAMP:20261221T131738Z
+DTSTAMP:20261221T223911Z
 DTSTART:20270109T123000Z
 DTEND:20270109T143000Z
 SUMMARY:🧡🖤 HAZ vs ABH 💚🤍 - SPL (MD 18)
@@ -66,7 +65,7 @@ LOCATION:Al Hazem Club Stadium\, Ar Rass
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-ABH-AHL@claude
-DTSTAMP:20261221T131738Z
+DTSTAMP:20261221T223911Z
 DTSTART:20270114T130000Z
 DTEND:20270114T150000Z
 SUMMARY:💚🤍 ABH vs AHL 💚🤍 - SPL (MD 19)
@@ -74,10 +73,18 @@ LOCATION:Prince Sultan bin Abdul Aziz Stadium\, Abha
 END:VEVENT
 BEGIN:VEVENT
 UID:spl-2026-27-KHA-ABH@claude
-DTSTAMP:20261221T131738Z
+DTSTAMP:20261221T223911Z
 DTSTART:20270121T145500Z
 DTEND:20270121T165500Z
 SUMMARY:💚💛 KHA vs ABH 💚🤍 - SPL (MD 20)
 LOCATION:Prince Mohamed bin Fahd Stadium\, Dammam
+END:VEVENT
+BEGIN:VEVENT
+UID:spl-2026-27-ABH-FAY@claude
+DTSTAMP:20261221T223911Z
+DTSTART:20270130T141500Z
+DTEND:20270130T161500Z
+SUMMARY:💚🤍 ABH vs FAY 🧡💙 - SPL (MD 21)
+LOCATION:Prince Sultan bin Abdul Aziz Stadium\, Abha
 END:VEVENT
 END:VCALENDAR
