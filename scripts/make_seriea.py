@@ -556,5 +556,5 @@ render();
 </script>
 {_share.script("seriea")}
 </body></html>"""
-write("index.html", page)
+write("index.html", _share.finish(page, "seriea"))
 print(f"{len(ALL)} matches ({len(FIX)} timed, {len(FIX_TBC)} TBC); wrote seriea/seriea.ics, {len(CLUBS)} team feeds, index.html")

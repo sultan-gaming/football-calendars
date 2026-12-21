@@ -698,5 +698,5 @@ render();
 </script>
 {_share.script("coupedefrance")}
 </body></html>"""
-write("index.html", page)
+write("index.html", _share.finish(page, "coupedefrance"))
 print(f"{len(ALL)} matches ({len(FIX)} timed, {len(FIX_TBC)} TBC); wrote coupedefrance/coupedefrance.ics, {len(CLUBS)} team feeds, index.html")

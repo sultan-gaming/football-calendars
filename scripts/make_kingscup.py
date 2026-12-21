@@ -481,5 +481,5 @@ render();
 </script>
 {_share.script("kingscup")}
 </body></html>"""
-write("index.html", page)
+write("index.html", _share.finish(page, "kingscup"))
 print(f"{len(ALL)} matches ({len(FIX)} timed, {len(FIX_TBC)} TBC); wrote kingscup/kingscup.ics, {len(CLUBS)} team feeds, index.html")

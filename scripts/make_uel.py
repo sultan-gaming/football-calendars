@@ -593,5 +593,5 @@ render();
 </script>
 {_share.script("uel")}
 </body></html>"""
-write("index.html", page)
+write("index.html", _share.finish(page, "uel"))
 print(f"{len(ALL)} matches ({len(FIX)} timed, {len(FIX_TBC)} TBC); wrote uel/uel.ics, {len(CLUBS)} team feeds, index.html")

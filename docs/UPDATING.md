@@ -64,7 +64,7 @@ preview from `scripts/share.py`:
   preview picture (`img/share/home.jpg`) is drawn from `scripts/share_home.html` with headless
   Chrome (`python3 scripts/share.py --home`) over a floodlit stadium photo licensed free from
   Adobe Stock (`img/share/stadium.jpg`, asset 239375308); it shows only the main leagues, with their
-  logos from `img/share/leagues/` (SVGs from github.com/JoseArroyave/football-logos).
+  logos from `img/logos/` (SVGs from github.com/JoseArroyave/football-logos).
 - Preview pictures are `img/share/<slug>.png` (1200×630). Redraw them with
   `python3 scripts/share.py`, then bump `IMG_VERSION` in that file and rebuild the pages so
   apps fetch the new picture. WhatsApp caches a link's preview, so changes can take a while.

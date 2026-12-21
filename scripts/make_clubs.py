@@ -138,5 +138,5 @@ const h = decodeURIComponent(location.hash.slice(1)); if (h) show(h);
 """ + _share.script("clubs") + """
 </body></html>"""
 with open(os.path.join(HERE, "clubs", "index.html"), "w", encoding="utf-8") as f:
-    f.write(page)
+    f.write(_share.finish(page, "clubs"))
 print(len(clubs), "clubs; wrote clubs/index.html")

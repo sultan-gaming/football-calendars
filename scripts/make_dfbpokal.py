@@ -443,5 +443,5 @@ render();
 </script>
 {_share.script("dfbpokal")}
 </body></html>"""
-write("index.html", page)
+write("index.html", _share.finish(page, "dfbpokal"))
 print(f"{len(ALL)} matches ({len(FIX)} timed, {len(FIX_TBC)} TBC); wrote dfbpokal/dfbpokal.ics, {len(CLUBS)} team feeds, index.html")

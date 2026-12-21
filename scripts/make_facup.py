@@ -694,5 +694,5 @@ render();
 </script>
 {_share.script("facup")}
 </body></html>"""
-write("index.html", page)
+write("index.html", _share.finish(page, "facup"))
 print(f"{len(ALL)} matches ({len(FIX)} timed, {len(FIX_TBC)} TBC); wrote facup/facup.ics, {len(CLUBS)} team feeds, index.html")

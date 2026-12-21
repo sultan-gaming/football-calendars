@@ -284,3 +284,42 @@ if __name__ == "__main__":
     if "--home" not in sys.argv:
         _draw_images(os.path.join(root, "img", "share"))
     _render_home(root)
+
+
+# ---- Competition logos and the common footer line -------------------------------------------
+# Logos live in img/logos/<slug>.svg (from github.com/JoseArroyave/football-logos; the Saudi
+# cups use the Saudi FA badge). finish() is run by every generator on its finished page.
+LOGO_SLUGS = ["isl", "laliga", "epl", "seriea", "bundesliga", "ligue1", "ucl", "uel", "uecl", "spl",
+              "aclw", "acle", "concacaf", "facup", "copadelrey", "coppaitalia", "dfbpokal",
+              "coupedefrance", "kingscup", "supercup"]
+DISCLAIMER = ("Unofficial fan site, not affiliated with any league or club. "
+              "Logos and names belong to their owners.")
+LOGO_CSS = ("<style>.lgo{width:1.35em;height:1.35em;padding:2px;box-sizing:border-box;background:#fff;"
+            "border-radius:6px;object-fit:contain;vertical-align:-.3em;margin-right:4px}"
+            "h1 .lgo{width:1.5em;height:1.5em;padding:3px;border-radius:9px;margin-right:8px;"
+            "box-shadow:0 1px 3px rgba(0,0,0,.15)}</style>")
+
+
+def logo(slug):
+    return f'<img class="lgo" src="{BASE}/img/logos/{slug}.svg" alt="" loading="lazy">'
+
+
+def finish(page, slug):
+    """Swap the competition emoji for its logo in the tab bar and the page title, and put the
+    common fan-site line at the end of the footer."""
+    import re
+    links = "|".join(LOGO_SLUGS)
+    # tab bar links: <a href=".../<slug>/">EMOJI Name</a>
+    page = re.sub(r'(<a href="(?:[^"]*/)?(' + links + r')/">)[^<\w]*\s(?=[\w])',
+                  lambda m: m.group(1) + logo(m.group(2)), page)
+    # current competition in the tab bar, and the page title
+    if slug in LOGO_SLUGS:
+        page = re.sub(r'(<span class="cur">)[^<\w]*\s(?=[\w])', lambda m: m.group(1) + logo(slug), page, count=1)
+        page = re.sub(r'(<h1>)[^<\w]*\s(?=[\w])', lambda m: m.group(1) + logo(slug), page, count=1)
+    # footer: replace the old per-competition fan-made line with the common one
+    page = re.sub(r'<br>Unofficial fan-made[^<]*</footer>', f'<br>{DISCLAIMER}</footer>', page)
+    if DISCLAIMER not in page:
+        page = page.replace("</main>", f'<footer>{DISCLAIMER}</footer>\n</main>', 1)
+    if 'class="lgo"' in page and ".lgo{" not in page:
+        page = page.replace("</head>", LOGO_CSS + "</head>", 1)
+    return page

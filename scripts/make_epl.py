@@ -541,5 +541,5 @@ render();
 </script>
 {_share.script("epl")}
 </body></html>"""
-write("index.html", page)
+write("index.html", _share.finish(page, "epl"))
 print(f"{len(ALL)} matches ({len(FIX)} timed, {len(FIX_TBC)} TBC); wrote epl.ics, {len(CLUBS)} team feeds, index.html")

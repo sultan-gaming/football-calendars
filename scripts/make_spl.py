@@ -515,5 +515,5 @@ render();
 </script>
 {_share.script("spl")}
 </body></html>"""
-write("index.html", page)
+write("index.html", _share.finish(page, "spl"))
 print(f"{len(ALL)} matches ({len(FIX)} timed, {len(FIX_TBC)} TBC); wrote spl/spl.ics, {len(CLUBS)} team feeds, index.html")

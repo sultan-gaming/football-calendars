@@ -477,5 +477,5 @@ render();
 </script>
 {_share.script("laliga")}
 </body></html>"""
-write("index.html", page)
+write("index.html", _share.finish(page, "laliga"))
 print(f"{len(ALL)} matches ({len(FIX)} timed, {len(FIX_TBC)} TBC); wrote laliga.ics, {len(CLUBS)} team feeds, index.html")

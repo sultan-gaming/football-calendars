@@ -637,5 +637,5 @@ render();
 {_share.script("isl")}
 </body></html>"""
 with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
-    f.write(page)
+    f.write(_share.finish(page, "isl"))
 print(len(FIX), "matches; wrote isl.ics,", len(CLUBS), "team feeds, index.html")

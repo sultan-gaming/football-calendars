@@ -517,5 +517,5 @@ render();
 </script>
 {_share.script("concacaf")}
 </body></html>"""
-write("index.html", page)
+write("index.html", _share.finish(page, "concacaf"))
 print(f"{len(ALL)} matches ({len(FIX)} timed, {len(FIX_TBC)} TBC); wrote concacaf/concacaf.ics, {len(CLUBS)} team feeds, index.html")

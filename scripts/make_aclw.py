@@ -1,4 +1,4 @@
-"""AFC AFC Champions League Elite · West Elite · West auto-updating calendar.
+"""AFC Champions League Elite · West auto-updating calendar.
 
 Builds (in the repository root):
   aclw.ics  all matches
@@ -358,7 +358,7 @@ full_rows = "".join(
     for c in sorted(TABLE, key=lambda c: TABLE[c][0]))
 updated = datetime.now(timezone.utc).astimezone(CET).strftime("%d %b %Y, %H:%M %Z")
 SHARE_PAGE = f"https://{SITE}/"
-SHARE_TEXT = ("🌏 AFC AFC Champions League Elite · West Elite · West calendar for your phone: pick your team(s), kit colours, standings and head to head, "
+SHARE_TEXT = ("🌏 AFC Champions League Elite · West calendar for your phone: pick your team(s), kit colours, standings and head to head, "
               "updated automatically after every matchday. Add it once 👉 " + SHARE_PAGE)
 CLUBS_JS = _json.dumps({c: f"{COLOUR[c]} {CLUBS[c]}" for c in CLUBS}, ensure_ascii=False)
 
@@ -398,7 +398,7 @@ table{{width:100%;border-collapse:collapse;font-size:13px}}td,th{{padding:4px 3p
 .srch{{width:100%;padding:10px 12px;font:inherit;font-size:15px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);margin:0 0 8px}}.ck.off{{display:none}}
 </style></head><body><main>
 <nav class="lg"><a href="https://sultan-gaming.github.io/football-calendars/isl/">🇮🇳 ISL</a><a href="https://sultan-gaming.github.io/football-calendars/laliga/">🇪🇸 LaLiga</a><a href="https://sultan-gaming.github.io/football-calendars/epl/">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</a><a href="https://sultan-gaming.github.io/football-calendars/seriea/">🇮🇹 Serie A</a><a href="https://sultan-gaming.github.io/football-calendars/bundesliga/">🇩🇪 Bundesliga</a><a href="https://sultan-gaming.github.io/football-calendars/ligue1/">🇫🇷 Ligue 1</a><a href="https://sultan-gaming.github.io/football-calendars/ucl/">⭐ Champions League</a><a href="https://sultan-gaming.github.io/football-calendars/uel/">🟠 Europa League</a><a href="https://sultan-gaming.github.io/football-calendars/uecl/">🟢 Conference League</a><a href="https://sultan-gaming.github.io/football-calendars/spl/">🇸🇦 Saudi Pro League</a><span class="cur">🌏 ACL Elite West</span><a href="https://sultan-gaming.github.io/football-calendars/acle/">🌏 ACL Elite East</a><a href="https://sultan-gaming.github.io/football-calendars/concacaf/">🌎 Concacaf CC</a><a href="https://sultan-gaming.github.io/football-calendars/#cups">🏆 Cups</a><a href="https://sultan-gaming.github.io/football-calendars/clubs/">🔍 Clubs</a></nav>
-<h1>🌏 AFC AFC Champions League Elite · West Elite · West {SEASON} calendar</h1>
+<h1>🌏 AFC Champions League Elite · West {SEASON} calendar</h1>
 <p class="sub">All times Saudi time (AST, UTC+3) · Updated {updated}</p>
 
 <div class="box">
@@ -488,5 +488,5 @@ render();
 </script>
 {_share.script("aclw")}
 </body></html>"""
-write("index.html", page)
+write("index.html", _share.finish(page, "aclw"))
 print(f"{len(ALL)} matches ({len(FIX)} timed, {len(FIX_TBC)} TBC); wrote aclw/aclw.ics, {len(CLUBS)} team feeds, index.html")
