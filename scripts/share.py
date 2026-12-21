@@ -20,7 +20,7 @@ import urllib.parse as _up
 
 BASE = "https://sultan-gaming.github.io/football-calendars"
 SITE_NAME = "Football Calendars"
-IMG_VERSION = "1"   # bump after redrawing images so apps fetch the new picture
+IMG_VERSION = "2"   # bump after redrawing images so apps fetch the new picture
 
 FEATURES = "every match, kit colours, standings and head to head, updated automatically"
 
@@ -63,7 +63,7 @@ def image(slug):
 def title(slug):
     short, full, emoji, _, _ = PAGES[slug]
     if slug == "home":
-        return "⚽ Football Calendars: your club, your phone"
+        return "⚽ Football Calendars: every league and cup on your phone"
     if slug == "clubs":
         return "🔍 Find your club: every competition in one calendar"
     return f"{emoji} {full} {SEASON} calendar for your phone"
@@ -71,22 +71,25 @@ def title(slug):
 
 def description(slug):
     if slug == "home":
-        return ("Free calendars for ISL, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, "
-                "Champions League and more. Tick your club, add it once: " + FEATURES + ".")
+        return ("All leagues and cups in one place: " + ALL_COMPS + ". Tick your club, add it once. Free: " + FEATURES + ".")
     if slug == "clubs":
         return "Search any club and add all its matches, in every competition, to your phone's calendar. Free, " + FEATURES + "."
     short = PAGES[slug][0]
     return f"Tick your club and add every {short} match to your phone's calendar. Free: {FEATURES}."
 
 
+ALL_COMPS = ("ISL, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Saudi Pro League, "
+             "Champions League, Europa League, Conference League, AFC Champions League Elite, "
+             "Concacaf Champions Cup, FA Cup, Copa del Rey, Coppa Italia, DFB-Pokal, Coupe de France, "
+             "King's Cup and Saudi Super Cup")
+COMMON_TEXT = ("⚽ Free football calendars for your phone, all leagues and cups in one place: " + ALL_COMPS +
+               ". Pick your club, add it once and every match, kit colours, table and head to head appear automatically 👉")
+
+
 def share_text(slug):
     """Text sent along with the link (WhatsApp button and the phone's share sheet)."""
-    if slug == "home":
-        return "⚽ Free football calendars for your phone: pick your club, add it once, every match appears automatically."
-    if slug == "clubs":
-        return "🔍 Find your club and add all its matches to your phone's calendar, free and always up to date."
-    short, _, emoji, _, _ = PAGES[slug]
-    return f"{emoji} {short} calendar for your phone: {FEATURES}. Add it once 👉"
+    return COMMON_TEXT
+
 
 
 def head(slug):
@@ -121,8 +124,8 @@ CSS = (".shr{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 
 
 
 def bar(slug):
-    """The common share buttons. Needs script(slug) further down the page."""
-    wa = "https://wa.me/?text=" + _up.quote(share_text(slug) + " " + url(slug))
+    """The common share buttons: every page shares the same all-leagues home link."""
+    wa = "https://wa.me/?text=" + _up.quote(COMMON_TEXT + " " + url("home"))
     return (f'<style>{CSS}</style>'
             '<div class="shr" role="group" aria-label="Share this page">'
             '<button type="button" id="share">📤 Share</button>'
@@ -132,12 +135,12 @@ def bar(slug):
 
 
 def script(slug):
-    """JavaScript for the share buttons. The link includes the clubs ticked on the page."""
-    data = _json.dumps({"title": title(slug), "text": share_text(slug)}, ensure_ascii=False)
+    """JavaScript for the share buttons. Every page shares the common home link."""
+    data = _json.dumps({"title": title("home"), "text": COMMON_TEXT, "url": url("home")}, ensure_ascii=False)
     return """<script>
 (() => {
   const D = %s;
-  const link = () => location.href;
+  const link = () => D.url;
   const msg = () => D.text + " " + link();
   const done = () => { const c = document.getElementById("copied"); c.style.display = "block"; setTimeout(() => c.style.display = "none", 2500); };
   const copy = async () => { try { await navigator.clipboard.writeText(link()); } catch (e) { const t = document.createElement("textarea"); t.value = link(); document.body.appendChild(t); t.select(); try { document.execCommand("copy"); } catch (e2) {} t.remove(); } done(); };
@@ -242,8 +245,49 @@ def _draw_images(out_dir):
         tw = d.textlength(u, font=f_url)
         d.rounded_rectangle((x - 4, 548, x + tw + 36, 594), 23, fill=(0, 0, 0, 90))
         d.text((x + 16, 571), u, font=f_url, fill="white", anchor="lm")
+        if slug == "home":
+            img = _home_image(img.size, base, dark, emoji_img, FONT, FONT_M)
         img.save(os.path.join(out_dir, f"{slug}.png"))
         print("wrote", slug)
+
+
+def _home_image(size, base, dark, emoji_img, FONT, FONT_M):
+    """Common preview: every league and cup on one picture."""
+    from PIL import Image, ImageDraw, ImageFont
+    W, H = size
+    img = Image.new("RGB", (W, H), base)
+    px = ImageDraw.Draw(img)
+    for y in range(H):
+        t = y / H
+        px.line([(0, y), (W, y)], fill=tuple(int(base[i] * (1 - t) + dark[i] * t) for i in range(3)))
+    d = ImageDraw.Draw(img, "RGBA")
+    d.rectangle((0, 0, W - 1, H - 1), outline=(255, 255, 255, 60), width=4)
+    ball = emoji_img("⚽", 64)
+    img.paste(ball, (50, 34), ball)
+    d.text((132, 38), "Football Calendars", font=ImageFont.truetype(FONT, 54), fill="white")
+    d.text((52, 112), "Every league & cup on your phone · free · updates automatically",
+           font=ImageFont.truetype(FONT_M, 28), fill=(255, 255, 255, 225))
+    comps = [k for k in PAGES if k not in ("home", "clubs")]
+    cols, gx, gy, cw, chh, gap = 4, 44, 172, 270, 70, 10
+    f = ImageFont.truetype(FONT, 21)
+    for i, k in enumerate(comps):
+        short, _, emoji, colour, _ = PAGES[k]
+        x0 = gx + (i % cols) * (cw + gap)
+        y0 = gy + (i // cols) * (chh + gap)
+        d.rounded_rectangle((x0, y0, x0 + cw, y0 + chh), 16, fill=(255, 255, 255, 240))
+        d.rounded_rectangle((x0, y0, x0 + 10, y0 + chh), 5, fill=colour)
+        e = emoji_img(emoji, 34)
+        img.paste(e, (x0 + 20, y0 + (chh - e.height) // 2), e)
+        name = {"concacaf": "Concacaf CC", "uecl": "Conference Lg"}.get(k, short)
+        while d.textlength(name, font=f) > cw - 72 and len(name) > 4:
+            name = name[:-2] + "…"
+        d.text((x0 + 62, y0 + chh / 2), name, font=f, fill=(26, 26, 26), anchor="lm")
+    fu = ImageFont.truetype(FONT_M, 24)
+    u = "sultan-gaming.github.io/football-calendars"
+    tw = d.textlength(u, font=fu)
+    d.rounded_rectangle((W / 2 - tw / 2 - 20, H - 38, W / 2 + tw / 2 + 20, H - 2), 18, fill=(0, 0, 0, 0))
+    d.text((W / 2, H - 22), u, font=fu, fill="white", anchor="mm")
+    return img
 
 
 if __name__ == "__main__":

@@ -59,7 +59,9 @@ preview from `scripts/share.py`:
 - `share.head(slug)` adds the Open Graph tags, so a link pasted in WhatsApp, iMessage,
   Telegram, X or Facebook shows the page title, a short description and a picture.
 - `share.bar(slug)` and `share.script(slug)` add **📤 Share** (the phone's share sheet),
-  **💬 WhatsApp** and **🔗 Copy link**. The shared link keeps the clubs ticked on the page.
+  **💬 WhatsApp** and **🔗 Copy link**. On every page they share the same common link: the
+  home page, with a message listing every league and cup (`COMMON_TEXT`). The home preview
+  picture (`img/share/home.png`) shows all competitions; add new ones to `PAGES` and `ALL_COMPS`.
 - Preview pictures are `img/share/<slug>.png` (1200×630). Redraw them with
   `python3 scripts/share.py`, then bump `IMG_VERSION` in that file and rebuild the pages so
   apps fetch the new picture. WhatsApp caches a link's preview, so changes can take a while.
