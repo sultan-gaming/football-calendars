@@ -11,113 +11,374 @@ X-WR-CALDESC:Concacaf Champions Cup fixtures with standings\, updated aft
  er each matchday. Add once: it keeps working every season.\nPreview: http
  s://sultan-gaming.github.io/football-calendars/concacaf/
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko0-2027-02-02@claude
-DTSTAMP:20261221T224145Z
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
-TRANSP:TRANSPARENT
-SUMMARY:🌎 CCC Round One · week 1 (2–4 Feb\; draw on 21 Dec)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+UID:concacaf-2026-27-CAV-TIG@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270203T000000Z
+DTEND:20270203T020000Z
+SUMMARY:❤️💚 CAV vs TIG 💛💙 - CCC (Round One\, 1st leg)
+LOCATION:Calgary
+DESCRIPTION:HEAD TO HEAD\n  No earlier competitive meeting found.
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko1-2027-02-09@claude
-DTSTAMP:20261221T224145Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
-TRANSP:TRANSPARENT
-SUMMARY:🌎 CCC Round One · week 2 (9–11 Feb)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+UID:concacaf-2026-27-SAP-GDL@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270203T020000Z
+DTEND:20270203T040000Z
+SUMMARY:💜🤍 SAP vs GDL ❤️🤍 - CCC (Round One\, 1st leg)
+LOCATION:San José (Costa Rica)
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko2-2027-02-16@claude
-DTSTAMP:20261221T224145Z
-DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270217
-TRANSP:TRANSPARENT
-SUMMARY:🌎 CCC Round One · week 3 (16–18 Feb)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+UID:concacaf-2026-27-OTT-MTY@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270204T000000Z
+DTEND:20270204T020000Z
+SUMMARY:❤️🤍 OTT vs MTY 💙🤍 - CCC (Round One\, 1st leg)
+LOCATION:Ottawa
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko3-2027-02-23@claude
-DTSTAMP:20261221T224145Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-TRANSP:TRANSPARENT
-SUMMARY:🌎 CCC Round One · week 4 (23–25 Feb)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+UID:concacaf-2026-27-VIO-PAC@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270204T020000Z
+DTEND:20270204T040000Z
+SUMMARY:💙🤍 VIO vs PAC 💙🤍 - CCC (Round One\, 1st leg)
+LOCATION:Kingston (Jamaica)
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko4-2027-03-09@claude
-DTSTAMP:20261221T224145Z
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270310
-TRANSP:TRANSPARENT
-SUMMARY:🌎 CCC Round of 16 · 1st legs (9–11 Mar)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+UID:concacaf-2026-27-OLI-LEO@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270205T020000Z
+DTEND:20270205T040000Z
+SUMMARY:🤍💙 OLI vs LEO 💚🤍 - CCC (Round One\, 1st leg)
+LOCATION:Tegucigalpa
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko5-2027-03-16@claude
-DTSTAMP:20261221T224145Z
-DTSTART;VALUE=DATE:20270316
-DTEND;VALUE=DATE:20270317
-TRANSP:TRANSPARENT
-SUMMARY:🌎 CCC Round of 16 · 2nd legs (16–18 Mar)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+UID:concacaf-2026-27-TIG-CAV@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270210T010000Z
+DTEND:20270210T030000Z
+SUMMARY:💛💙 TIG vs CAV ❤️💚 - CCC (Round One\, 2nd leg)
+LOCATION:Monterrey
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko6-2027-04-06@claude
-DTSTAMP:20261221T224145Z
+UID:concacaf-2026-27-GDL-SAP@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270210T030000Z
+DTEND:20270210T050000Z
+SUMMARY:❤️🤍 GDL vs SAP 💜🤍 - CCC (Round One\, 2nd leg)
+LOCATION:Guadalajara
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-LEO-OLI@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270211T010000Z
+DTEND:20270211T030000Z
+SUMMARY:💚🤍 LEO vs OLI 🤍💙 - CCC (Round One\, 2nd leg)
+LOCATION:León
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-MTY-OTT@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270211T030000Z
+DTEND:20270211T050000Z
+SUMMARY:💙🤍 MTY vs OTT ❤️🤍 - CCC (Round One\, 2nd leg)
+LOCATION:Monterrey
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-PAC-VIO@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270212T020000Z
+DTEND:20270212T040000Z
+SUMMARY:💙🤍 PAC vs VIO 💙🤍 - CCC (Round One\, 2nd leg)
+LOCATION:Pachuca
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-NE-NSH@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270217T000000Z
+DTEND:20270217T020000Z
+SUMMARY:💙❤️ NE vs NSH 💛💙 - CCC (Round One\, 1st leg)
+LOCATION:Foxborough
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-CAR-MIA@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270217T020000Z
+DTEND:20270217T040000Z
+SUMMARY:💙🤍 CAR vs MIA 🩷🖤 - CCC (Round One\, 1st leg)
+LOCATION:Cartago
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-MAR-DAL@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270218T010000Z
+DTEND:20270218T030000Z
+SUMMARY:💚❤️ MAR vs DAL ❤️💙 - CCC (Round One\, 1st leg)
+LOCATION:San Pedro Sula
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-MOT-STL@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270218T030000Z
+DTEND:20270218T050000Z
+SUMMARY:💙🤍 MOT vs STL ❤️💙 - CCC (Round One\, 1st leg)
+LOCATION:Tegucigalpa
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-PMU-PUM@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270218T230000Z
+DTEND:20270219T010000Z
+SUMMARY:🖤🤍 PMU vs PUM 💙💛 - CCC (Round One\, 1st leg)
+LOCATION:Kingston (Jamaica)
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-FOR-AME@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270219T010000Z
+DTEND:20270219T030000Z
+SUMMARY:🧡🖤 FOR vs AME 💛💙 - CCC (Round One\, 1st leg)
+LOCATION:Hamilton
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-MIA-CAR@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270224T000000Z
+DTEND:20270224T020000Z
+SUMMARY:🩷🖤 MIA vs CAR 💙🤍 - CCC (Round One\, 2nd leg)
+LOCATION:Miami
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-NSH-NE@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270224T020000Z
+DTEND:20270224T040000Z
+SUMMARY:💛💙 NSH vs NE 💙❤️ - CCC (Round One\, 2nd leg)
+LOCATION:Nashville
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-STL-MOT@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270225T010000Z
+DTEND:20270225T030000Z
+SUMMARY:❤️💙 STL vs MOT 💙🤍 - CCC (Round One\, 2nd leg)
+LOCATION:St. Louis
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-AME-FOR@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270225T030000Z
+DTEND:20270225T050000Z
+SUMMARY:💛💙 AME vs FOR 🧡🖤 - CCC (Round One\, 2nd leg)
+LOCATION:Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-DAL-MAR@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270226T010000Z
+DTEND:20270226T030000Z
+SUMMARY:❤️💙 DAL vs MAR 💚❤️ - CCC (Round One\, 2nd leg)
+LOCATION:Frisco
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-PUM-PMU@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270226T030000Z
+DTEND:20270226T050000Z
+SUMMARY:💙💛 PUM vs PMU 🖤🤍 - CCC (Round One\, 2nd leg)
+LOCATION:Mexico City
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko0-2027-03-10@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270310T010000Z
+DTEND:20270310T030000Z
+SUMMARY:🌎 CCC R16\, 1st leg: LEO/OLI vs TIG/CAV
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko1-2027-03-10@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270310T010000Z
+DTEND:20270310T030000Z
+SUMMARY:🌎 CCC R16\, 1st leg: DAL/MAR vs VAN
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko2-2027-03-10@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270310T030000Z
+DTEND:20270310T050000Z
+SUMMARY:🌎 CCC R16\, 1st leg: PUM/PMU vs TOL
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko3-2027-03-10@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270310T233000Z
+DTEND:20270311T013000Z
+SUMMARY:🌎 CCC R16\, 1st leg: MIA/CAR vs CAZ
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko4-2027-03-11@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270311T013000Z
+DTEND:20270311T033000Z
+SUMMARY:🌎 CCC R16\, 1st leg: AME/FOR vs ALA
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko5-2027-03-11@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270311T033000Z
+DTEND:20270311T053000Z
+SUMMARY:🌎 CCC R16\, 1st leg: PAC/VIO vs GDL/SAP
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko6-2027-03-12@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270312T010000Z
+DTEND:20270312T030000Z
+SUMMARY:🌎 CCC R16\, 1st leg: STL/MOT vs MPL
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko7-2027-03-12@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270312T030000Z
+DTEND:20270312T050000Z
+SUMMARY:🌎 CCC R16\, 1st leg: MTY/OTT vs NSH/NE
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko8-2027-03-17@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270317T010000Z
+DTEND:20270317T030000Z
+SUMMARY:🌎 CCC R16\, 2nd leg: CAZ vs MIA/CAR
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko9-2027-03-17@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270317T030000Z
+DTEND:20270317T050000Z
+SUMMARY:🌎 CCC R16\, 2nd leg: TIG/CAV vs LEO/OLI
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko10-2027-03-17@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270317T030000Z
+DTEND:20270317T050000Z
+SUMMARY:🌎 CCC R16\, 2nd leg: ALA vs AME/FOR
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko11-2027-03-18@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270318T010000Z
+DTEND:20270318T030000Z
+SUMMARY:🌎 CCC R16\, 2nd leg: TOL vs PUM/PMU
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko12-2027-03-18@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270318T020000Z
+DTEND:20270318T040000Z
+SUMMARY:🌎 CCC R16\, 2nd leg: VAN vs DAL/MAR
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko13-2027-03-18@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270318T030000Z
+DTEND:20270318T050000Z
+SUMMARY:🌎 CCC R16\, 2nd leg: GDL/SAP vs PAC/VIO
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko14-2027-03-18@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270318T223000Z
+DTEND:20270319T003000Z
+SUMMARY:🌎 CCC R16\, 2nd leg: MPL vs STL/MOT
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko15-2027-03-19@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270319T003000Z
+DTEND:20270319T023000Z
+SUMMARY:🌎 CCC R16\, 2nd leg: NSH/NE vs MTY/OTT
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
+END:VEVENT
+BEGIN:VEVENT
+UID:concacaf-2026-27-ko16-2027-04-06@claude
+DTSTAMP:20261222T223903Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 TRANSP:TRANSPARENT
 SUMMARY:🌎 CCC Quarter-finals · 1st legs (6–8 Apr)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko7-2027-04-13@claude
-DTSTAMP:20261221T224145Z
+UID:concacaf-2026-27-ko17-2027-04-13@claude
+DTSTAMP:20261222T223903Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 TRANSP:TRANSPARENT
 SUMMARY:🌎 CCC Quarter-finals · 2nd legs (13–15 Apr)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko8-2027-04-27@claude
-DTSTAMP:20261221T224145Z
+UID:concacaf-2026-27-ko18-2027-04-27@claude
+DTSTAMP:20261222T223903Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 TRANSP:TRANSPARENT
 SUMMARY:🌎 CCC Semi-finals · 1st legs (27–29 Apr)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko9-2027-05-04@claude
-DTSTAMP:20261221T224145Z
+UID:concacaf-2026-27-ko19-2027-05-04@claude
+DTSTAMP:20261222T223903Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 TRANSP:TRANSPARENT
 SUMMARY:🌎 CCC Semi-finals · 2nd legs (4–6 May)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko10-2027-06-05@claude
-DTSTAMP:20261221T224145Z
+UID:concacaf-2026-27-ko20-2027-06-05@claude
+DTSTAMP:20261222T223903Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 TRANSP:TRANSPARENT
 SUMMARY:🌎 CCC FINAL (single match)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
 END:VEVENT
 END:VCALENDAR

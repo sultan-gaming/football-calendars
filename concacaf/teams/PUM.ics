@@ -11,113 +11,88 @@ X-WR-CALDESC:Concacaf Champions Cup fixtures with standings\, updated aft
  er each matchday. Add once: it keeps working every season.\nPreview: http
  s://sultan-gaming.github.io/football-calendars/concacaf/
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko0-2027-02-02@claude
-DTSTAMP:20261221T224145Z
-DTSTART;VALUE=DATE:20270202
-DTEND;VALUE=DATE:20270203
-TRANSP:TRANSPARENT
-SUMMARY:🌎 CCC Round One · week 1 (2–4 Feb\; draw on 21 Dec)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+UID:concacaf-2026-27-PMU-PUM@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270218T230000Z
+DTEND:20270219T010000Z
+SUMMARY:🖤🤍 PMU vs PUM 💙💛 - CCC (Round One\, 1st leg)
+LOCATION:Kingston (Jamaica)
+DESCRIPTION:HEAD TO HEAD\n  No earlier competitive meeting found.
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko1-2027-02-09@claude
-DTSTAMP:20261221T224145Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
-TRANSP:TRANSPARENT
-SUMMARY:🌎 CCC Round One · week 2 (9–11 Feb)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+UID:concacaf-2026-27-PUM-PMU@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270226T030000Z
+DTEND:20270226T050000Z
+SUMMARY:💙💛 PUM vs PMU 🖤🤍 - CCC (Round One\, 2nd leg)
+LOCATION:Mexico City
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko2-2027-02-16@claude
-DTSTAMP:20261221T224145Z
-DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270217
-TRANSP:TRANSPARENT
-SUMMARY:🌎 CCC Round One · week 3 (16–18 Feb)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+UID:concacaf-2026-27-ko2-2027-03-10@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270310T030000Z
+DTEND:20270310T050000Z
+SUMMARY:🌎 CCC R16\, 1st leg: PUM/PMU vs TOL
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko3-2027-02-23@claude
-DTSTAMP:20261221T224145Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-TRANSP:TRANSPARENT
-SUMMARY:🌎 CCC Round One · week 4 (23–25 Feb)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+UID:concacaf-2026-27-ko11-2027-03-18@claude
+DTSTAMP:20261222T223903Z
+DTSTART:20270318T010000Z
+DTEND:20270318T030000Z
+SUMMARY:🌎 CCC R16\, 2nd leg: TOL vs PUM/PMU
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko4-2027-03-09@claude
-DTSTAMP:20261221T224145Z
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270310
-TRANSP:TRANSPARENT
-SUMMARY:🌎 CCC Round of 16 · 1st legs (9–11 Mar)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:concacaf-2026-27-ko5-2027-03-16@claude
-DTSTAMP:20261221T224145Z
-DTSTART;VALUE=DATE:20270316
-DTEND;VALUE=DATE:20270317
-TRANSP:TRANSPARENT
-SUMMARY:🌎 CCC Round of 16 · 2nd legs (16–18 Mar)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
-END:VEVENT
-BEGIN:VEVENT
-UID:concacaf-2026-27-ko6-2027-04-06@claude
-DTSTAMP:20261221T224145Z
+UID:concacaf-2026-27-ko16-2027-04-06@claude
+DTSTAMP:20261222T223903Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 TRANSP:TRANSPARENT
 SUMMARY:🌎 CCC Quarter-finals · 1st legs (6–8 Apr)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko7-2027-04-13@claude
-DTSTAMP:20261221T224145Z
+UID:concacaf-2026-27-ko17-2027-04-13@claude
+DTSTAMP:20261222T223903Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
 TRANSP:TRANSPARENT
 SUMMARY:🌎 CCC Quarter-finals · 2nd legs (13–15 Apr)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko8-2027-04-27@claude
-DTSTAMP:20261221T224145Z
+UID:concacaf-2026-27-ko18-2027-04-27@claude
+DTSTAMP:20261222T223903Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 TRANSP:TRANSPARENT
 SUMMARY:🌎 CCC Semi-finals · 1st legs (27–29 Apr)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko9-2027-05-04@claude
-DTSTAMP:20261221T224145Z
+UID:concacaf-2026-27-ko19-2027-05-04@claude
+DTSTAMP:20261222T223903Z
 DTSTART;VALUE=DATE:20270504
 DTEND;VALUE=DATE:20270505
 TRANSP:TRANSPARENT
 SUMMARY:🌎 CCC Semi-finals · 2nd legs (4–6 May)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
 END:VEVENT
 BEGIN:VEVENT
-UID:concacaf-2026-27-ko10-2027-06-05@claude
-DTSTAMP:20261221T224145Z
+UID:concacaf-2026-27-ko20-2027-06-05@claude
+DTSTAMP:20261222T223903Z
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
 TRANSP:TRANSPARENT
 SUMMARY:🌎 CCC FINAL (single match)
-DESCRIPTION:Ties decided by the draw / league phase. Replaced with the re
- al matches once known. Updates automatically.
+DESCRIPTION:Clubs depend on the earlier rounds. Replaced with the real ma
+ tch once known. Updates automatically.
 END:VEVENT
 END:VCALENDAR

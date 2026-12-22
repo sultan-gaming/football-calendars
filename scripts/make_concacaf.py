@@ -47,9 +47,11 @@ CLUBS = {
     "SAP": "Saprissa",
     "MPL": "Mount Pleasant",
     "PMU": "Portmore United",
+    "DAL": "FC Dallas",
+    "VIO": "Violette AC",
 }
 CITY = {
-    "MIA": "Fort Lauderdale",
+    "MIA": "Miami",
     "NSH": "Nashville",
     "VAN": "Vancouver",
     "NE": "Foxborough",
@@ -73,7 +75,9 @@ CITY = {
     "MAR": "San Pedro Sula",
     "SAP": "San José (Costa Rica)",
     "MPL": "Mount Pleasant (Jamaica)",
-    "PMU": "Portmore",
+    "PMU": "Kingston (Jamaica)",
+    "DAL": "Frisco",
+    "VIO": "Kingston (Jamaica)",
 }  # used as the event location
 COLOUR = {
     "MIA": "🩷🖤",
@@ -101,6 +105,8 @@ COLOUR = {
     "SAP": "💜🤍",
     "MPL": "💙🤍",
     "PMU": "🖤🤍",
+    "DAL": "❤️💙",
+    "VIO": "💙🤍",
 }  # home shirts as heart emoji (closest colours)
 
 # ---------------------------------------------------------------- standings
@@ -132,13 +138,37 @@ TABLE = {
     "SAP": (23, 0, 0, 0, 0, 0, 0),
     "MPL": (24, 0, 0, 0, 0, 0, 0),
     "PMU": (25, 0, 0, 0, 0, 0, 0),
+    "DAL": (26, 0, 0, 0, 0, 0, 0),
+    "VIO": (27, 0, 0, 0, 0, 0, 0),
 }
 
 # ---------------------------------------------------------------- fixtures
 # (date YYYY-MM-DD, kick-off "HH:MM" UTC or None if TBC, home, away, matchday)
 # Matches with None are shown as all-day "time TBC" events until UEFA sets the time.
+# Dates are UTC dates: an evening kick-off in the Americas is usually the next day in UTC.
 FIX = [
-
+    ("2027-02-03", "00:00", "CAV", "TIG", "Round One, 1st leg"),
+    ("2027-02-03", "02:00", "SAP", "GDL", "Round One, 1st leg"),
+    ("2027-02-04", "00:00", "OTT", "MTY", "Round One, 1st leg"),
+    ("2027-02-04", "02:00", "VIO", "PAC", "Round One, 1st leg"),
+    ("2027-02-05", "02:00", "OLI", "LEO", "Round One, 1st leg"),
+    ("2027-02-17", "00:00", "NE", "NSH", "Round One, 1st leg"),
+    ("2027-02-17", "02:00", "CAR", "MIA", "Round One, 1st leg"),
+    ("2027-02-18", "01:00", "MAR", "DAL", "Round One, 1st leg"),
+    ("2027-02-18", "03:00", "MOT", "STL", "Round One, 1st leg"),
+    ("2027-02-18", "23:00", "PMU", "PUM", "Round One, 1st leg"),
+    ("2027-02-19", "01:00", "FOR", "AME", "Round One, 1st leg"),
+    ("2027-02-10", "01:00", "TIG", "CAV", "Round One, 2nd leg"),
+    ("2027-02-10", "03:00", "GDL", "SAP", "Round One, 2nd leg"),
+    ("2027-02-11", "01:00", "LEO", "OLI", "Round One, 2nd leg"),
+    ("2027-02-11", "03:00", "MTY", "OTT", "Round One, 2nd leg"),
+    ("2027-02-12", "02:00", "PAC", "VIO", "Round One, 2nd leg"),
+    ("2027-02-24", "00:00", "MIA", "CAR", "Round One, 2nd leg"),
+    ("2027-02-24", "02:00", "NSH", "NE", "Round One, 2nd leg"),
+    ("2027-02-25", "01:00", "STL", "MOT", "Round One, 2nd leg"),
+    ("2027-02-25", "03:00", "AME", "FOR", "Round One, 2nd leg"),
+    ("2027-02-26", "01:00", "DAL", "MAR", "Round One, 2nd leg"),
+    ("2027-02-26", "03:00", "PUM", "PMU", "Round One, 2nd leg"),
 ]
 # FIX_TBC is appended below from the published season list (dates set, times not yet).
 FIX_TBC = []  # filled by _load_tbc()
@@ -149,6 +179,11 @@ DETAILS = {}   # (date, home, away) -> dict(ht, goals, cards, subs, stats, potm,
 
 # Head to head (next match only). frozenset({A, B}) -> [(date, home, hg, ag, away, comp), ...]
 H2H = {}   # filled by the daily update for each club's next match
+H2H[frozenset({"NE", "NSH"})] = [("13 May 2026", "NE", 0, 3, "NSH", "MLS"), ("21 Feb 2026", "NSH", 4, 1, "NE", "MLS"), ("25 Jun 2025", "NE", 2, 3, "NSH", "MLS"), ("22 Feb 2025", "NSH", 0, 0, "NE", "MLS"), ("28 Sep 2024", "NE", 1, 0, "NSH", "MLS")]
+H2H[frozenset({"SAP", "GDL"})] = [("18 Aug 1963", "SAP", 0, 2, "GDL", "Champions Cup"), ("14 Aug 1963", "SAP", 0, 1, "GDL", "Champions Cup")]
+# No earlier competitive meeting found (ESPN schedules back to 2007 checked)
+for _p in ("CAV TIG", "OTT MTY", "VIO PAC", "OLI LEO", "CAR MIA", "MAR DAL", "MOT STL", "PMU PUM", "FOR AME"):
+    H2H[frozenset(_p.split())] = []
 
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 
@@ -270,19 +305,30 @@ def title(f):
     return f"{COLOUR[h]} {h} vs {a} {COLOUR[a]} - CCC ({md})"
 
 
-# Knockout placeholders (UTC). Replaced by real ties once drawn.
+# Knockout placeholders (UTC): (date, time or None, title, codes of the clubs that can play in it, or None for all).
+# Replaced by real ties once the clubs are known. Times announced by Concacaf on 22 Dec 2026.
 KNOCKOUT = [
-    ("2027-02-02", None, "🌎 CCC Round One · week 1 (2–4 Feb; draw on 21 Dec)"),
-    ("2027-02-09", None, "🌎 CCC Round One · week 2 (9–11 Feb)"),
-    ("2027-02-16", None, "🌎 CCC Round One · week 3 (16–18 Feb)"),
-    ("2027-02-23", None, "🌎 CCC Round One · week 4 (23–25 Feb)"),
-    ("2027-03-09", None, "🌎 CCC Round of 16 · 1st legs (9–11 Mar)"),
-    ("2027-03-16", None, "🌎 CCC Round of 16 · 2nd legs (16–18 Mar)"),
-    ("2027-04-06", None, "🌎 CCC Quarter-finals · 1st legs (6–8 Apr)"),
-    ("2027-04-13", None, "🌎 CCC Quarter-finals · 2nd legs (13–15 Apr)"),
-    ("2027-04-27", None, "🌎 CCC Semi-finals · 1st legs (27–29 Apr)"),
-    ("2027-05-04", None, "🌎 CCC Semi-finals · 2nd legs (4–6 May)"),
-    ("2027-06-05", None, "🌎 CCC FINAL (single match)"),
+    ("2027-03-10", "01:00", "🌎 CCC R16, 1st leg: LEO/OLI vs TIG/CAV", "LEO OLI TIG CAV"),
+    ("2027-03-10", "01:00", "🌎 CCC R16, 1st leg: DAL/MAR vs VAN", "DAL MAR VAN"),
+    ("2027-03-10", "03:00", "🌎 CCC R16, 1st leg: PUM/PMU vs TOL", "PUM PMU TOL"),
+    ("2027-03-10", "23:30", "🌎 CCC R16, 1st leg: MIA/CAR vs CAZ", "MIA CAR CAZ"),
+    ("2027-03-11", "01:30", "🌎 CCC R16, 1st leg: AME/FOR vs ALA", "AME FOR ALA"),
+    ("2027-03-11", "03:30", "🌎 CCC R16, 1st leg: PAC/VIO vs GDL/SAP", "PAC VIO GDL SAP"),
+    ("2027-03-12", "01:00", "🌎 CCC R16, 1st leg: STL/MOT vs MPL", "STL MOT MPL"),
+    ("2027-03-12", "03:00", "🌎 CCC R16, 1st leg: MTY/OTT vs NSH/NE", "MTY OTT NSH NE"),
+    ("2027-03-17", "01:00", "🌎 CCC R16, 2nd leg: CAZ vs MIA/CAR", "CAZ MIA CAR"),
+    ("2027-03-17", "03:00", "🌎 CCC R16, 2nd leg: TIG/CAV vs LEO/OLI", "TIG CAV LEO OLI"),
+    ("2027-03-17", "03:00", "🌎 CCC R16, 2nd leg: ALA vs AME/FOR", "ALA AME FOR"),
+    ("2027-03-18", "01:00", "🌎 CCC R16, 2nd leg: TOL vs PUM/PMU", "TOL PUM PMU"),
+    ("2027-03-18", "02:00", "🌎 CCC R16, 2nd leg: VAN vs DAL/MAR", "VAN DAL MAR"),
+    ("2027-03-18", "03:00", "🌎 CCC R16, 2nd leg: GDL/SAP vs PAC/VIO", "GDL SAP PAC VIO"),
+    ("2027-03-18", "22:30", "🌎 CCC R16, 2nd leg: MPL vs STL/MOT", "MPL STL MOT"),
+    ("2027-03-19", "00:30", "🌎 CCC R16, 2nd leg: NSH/NE vs MTY/OTT", "NSH NE MTY OTT"),
+    ("2027-04-06", None, "🌎 CCC Quarter-finals · 1st legs (6–8 Apr)", None),
+    ("2027-04-13", None, "🌎 CCC Quarter-finals · 2nd legs (13–15 Apr)", None),
+    ("2027-04-27", None, "🌎 CCC Semi-finals · 1st legs (27–29 Apr)", None),
+    ("2027-05-04", None, "🌎 CCC Semi-finals · 2nd legs (4–6 May)", None),
+    ("2027-06-05", None, "🌎 CCC FINAL (single match)", None),
 ]
 
 # ---------------------------------------------------------------- calendars
@@ -311,7 +357,9 @@ def build_ics(fixtures, name, team=None):
         if desc:
             out.append(fold(f"DESCRIPTION:{esc(desc)}"))
         out.append("END:VEVENT")
-    for i, (d, ko, ttl) in enumerate(KNOCKOUT):
+    for i, (d, ko, ttl, who) in enumerate(KNOCKOUT):
+        if team and who and team not in who.split():
+            continue
         if ko:
             st = datetime.strptime(f"{d} {ko}", "%Y-%m-%d %H:%M")
             when = [f"DTSTART:{st:%Y%m%dT%H%M%S}Z", f"DTEND:{st + timedelta(hours=2):%Y%m%dT%H%M%S}Z"]
@@ -320,7 +368,7 @@ def build_ics(fixtures, name, team=None):
             when = [f"DTSTART;VALUE=DATE:{d0:%Y%m%d}", f"DTEND;VALUE=DATE:{d0 + timedelta(days=1):%Y%m%d}", "TRANSP:TRANSPARENT"]
         out += ["BEGIN:VEVENT", f"UID:concacaf-{SEASON}-ko{i}-{d}@claude", f"DTSTAMP:{STAMP}"] + when + [
                 fold(f"SUMMARY:{esc(ttl)}"),
-                fold(f"DESCRIPTION:{esc('Ties decided by the draw / league phase. Replaced with the real matches once known. Updates automatically.')}"),
+                fold(f"DESCRIPTION:{esc('Clubs depend on the earlier rounds. Replaced with the real match once known. Updates automatically.')}"),
                 "END:VEVENT"]
     out.append("END:VCALENDAR")
     return "\r\n".join(out) + "\r\n"
@@ -355,14 +403,15 @@ for f in ALL:
     date, ko, h, a, md = f
     key = (date, h, a)
     t = es_time(date, ko)
-    d = datetime.strptime(date, "%Y-%m-%d")
+    d = t or datetime.strptime(date, "%Y-%m-%d")  # local (ET) day, not the UTC one
+    day = d.strftime("%Y-%m-%d")
     month = d.strftime("%B %Y")
     if month != last_month:
         cards.append(f'<h2 class="mo" data-month="{month}">{month}</h2>')
         last_month = month
-    if date != last_day:
-        cards.append(f'<div class="day" data-day="{date}">{d.strftime("%a %d %b")}</div>')
-        last_day = date
+    if day != last_day:
+        cards.append(f'<div class="day" data-day="{day}">{d.strftime("%a %d %b")}</div>')
+        last_day = day
     nx_for = []
     if key in RESULTS:
         tag = '<span class="tag done">Finished</span>'
@@ -396,7 +445,7 @@ SHARE_TEXT = ("🌎 Concacaf Champions Cup calendar for your phone: pick your te
 CLUBS_JS = _json.dumps({c: f"{COLOUR[c]} {CLUBS[c]}" for c in CLUBS}, ensure_ascii=False)
 
 KO_HTML = "".join(
-    f'<div class="kr"><b>{es_time(d, ko).strftime("%a %d %b, %H:%M") if ko else datetime.strptime(d, "%Y-%m-%d").strftime("%a %d %b")}</b> · {_h.escape(t.replace("🏆 CCC ", ""))}</div>' for d, ko, t in KNOCKOUT)
+    f'<div class="kr"><b>{es_time(d, ko).strftime("%a %d %b, %H:%M") if ko else datetime.strptime(d, "%Y-%m-%d").strftime("%a %d %b")}</b> · {_h.escape(t.replace("🌎 CCC ", ""))}</div>' for d, ko, t, _w in KNOCKOUT)
 page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -448,7 +497,7 @@ table{{width:100%;border-collapse:collapse;font-size:13px}}td,th{{padding:4px 3p
 <h2 id="fxh">Fixtures</h2>
 {''.join(cards)}
 <h2>Round dates</h2>\n<div class="box">{KO_HTML}</div>
-<footer>Finished matches show the match report · later-round dates are in every club's calendar until the draws decide the ties. 25 of 27 clubs confirmed; the last two (MLS Cup winner and a Caribbean side) are added when known.<br>Unofficial fan-made calendar, not affiliated with the organisers or any club.</footer>
+<footer>Finished matches show the match report · later-round dates are in the calendars until the clubs are known. All 27 clubs are in: Cruz Azul, Toluca, Vancouver, Alajuelense and Mount Pleasant start in the Round of 16.<br>Unofficial fan-made calendar, not affiliated with the organisers or any club.</footer>
 </main>
 <script>
 const norm = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();

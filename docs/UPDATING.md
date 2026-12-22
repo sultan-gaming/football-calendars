@@ -48,7 +48,7 @@ Every day:
    and remove the placeholder line for that round from KNOCKOUT.
 3. When an exact date/time is published for a tie shown as all-day (None), set it (UTC).
 4. Head to head for every club's next match (same as the leagues).
-Known upcoming: Concacaf Champions Cup draw on 21 Dec 2026 (Round One 2–25 Feb); MLS Cup winner and one Caribbean club still to be added.
+Concacaf Champions Cup: Round One ties and times are in; each Round of 16 placeholder in KNOCKOUT lists the clubs that can reach it, so it only shows in their feeds. After each Round One 2nd leg, turn it into real FIX rows. ESPN covers it (slug concacaf.champions).
 Coppa Italia round of 16 already played before this page existed: Inter 1-0 Genoa; Como v Cremonese and Juventus v Sassuolo (1–3 Dec) — add those results.
 
 ## Share button and link previews
