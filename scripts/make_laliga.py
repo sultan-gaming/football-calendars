@@ -74,7 +74,7 @@ TABLE = {
 # (date YYYY-MM-DD, kick-off "HH:MM" UTC or None if TBC, home, away, matchday)
 # Matches with None are shown as all-day "time TBC" events until LaLiga sets the time.
 FIX = [
-    ("2027-01-09", "17:30", "VAL", "MAL", 19),
+    ("2027-01-10", "15:15", "VAL", "MAL", 19),
     ("2027-01-10", "15:15", "ESP", "BET", 19),
     ("2027-01-11", "20:00", "SEV", "CEL", 19),
     ("2027-01-10", "13:00", "ALA", "RSO", 19),
