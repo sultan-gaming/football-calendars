@@ -12,16 +12,19 @@ X-WR-CALDESC:FA Cup fixtures with standings\, updated after each matchday
  g.github.io/football-calendars/facup/
 BEGIN:VEVENT
 UID:facup-2026-27-GRI-REA@claude
-DTSTAMP:20261221T224145Z
+DTSTAMP:20261223T223919Z
 DTSTART:20270110T143000Z
 DTEND:20270110T163000Z
 SUMMARY:🤍🤍 GRI vs REA 💙🤍 - FAC (Round 3)
 LOCATION:Grimsby Town
-DESCRIPTION:HEAD TO HEAD\n  No earlier competitive meeting found.
+DESCRIPTION:HEAD TO HEAD (last 2 meetings)\n  26 Apr 2003  REA 2-1 GRI  (
+ League Championship)\n  05 Oct 2002  GRI 0-3 REA  (League Championship)\n
+   GRI 0 wins · 0 draws · REA 2 wins\n  Only 2 competitive meetings foun
+ d.
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-2026-27-ko0-2027-02-13@claude
-DTSTAMP:20261221T224145Z
+DTSTAMP:20261223T223919Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 TRANSP:TRANSPARENT

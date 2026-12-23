@@ -108,7 +108,7 @@ CITY = {
     "AUX": "Stade de l'Abbé-Deschamps, Auxerre",
     "PON": "Pontarlier",
     "SA2": "Saint-Étienne",
-    "NIM": "Nîmes Olympique",
+    "NIM": "Stade des Antonins, Nîmes",
     "ASC": "AS Cannes",
     "CHA": "Châteaubriant",
     "BRE": "Stade Francis-Le Blé, Brest",
@@ -298,7 +298,7 @@ FIX = [
     ("2027-01-09", "14:00", "STR", "HAC", "R32"),
     ("2027-01-09", "17:00", "BRE", "REN", "R32"),
     ("2027-01-10", "14:00", "CH1", "ASM", "R32"),
-    ("2027-01-09", "14:00", "NIM", "MO1", "R32"),
+    ("2027-01-08", "19:45", "NIM", "MO1", "R32"),
     ("2027-01-10", "14:00", "SA1", "SOC", "R32"),
     ("2027-01-09", "14:00", "GE1", "ANN", "R32"),
     ("2027-01-09", "17:00", "RCL", "AUX", "R32"),
@@ -432,7 +432,7 @@ H2H[frozenset({'END', 'OL'})] = []
 H2H[frozenset({'GE1', 'ANN'})] = []
 H2H[frozenset({'LES', 'LOR'})] = []
 H2H[frozenset({'LIL', 'TRO'})] = [('13 Sep 2026', 'LIL', 2, 0, 'TRO', 'French Ligue 1'), ('03 Jun 2023', 'TRO', 1, 1, 'LIL', 'French Ligue 1'), ('15 Jan 2023', 'LIL', 5, 1, 'TRO', 'French Ligue 1'), ('08 Jan 2023', 'LIL', 2, 0, 'TRO', 'Coupe de France'), ('01 May 2022', 'TRO', 3, 0, 'LIL', 'French Ligue 1')]
-H2H[frozenset({'NIM', 'MO1'})] = [('14 Mar 2021', 'NIM', 1, 1, 'MO1', 'French Ligue 1'), ('04 Oct 2020', 'MO1', 0, 1, 'NIM', 'French Ligue 1'), ('25 Sep 2019', 'MO1', 1, 0, 'NIM', 'French Ligue 1')]
+H2H[frozenset({'NIM', 'MO1'})] = [('14 Mar 2021', 'NIM', 1, 1, 'MO1', 'French Ligue 1'), ('04 Oct 2020', 'MO1', 0, 1, 'NIM', 'French Ligue 1'), ('25 Sep 2019', 'MO1', 1, 0, 'NIM', 'French Ligue 1'), ('03 Feb 2019', 'NIM', 1, 1, 'MO1', 'French Ligue 1'), ('30 Sep 2018', 'MO1', 3, 0, 'NIM', 'French Ligue 1')]
 H2H[frozenset({'RA1', 'SA2'})] = []
 H2H[frozenset({'RCL', 'AUX'})] = [('22 Aug 2026', 'RCL', 5, 2, 'AUX', 'French Ligue 1'), ('17 Jan 2026', 'RCL', 1, 0, 'AUX', 'French Ligue 1'), ('04 Oct 2025', 'AUX', 1, 2, 'RCL', 'French Ligue 1'), ('27 Apr 2025', 'RCL', 0, 4, 'AUX', 'French Ligue 1'), ('14 Dec 2024', 'AUX', 2, 2, 'RCL', 'French Ligue 1')]
 H2H[frozenset({'SA1', 'SOC'})] = []
@@ -440,6 +440,9 @@ H2H[frozenset({'ST1', 'VER'})] = []
 H2H[frozenset({'STR', 'HAC'})] = [('28 Nov 2026', 'HAC', 1, 3, 'STR', 'French Ligue 1'), ('08 Feb 2026', 'HAC', 2, 1, 'STR', 'French Ligue 1'), ('14 Sep 2025', 'STR', 1, 0, 'HAC', 'French Ligue 1'), ('17 May 2025', 'STR', 2, 3, 'HAC', 'French Ligue 1'), ('15 Dec 2024', 'HAC', 0, 3, 'STR', 'French Ligue 1')]
 H2H[frozenset({'THA', 'OM'})] = []
 H2H[frozenset({'USC', 'PSG'})] = []
+
+# ---- update 2026-12-23 (older meetings added so each list has the last 5)
+H2H[frozenset({'CLE', 'LMA'})] = [('17 Apr 2026', 'LMA', 1, 0, 'CLE', 'French Ligue 2'), ('26 Sep 2025', 'CLE', 1, 1, 'LMA', 'French Ligue 2'), ('02 Nov 2019', 'CLE', 0, 1, 'LMA', 'French Ligue 2'), ('08 Feb 2013', 'CLE', 1, 1, 'LMA', 'French Ligue 2'), ('31 Aug 2012', 'LMA', 3, 1, 'CLE', 'French Ligue 2')]
 
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 
@@ -732,7 +735,7 @@ table{{width:100%;border-collapse:collapse;font-size:13px}}td,th{{padding:4px 3p
 <h2 id="fxh">Fixtures</h2>
 {''.join(cards)}
 <h2>Round dates</h2>\n<div class="box">{KO_HTML}</div>
-<footer>Finished matches show the match report · later-round dates are in every club's calendar until the draws decide the ties. Round-of-64 ties are shown on Sun 20 Dec until the FFF confirms each date (18–20 Dec).<br>Unofficial fan-made calendar, not affiliated with the organisers or any club.</footer>
+<footer>Finished matches show the match report · later-round dates are in every club's calendar until the draws decide the ties.<br>Unofficial fan-made calendar, not affiliated with the organisers or any club.</footer>
 </main>
 <script>
 const norm = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();

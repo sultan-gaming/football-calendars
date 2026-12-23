@@ -12,7 +12,7 @@ X-WR-CALDESC:Saudi Super Cup fixtures with standings\, updated after each
  tan-gaming.github.io/football-calendars/supercup/
 BEGIN:VEVENT
 UID:supercup-2026-27-QAD-AHL@claude
-DTSTAMP:20261221T224145Z
+DTSTAMP:20261223T223919Z
 DTSTART:20261219T170000Z
 DTEND:20261219T190000Z
 SUMMARY:❤️💛 QAD vs AHL 💚🤍 - SSC (Semi-final)
@@ -22,15 +22,24 @@ DESCRIPTION:FT: QAD 0-2 AHL\n\nGOALS\n  34'  AHL   Abubakar Sidi Kinteh\n
 END:VEVENT
 BEGIN:VEVENT
 UID:supercup-2026-27-NSR-AHL@claude
-DTSTAMP:20261221T224145Z
+DTSTAMP:20261223T223919Z
 DTSTART:20261223T160000Z
 DTEND:20261223T180000Z
 SUMMARY:💛💙 NSR vs AHL 💚🤍 - SSC (Final)
 LOCATION:Jaber Al-Ahmad International Stadium\, Kuwait City
-DESCRIPTION:HEAD TO HEAD (last 5 meetings)\n  20 Nov 2026  AHL 3-1 NSR  (
- Saudi Pro League)\n  29 Apr 2026  NSR 2-0 AHL  (Saudi Pro League)\n  02 J
- an 2026  AHL 3-2 NSR  (Saudi Pro League)\n  23 Aug 2025  NSR 2-2 AHL  (Sa
- udi Super Cup final\, AHL won on penalties)\n  13 Feb 2025  AHL 2-3 NSR  
- (Saudi Pro League)\n  NSR 2 wins · 1 draw · AHL 2 wins
+DESCRIPTION:FT: NSR 3-1 AHL  (HT 1-0)\n\nGOALS\n   9'  NSR   Rakan Al Gha
+ mdi (assist: João Félix)\n  59'  AHL   Ivan Toney (pen)\n  72'  NSR   C
+ ristiano Ronaldo (pen)\n  88'  NSR   Sadio Mané (assist: Kingsley Coman)
+ \n\nCARDS\n  44'  AHL   Saeed Baattia - Yellow\n  44'  NSR   Mohamed Sima
+ kan - Yellow\n  88'  NSR   Salem Al-Najdi - Yellow\n90+4'  AHL   Roger Ib
+ añez - Yellow\n\nSUBSTITUTIONS\n  24'  NSR   Abdullah Al-Hamdan on\, Ang
+ elo Gabriel off\n  72'  AHL   Matheus Gonçalves on\, Francisco Trincão 
+ off\n  72'  AHL   Mohammed Abdulrahman on\, Saeed Baattia off\n  77'  NSR
+    Kingsley Coman on\, Cristiano Ronaldo off\n  78'  AHL   Zakaria Al Haw
+ sawi on\, Abubakar Sidi Kinteh off\n  78'  AHL   Saleh Abu Al-Shamat on\,
+  Valentin Atangana off\n  88'  NSR   M. Qasheesh on\, Salem Al-Najdi off\
+ n\nSTATS              NSR   AHL\nPossession %        42    58\nShots     
+           17    10\nOn target            9     1\nCorners              4 
+     7\nFouls               13    16\n\nReferee: João Pinheiro (Portugal)
 END:VEVENT
 END:VCALENDAR

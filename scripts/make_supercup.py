@@ -37,7 +37,7 @@ COLOUR = {
 
 # ---------------------------------------------------------------- standings
 # cup competition: no table (zeros kept only so shared helpers work)
-AS_OF = "20 Dec 2026, after NSR 2-0 KHO"
+AS_OF = "23 Dec 2026, after the final, NSR 3-1 AHL"
 TABLE = {
     "QAD": (1, 0, 0, 0, 0, 0, 0),
     "AHL": (2, 0, 0, 0, 0, 0, 0),
@@ -76,6 +76,21 @@ H2H[frozenset({"NSR", "AHL"})] = [
     ("23 Aug 2025", "NSR", 2, 2, "AHL", "Saudi Super Cup final, AHL won on penalties"),
     ("13 Feb 2025", "AHL", 2, 3, "NSR", "Saudi Pro League"),
 ]
+
+# ---- update 2026-12-23 (final: Al Nassr win the cup)
+RESULTS[("2026-12-23", "NSR", "AHL")] = ("3-1", dict(TABLE))
+DETAILS[("2026-12-23", "NSR", "AHL")] = dict(
+    ht="1-0",
+    goals=[(9, "NSR", "Rakan Al Ghamdi", "João Félix"), (59, "AHL", "Ivan Toney (pen)", ""),
+           (72, "NSR", "Cristiano Ronaldo (pen)", ""), (88, "NSR", "Sadio Mané", "Kingsley Coman")],
+    cards=[(44, "AHL", "Saeed Baattia", "Yellow"), (44, "NSR", "Mohamed Simakan", "Yellow"),
+           (88, "NSR", "Salem Al-Najdi", "Yellow"), ("90+4", "AHL", "Roger Ibañez", "Yellow")],
+    subs=[(24, "NSR", "Abdullah Al-Hamdan", "Angelo Gabriel"), (72, "AHL", "Matheus Gonçalves", "Francisco Trincão"),
+          (72, "AHL", "Mohammed Abdulrahman", "Saeed Baattia"), (77, "NSR", "Kingsley Coman", "Cristiano Ronaldo"),
+          (78, "AHL", "Zakaria Al Hawsawi", "Abubakar Sidi Kinteh"),
+          (78, "AHL", "Saleh Abu Al-Shamat", "Valentin Atangana"), (88, "NSR", "M. Qasheesh", "Salem Al-Najdi")],
+    stats={"Possession %": (42, 58), "Shots": (17, 10), "On target": (9, 1), "Corners": (4, 7), "Fouls": (13, 16)},
+    referee="João Pinheiro (Portugal)")
 
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 

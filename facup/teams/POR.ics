@@ -12,18 +12,20 @@ X-WR-CALDESC:FA Cup fixtures with standings\, updated after each matchday
  g.github.io/football-calendars/facup/
 BEGIN:VEVENT
 UID:facup-2026-27-LUT-POR@claude
-DTSTAMP:20261221T224145Z
+DTSTAMP:20261223T223919Z
 DTSTART:20270109T150000Z
 DTEND:20270109T170000Z
 SUMMARY:🧡💙 LUT vs POR 💙🤍 - FAC (Round 3)
 LOCATION:Luton Town
-DESCRIPTION:HEAD TO HEAD (last 2 meetings)\n  01 Mar 2025  LUT 1-0 POR  (
+DESCRIPTION:HEAD TO HEAD (last 5 meetings)\n  01 Mar 2025  LUT 1-0 POR  (
  League Championship)\n  17 Aug 2024  POR 0-0 LUT  (League Championship)\n
-   LUT 1 win · 1 draw · POR 0 wins\n  Only 2 competitive meetings found.
+   29 Jan 2019  LUT 3-2 POR  (League One)\n  04 Aug 2018  POR 1-0 LUT  (Le
+ ague One)\n  04 Nov 2017  LUT 1-0 POR  (FA Cup)\n  LUT 3 wins · 1 draw 
+ · POR 1 win
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-2026-27-ko0-2027-02-13@claude
-DTSTAMP:20261221T224145Z
+DTSTAMP:20261223T223919Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 TRANSP:TRANSPARENT

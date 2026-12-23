@@ -237,7 +237,7 @@ def title(f):
 KNOCKOUT = [
     ("2027-02-03", None, "🇮🇹 CI Quarter-finals (3–10 Feb · Milan/Monza v Cremonese, Roma/Verona v Juventus, Atalanta/Udinese v Fiorentina)"),
     ("2027-03-03", None, "🇮🇹 CI Semi-finals · 1st legs"),
-    ("2027-03-24", None, "🇮🇹 CI Semi-finals · 2nd legs"),
+    ("2027-04-21", None, "🇮🇹 CI Semi-finals · 2nd legs"),
     ("2027-05-19", None, "🇮🇹 CI FINAL · Stadio Olimpico, Rome"),
 ]
 

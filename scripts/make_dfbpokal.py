@@ -92,6 +92,9 @@ H2H[frozenset({'HOL', 'VFB'})] = [('04 Feb 2026', 'HOL', 0, 3, 'VFB', 'German Cu
 H2H[frozenset({'SGE', 'SCF'})] = [('19 Sep 2026', 'SGE', 2, 2, 'SCF', 'German Bundesliga'), ('01 Mar 2026', 'SGE', 2, 0, 'SCF', 'German Bundesliga'), ('19 Oct 2025', 'SCF', 2, 2, 'SGE', 'German Bundesliga'), ('17 May 2025', 'SCF', 1, 3, 'SGE', 'German Bundesliga'), ('14 Jan 2025', 'SGE', 4, 1, 'SCF', 'German Bundesliga')]
 H2H[frozenset({'SVD', 'RBL'})] = [('09 Mar 2024', 'RBL', 2, 0, 'SVD', 'German Bundesliga'), ('21 Oct 2023', 'SVD', 1, 3, 'RBL', 'German Bundesliga')]
 
+# ---- update 2026-12-23 (older meetings added so each list has the last 5)
+H2H[frozenset({'SVD', 'RBL'})] = [('09 Mar 2024', 'RBL', 2, 0, 'SVD', 'German Bundesliga'), ('21 Oct 2023', 'SVD', 1, 3, 'RBL', 'German Bundesliga'), ('01 Apr 2017', 'RBL', 4, 0, 'SVD', 'German Bundesliga'), ('29 Oct 2016', 'SVD', 0, 2, 'RBL', 'German Bundesliga'), ('24 Apr 2015', 'RBL', 2, 1, 'SVD', 'German 2. Bundesliga')]
+
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 
 

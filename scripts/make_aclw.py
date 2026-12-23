@@ -142,6 +142,9 @@ H2H[frozenset({'QWJ', 'SAH'})] = []
 H2H[frozenset({'TRC', 'SAD'})] = [('10 Feb 2026', 'TRC', 0, 2, 'SAD', 'AFC Champions League Elite')]
 H2H[frozenset({'WAS', 'HIL'})] = [('18 Feb 2025', 'WAS', 0, 2, 'HIL', 'AFC Champions League Elite')]
 
+# ---- update 2026-12-23 (older meetings added so each list has the last 5)
+H2H[frozenset({'PAK', 'EST'})] = [('25 Nov 2024', 'EST', 0, 0, 'PAK', 'AFC Champions League Elite'), ('26 Sep 2020', 'PAK', 2, 1, 'EST', 'AFC Champions League Elite'), ('19 Apr 2011', 'PAK', 2, 1, 'EST', 'AFC Champions League Elite'), ('06 Apr 2011', 'EST', 4, 2, 'PAK', 'AFC Champions League Elite'), ('09 May 2007', 'EST', 0, 3, 'PAK', 'AFC Champions League Elite')]
+
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 
 

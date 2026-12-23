@@ -12,18 +12,20 @@ X-WR-CALDESC:FA Cup fixtures with standings\, updated after each matchday
  g.github.io/football-calendars/facup/
 BEGIN:VEVENT
 UID:facup-2026-27-AVL-BRI@claude
-DTSTAMP:20261221T224145Z
+DTSTAMP:20261223T223919Z
 DTSTART:20270109T174500Z
 DTEND:20270109T194500Z
 SUMMARY:❤️🩵 AVL vs BRI ❤️🤍 - FAC (Round 3)
 LOCATION:Villa Park\, Birmingham
-DESCRIPTION:HEAD TO HEAD (last 1 meeting)\n  24 Sep 2020  BRI 0-3 AVL  (C
- arabao Cup)\n  AVL 1 win · 0 draws · BRI 0 wins\n  Only 1 competitive m
- eeting found.
+DESCRIPTION:HEAD TO HEAD (last 5 meetings)\n  24 Sep 2020  BRI 0-3 AVL  (
+ Carabao Cup)\n  13 Apr 2019  AVL 2-1 BRI  (League Championship)\n  28 Sep
+  2018  BRI 1-1 AVL  (League Championship)\n  01 Jan 2018  AVL 5-0 BRI  (L
+ eague Championship)\n  25 Aug 2017  BRI 1-1 AVL  (League Championship)\n 
+  AVL 3 wins · 2 draws · BRI 0 wins
 END:VEVENT
 BEGIN:VEVENT
 UID:facup-2026-27-ko0-2027-02-13@claude
-DTSTAMP:20261221T224145Z
+DTSTAMP:20261223T223919Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 TRANSP:TRANSPARENT

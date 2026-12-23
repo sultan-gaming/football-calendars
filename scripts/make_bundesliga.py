@@ -262,6 +262,10 @@ H2H[frozenset({'SVW', 'FCU'})] = [('08 Mar 2026', 'FCU', 1, 4, 'SVW', 'German Bu
 H2H[frozenset({'TSG', 'SVE'})] = []
 H2H[frozenset({'VFB', 'FCA'})] = [('22 Mar 2026', 'FCA', 2, 5, 'VFB', 'German Bundesliga'), ('09 Nov 2025', 'VFB', 3, 2, 'FCA', 'German Bundesliga'), ('11 May 2025', 'VFB', 4, 0, 'FCA', 'German Bundesliga'), ('04 Feb 2025', 'VFB', 1, 0, 'FCA', 'German Cup'), ('12 Jan 2025', 'FCA', 0, 1, 'VFB', 'German Bundesliga')]
 
+# ---- update 2026-12-23 (older meetings added so each list has the last 5)
+H2H[frozenset({'HSV', 'B04'})] = [('16 May 2026', 'B04', 1, 1, 'HSV', 'German Bundesliga'), ('04 Mar 2026', 'HSV', 0, 1, 'B04', 'German Bundesliga'), ('17 Feb 2018', 'HSV', 1, 2, 'B04', 'German Bundesliga'), ('24 Sep 2017', 'B04', 3, 0, 'HSV', 'German Bundesliga'), ('03 Feb 2017', 'HSV', 1, 0, 'B04', 'German Bundesliga')]
+H2H[frozenset({'SCP', 'RBL'})] = [('06 Jun 2020', 'RBL', 1, 1, 'SCP', 'German Bundesliga'), ('30 Nov 2019', 'SCP', 2, 3, 'RBL', 'German Bundesliga'), ('26 Feb 2016', 'SCP', 0, 1, 'RBL', 'German 2. Bundesliga'), ('11 Sep 2015', 'RBL', 2, 0, 'SCP', 'German 2. Bundesliga'), ('17 Aug 2014', 'RBL', 2, 1, 'SCP', 'DFB-Pokal')]
+
 TBC_RAW = """
     
     

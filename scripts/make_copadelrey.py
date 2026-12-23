@@ -247,6 +247,9 @@ H2H[frozenset({'RA1', 'ATM'})] = [('06 Jan 2022', 'RA1', 0, 5, 'ATM', 'Copa del 
 H2H[frozenset({'RE1', 'BAR'})] = [('01 Mar 2017', 'BAR', 6, 1, 'RE1', 'LaLiga'), ('24 Sep 2016', 'RE1', 0, 5, 'BAR', 'LaLiga'), ('23 Apr 2016', 'BAR', 6, 0, 'RE1', 'LaLiga'), ('17 Feb 2016', 'RE1', 1, 3, 'BAR', 'LaLiga'), ('03 Mar 2012', 'BAR', 3, 1, 'RE1', 'LaLiga')]
 H2H[frozenset({'VAL', 'ALA'})] = [('15 Sep 2026', 'ALA', 0, 1, 'VAL', 'LaLiga'), ('08 Mar 2026', 'VAL', 3, 2, 'ALA', 'LaLiga'), ('20 Oct 2025', 'ALA', 0, 0, 'VAL', 'LaLiga'), ('14 May 2025', 'ALA', 1, 0, 'VAL', 'LaLiga'), ('22 Dec 2024', 'VAL', 2, 2, 'ALA', 'LaLiga')]
 
+# ---- update 2026-12-23 (older meetings added so each list has the last 5)
+H2H[frozenset({'ATH', 'DEP'})] = [('13 Dec 2026', 'DEP', 1, 1, 'ATH', 'LaLiga'), ('14 Apr 2018', 'ATH', 2, 3, 'DEP', 'LaLiga'), ('26 Nov 2017', 'DEP', 2, 2, 'ATH', 'LaLiga'), ('11 Feb 2017', 'ATH', 2, 1, 'DEP', 'LaLiga'), ('11 Sep 2016', 'DEP', 0, 1, 'ATH', 'LaLiga')]
+
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 
 

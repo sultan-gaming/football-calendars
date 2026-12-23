@@ -256,6 +256,9 @@ H2H[frozenset({'ROM', 'FRO'})] = [('18 Feb 2024', 'FRO', 0, 3, 'ROM', 'Italian S
 H2H[frozenset({'TOR', 'VEN'})] = [('02 May 2025', 'TOR', 1, 1, 'VEN', 'Italian Serie A'), ('30 Aug 2024', 'VEN', 0, 1, 'TOR', 'Italian Serie A'), ('12 Feb 2022', 'TOR', 1, 2, 'VEN', 'Italian Serie A'), ('27 Sep 2021', 'VEN', 1, 1, 'TOR', 'Italian Serie A')]
 H2H[frozenset({'UDI', 'ATA'})] = [('07 Mar 2026', 'ATA', 2, 2, 'UDI', 'Italian Serie A'), ('01 Nov 2025', 'UDI', 1, 0, 'ATA', 'Italian Serie A'), ('11 Jan 2025', 'UDI', 0, 0, 'ATA', 'Italian Serie A'), ('10 Nov 2024', 'ATA', 2, 1, 'UDI', 'Italian Serie A'), ('27 Jan 2024', 'ATA', 2, 0, 'UDI', 'Italian Serie A')]
 
+# ---- update 2026-12-23 (older meetings added so each list has the last 5)
+H2H[frozenset({'ROM', 'FRO'})] = [('18 Feb 2024', 'FRO', 0, 3, 'ROM', 'Italian Serie A'), ('01 Oct 2023', 'ROM', 2, 0, 'FRO', 'Italian Serie A'), ('23 Feb 2019', 'FRO', 2, 3, 'ROM', 'Italian Serie A'), ('26 Sep 2018', 'ROM', 4, 0, 'FRO', 'Italian Serie A'), ('30 Jan 2016', 'ROM', 3, 1, 'FRO', 'Italian Serie A')]
+
 TBC_RAW = """
     
     
