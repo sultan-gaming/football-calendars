@@ -389,7 +389,7 @@ KNOCKOUT = [
     ("2027-04-28", "19:00", "🏆 UCL Semi-final · 1st leg"),
     ("2027-05-04", "19:00", "🏆 UCL Semi-final · 2nd leg"),
     ("2027-05-05", "19:00", "🏆 UCL Semi-final · 2nd leg"),
-    ("2027-06-05", "19:00", "🏆 UCL FINAL · Estadio Metropolitano, Madrid"),
+    ("2027-06-05", "16:00", "🏆 UCL FINAL · Estadio Metropolitano, Madrid"),
 ]
 
 # ---------------------------------------------------------------- calendars
