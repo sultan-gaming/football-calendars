@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MLS 2027 calendar</title>
+<meta name="description" content="Tick your club and add every MLS match to your phone&#x27;s calendar. Free: every match, kit colours, standings and head to head, updated automatically.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Football Calendars">
+<meta property="og:title" content="🇺🇸 Major League Soccer 2027 calendar for your phone">
+<meta property="og:description" content="Tick your club and add every MLS match to your phone&#x27;s calendar. Free: every match, kit colours, standings and head to head, updated automatically.">
+<meta property="og:url" content="https://sultan-gaming.github.io/football-calendars/mls/">
+<meta property="og:image" content="https://sultan-gaming.github.io/football-calendars/img/share/mls.png?v=5">
+<meta property="og:image:secure_url" content="https://sultan-gaming.github.io/football-calendars/img/share/mls.png?v=5">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Major League Soccer calendar preview">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="🇺🇸 Major League Soccer 2027 calendar for your phone">
+<meta name="twitter:description" content="Tick your club and add every MLS match to your phone&#x27;s calendar. Free: every match, kit colours, standings and head to head, updated automatically.">
+<meta name="twitter:image" content="https://sultan-gaming.github.io/football-calendars/img/share/mls.png?v=5">
+<meta name="theme-color" content="#1b2a5b">
+<style>
+:root{--bg:#f4f4f2;--card:#fff;--tx:#1a1a1a;--mu:#666;--bd:#e2e2de;--ac:#1d1d6b;--pre:#f1f1ee}
+@media(prefers-color-scheme:dark){:root{--bg:#121212;--card:#1e1e1e;--tx:#eee;--mu:#9a9a9a;--bd:#2c2c2c;--ac:#7c83ff;--pre:#262626}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+main{max-width:600px;margin:auto;padding:20px 14px 40px}h1{font-size:22px;margin:0 0 4px}h2{font-size:17px;margin:24px 0 4px}
+.sub{color:var(--mu);font-size:13px;margin:0 0 12px}
+.box{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin:12px 0}
+.q{font-weight:700;margin:0 0 8px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ck{display:flex;gap:8px;align-items:center;font-size:14px;padding:6px 8px;border:1px solid var(--bd);border-radius:8px;cursor:pointer}
+.ck input{width:18px;height:18px;accent-color:var(--ac)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{display:inline-block;padding:8px 12px;border-radius:10px;background:var(--ac);color:#fff;text-decoration:none;font-weight:600;font-size:13px;border:0;font-family:inherit;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ac);border:1px solid var(--ac)}
+.subrow{border-top:1px solid var(--bd);padding:10px 0 2px;margin-top:10px}.subrow b{display:block;margin-bottom:6px}
+.once{border-color:var(--ac);font-size:14px}
+.day{font-size:12px;color:var(--mu);font-weight:600;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.ev{display:flex;gap:12px;background:var(--card);border:1px solid var(--bd);border-left:4px solid var(--bd);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+.ev.hl{border-left-color:var(--ac)}.t{font-size:13px;font-weight:600;min-width:44px}.t span{color:var(--mu);font-weight:400}
+.b{flex:1;min-width:0}.n{font-weight:600}.v{font-size:13px;color:var(--mu)}
+.tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;display:inline-block;margin-bottom:4px}
+.tag.next{background:#e1e3fb;color:#1d1d6b}.tag.done{background:#e6e6e3;color:#444}
+summary{cursor:pointer;font-size:13px;color:var(--ac);margin-top:6px}
+pre{font:11.5px/1.5 ui-monospace,Menlo,monospace;background:var(--pre);padding:10px;border-radius:8px;overflow-x:auto;margin:6px 0 0}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:4px 3px;text-align:right;border-bottom:1px solid var(--bd)}td:nth-child(2),th:nth-child(2){text-align:left}
+.hide{display:none}.kr{padding:5px 0;border-bottom:1px solid var(--bd);font-size:14px}.kr:last-child{border-bottom:0}.ev .nxt,.ev .nxd{display:none}.ev.on .nxt{display:inline-block}.ev.on .nxd{display:block}.ev.on{border-left-color:var(--ac)}footer{color:var(--mu);font-size:12px;margin-top:28px}
+.lg{display:flex;gap:6px;margin:0 0 12px;flex-wrap:wrap}.lg a,.lg span{padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;text-decoration:none;border:1px solid var(--bd);color:var(--tx);background:var(--card)}.lg .cur{background:var(--ac);border-color:var(--ac);color:#fff}
+.srch{width:100%;padding:10px 12px;font:inherit;font-size:15px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);margin:0 0 8px}.ck.off{display:none}
+</style><style>.lgo{width:1.35em;height:1.35em;padding:2px;box-sizing:border-box;background:#fff;border-radius:6px;object-fit:contain;vertical-align:-.3em;margin-right:4px}h1 .lgo{width:1.5em;height:1.5em;padding:3px;border-radius:9px;margin-right:8px;box-shadow:0 1px 3px rgba(0,0,0,.15)}</style></head><body><main>
+<nav class="lg"><a href="https://sultan-gaming.github.io/football-calendars/isl/"><img class="lgo" src="https://sultan-gaming.github.io/football-calendars/img/logos/isl.svg" alt="" loading="lazy">ISL</a><a href="https://sultan-gaming.github.io/football-calendars/laliga/"><img class="lgo" src="https://sultan-gaming.github.io/football-calendars/img/logos/laliga.svg" alt="" loading="lazy">LaLiga</a><a href="https://sultan-gaming.github.io/football-calendars/epl/"><img class="lgo" src="https://sultan-gaming.github.io/football-calendars/img/logos/epl.svg" alt="" loading="lazy">Premier League</a><a href="https://sultan-gaming.github.io/football-calendars/seriea/"><img class="lgo" src="https://sultan-gaming.github.io/football-calendars/img/logos/seriea.svg" alt="" loading="lazy">Serie A</a><a href="https://sultan-gaming.github.io/football-calendars/bundesliga/"><img class="lgo" src="https://sultan-gaming.github.io/football-calendars/img/logos/bundesliga.svg" alt="" loading="lazy">Bundesliga</a><a href="https://sultan-gaming.github.io/football-calendars/ligue1/"><img class="lgo" src="https://sultan-gaming.github.io/football-calendars/img/logos/ligue1.svg" alt="" loading="lazy">Ligue 1</a><a href="https://sultan-gaming.github.io/football-calendars/ucl/"><img class="lgo" src="https://sultan-gaming.github.io/football-calendars/img/logos/ucl.svg" alt="" loading="lazy">Champions League</a><a href="https://sultan-gaming.github.io/football-calendars/uel/"><img class="lgo" src="https://sultan-gaming.github.io/football-calendars/img/logos/uel.svg" alt="" loading="lazy">Europa League</a><a href="https://sultan-gaming.github.io/football-calendars/uecl/"><img class="lgo" src="https://sultan-gaming.github.io/football-calendars/img/logos/uecl.svg" alt="" loading="lazy">Conference League</a><a href="https://sultan-gaming.github.io/football-calendars/spl/"><img class="lgo" src="https://sultan-gaming.github.io/football-calendars/img/logos/spl.svg" alt="" loading="lazy">Saudi Pro League</a><a href="https://sultan-gaming.github.io/football-calendars/aclw/"><img class="lgo" src="https://sultan-gaming.github.io/football-calendars/img/logos/aclw.svg" alt="" loading="lazy">ACL Elite West</a><a href="https://sultan-gaming.github.io/football-calendars/acle/"><img class="lgo" src="https://sultan-gaming.github.io/football-calendars/img/logos/acle.svg" alt="" loading="lazy">ACL Elite East</a><span class="cur">🇺🇸 MLS</span><a href="https://sultan-gaming.github.io/football-calendars/concacaf/"><img class="lgo" src="https://sultan-gaming.github.io/football-calendars/img/logos/concacaf.svg" alt="" loading="lazy">Concacaf CC</a><a href="https://sultan-gaming.github.io/football-calendars/#cups">🏆 Cups</a><a href="https://sultan-gaming.github.io/football-calendars/clubs/">🔍 Clubs</a></nav>
+<h1>🇺🇸 MLS 2027 calendar</h1>
+<p class="sub">All times US Eastern Time (ET) · Updated 25 Dec 2026, 17:39 EST</p>
+
+<div class="box">
+<p class="q">Which club's calendar do you want?</p>
+<input id="q" class="srch" type="search" placeholder="🔍 Search clubs…" autocomplete="off">
+<div class="grid"><label class="ck"><input type="checkbox" value="ATL"><span>❤️🖤 Atlanta United</span></label><label class="ck"><input type="checkbox" value="ATX"><span>💚🖤 Austin FC</span></label><label class="ck"><input type="checkbox" value="MTL"><span>💙🖤 CF Montréal</span></label><label class="ck"><input type="checkbox" value="CLT"><span>💙🖤 Charlotte FC</span></label><label class="ck"><input type="checkbox" value="CHI"><span>❤️💙 Chicago Fire</span></label><label class="ck"><input type="checkbox" value="COL"><span>❤️💙 Colorado Rapids</span></label><label class="ck"><input type="checkbox" value="CLB"><span>💛🖤 Columbus Crew</span></label><label class="ck"><input type="checkbox" value="DC"><span>🖤❤️ D.C. United</span></label><label class="ck"><input type="checkbox" value="CIN"><span>🧡💙 FC Cincinnati</span></label><label class="ck"><input type="checkbox" value="DAL"><span>❤️💙 FC Dallas</span></label><label class="ck"><input type="checkbox" value="HOU"><span>🧡🖤 Houston Dynamo</span></label><label class="ck"><input type="checkbox" value="MIA"><span>🩷🖤 Inter Miami</span></label><label class="ck"><input type="checkbox" value="LAG"><span>🤍💙 LA Galaxy</span></label><label class="ck"><input type="checkbox" value="LAFC"><span>🖤💛 LAFC</span></label><label class="ck"><input type="checkbox" value="MIN"><span>🖤🩵 Minnesota United</span></label><label class="ck"><input type="checkbox" value="NSH"><span>💛💙 Nashville SC</span></label><label class="ck"><input type="checkbox" value="NE"><span>💙❤️ New England Revolution</span></label><label class="ck"><input type="checkbox" value="NYC"><span>🩵🧡 New York City FC</span></label><label class="ck"><input type="checkbox" value="ORL"><span>💜🤍 Orlando City</span></label><label class="ck"><input type="checkbox" value="PHI"><span>💙💛 Philadelphia Union</span></label><label class="ck"><input type="checkbox" value="POR"><span>💚💛 Portland Timbers</span></label><label class="ck"><input type="checkbox" value="RSL"><span>❤️💙 Real Salt Lake</span></label><label class="ck"><input type="checkbox" value="RBNY"><span>🤍❤️ Red Bull New York</span></label><label class="ck"><input type="checkbox" value="SD"><span>🩵🤍 San Diego FC</span></label><label class="ck"><input type="checkbox" value="SJ"><span>💙🖤 San Jose Earthquakes</span></label><label class="ck"><input type="checkbox" value="SEA"><span>💚💙 Seattle Sounders</span></label><label class="ck"><input type="checkbox" value="SKC"><span>🩵💙 Sporting Kansas City</span></label><label class="ck"><input type="checkbox" value="STL"><span>❤️💙 St. Louis City SC</span></label><label class="ck"><input type="checkbox" value="TOR"><span>❤️🤍 Toronto FC</span></label><label class="ck"><input type="checkbox" value="VAN"><span>💙🤍 Vancouver Whitecaps</span></label></div>
+<div class="row"><button class="btn alt" type="button" id="all">Show all matches</button></div>
+<div id="subs"></div>
+</div>
+
+<div class="box once">✅ <b>Add it once, and that's it.</b> The same link keeps working every season. Kick-off times and next season's fixtures appear automatically.</div>
+<style>.shr{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0 4px}.shr button,.shr a{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:10px;margin:0;font:inherit;font-size:14px;font-weight:600;text-decoration:none;cursor:pointer;border:1px solid var(--ac,#0b6e4f);background:transparent;color:var(--ac,#0b6e4f)}.shr .wa{background:#25d366;border-color:#25d366;color:#fff}.shr-ok{font-size:13px;color:var(--mu,#666);margin:4px 0 0;display:none}</style><div class="shr" role="group" aria-label="Share this page"><button type="button" id="share">📤 Share</button><a class="wa" id="share-wa" href="https://wa.me/?text=%E2%9A%BD%20%2AFootball%20Calendars%2A%3A%20your%20club%27s%20matches%20on%20your%20phone%2C%20free.%0APremier%20League%2C%20LaLiga%2C%20Champions%20League%2C%20Serie%20A%2C%20Bundesliga%2C%20ISL%2C%20Ligue%201%2C%20Saudi%20Pro%20League%2C%20Europa%20League%2C%20FA%20Cup%20and%20more.%0A%0A%F0%9F%93%85%20Every%20fixture%20in%20your%20own%20calendar%0A%F0%9F%8E%A8%20Kit-colour%20titles%20for%20every%20club%0A%F0%9F%93%8A%20Live%20tables%20%26%20head%20to%20head%0A%F0%9F%93%9D%20Match%20reports%20after%20every%20game%0A%F0%9F%94%84%20Updates%20itself%20when%20kick-offs%20change%0A%F0%9F%93%B2%20Adds%20to%20iPhone%2C%20Google%20Calendar%2C%20Outlook%20%26%20Samsung%0A%0APick%20your%20club%20and%20add%20it%20once%20%F0%9F%91%89%20https%3A//sultan-gaming.github.io/football-calendars/" target="_blank" rel="noopener">💬 WhatsApp</a><button type="button" id="share-copy">🔗 Copy link</button></div><p class="shr-ok" id="copied">✅ Link copied</p>
+
+<h2 id="fxh">Fixtures</h2>
+<h2 class="mo" data-month="February 2027">February 2027</h2><div class="day" data-day="2027-02-19">Fri 19 Feb</div><div class="ev" data-t="MIA CIN" data-when="2027-02-20 01:00" data-next="CIN MIA ALL"><div class="t">20:00<br><span>22:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🩷🖤 MIA vs CIN 🧡💙 - MLS (East)</div><div class="v">📍 Nu Stadium, Miami</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  CIN     0  0  0  0   +0    0
+  8  MIA     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  28 Oct 2026  MIA 2-2 CIN  (MLS)
+  13 May 2026  CIN 3-5 MIA  (MLS)
+  23 Nov 2025  CIN 0-4 MIA  (MLS Playoffs)
+  26 Jul 2025  MIA 0-0 CIN  (MLS)
+  16 Jul 2025  CIN 3-0 MIA  (MLS)
+  MIA 2 wins · 2 draws · CIN 1 win</pre></details></div></div><div class="day" data-day="2027-02-20">Sat 20 Feb</div><div class="ev" data-t="PHI CHI" data-when="2027-02-20 18:00" data-next="CHI PHI"><div class="t">13:00<br><span>15:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙💛 PHI vs CHI ❤️💙 - MLS (East)</div><div class="v">📍 Subaru Park, Chester</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  CHI     0  0  0  0   +0    0
+ 13  PHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  14 Oct 2026  CHI 1-3 PHI  (MLS)
+  21 Mar 2026  PHI 1-2 CHI  (MLS)
+  01 Nov 2025  CHI 0-3 PHI  (MLS Playoffs)
+  26 Oct 2025  PHI 2-2 CHI  (MLS Playoffs, PHI won 4-2 on pens)
+  23 Aug 2025  PHI 4-0 CHI  (MLS)
+  PHI 3 wins · 1 draw · CHI 1 win</pre></details></div></div><div class="ev" data-t="NSH NYC" data-when="2027-02-20 20:00" data-next="NSH NYC"><div class="t">15:00<br><span>17:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💛💙 NSH vs NYC 🩵🧡 - MLS (East)</div><div class="v">📍 GEODIS Park, Nashville</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NSH     0  0  0  0   +0    0
+ 11  NYC     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  04 Sep 2026  NYC 0-0 NSH  (MLS)
+  23 May 2026  NSH 2-1 NYC  (MLS)
+  17 Aug 2025  NYC 2-1 NSH  (MLS)
+  31 May 2025  NSH 2-2 NYC  (MLS)
+  06 Oct 2024  NYC 3-1 NSH  (MLS)
+  NSH 1 win · 2 draws · NYC 2 wins</pre></details></div></div><div class="ev" data-t="POR SJ" data-when="2027-02-20 22:00" data-next="POR SJ"><div class="t">17:00<br><span>19:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💚💛 POR vs SJ 💙🖤 - MLS (West)</div><div class="v">📍 Providence Park, Portland</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  POR     0  0  0  0   +0    0
+ 11  SJ      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  26 Sep 2026  SJ 3-1 POR  (MLS)
+  23 May 2026  POR 1-3 SJ  (MLS)
+  13 Jun 2025  POR 1-1 SJ  (MLS)
+  20 May 2025  SJ 1-0 POR  (U.S. Open Cup, aet)
+  03 May 2025  SJ 4-1 POR  (MLS)
+  POR 0 wins · 1 draw · SJ 4 wins</pre></details></div></div><div class="ev" data-t="ATL TOR" data-when="2027-02-21 00:00" data-next="ATL TOR"><div class="t">19:00<br><span>21:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">❤️🖤 ATL vs TOR ❤️🤍 - MLS (East)</div><div class="v">📍 Mercedes-Benz Stadium, Atlanta</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  01 Nov 2026  ATL 3-1 TOR  (MLS)
+  25 Apr 2026  TOR 1-2 ATL  (MLS)
+  24 Aug 2025  ATL 0-0 TOR  (MLS)
+  12 Jul 2025  TOR 1-1 ATL  (MLS)
+  29 Jun 2024  ATL 2-1 TOR  (MLS)
+  ATL 3 wins · 2 draws · TOR 0 wins</pre></details></div></div><div class="ev" data-t="ORL NE" data-when="2027-02-21 00:00" data-next="NE ORL"><div class="t">19:00<br><span>21:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💜🤍 ORL vs NE 💙❤️ - MLS (East)</div><div class="v">📍 Inter&amp;Co Stadium, Orlando</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  NE      0  0  0  0   +0    0
+ 12  ORL     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  07 Nov 2026  ORL 1-0 NE  (MLS)
+  19 Sep 2026  NE 4-2 ORL  (MLS)
+  29 Apr 2026  NE 3-4 ORL  (U.S. Open Cup)
+  19 Jul 2025  NE 1-2 ORL  (MLS)
+  10 May 2025  ORL 3-3 NE  (MLS)
+  ORL 3 wins · 1 draw · NE 1 win</pre></details></div></div><div class="ev" data-t="VAN COL" data-when="2027-02-21 00:00" data-next="COL VAN"><div class="t">19:00<br><span>21:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙🤍 VAN vs COL ❤️💙 - MLS (West)</div><div class="v">📍 BC Place, Vancouver</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  COL     0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  24 Oct 2026  COL 1-0 VAN  (MLS)
+  25 Apr 2026  VAN 3-1 COL  (MLS)
+  12 Jul 2025  COL 3-0 VAN  (MLS)
+  05 Apr 2025  VAN 2-0 COL  (MLS)
+  01 Jun 2024  VAN 2-1 COL  (MLS)
+  VAN 3 wins · 0 draws · COL 2 wins</pre></details></div></div><div class="ev" data-t="ATX DAL" data-when="2027-02-21 01:00" data-next="ATX DAL"><div class="t">20:00<br><span>22:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💚🖤 ATX vs DAL ❤️💙 - MLS (West)</div><div class="v">📍 Q2 Stadium, Austin</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+  3  DAL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  19 Sep 2026  DAL 0-0 ATX  (MLS)
+  16 Aug 2026  ATX 1-2 DAL  (MLS)
+  13 Sep 2025  DAL 2-0 ATX  (MLS)
+  16 Aug 2025  ATX 1-1 DAL  (MLS)
+  17 Jul 2024  DAL 3-1 ATX  (MLS)
+  ATX 0 wins · 2 draws · DAL 3 wins</pre></details></div></div><div class="ev" data-t="HOU SKC" data-when="2027-02-21 01:00" data-next="HOU SKC"><div class="t">20:00<br><span>22:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🧡🖤 HOU vs SKC 🩵💙 - MLS (West)</div><div class="v">📍 Shell Energy Stadium, Houston</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  HOU     0  0  0  0   +0    0
+ 13  SKC     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  26 Sep 2026  HOU 0-2 SKC  (MLS)
+  01 Aug 2026  SKC 0-2 HOU  (MLS)
+  18 Oct 2025  SKC 0-0 HOU  (MLS)
+  31 May 2025  HOU 1-3 SKC  (MLS)
+  11 May 2024  SKC 1-2 HOU  (MLS)
+  HOU 2 wins · 1 draw · SKC 2 wins</pre></details></div></div><div class="ev" data-t="LAG STL" data-when="2027-02-21 03:00" data-next="LAG STL"><div class="t">22:00<br><span>00:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🤍💙 LAG vs STL ❤️💙 - MLS (West)</div><div class="v">📍 Dignity Health Sports Park, Carson</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  LAG     0  0  0  0   +0    0
+ 14  STL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  11 Oct 2026  STL 6-2 LAG  (MLS)
+  22 Jul 2026  LAG 1-3 STL  (MLS)
+  14 Jun 2025  STL 3-3 LAG  (MLS)
+  09 Mar 2025  LAG 0-3 STL  (MLS)
+  01 Sep 2024  STL 2-1 LAG  (MLS)
+  LAG 0 wins · 1 draw · STL 4 wins</pre></details></div></div><div class="day" data-day="2027-02-21">Sun 21 Feb</div><div class="ev" data-t="DC RBNY" data-when="2027-02-21 18:00" data-next="DC RBNY"><div class="t">13:00<br><span>15:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🖤❤️ DC vs RBNY 🤍❤️ - MLS (East)</div><div class="v">📍 Audi Field, Washington, D.C.</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  DC      0  0  0  0   +0    0
+ 14  RBNY    0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  14 Oct 2026  DC 2-1 RBNY  (MLS)
+  22 Apr 2026  RBNY 4-4 DC  (MLS)
+  24 May 2025  DC 0-2 RBNY  (MLS)
+  19 Apr 2025  RBNY 1-2 DC  (MLS)
+  29 Jun 2024  RBNY 2-2 DC  (MLS)
+  DC 2 wins · 2 draws · RBNY 1 win</pre></details></div></div><div class="ev" data-t="CLT MTL" data-when="2027-02-21 20:00" data-next="CLT MTL"><div class="t">15:00<br><span>17:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💙🖤 CLT vs MTL 💙🖤 - MLS (East)</div><div class="v">📍 Bank of America Stadium, Charlotte</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MTL     0  0  0  0   +0    0
+  3  CLT     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  28 Oct 2026  CLT 4-0 MTL  (MLS)
+  09 Sep 2026  MTL 1-2 CLT  (MLS)
+  27 Sep 2025  CLT 1-4 MTL  (MLS)
+  12 Apr 2025  MTL 0-1 CLT  (MLS)
+  05 Oct 2024  CLT 2-0 MTL  (MLS)
+  CLT 4 wins · 0 draws · MTL 1 win</pre></details></div></div><div class="ev" data-t="SEA RSL" data-when="2027-02-21 22:00" data-next="RSL SEA"><div class="t">17:00<br><span>19:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💚💙 SEA vs RSL ❤️💙 - MLS (West)</div><div class="v">📍 Lumen Field, Seattle</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  RSL     0  0  0  0   +0    0
+ 12  SEA     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  19 Nov 2026  SEA 1-1 RSL  (MLS Playoffs, RSL won 4-2 on pens)
+  23 Sep 2026  SEA 2-0 RSL  (MLS)
+  28 Feb 2026  RSL 2-1 SEA  (MLS)
+  11 Oct 2025  SEA 1-0 RSL  (MLS)
+  01 Mar 2025  RSL 2-0 SEA  (MLS)
+  SEA 2 wins · 1 draw · RSL 2 wins</pre></details></div></div><div class="ev" data-t="LAFC SD" data-when="2027-02-22 00:00" data-next="LAFC SD"><div class="t">19:00<br><span>21:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🖤💛 LAFC vs SD 🩵🤍 - MLS (West)</div><div class="v">📍 BMO Stadium, Los Angeles</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  LAFC    0  0  0  0   +0    0
+ 10  SD      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 4 meetings)
+  15 Aug 2026  LAFC 0-1 SD  (MLS)
+  02 May 2026  SD 2-2 LAFC  (MLS)
+  31 Aug 2025  LAFC 1-2 SD  (MLS)
+  29 Mar 2025  SD 3-2 LAFC  (MLS)
+  LAFC 0 wins · 1 draw · SD 3 wins
+  Only 4 competitive meetings found.</pre></details></div></div><div class="day" data-day="2027-02-27">Sat 27 Feb</div><div class="ev" data-t="CLB PHI" data-when="2027-02-27 18:00" data-next="CLB"><div class="t">13:00<br><span>15:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">💛🖤 CLB vs PHI 💙💛 - MLS (East)</div><div class="v">📍 ScottsMiracle-Gro Field, Columbus</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  CLB     0  0  0  0   +0    0
+ 13  PHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  16 May 2026  PHI 1-1 CLB  (MLS)
+  25 Apr 2026  CLB 2-0 PHI  (MLS)
+  29 Jun 2025  CLB 1-0 PHI  (MLS)
+  10 May 2025  PHI 2-2 CLB  (MLS)
+  05 Oct 2024  CLB 3-2 PHI  (MLS)
+  CLB 3 wins · 2 draws · PHI 0 wins</pre></details></div></div><div class="ev" data-t="NE DC" data-when="2027-02-27 19:00" data-next=""><div class="t">14:00<br><span>16:00</span></div><div class="b"><div class="n">💙❤️ NE vs DC 🖤❤️ - MLS (East)</div><div class="v">📍 Gillette Stadium, Foxborough</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  DC      0  0  0  0   +0    0
+ 10  NE      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="RBNY NSH" data-when="2027-02-27 19:00" data-next=""><div class="t">14:00<br><span>16:00</span></div><div class="b"><div class="n">🤍❤️ RBNY vs NSH 💛💙 - MLS (East)</div><div class="v">📍 Sports Illustrated Stadium, Harrison</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NSH     0  0  0  0   +0    0
+ 14  RBNY    0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CHI ORL" data-when="2027-02-27 20:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">❤️💙 CHI vs ORL 💜🤍 - MLS (East)</div><div class="v">📍 Chicago</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  CHI     0  0  0  0   +0    0
+ 12  ORL     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CIN NYC" data-when="2027-02-27 20:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">🧡💙 CIN vs NYC 🩵🧡 - MLS (East)</div><div class="v">📍 TQL Stadium, Cincinnati</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  CIN     0  0  0  0   +0    0
+ 11  NYC     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="TOR MTL" data-when="2027-02-27 20:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">❤️🤍 TOR vs MTL 💙🖤 - MLS (East)</div><div class="v">📍 BMO Field, Toronto</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MTL     0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="COL LAG" data-when="2027-02-27 21:00" data-next=""><div class="t">16:00<br><span>18:00</span></div><div class="b"><div class="n">❤️💙 COL vs LAG 🤍💙 - MLS (West)</div><div class="v">📍 Dick&#x27;s Sporting Goods Park, Commerce City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  COL     0  0  0  0   +0    0
+  5  LAG     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SKC VAN" data-when="2027-02-27 21:00" data-next=""><div class="t">16:00<br><span>18:00</span></div><div class="b"><div class="n">🩵💙 SKC vs VAN 💙🤍 - MLS (West)</div><div class="v">📍 Kansas City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  SKC     0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="STL ATX" data-when="2027-02-27 21:00" data-next=""><div class="t">16:00<br><span>18:00</span></div><div class="b"><div class="n">❤️💙 STL vs ATX 💚🖤 - MLS (West)</div><div class="v">📍 Energizer Park, St. Louis</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+ 14  STL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ATL MIA" data-when="2027-02-27 23:00" data-next=""><div class="t">18:00<br><span>20:00</span></div><div class="b"><div class="n">❤️🖤 ATL vs MIA 🩷🖤 - MLS (East)</div><div class="v">📍 Mercedes-Benz Stadium, Atlanta</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+  8  MIA     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="DAL POR" data-when="2027-02-28 01:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 DAL vs POR 💚💛 - MLS (West)</div><div class="v">📍 Toyota Stadium, Frisco</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  DAL     0  0  0  0   +0    0
+  8  POR     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SJ HOU" data-when="2027-02-28 01:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💙🖤 SJ vs HOU 🧡🖤 - MLS (West)</div><div class="v">📍 PayPal Park, San Jose</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  HOU     0  0  0  0   +0    0
+ 11  SJ      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SD RSL" data-when="2027-02-28 03:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🩵🤍 SD vs RSL ❤️💙 - MLS (West)</div><div class="v">📍 Snapdragon Stadium, San Diego</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  RSL     0  0  0  0   +0    0
+ 10  SD      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-02-28">Sun 28 Feb</div><div class="ev" data-t="MIN SEA" data-when="2027-02-28 20:00" data-next="MIN"><div class="t">15:00<br><span>17:00</span></div><div class="b"><span class="tag next nxt">Next match</span><div class="n">🖤🩵 MIN vs SEA 💚💙 - MLS (West)</div><div class="v">📍 Allianz Field, Saint Paul</div><details class="nxd"><summary>Table · head to head</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  MIN     0  0  0  0   +0    0
+ 12  SEA     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).
+
+HEAD TO HEAD (last 5 meetings)
+  26 Sep 2026  SEA 3-1 MIN  (MLS)
+  22 Mar 2026  MIN 0-0 SEA  (MLS)
+  08 Nov 2025  MIN 3-3 SEA  (MLS Playoffs, MIN won 7-6 on pens)
+  03 Nov 2025  SEA 4-2 MIN  (MLS Playoffs)
+  27 Oct 2025  MIN 0-0 SEA  (MLS Playoffs, MIN won 3-2 on pens)
+  MIN 0 wins · 3 draws · SEA 2 wins</pre></details></div></div><h2 class="mo" data-month="March 2027">March 2027</h2><div class="day" data-day="2027-03-03">Wed 03 Mar</div><div class="ev" data-t="CLT CIN" data-when="2027-03-04 00:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💙🖤 CLT vs CIN 🧡💙 - MLS (East)</div><div class="v">📍 Bank of America Stadium, Charlotte</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  CLT     0  0  0  0   +0    0
+  7  CIN     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="DC CHI" data-when="2027-03-04 00:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🖤❤️ DC vs CHI ❤️💙 - MLS (East)</div><div class="v">📍 Audi Field, Washington, D.C.</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  CHI     0  0  0  0   +0    0
+  6  DC      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NYC MIA" data-when="2027-03-04 00:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🩵🧡 NYC vs MIA 🩷🖤 - MLS (East)</div><div class="v">📍 New York City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  MIA     0  0  0  0   +0    0
+ 11  NYC     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ORL TOR" data-when="2027-03-04 00:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💜🤍 ORL vs TOR ❤️🤍 - MLS (East)</div><div class="v">📍 Inter&amp;Co Stadium, Orlando</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  ORL     0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ATX COL" data-when="2027-03-04 01:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💚🖤 ATX vs COL ❤️💙 - MLS (West)</div><div class="v">📍 Q2 Stadium, Austin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+  2  COL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="DAL LAG" data-when="2027-03-04 01:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 DAL vs LAG 🤍💙 - MLS (West)</div><div class="v">📍 Toyota Stadium, Frisco</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  DAL     0  0  0  0   +0    0
+  5  LAG     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="HOU VAN" data-when="2027-03-04 01:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🧡🖤 HOU vs VAN 💙🤍 - MLS (West)</div><div class="v">📍 Shell Energy Stadium, Houston</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  HOU     0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NSH NE" data-when="2027-03-04 01:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💛💙 NSH vs NE 💙❤️ - MLS (East)</div><div class="v">📍 GEODIS Park, Nashville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NSH     0  0  0  0   +0    0
+ 10  NE      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="POR STL" data-when="2027-03-04 03:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💚💛 POR vs STL ❤️💙 - MLS (West)</div><div class="v">📍 Providence Park, Portland</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  POR     0  0  0  0   +0    0
+ 14  STL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-03-06">Sat 06 Mar</div><div class="ev" data-t="NE CLT" data-when="2027-03-06 19:00" data-next=""><div class="t">14:00<br><span>16:00</span></div><div class="b"><div class="n">💙❤️ NE vs CLT 💙🖤 - MLS (East)</div><div class="v">📍 Gillette Stadium, Foxborough</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  CLT     0  0  0  0   +0    0
+ 10  NE      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NYC PHI" data-when="2027-03-06 20:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">🩵🧡 NYC vs PHI 💙💛 - MLS (East)</div><div class="v">📍 New York City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  NYC     0  0  0  0   +0    0
+ 13  PHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="TOR CLB" data-when="2027-03-06 20:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">❤️🤍 TOR vs CLB 💛🖤 - MLS (East)</div><div class="v">📍 BMO Field, Toronto</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  CLB     0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="COL RSL" data-when="2027-03-06 21:00" data-next=""><div class="t">16:00<br><span>18:00</span></div><div class="b"><div class="n">❤️💙 COL vs RSL ❤️💙 - MLS (West)</div><div class="v">📍 Dick&#x27;s Sporting Goods Park, Commerce City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  COL     0  0  0  0   +0    0
+  9  RSL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CIN ORL" data-when="2027-03-06 21:00" data-next=""><div class="t">16:00<br><span>18:00</span></div><div class="b"><div class="n">🧡💙 CIN vs ORL 💜🤍 - MLS (East)</div><div class="v">📍 TQL Stadium, Cincinnati</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  CIN     0  0  0  0   +0    0
+ 12  ORL     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="MIA NSH" data-when="2027-03-06 23:00" data-next=""><div class="t">18:00<br><span>20:00</span></div><div class="b"><div class="n">🩷🖤 MIA vs NSH 💛💙 - MLS (East)</div><div class="v">📍 Nu Stadium, Miami</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  MIA     0  0  0  0   +0    0
+  9  NSH     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ATX SEA" data-when="2027-03-07 01:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💚🖤 ATX vs SEA 💚💙 - MLS (West)</div><div class="v">📍 Q2 Stadium, Austin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+ 12  SEA     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SKC MIN" data-when="2027-03-07 01:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🩵💙 SKC vs MIN 🖤🩵 - MLS (West)</div><div class="v">📍 Kansas City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  MIN     0  0  0  0   +0    0
+ 13  SKC     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="STL HOU" data-when="2027-03-07 01:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 STL vs HOU 🧡🖤 - MLS (West)</div><div class="v">📍 Energizer Park, St. Louis</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  HOU     0  0  0  0   +0    0
+ 14  STL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="LAG SJ" data-when="2027-03-07 03:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🤍💙 LAG vs SJ 💙🖤 - MLS (West)</div><div class="v">📍 Dignity Health Sports Park, Carson</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  LAG     0  0  0  0   +0    0
+ 11  SJ      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="LAFC VAN" data-when="2027-03-07 03:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🖤💛 LAFC vs VAN 💙🤍 - MLS (West)</div><div class="v">📍 BMO Stadium, Los Angeles</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  LAFC    0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SD DAL" data-when="2027-03-07 03:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🩵🤍 SD vs DAL ❤️💙 - MLS (West)</div><div class="v">📍 Snapdragon Stadium, San Diego</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  DAL     0  0  0  0   +0    0
+ 10  SD      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-03-07">Sun 07 Mar</div><div class="ev" data-t="RBNY ATL" data-when="2027-03-07 19:00" data-next=""><div class="t">14:00<br><span>16:00</span></div><div class="b"><div class="n">🤍❤️ RBNY vs ATL ❤️🖤 - MLS (East)</div><div class="v">📍 Sports Illustrated Stadium, Harrison</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+ 14  RBNY    0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="MTL DC" data-when="2027-03-07 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">💙🖤 MTL vs DC 🖤❤️ - MLS (East)</div><div class="v">📍 Montreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MTL     0  0  0  0   +0    0
+  6  DC      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-03-10">Wed 10 Mar</div><div class="ev" data-t="SEA SD" data-when="2027-03-11 03:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💚💙 SEA vs SD 🩵🤍 - MLS (West)</div><div class="v">📍 Lumen Field, Seattle</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  SD      0  0  0  0   +0    0
+ 12  SEA     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-03-13">Sat 13 Mar</div><div class="ev" data-t="MIN LAFC" data-when="2027-03-13 18:00" data-next=""><div class="t">13:00<br><span>15:00</span></div><div class="b"><div class="n">🖤🩵 MIN vs LAFC 🖤💛 - MLS (West)</div><div class="v">📍 Allianz Field, Saint Paul</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  LAFC    0  0  0  0   +0    0
+  7  MIN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CLT CHI" data-when="2027-03-13 20:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">💙🖤 CLT vs CHI ❤️💙 - MLS (East)</div><div class="v">📍 Bank of America Stadium, Charlotte</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  CLT     0  0  0  0   +0    0
+  4  CHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="HOU LAG" data-when="2027-03-13 20:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">🧡🖤 HOU vs LAG 🤍💙 - MLS (West)</div><div class="v">📍 Shell Energy Stadium, Houston</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  HOU     0  0  0  0   +0    0
+  5  LAG     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ORL CLB" data-when="2027-03-13 20:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">💜🤍 ORL vs CLB 💛🖤 - MLS (East)</div><div class="v">📍 Inter&amp;Co Stadium, Orlando</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  CLB     0  0  0  0   +0    0
+ 12  ORL     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="PHI NE" data-when="2027-03-13 22:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💙💛 PHI vs NE 💙❤️ - MLS (East)</div><div class="v">📍 Subaru Park, Chester</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  NE      0  0  0  0   +0    0
+ 13  PHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="DC CIN" data-when="2027-03-14 00:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🖤❤️ DC vs CIN 🧡💙 - MLS (East)</div><div class="v">📍 Audi Field, Washington, D.C.</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  DC      0  0  0  0   +0    0
+  7  CIN     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="MIA RBNY" data-when="2027-03-14 00:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🩷🖤 MIA vs RBNY 🤍❤️ - MLS (East)</div><div class="v">📍 Nu Stadium, Miami</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  MIA     0  0  0  0   +0    0
+ 14  RBNY    0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NYC TOR" data-when="2027-03-14 00:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🩵🧡 NYC vs TOR ❤️🤍 - MLS (East)</div><div class="v">📍 New York City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  NYC     0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SEA SKC" data-when="2027-03-14 00:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💚💙 SEA vs SKC 🩵💙 - MLS (West)</div><div class="v">📍 Lumen Field, Seattle</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  SEA     0  0  0  0   +0    0
+ 13  SKC     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="DAL COL" data-when="2027-03-14 01:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 DAL vs COL ❤️💙 - MLS (West)</div><div class="v">📍 Toyota Stadium, Frisco</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  COL     0  0  0  0   +0    0
+  3  DAL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NSH ATL" data-when="2027-03-14 01:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💛💙 NSH vs ATL ❤️🖤 - MLS (East)</div><div class="v">📍 GEODIS Park, Nashville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+  9  NSH     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="VAN SD" data-when="2027-03-14 02:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">💙🤍 VAN vs SD 🩵🤍 - MLS (West)</div><div class="v">📍 BC Place, Vancouver</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  SD      0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="POR ATX" data-when="2027-03-14 03:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💚💛 POR vs ATX 💚🖤 - MLS (West)</div><div class="v">📍 Providence Park, Portland</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+  8  POR     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SJ RSL" data-when="2027-03-14 03:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💙🖤 SJ vs RSL ❤️💙 - MLS (West)</div><div class="v">📍 PayPal Park, San Jose</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  RSL     0  0  0  0   +0    0
+ 11  SJ      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-03-17">Wed 17 Mar</div><div class="ev" data-t="CLB ATL" data-when="2027-03-17 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💛🖤 CLB vs ATL ❤️🖤 - MLS (East)</div><div class="v">📍 ScottsMiracle-Gro Field, Columbus</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+  5  CLB     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="PHI MTL" data-when="2027-03-17 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💙💛 PHI vs MTL 💙🖤 - MLS (East)</div><div class="v">📍 Subaru Park, Chester</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MTL     0  0  0  0   +0    0
+ 13  PHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="LAFC SKC" data-when="2027-03-18 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🖤💛 LAFC vs SKC 🩵💙 - MLS (West)</div><div class="v">📍 BMO Stadium, Los Angeles</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  LAFC    0  0  0  0   +0    0
+ 13  SKC     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SJ MIN" data-when="2027-03-18 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💙🖤 SJ vs MIN 🖤🩵 - MLS (West)</div><div class="v">📍 PayPal Park, San Jose</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  MIN     0  0  0  0   +0    0
+ 11  SJ      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-03-20">Sat 20 Mar</div><div class="ev" data-t="TOR PHI" data-when="2027-03-20 17:00" data-next=""><div class="t">13:00<br><span>15:00</span></div><div class="b"><div class="n">❤️🤍 TOR vs PHI 💙💛 - MLS (East)</div><div class="v">📍 BMO Field, Toronto</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  PHI     0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CHI MIA" data-when="2027-03-20 19:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">❤️💙 CHI vs MIA 🩷🖤 - MLS (East)</div><div class="v">📍 Chicago</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  CHI     0  0  0  0   +0    0
+  8  MIA     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="STL LAFC" data-when="2027-03-20 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️💙 STL vs LAFC 🖤💛 - MLS (West)</div><div class="v">📍 Energizer Park, St. Louis</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  LAFC    0  0  0  0   +0    0
+ 14  STL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ATL CLT" data-when="2027-03-20 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">❤️🖤 ATL vs CLT 💙🖤 - MLS (East)</div><div class="v">📍 Mercedes-Benz Stadium, Atlanta</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+  3  CLT     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CLB DC" data-when="2027-03-20 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💛🖤 CLB vs DC 🖤❤️ - MLS (East)</div><div class="v">📍 ScottsMiracle-Gro Field, Columbus</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  CLB     0  0  0  0   +0    0
+  6  DC      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CIN NSH" data-when="2027-03-20 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🧡💙 CIN vs NSH 💛💙 - MLS (East)</div><div class="v">📍 TQL Stadium, Cincinnati</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  CIN     0  0  0  0   +0    0
+  9  NSH     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="RBNY ORL" data-when="2027-03-20 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🤍❤️ RBNY vs ORL 💜🤍 - MLS (East)</div><div class="v">📍 Sports Illustrated Stadium, Harrison</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  ORL     0  0  0  0   +0    0
+ 14  RBNY    0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="COL MIN" data-when="2027-03-21 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 COL vs MIN 🖤🩵 - MLS (West)</div><div class="v">📍 Dick&#x27;s Sporting Goods Park, Commerce City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  COL     0  0  0  0   +0    0
+  7  MIN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SKC SJ" data-when="2027-03-21 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🩵💙 SKC vs SJ 💙🖤 - MLS (West)</div><div class="v">📍 Kansas City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  SJ      0  0  0  0   +0    0
+ 13  SKC     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="RSL DAL" data-when="2027-03-21 01:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">❤️💙 RSL vs DAL ❤️💙 - MLS (West)</div><div class="v">📍 America First Field, Sandy</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  DAL     0  0  0  0   +0    0
+  9  RSL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="LAG POR" data-when="2027-03-21 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🤍💙 LAG vs POR 💚💛 - MLS (West)</div><div class="v">📍 Dignity Health Sports Park, Carson</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  LAG     0  0  0  0   +0    0
+  8  POR     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SD ATX" data-when="2027-03-21 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🩵🤍 SD vs ATX 💚🖤 - MLS (West)</div><div class="v">📍 Snapdragon Stadium, San Diego</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+ 10  SD      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="VAN SEA" data-when="2027-03-21 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💙🤍 VAN vs SEA 💚💙 - MLS (West)</div><div class="v">📍 BC Place, Vancouver</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  SEA     0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-03-21">Sun 21 Mar</div><div class="ev" data-t="NE MTL" data-when="2027-03-21 20:00" data-next=""><div class="t">16:00<br><span>18:00</span></div><div class="b"><div class="n">💙❤️ NE vs MTL 💙🖤 - MLS (East)</div><div class="v">📍 Gillette Stadium, Foxborough</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MTL     0  0  0  0   +0    0
+ 10  NE      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-03-27">Sat 27 Mar</div><div class="ev" data-t="MIN SD" data-when="2027-03-27 19:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">🖤🩵 MIN vs SD 🩵🤍 - MLS (West)</div><div class="v">📍 Allianz Field, Saint Paul</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  MIN     0  0  0  0   +0    0
+ 10  SD      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SKC LAG" data-when="2027-03-27 19:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">🩵💙 SKC vs LAG 🤍💙 - MLS (West)</div><div class="v">📍 Kansas City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  LAG     0  0  0  0   +0    0
+ 13  SKC     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NE MIA" data-when="2027-03-27 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💙❤️ NE vs MIA 🩷🖤 - MLS (East)</div><div class="v">📍 Gillette Stadium, Foxborough</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  MIA     0  0  0  0   +0    0
+ 10  NE      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CLB MTL" data-when="2027-03-27 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💛🖤 CLB vs MTL 💙🖤 - MLS (East)</div><div class="v">📍 ScottsMiracle-Gro Field, Columbus</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MTL     0  0  0  0   +0    0
+  5  CLB     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NYC DC" data-when="2027-03-27 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🩵🧡 NYC vs DC 🖤❤️ - MLS (East)</div><div class="v">📍 New York City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  DC      0  0  0  0   +0    0
+ 11  NYC     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ORL NSH" data-when="2027-03-27 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💜🤍 ORL vs NSH 💛💙 - MLS (East)</div><div class="v">📍 Inter&amp;Co Stadium, Orlando</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NSH     0  0  0  0   +0    0
+ 12  ORL     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="PHI CLT" data-when="2027-03-27 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💙💛 PHI vs CLT 💙🖤 - MLS (East)</div><div class="v">📍 Subaru Park, Chester</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  CLT     0  0  0  0   +0    0
+ 13  PHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="RBNY CIN" data-when="2027-03-27 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🤍❤️ RBNY vs CIN 🧡💙 - MLS (East)</div><div class="v">📍 Sports Illustrated Stadium, Harrison</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  CIN     0  0  0  0   +0    0
+ 14  RBNY    0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ATX LAFC" data-when="2027-03-28 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💚🖤 ATX vs LAFC 🖤💛 - MLS (West)</div><div class="v">📍 Q2 Stadium, Austin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+  6  LAFC    0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CHI ATL" data-when="2027-03-28 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 CHI vs ATL ❤️🖤 - MLS (East)</div><div class="v">📍 Chicago</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+  4  CHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="COL SEA" data-when="2027-03-28 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 COL vs SEA 💚💙 - MLS (West)</div><div class="v">📍 Dick&#x27;s Sporting Goods Park, Commerce City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  COL     0  0  0  0   +0    0
+ 12  SEA     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="DAL VAN" data-when="2027-03-28 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 DAL vs VAN 💙🤍 - MLS (West)</div><div class="v">📍 Toyota Stadium, Frisco</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  DAL     0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="RSL STL" data-when="2027-03-28 01:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">❤️💙 RSL vs STL ❤️💙 - MLS (West)</div><div class="v">📍 America First Field, Sandy</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  RSL     0  0  0  0   +0    0
+ 14  STL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="POR HOU" data-when="2027-03-28 03:00" data-next=""><div class="t">23:00<br><span>01:00</span></div><div class="b"><div class="n">💚💛 POR vs HOU 🧡🖤 - MLS (West)</div><div class="v">📍 Providence Park, Portland</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  HOU     0  0  0  0   +0    0
+  8  POR     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-03-31">Wed 31 Mar</div><div class="ev" data-t="ATL NYC" data-when="2027-03-31 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">❤️🖤 ATL vs NYC 🩵🧡 - MLS (East)</div><div class="v">📍 Mercedes-Benz Stadium, Atlanta</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+ 11  NYC     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="MIA DC" data-when="2027-04-01 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🩷🖤 MIA vs DC 🖤❤️ - MLS (East)</div><div class="v">📍 Nu Stadium, Miami</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  DC      0  0  0  0   +0    0
+  8  MIA     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NSH CLB" data-when="2027-04-01 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💛💙 NSH vs CLB 💛🖤 - MLS (East)</div><div class="v">📍 GEODIS Park, Nashville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  CLB     0  0  0  0   +0    0
+  9  NSH     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="STL VAN" data-when="2027-04-01 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 STL vs VAN 💙🤍 - MLS (West)</div><div class="v">📍 Energizer Park, St. Louis</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  STL     0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><h2 class="mo" data-month="April 2027">April 2027</h2><div class="day" data-day="2027-04-03">Sat 03 Apr</div><div class="ev" data-t="MTL ATL" data-when="2027-04-03 19:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">💙🖤 MTL vs ATL ❤️🖤 - MLS (East)</div><div class="v">📍 Montreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+  2  MTL     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="PHI CIN" data-when="2027-04-03 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💙💛 PHI vs CIN 🧡💙 - MLS (East)</div><div class="v">📍 Subaru Park, Chester</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  CIN     0  0  0  0   +0    0
+ 13  PHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CLT RBNY" data-when="2027-04-03 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💙🖤 CLT vs RBNY 🤍❤️ - MLS (East)</div><div class="v">📍 Bank of America Stadium, Charlotte</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  CLT     0  0  0  0   +0    0
+ 14  RBNY    0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="DC ORL" data-when="2027-04-03 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🖤❤️ DC vs ORL 💜🤍 - MLS (East)</div><div class="v">📍 Audi Field, Washington, D.C.</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  DC      0  0  0  0   +0    0
+ 12  ORL     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NYC CLB" data-when="2027-04-03 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🩵🧡 NYC vs CLB 💛🖤 - MLS (East)</div><div class="v">📍 New York City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  CLB     0  0  0  0   +0    0
+ 11  NYC     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="VAN RSL" data-when="2027-04-03 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💙🤍 VAN vs RSL ❤️💙 - MLS (West)</div><div class="v">📍 BC Place, Vancouver</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  RSL     0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CHI NE" data-when="2027-04-04 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 CHI vs NE 💙❤️ - MLS (East)</div><div class="v">📍 Chicago</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  CHI     0  0  0  0   +0    0
+ 10  NE      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="HOU ATX" data-when="2027-04-04 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🧡🖤 HOU vs ATX 💚🖤 - MLS (West)</div><div class="v">📍 Shell Energy Stadium, Houston</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+  4  HOU     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NSH TOR" data-when="2027-04-04 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💛💙 NSH vs TOR ❤️🤍 - MLS (East)</div><div class="v">📍 GEODIS Park, Nashville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NSH     0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SKC STL" data-when="2027-04-04 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🩵💙 SKC vs STL ❤️💙 - MLS (West)</div><div class="v">📍 Kansas City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  SKC     0  0  0  0   +0    0
+ 14  STL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="LAG MIN" data-when="2027-04-04 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🤍💙 LAG vs MIN 🖤🩵 - MLS (West)</div><div class="v">📍 Dignity Health Sports Park, Carson</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  LAG     0  0  0  0   +0    0
+  7  MIN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="LAFC DAL" data-when="2027-04-04 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🖤💛 LAFC vs DAL ❤️💙 - MLS (West)</div><div class="v">📍 BMO Stadium, Los Angeles</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  DAL     0  0  0  0   +0    0
+  6  LAFC    0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SJ COL" data-when="2027-04-04 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💙🖤 SJ vs COL ❤️💙 - MLS (West)</div><div class="v">📍 PayPal Park, San Jose</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  COL     0  0  0  0   +0    0
+ 11  SJ      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SEA POR" data-when="2027-04-04 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💚💙 SEA vs POR 💚💛 - MLS (West)</div><div class="v">📍 Lumen Field, Seattle</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  POR     0  0  0  0   +0    0
+ 12  SEA     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-04-07">Wed 07 Apr</div><div class="ev" data-t="CIN CHI" data-when="2027-04-07 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🧡💙 CIN vs CHI ❤️💙 - MLS (East)</div><div class="v">📍 TQL Stadium, Cincinnati</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  CHI     0  0  0  0   +0    0
+  7  CIN     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ORL PHI" data-when="2027-04-07 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💜🤍 ORL vs PHI 💙💛 - MLS (East)</div><div class="v">📍 Inter&amp;Co Stadium, Orlando</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  ORL     0  0  0  0   +0    0
+ 13  PHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="RBNY MTL" data-when="2027-04-07 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🤍❤️ RBNY vs MTL 💙🖤 - MLS (East)</div><div class="v">📍 Sports Illustrated Stadium, Harrison</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MTL     0  0  0  0   +0    0
+ 14  RBNY    0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="TOR CLT" data-when="2027-04-07 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">❤️🤍 TOR vs CLT 💙🖤 - MLS (East)</div><div class="v">📍 BMO Field, Toronto</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  CLT     0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ATX SJ" data-when="2027-04-08 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💚🖤 ATX vs SJ 💙🖤 - MLS (West)</div><div class="v">📍 Q2 Stadium, Austin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+ 11  SJ      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="MIN POR" data-when="2027-04-08 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🖤🩵 MIN vs POR 💚💛 - MLS (West)</div><div class="v">📍 Allianz Field, Saint Paul</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  MIN     0  0  0  0   +0    0
+  8  POR     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="COL HOU" data-when="2027-04-08 01:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">❤️💙 COL vs HOU 🧡🖤 - MLS (West)</div><div class="v">📍 Dick&#x27;s Sporting Goods Park, Commerce City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  COL     0  0  0  0   +0    0
+  4  HOU     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="RSL LAG" data-when="2027-04-08 01:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">❤️💙 RSL vs LAG 🤍💙 - MLS (West)</div><div class="v">📍 America First Field, Sandy</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  LAG     0  0  0  0   +0    0
+  9  RSL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SD SKC" data-when="2027-04-08 01:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">🩵🤍 SD vs SKC 🩵💙 - MLS (West)</div><div class="v">📍 Snapdragon Stadium, San Diego</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  SD      0  0  0  0   +0    0
+ 13  SKC     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SEA LAFC" data-when="2027-04-08 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💚💙 SEA vs LAFC 🖤💛 - MLS (West)</div><div class="v">📍 Lumen Field, Seattle</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  LAFC    0  0  0  0   +0    0
+ 12  SEA     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-04-10">Sat 10 Apr</div><div class="ev" data-t="MTL NYC" data-when="2027-04-10 19:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">💙🖤 MTL vs NYC 🩵🧡 - MLS (East)</div><div class="v">📍 Montreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MTL     0  0  0  0   +0    0
+ 11  NYC     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="TOR RBNY" data-when="2027-04-10 19:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">❤️🤍 TOR vs RBNY 🤍❤️ - MLS (East)</div><div class="v">📍 BMO Field, Toronto</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 14  RBNY    0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="MIN STL" data-when="2027-04-10 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">🖤🩵 MIN vs STL ❤️💙 - MLS (West)</div><div class="v">📍 Allianz Field, Saint Paul</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  MIN     0  0  0  0   +0    0
+ 14  STL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ATL ORL" data-when="2027-04-10 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">❤️🖤 ATL vs ORL 💜🤍 - MLS (East)</div><div class="v">📍 Mercedes-Benz Stadium, Atlanta</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+ 12  ORL     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="DC PHI" data-when="2027-04-10 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🖤❤️ DC vs PHI 💙💛 - MLS (East)</div><div class="v">📍 Audi Field, Washington, D.C.</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  DC      0  0  0  0   +0    0
+ 13  PHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CIN NE" data-when="2027-04-10 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🧡💙 CIN vs NE 💙❤️ - MLS (East)</div><div class="v">📍 TQL Stadium, Cincinnati</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  CIN     0  0  0  0   +0    0
+ 10  NE      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="MIA CLT" data-when="2027-04-10 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🩷🖤 MIA vs CLT 💙🖤 - MLS (East)</div><div class="v">📍 Nu Stadium, Miami</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  CLT     0  0  0  0   +0    0
+  8  MIA     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CHI CLB" data-when="2027-04-11 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 CHI vs CLB 💛🖤 - MLS (East)</div><div class="v">📍 Chicago</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  CHI     0  0  0  0   +0    0
+  5  CLB     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="DAL SJ" data-when="2027-04-11 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 DAL vs SJ 💙🖤 - MLS (West)</div><div class="v">📍 Toyota Stadium, Frisco</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  DAL     0  0  0  0   +0    0
+ 11  SJ      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="HOU SEA" data-when="2027-04-11 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🧡🖤 HOU vs SEA 💚💙 - MLS (West)</div><div class="v">📍 Shell Energy Stadium, Houston</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  HOU     0  0  0  0   +0    0
+ 12  SEA     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="RSL SKC" data-when="2027-04-11 01:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">❤️💙 RSL vs SKC 🩵💙 - MLS (West)</div><div class="v">📍 America First Field, Sandy</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  RSL     0  0  0  0   +0    0
+ 13  SKC     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="LAG LAFC" data-when="2027-04-11 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🤍💙 LAG vs LAFC 🖤💛 - MLS (West)</div><div class="v">📍 Dignity Health Sports Park, Carson</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  LAG     0  0  0  0   +0    0
+  6  LAFC    0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="VAN ATX" data-when="2027-04-11 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💙🤍 VAN vs ATX 💚🖤 - MLS (West)</div><div class="v">📍 BC Place, Vancouver</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-04-11">Sun 11 Apr</div><div class="ev" data-t="SD POR" data-when="2027-04-11 99:99" data-next=""><div class="t">TBC</div><div class="b"><div class="n">🩵🤍 SD vs POR 💚💛 - MLS (West)</div><div class="v">📍 Snapdragon Stadium, San Diego</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  POR     0  0  0  0   +0    0
+ 10  SD      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-04-17">Sat 17 Apr</div><div class="ev" data-t="ATL CIN" data-when="2027-04-17 19:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">❤️🖤 ATL vs CIN 🧡💙 - MLS (East)</div><div class="v">📍 Mercedes-Benz Stadium, Atlanta</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+  7  CIN     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="MTL CHI" data-when="2027-04-17 19:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">💙🖤 MTL vs CHI ❤️💙 - MLS (East)</div><div class="v">📍 Montreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MTL     0  0  0  0   +0    0
+  4  CHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ORL MIA" data-when="2027-04-17 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💜🤍 ORL vs MIA 🩷🖤 - MLS (East)</div><div class="v">📍 Inter&amp;Co Stadium, Orlando</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  MIA     0  0  0  0   +0    0
+ 12  ORL     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CLT NSH" data-when="2027-04-17 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💙🖤 CLT vs NSH 💛💙 - MLS (East)</div><div class="v">📍 Bank of America Stadium, Charlotte</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  CLT     0  0  0  0   +0    0
+  9  NSH     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CLB RBNY" data-when="2027-04-17 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💛🖤 CLB vs RBNY 🤍❤️ - MLS (East)</div><div class="v">📍 ScottsMiracle-Gro Field, Columbus</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  CLB     0  0  0  0   +0    0
+ 14  RBNY    0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="DC TOR" data-when="2027-04-17 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🖤❤️ DC vs TOR ❤️🤍 - MLS (East)</div><div class="v">📍 Audi Field, Washington, D.C.</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  DC      0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NE NYC" data-when="2027-04-17 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💙❤️ NE vs NYC 🩵🧡 - MLS (East)</div><div class="v">📍 Gillette Stadium, Foxborough</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  NE      0  0  0  0   +0    0
+ 11  NYC     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ATX SKC" data-when="2027-04-18 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💚🖤 ATX vs SKC 🩵💙 - MLS (West)</div><div class="v">📍 Q2 Stadium, Austin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+ 13  SKC     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SEA DAL" data-when="2027-04-18 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💚💙 SEA vs DAL ❤️💙 - MLS (West)</div><div class="v">📍 Lumen Field, Seattle</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  DAL     0  0  0  0   +0    0
+ 12  SEA     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="STL COL" data-when="2027-04-18 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 STL vs COL ❤️💙 - MLS (West)</div><div class="v">📍 Energizer Park, St. Louis</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  COL     0  0  0  0   +0    0
+ 14  STL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="RSL MIN" data-when="2027-04-18 01:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">❤️💙 RSL vs MIN 🖤🩵 - MLS (West)</div><div class="v">📍 America First Field, Sandy</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  MIN     0  0  0  0   +0    0
+  9  RSL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="POR VAN" data-when="2027-04-18 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💚💛 POR vs VAN 💙🤍 - MLS (West)</div><div class="v">📍 Providence Park, Portland</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  POR     0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SJ SD" data-when="2027-04-18 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💙🖤 SJ vs SD 🩵🤍 - MLS (West)</div><div class="v">📍 PayPal Park, San Jose</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  SD      0  0  0  0   +0    0
+ 11  SJ      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-04-18">Sun 18 Apr</div><div class="ev" data-t="LAFC HOU" data-when="2027-04-19 01:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">🖤💛 LAFC vs HOU 🧡🖤 - MLS (West)</div><div class="v">📍 BMO Stadium, Los Angeles</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  HOU     0  0  0  0   +0    0
+  6  LAFC    0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-04-21">Wed 21 Apr</div><div class="ev" data-t="MTL NSH" data-when="2027-04-21 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💙🖤 MTL vs NSH 💛💙 - MLS (East)</div><div class="v">📍 Montreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MTL     0  0  0  0   +0    0
+  9  NSH     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CLT DC" data-when="2027-04-21 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💙🖤 CLT vs DC 🖤❤️ - MLS (East)</div><div class="v">📍 Bank of America Stadium, Charlotte</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  CLT     0  0  0  0   +0    0
+  6  DC      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CLB MIA" data-when="2027-04-21 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💛🖤 CLB vs MIA 🩷🖤 - MLS (East)</div><div class="v">📍 ScottsMiracle-Gro Field, Columbus</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  CLB     0  0  0  0   +0    0
+  8  MIA     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CIN TOR" data-when="2027-04-21 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🧡💙 CIN vs TOR ❤️🤍 - MLS (East)</div><div class="v">📍 TQL Stadium, Cincinnati</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  CIN     0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NE ATL" data-when="2027-04-21 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💙❤️ NE vs ATL ❤️🖤 - MLS (East)</div><div class="v">📍 Gillette Stadium, Foxborough</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+ 10  NE      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="PHI RBNY" data-when="2027-04-21 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💙💛 PHI vs RBNY 🤍❤️ - MLS (East)</div><div class="v">📍 Subaru Park, Chester</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 13  PHI     0  0  0  0   +0    0
+ 14  RBNY    0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CHI NYC" data-when="2027-04-22 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 CHI vs NYC 🩵🧡 - MLS (East)</div><div class="v">📍 Chicago</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  CHI     0  0  0  0   +0    0
+ 11  NYC     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="HOU SD" data-when="2027-04-22 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🧡🖤 HOU vs SD 🩵🤍 - MLS (West)</div><div class="v">📍 Shell Energy Stadium, Houston</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  HOU     0  0  0  0   +0    0
+ 10  SD      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SKC DAL" data-when="2027-04-22 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🩵💙 SKC vs DAL ❤️💙 - MLS (West)</div><div class="v">📍 Kansas City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  DAL     0  0  0  0   +0    0
+ 13  SKC     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="STL SJ" data-when="2027-04-22 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 STL vs SJ 💙🖤 - MLS (West)</div><div class="v">📍 Energizer Park, St. Louis</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  SJ      0  0  0  0   +0    0
+ 14  STL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="LAG SEA" data-when="2027-04-22 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🤍💙 LAG vs SEA 💚💙 - MLS (West)</div><div class="v">📍 Dignity Health Sports Park, Carson</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  LAG     0  0  0  0   +0    0
+ 12  SEA     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="LAFC RSL" data-when="2027-04-22 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🖤💛 LAFC vs RSL ❤️💙 - MLS (West)</div><div class="v">📍 BMO Stadium, Los Angeles</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  LAFC    0  0  0  0   +0    0
+  9  RSL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="POR COL" data-when="2027-04-22 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💚💛 POR vs COL ❤️💙 - MLS (West)</div><div class="v">📍 Providence Park, Portland</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  COL     0  0  0  0   +0    0
+  8  POR     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="VAN MIN" data-when="2027-04-22 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💙🤍 VAN vs MIN 🖤🩵 - MLS (West)</div><div class="v">📍 BC Place, Vancouver</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  7  MIN     0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-04-24">Sat 24 Apr</div><div class="ev" data-t="MTL ORL" data-when="2027-04-24 19:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">💙🖤 MTL vs ORL 💜🤍 - MLS (East)</div><div class="v">📍 Montreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MTL     0  0  0  0   +0    0
+ 12  ORL     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="TOR NE" data-when="2027-04-24 19:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">❤️🤍 TOR vs NE 💙❤️ - MLS (East)</div><div class="v">📍 BMO Field, Toronto</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  NE      0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CIN CLB" data-when="2027-04-24 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">🧡💙 CIN vs CLB 💛🖤 - MLS (East)</div><div class="v">📍 TQL Stadium, Cincinnati</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  CLB     0  0  0  0   +0    0
+  7  CIN     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="MIA PHI" data-when="2027-04-24 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🩷🖤 MIA vs PHI 💙💛 - MLS (East)</div><div class="v">📍 Nu Stadium, Miami</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  MIA     0  0  0  0   +0    0
+ 13  PHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NYC CLT" data-when="2027-04-24 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🩵🧡 NYC vs CLT 💙🖤 - MLS (East)</div><div class="v">📍 New York City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  CLT     0  0  0  0   +0    0
+ 11  NYC     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="RBNY CHI" data-when="2027-04-24 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🤍❤️ RBNY vs CHI ❤️💙 - MLS (East)</div><div class="v">📍 Sports Illustrated Stadium, Harrison</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  CHI     0  0  0  0   +0    0
+ 14  RBNY    0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="DAL HOU" data-when="2027-04-25 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 DAL vs HOU 🧡🖤 - MLS (West)</div><div class="v">📍 Toyota Stadium, Frisco</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  DAL     0  0  0  0   +0    0
+  4  HOU     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="MIN ATX" data-when="2027-04-25 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🖤🩵 MIN vs ATX 💚🖤 - MLS (West)</div><div class="v">📍 Allianz Field, Saint Paul</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+  7  MIN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NSH DC" data-when="2027-04-25 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💛💙 NSH vs DC 🖤❤️ - MLS (East)</div><div class="v">📍 GEODIS Park, Nashville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  DC      0  0  0  0   +0    0
+  9  NSH     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="COL SKC" data-when="2027-04-25 01:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">❤️💙 COL vs SKC 🩵💙 - MLS (West)</div><div class="v">📍 Dick&#x27;s Sporting Goods Park, Commerce City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  COL     0  0  0  0   +0    0
+ 13  SKC     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="RSL POR" data-when="2027-04-25 01:00" data-next=""><div class="t">21:00<br><span>23:00</span></div><div class="b"><div class="n">❤️💙 RSL vs POR 💚💛 - MLS (West)</div><div class="v">📍 America First Field, Sandy</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  POR     0  0  0  0   +0    0
+  9  RSL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SD STL" data-when="2027-04-25 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🩵🤍 SD vs STL ❤️💙 - MLS (West)</div><div class="v">📍 Snapdragon Stadium, San Diego</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  SD      0  0  0  0   +0    0
+ 14  STL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SJ LAFC" data-when="2027-04-25 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💙🖤 SJ vs LAFC 🖤💛 - MLS (West)</div><div class="v">📍 PayPal Park, San Jose</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  LAFC    0  0  0  0   +0    0
+ 11  SJ      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="VAN LAG" data-when="2027-04-25 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">💙🤍 VAN vs LAG 🤍💙 - MLS (West)</div><div class="v">📍 BC Place, Vancouver</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  LAG     0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><h2 class="mo" data-month="May 2027">May 2027</h2><div class="day" data-day="2027-05-01">Sat 01 May</div><div class="ev" data-t="DC ATL" data-when="2027-05-01 19:00" data-next=""><div class="t">15:00<br><span>17:00</span></div><div class="b"><div class="n">🖤❤️ DC vs ATL ❤️🖤 - MLS (East)</div><div class="v">📍 Audi Field, Washington, D.C.</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+  6  DC      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CLB CLT" data-when="2027-05-01 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💛🖤 CLB vs CLT 💙🖤 - MLS (East)</div><div class="v">📍 ScottsMiracle-Gro Field, Columbus</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  CLT     0  0  0  0   +0    0
+  5  CLB     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SEA SJ" data-when="2027-05-01 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💚💙 SEA vs SJ 💙🖤 - MLS (West)</div><div class="v">📍 Lumen Field, Seattle</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  SJ      0  0  0  0   +0    0
+ 12  SEA     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ORL NYC" data-when="2027-05-01 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💜🤍 ORL vs NYC 🩵🧡 - MLS (East)</div><div class="v">📍 Inter&amp;Co Stadium, Orlando</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  NYC     0  0  0  0   +0    0
+ 12  ORL     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="PHI NSH" data-when="2027-05-01 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">💙💛 PHI vs NSH 💛💙 - MLS (East)</div><div class="v">📍 Subaru Park, Chester</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  9  NSH     0  0  0  0   +0    0
+ 13  PHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="RBNY NE" data-when="2027-05-01 23:00" data-next=""><div class="t">19:00<br><span>21:00</span></div><div class="b"><div class="n">🤍❤️ RBNY vs NE 💙❤️ - MLS (East)</div><div class="v">📍 Sports Illustrated Stadium, Harrison</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 10  NE      0  0  0  0   +0    0
+ 14  RBNY    0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="ATX RSL" data-when="2027-05-02 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💚🖤 ATX vs RSL ❤️💙 - MLS (West)</div><div class="v">📍 Q2 Stadium, Austin</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+  9  RSL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CHI TOR" data-when="2027-05-02 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 CHI vs TOR ❤️🤍 - MLS (East)</div><div class="v">📍 Chicago</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  CHI     0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="DAL STL" data-when="2027-05-02 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 DAL vs STL ❤️💙 - MLS (West)</div><div class="v">📍 Toyota Stadium, Frisco</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  DAL     0  0  0  0   +0    0
+ 14  STL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="HOU MIN" data-when="2027-05-02 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🧡🖤 HOU vs MIN 🖤🩵 - MLS (West)</div><div class="v">📍 Shell Energy Stadium, Houston</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  HOU     0  0  0  0   +0    0
+  7  MIN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="MIA MTL" data-when="2027-05-02 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🩷🖤 MIA vs MTL 💙🖤 - MLS (East)</div><div class="v">📍 Nu Stadium, Miami</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MTL     0  0  0  0   +0    0
+  8  MIA     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SKC POR" data-when="2027-05-02 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🩵💙 SKC vs POR 💚💛 - MLS (West)</div><div class="v">📍 Kansas City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  POR     0  0  0  0   +0    0
+ 13  SKC     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="LAFC COL" data-when="2027-05-02 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🖤💛 LAFC vs COL ❤️💙 - MLS (West)</div><div class="v">📍 BMO Stadium, Los Angeles</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  COL     0  0  0  0   +0    0
+  6  LAFC    0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SD LAG" data-when="2027-05-02 02:00" data-next=""><div class="t">22:00<br><span>00:00</span></div><div class="b"><div class="n">🩵🤍 SD vs LAG 🤍💙 - MLS (West)</div><div class="v">📍 Snapdragon Stadium, San Diego</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  LAG     0  0  0  0   +0    0
+ 10  SD      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="day" data-day="2027-05-08">Sat 08 May</div><div class="ev" data-t="ATL PHI" data-when="2027-05-08 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️🖤 ATL vs PHI 💙💛 - MLS (East)</div><div class="v">📍 Mercedes-Benz Stadium, Atlanta</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATL     0  0  0  0   +0    0
+ 13  PHI     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="MTL CIN" data-when="2027-05-08 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💙🖤 MTL vs CIN 🧡💙 - MLS (East)</div><div class="v">📍 Montreal</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  MTL     0  0  0  0   +0    0
+  7  CIN     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="CLT ORL" data-when="2027-05-08 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💙🖤 CLT vs ORL 💜🤍 - MLS (East)</div><div class="v">📍 Bank of America Stadium, Charlotte</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  CLT     0  0  0  0   +0    0
+ 12  ORL     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NSH CHI" data-when="2027-05-08 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💛💙 NSH vs CHI ❤️💙 - MLS (East)</div><div class="v">📍 GEODIS Park, Nashville</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  CHI     0  0  0  0   +0    0
+  9  NSH     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NE CLB" data-when="2027-05-08 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">💙❤️ NE vs CLB 💛🖤 - MLS (East)</div><div class="v">📍 Gillette Stadium, Foxborough</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  5  CLB     0  0  0  0   +0    0
+ 10  NE      0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="NYC RBNY" data-when="2027-05-08 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">🩵🧡 NYC vs RBNY 🤍❤️ - MLS (East)</div><div class="v">📍 New York City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  NYC     0  0  0  0   +0    0
+ 14  RBNY    0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="TOR MIA" data-when="2027-05-08 21:00" data-next=""><div class="t">17:00<br><span>19:00</span></div><div class="b"><div class="n">❤️🤍 TOR vs MIA 🩷🖤 - MLS (East)</div><div class="v">📍 BMO Field, Toronto</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  8  MIA     0  0  0  0   +0    0
+ 15  TOR     0  0  0  0   +0    0
+
+Eastern Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="COL SD" data-when="2027-05-09 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 COL vs SD 🩵🤍 - MLS (West)</div><div class="v">📍 Dick&#x27;s Sporting Goods Park, Commerce City</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  2  COL     0  0  0  0   +0    0
+ 10  SD      0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="LAG ATX" data-when="2027-05-09 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🤍💙 LAG vs ATX 💚🖤 - MLS (West)</div><div class="v">📍 Dignity Health Sports Park, Carson</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  1  ATX     0  0  0  0   +0    0
+  5  LAG     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="MIN DAL" data-when="2027-05-09 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">🖤🩵 MIN vs DAL ❤️💙 - MLS (West)</div><div class="v">📍 Allianz Field, Saint Paul</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  3  DAL     0  0  0  0   +0    0
+  7  MIN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="POR LAFC" data-when="2027-05-09 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💚💛 POR vs LAFC 🖤💛 - MLS (West)</div><div class="v">📍 Providence Park, Portland</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  6  LAFC    0  0  0  0   +0    0
+  8  POR     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="RSL HOU" data-when="2027-05-09 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 RSL vs HOU 🧡🖤 - MLS (West)</div><div class="v">📍 America First Field, Sandy</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+  4  HOU     0  0  0  0   +0    0
+  9  RSL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="SJ VAN" data-when="2027-05-09 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">💙🖤 SJ vs VAN 💙🤍 - MLS (West)</div><div class="v">📍 PayPal Park, San Jose</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 11  SJ      0  0  0  0   +0    0
+ 15  VAN     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div><div class="ev" data-t="STL SEA" data-when="2027-05-09 00:00" data-next=""><div class="t">20:00<br><span>22:00</span></div><div class="b"><div class="n">❤️💙 STL vs SEA 💚💙 - MLS (West)</div><div class="v">📍 Energizer Park, St. Louis</div><details class="nxd"><summary>Table</summary><pre>Pos  Team    P  W  D  L   GD  Pts
+---------------------------------
+ 12  SEA     0  0  0  0   +0    0
+ 14  STL     0  0  0  0   +0    0
+
+Western Conference as of the start of the season (first match 19 Feb 2027).</pre></details></div></div>
+<h2>Eastern Conference</h2>
+<div class="box"><table><tr><th>#</th><th>Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>Pts</th></tr><tr><td>1</td><td>❤️🖤 ATL</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>2</td><td>💙🖤 MTL</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>3</td><td>💙🖤 CLT</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>4</td><td>❤️💙 CHI</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>5</td><td>💛🖤 CLB</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>6</td><td>🖤❤️ DC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>7</td><td>🧡💙 CIN</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>8</td><td>🩷🖤 MIA</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>9</td><td>💛💙 NSH</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>10</td><td>💙❤️ NE</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>11</td><td>🩵🧡 NYC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>12</td><td>💜🤍 ORL</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>13</td><td>💙💛 PHI</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>14</td><td>🤍❤️ RBNY</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>15</td><td>❤️🤍 TOR</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr></table>
+<p class="sub" style="margin:8px 0 0">As of the start of the season (first match 19 Feb 2027). Top eight reach the playoffs.</p></div>
+<h2>Western Conference</h2>
+<div class="box"><table><tr><th>#</th><th>Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>Pts</th></tr><tr><td>1</td><td>💚🖤 ATX</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>2</td><td>❤️💙 COL</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>3</td><td>❤️💙 DAL</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>4</td><td>🧡🖤 HOU</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>5</td><td>🤍💙 LAG</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>6</td><td>🖤💛 LAFC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>7</td><td>🖤🩵 MIN</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>8</td><td>💚💛 POR</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>9</td><td>❤️💙 RSL</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>10</td><td>🩵🤍 SD</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>11</td><td>💙🖤 SJ</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>12</td><td>💚💙 SEA</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>13</td><td>🩵💙 SKC</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>14</td><td>❤️💙 STL</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr><tr><td>15</td><td>💙🤍 VAN</td><td>0</td><td>0</td><td>0</td><td>0</td><td>+0</td><td><b>0</b></td></tr></table>
+<p class="sub" style="margin:8px 0 0">As of the start of the season (first match 19 Feb 2027). Top eight reach the playoffs.</p></div>
+<h2>MLS Cup</h2>
+<div class="box"><div class="kr"><b>Sat 29 May</b> · MLS Cup final (weekend of 29–31 May, day TBC)</div></div>
+<footer>2027 is a short "Sprint Season": 14 matches per club, all inside its own conference, 19 Feb to 8 May. The top eight in each conference reach the playoffs; those matches are added when the league announces them. Finished matches show the before-match table, then the match report and the conference tables · "TBC" means the kick-off time hasn't been set yet.<br>Unofficial fan site, not affiliated with any league or club. Logos and names belong to their owners.</footer>
+</main>
+<script>
+const norm = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+document.getElementById('q').addEventListener('input', e => {
+  const q = norm(e.target.value.trim());
+  document.querySelectorAll('.ck').forEach(l => {
+    const inp = l.querySelector('input');
+    const hit = !q || norm(l.textContent + ' ' + inp.value).includes(q) || inp.checked;
+    l.classList.toggle('off', !hit);
+  });
+});
+const CLUBS = {"ATL": "❤️🖤 Atlanta United", "CLT": "💙🖤 Charlotte FC", "CHI": "❤️💙 Chicago Fire", "CIN": "🧡💙 FC Cincinnati", "CLB": "💛🖤 Columbus Crew", "DC": "🖤❤️ D.C. United", "MIA": "🩷🖤 Inter Miami", "MTL": "💙🖤 CF Montréal", "NSH": "💛💙 Nashville SC", "NE": "💙❤️ New England Revolution", "NYC": "🩵🧡 New York City FC", "RBNY": "🤍❤️ Red Bull New York", "ORL": "💜🤍 Orlando City", "PHI": "💙💛 Philadelphia Union", "TOR": "❤️🤍 Toronto FC", "ATX": "💚🖤 Austin FC", "COL": "❤️💙 Colorado Rapids", "DAL": "❤️💙 FC Dallas", "HOU": "🧡🖤 Houston Dynamo", "LAG": "🤍💙 LA Galaxy", "LAFC": "🖤💛 LAFC", "MIN": "🖤🩵 Minnesota United", "POR": "💚💛 Portland Timbers", "RSL": "❤️💙 Real Salt Lake", "SD": "🩵🤍 San Diego FC", "SJ": "💙🖤 San Jose Earthquakes", "SEA": "💚💙 Seattle Sounders", "SKC": "🩵💙 Sporting Kansas City", "STL": "❤️💙 St. Louis City SC", "VAN": "💙🤍 Vancouver Whitecaps"};
+const SITE = "sultan-gaming.github.io/football-calendars/mls";
+const boxes = [...document.querySelectorAll('.ck input')];
+function feedUrls(path, label) {
+  const https = "https://" + SITE + "/" + path;
+  return '<div class="subrow"><b>' + label + '</b><div class="row">'
+    + '<a class="btn" href="webcal://' + SITE + '/' + path + '">Subscribe (iPhone / Mac)</a>'
+    + '<a class="btn alt" href="https://calendar.google.com/calendar/r?cid=' + encodeURIComponent('webcal://' + SITE + '/' + path) + '">Google</a>'
+    + '<a class="btn alt" href="https://outlook.live.com/calendar/0/addfromweb?url=' + encodeURIComponent(https) + '&name=' + encodeURIComponent('MLS ' + label) + '">Outlook</a>'
+    + '</div></div>';
+}
+// Only the soonest of the picked clubs' next matches is "Next match" (several only if they kick off at the same time).
+function markNext(sel, showAll) {
+  const evs = [...document.querySelectorAll('.ev')];
+  const cand = evs.filter(e => {
+    const nx = (e.dataset.next || '').split(' ').filter(Boolean);
+    return showAll ? nx.includes('ALL') : nx.some(x => sel.includes(x));
+  });
+  const first = cand.map(e => e.dataset.when).sort()[0];
+  evs.forEach(e => {
+    const on = cand.includes(e) && e.dataset.when === first;
+    e.classList.toggle('on', on);
+    const d = e.querySelector('details.nxd'); if (d && d.tagName === 'DETAILS' && !d.classList.contains('keep')) d.open = on;
+  });
+}
+function render() {
+  const sel = boxes.filter(b => b.checked).map(b => b.value);
+  const showAll = sel.length === 0;
+  document.querySelectorAll('.ev').forEach(e => {
+    const t = e.dataset.t.split(' ');
+    e.classList.toggle('hide', !showAll && !t.some(x => sel.includes(x)));
+  });
+  markNext(sel, showAll);
+  document.querySelectorAll('.day').forEach(d => {
+    let n = d.nextElementSibling, any = false;
+    while (n && n.classList.contains('ev')) { if (!n.classList.contains('hide')) any = true; n = n.nextElementSibling; }
+    d.classList.toggle('hide', !any);
+  });
+  document.querySelectorAll('.mo').forEach(m => {
+    let n = m.nextElementSibling, any = false;
+    while (n && !n.classList.contains('mo') && n.id !== 'end') { if (n.classList.contains('ev') && !n.classList.contains('hide')) any = true; n = n.nextElementSibling; }
+    m.classList.toggle('hide', !any);
+  });
+  document.getElementById('fxh').textContent = showAll ? 'Fixtures (all teams)' : 'Fixtures: ' + sel.join(', ');
+  let html = showAll ? feedUrls('mls.ics', 'All MLS matches')
+    : sel.map(c => feedUrls('teams/' + c + '.ics', CLUBS[c])).join('');
+  if (sel.length > 1) html += '<p class="sub" style="margin-top:8px">Add each team you picked. Matches between your teams appear in both.</p>';
+  document.getElementById('subs').innerHTML = html;
+  try { localStorage.setItem('mls_teams', sel.join(',')); } catch (e) {}
+  history.replaceState(null, '', sel.length ? '#' + sel.join(',') : location.pathname);
+}
+let start = (location.hash.slice(1) || '').split(',').filter(Boolean);
+if (!start.length) { try { start = (localStorage.getItem('mls_teams') || '').split(',').filter(Boolean); } catch (e) {} }
+boxes.forEach(b => { b.checked = start.includes(b.value); b.addEventListener('change', render); });
+document.getElementById('all').onclick = () => { boxes.forEach(b => b.checked = false); render(); };
+render();
+</script>
+<script>
+(() => {
+  const D = {"title": "⚽ Football Calendars: your club's matches, on your phone", "text": "⚽ *Football Calendars*: your club's matches on your phone, free.\nPremier League, LaLiga, Champions League, Serie A, Bundesliga, ISL, Ligue 1, Saudi Pro League, Europa League, FA Cup and more.\n\n📅 Every fixture in your own calendar\n🎨 Kit-colour titles for every club\n📊 Live tables & head to head\n📝 Match reports after every game\n🔄 Updates itself when kick-offs change\n📲 Adds to iPhone, Google Calendar, Outlook & Samsung\n\nPick your club and add it once 👉", "url": "https://sultan-gaming.github.io/football-calendars/"};
+  const link = () => D.url;
+  const msg = () => D.text + " " + link();
+  const done = () => { const c = document.getElementById("copied"); c.style.display = "block"; setTimeout(() => c.style.display = "none", 2500); };
+  const copy = async () => { try { await navigator.clipboard.writeText(link()); } catch (e) { const t = document.createElement("textarea"); t.value = link(); document.body.appendChild(t); t.select(); try { document.execCommand("copy"); } catch (e2) {} t.remove(); } done(); };
+  document.getElementById("share").addEventListener("click", async () => {
+    if (navigator.share) { try { await navigator.share({title: D.title, text: D.text, url: link()}); } catch (e) {} return; }
+    copy();
+  });
+  document.getElementById("share-copy").addEventListener("click", copy);
+  document.getElementById("share-wa").addEventListener("click", ev => { ev.preventDefault(); window.open("https://wa.me/?text=" + encodeURIComponent(msg()), "_blank", "noopener"); });
+})();
+</script>
+</body></html>

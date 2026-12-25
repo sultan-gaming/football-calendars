@@ -18,6 +18,7 @@ COMPS = [  # key, label, repo folder, generator script, site path
     ("uel", "🟠 Europa League", ".", "scripts/make_uel.py", "football-calendars/uel"),
     ("uecl", "🟢 Conference League", ".", "scripts/make_uecl.py", "football-calendars/uecl"),
     ("spl", "🇸🇦 Saudi Pro League", ".", "scripts/make_spl.py", "football-calendars/spl"),
+    ("mls", "🇺🇸 MLS", ".", "scripts/make_mls.py", "football-calendars/mls"),
     ("aclw", "🌏 ACL Elite West", ".", "scripts/make_aclw.py", "football-calendars/aclw"),
     ("acle", "🌏 ACL Elite East", ".", "scripts/make_acle.py", "football-calendars/acle"),
     ("concacaf", "🌎 Concacaf Champions Cup", ".", "scripts/make_concacaf.py", "football-calendars/concacaf"),

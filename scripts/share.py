@@ -35,6 +35,7 @@ PAGES = {
     "bundesliga":    ("Bundesliga", "Bundesliga", "🇩🇪", "#d20515", "Germany time"),
     "ligue1":        ("Ligue 1", "Ligue 1", "🇫🇷", "#0b2d6b", "France time"),
     "spl":           ("Saudi Pro League", "Saudi Pro League", "🇸🇦", "#006c35", "Saudi time"),
+    "mls":           ("MLS", "Major League Soccer", "🇺🇸", "#1b2a5b", "US Eastern time"),
     "ucl":           ("Champions League", "UEFA Champions League", "⭐", "#0b1f6b", "Central Europe time"),
     "uel":           ("Europa League", "UEFA Europa League", "🟠", "#d35400", "Central Europe time"),
     "uecl":          ("Conference League", "UEFA Conference League", "🟢", "#0a7d3b", "Central Europe time"),
@@ -50,6 +51,7 @@ PAGES = {
     "supercup":      ("Saudi Super Cup", "Saudi Super Cup", "🇸🇦", "#006c35", "Saudi time"),
 }
 SEASON = "2026-27"
+SEASONS = {"mls": "2027"}   # competitions whose season label differs
 
 
 def url(slug):
@@ -67,7 +69,7 @@ def title(slug):
         return "⚽ Football Calendars: your club's matches, on your phone"
     if slug == "clubs":
         return "🔍 Find your club: every competition in one calendar"
-    return f"{emoji} {full} {SEASON} calendar for your phone"
+    return f"{emoji} {full} {SEASONS.get(slug, SEASON)} calendar for your phone"
 
 
 def description(slug):
@@ -229,7 +231,7 @@ def _draw_images(out_dir):
         elif slug == "clubs":
             l1, l2 = "Find your club", "every competition"
         else:
-            l1, l2 = short, f"{SEASON} calendar"
+            l1, l2 = short, f"{SEASONS.get(slug, SEASON)} calendar"
         f1 = fit(d, l1, FONT, 96, 700)
         d.text((x, 120), l1, font=f1, fill="white")
         f2 = fit(d, l2, FONT, 64, 700)
@@ -309,6 +311,11 @@ def finish(page, slug):
     common fan-site line at the end of the footer."""
     import re
     links = "|".join(LOGO_SLUGS)
+    # MLS joined after the tab bars were written: add its link next to Concacaf wherever it is missing
+    # (MLS has no logo file yet, so it keeps its flag)
+    if slug != "mls" and '/mls/">' not in page:
+        page = re.sub(r'(<a href="[^"]*/concacaf/">|<span class="cur">🌎)',
+                      lambda m: f'<a href="{BASE}/mls/">🇺🇸 MLS</a>' + m.group(1), page, count=1)
     # tab bar links: <a href=".../<slug>/">EMOJI Name</a>
     page = re.sub(r'(<a href="(?:[^"]*/)?(' + links + r')/">)[^<\w]*\s(?=[\w])',
                   lambda m: m.group(1) + logo(m.group(2)), page)

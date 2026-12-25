@@ -51,6 +51,15 @@ Every day:
 Concacaf Champions Cup: Round One ties and times are in; each Round of 16 placeholder in KNOCKOUT lists the clubs that can reach it, so it only shows in their feeds. After each Round One 2nd leg, turn it into real FIX rows. ESPN covers it (slug concacaf.champions).
 Coppa Italia round of 16 already played before this page existed: Inter 1-0 Genoa; Como v Cremonese and Juventus v Sassuolo (1–3 Dec) — add those results.
 
+## MLS (mls)
+
+League mode with two conference tables: `TABLE` holds all 30 clubs, positions count within `EAST` / `WEST`.
+The last field of a `FIX` row is `"East"` / `"West"`, or the round name for a playoff tie (its feed id then gets `-po`,
+so a playoff rematch does not overwrite the regular-season match). ESPN slug `usa.1`. FIX dates are UTC; the page groups
+by US Eastern day. Two kick-offs were still TBC on 25 Dec 2026: MTL v DC (7 Mar) and SD v POR (11 Apr).
+Playoff dates were not published yet; MLS Cup is on the weekend of 29–31 May 2027. The 2027-28 season starts July 2027.
+There is no `img/logos/mls.svg` yet: when one is added, put `mls` in `share.LOGO_SLUGS`.
+
 ## Share button and link previews
 
 Every page (home, clubs and each competition) uses the same share buttons and link
