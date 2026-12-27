@@ -78,16 +78,16 @@ COLOUR = {
 
 # ---------------------------------------------------------------- standings
 # code: (pos, P, W, D, L, GD, Pts)   official league phase table
-AS_OF = "8 Dec 2026, after Matchday 6 (some West matches still to be played)"
+AS_OF = "27 Dec 2026, after Matchday 6 (all 16 clubs have played 6)"
 TABLE = {
     "QAD": (1, 6, 4, 2, 0, 11, 14),
     "AIN": (2, 6, 4, 1, 1, 10, 13),
     "HIL": (3, 6, 4, 1, 1, 4, 13),
-    "EST": (4, 6, 3, 2, 1, 3, 11),
-    "WAS": (5, 5, 3, 0, 2, 4, 9),
-    "NSR": (6, 4, 3, 0, 1, 3, 9),
-    "SAH": (7, 5, 3, 0, 2, -2, 9),
-    "AHL": (8, 5, 2, 2, 1, 2, 8),
+    "WAS": (4, 6, 4, 0, 2, 5, 12),
+    "NSR": (5, 6, 4, 0, 2, 4, 12),
+    "AHL": (6, 6, 3, 2, 1, 6, 11),
+    "EST": (7, 6, 3, 2, 1, 3, 11),
+    "SAH": (8, 6, 3, 0, 3, -6, 9),
     "SHM": (9, 6, 2, 2, 2, 1, 8),
     "ITT": (10, 6, 2, 1, 3, -3, 7),
     "NEF": (11, 6, 1, 3, 2, -2, 6),
@@ -95,14 +95,14 @@ TABLE = {
     "SAD": (13, 6, 1, 2, 3, -1, 5),
     "PAK": (14, 6, 1, 2, 3, -6, 5),
     "TRC": (15, 6, 0, 2, 4, -7, 2),
-    "GHA": (16, 5, 0, 0, 5, -9, 0),
+    "GHA": (16, 6, 0, 0, 6, -11, 0),
 }
 
 # ---------------------------------------------------------------- fixtures
 # (date YYYY-MM-DD, kick-off "HH:MM" UTC or None if TBC, home, away, matchday)
 # Matches with None are shown as all-day "time TBC" events until UEFA sets the time.
 FIX = [
-    ("2026-12-27", "16:00", "NSR", "WAS", 6),
+    ("2026-12-27", "16:00", "NSR", "WAS", 3),
     ("2027-02-08", "13:45", "PAK", "EST", 7),
     ("2027-02-08", "16:00", "AIN", "QAD", 7),
     ("2027-02-08", "16:00", "TRC", "SAD", 7),
@@ -144,6 +144,11 @@ H2H[frozenset({'WAS', 'HIL'})] = [('18 Feb 2025', 'WAS', 0, 2, 'HIL', 'AFC Champ
 
 # ---- update 2026-12-23 (older meetings added so each list has the last 5)
 H2H[frozenset({'PAK', 'EST'})] = [('25 Nov 2024', 'EST', 0, 0, 'PAK', 'AFC Champions League Elite'), ('26 Sep 2020', 'PAK', 2, 1, 'EST', 'AFC Champions League Elite'), ('19 Apr 2011', 'PAK', 2, 1, 'EST', 'AFC Champions League Elite'), ('06 Apr 2011', 'EST', 4, 2, 'PAK', 'AFC Champions League Elite'), ('09 May 2007', 'EST', 0, 3, 'PAK', 'AFC Champions League Elite')]
+
+# ---- update 2026-12-27 (rearranged Matchday 3 match; the before table includes AHL 4-0 SAH and GHA 1-3 NSR of 8 Dec)
+BEFORE[('2026-12-27', 'NSR', 'WAS')] = ("27 Dec 2026, before NSR vs WAS", {'QAD': (1, 6, 4, 2, 0, 11, 14), 'AIN': (2, 6, 4, 1, 1, 10, 13), 'HIL': (3, 6, 4, 1, 1, 4, 13), 'NSR': (4, 5, 4, 0, 1, 5, 12), 'AHL': (5, 6, 3, 2, 1, 6, 11), 'EST': (6, 6, 3, 2, 1, 3, 11), 'WAS': (7, 5, 3, 0, 2, 4, 9), 'SAH': (8, 6, 3, 0, 3, -6, 9), 'SHM': (9, 6, 2, 2, 2, 1, 8), 'ITT': (10, 6, 2, 1, 3, -3, 7), 'NEF': (11, 6, 1, 3, 2, -2, 6), 'QWJ': (12, 6, 2, 0, 4, -8, 6), 'SAD': (13, 6, 1, 2, 3, -1, 5), 'PAK': (14, 6, 1, 2, 3, -6, 5), 'TRC': (15, 6, 0, 2, 4, -7, 2), 'GHA': (16, 6, 0, 0, 6, -11, 0)})
+RESULTS[('2026-12-27', 'NSR', 'WAS')] = ("1-2", dict(TABLE))
+DETAILS[('2026-12-27', 'NSR', 'WAS')] = {'ht': '0-1', 'goals': [(18, 'WAS', 'Serginho', 'Mehdi Taremi'), (66, 'WAS', 'Mehdi Taremi', 'Nicolás Giménez'), ('90+3', 'NSR', 'Mohammed Marran', 'Yassine Sallem')], 'cards': [(9, 'WAS', 'Gabriel Vareta', 'Yellow'), (27, 'NSR', 'Aiman Yahya', 'Yellow'), (29, 'NSR', 'Salem Al Najdi', 'Yellow'), (88, 'NSR', 'Salem Al Najdi', 'Red (second yellow)')], 'subs': [(31, 'NSR', 'Hayder Abdulkareem', 'Kingsley Coman'), (68, 'NSR', 'Mohammed Marran', 'Saad Haqawi'), (68, 'NSR', 'Abdulrahman Sufyani', 'Abdulrahman Ghareeb'), (77, 'NSR', 'Saad Al Nasser', 'Majed Qasheesh'), (77, 'NSR', 'Yassine Sallem', 'Sami Al-Najei'), (77, 'WAS', 'Ali Saleh', 'Brahian Palacios'), (89, 'WAS', 'Siaka Sidibe', 'Serginho'), ('90+1', 'WAS', 'Matheus Saldanha', 'Mehdi Taremi')], 'stats': {'Possession %': (64, 36), 'Shots': (11, 11), 'On target': (5, 5), 'Corners': (5, 5), 'Fouls': (8, 18), 'Saves': (3, 4)}, 'referee': 'Ammar Ebrahim Hasan Mahfoodh (Bahrain)'}
 
 TBC_RAW = ""   # league phase times are all set; knockout ties go in FIX once drawn
 
