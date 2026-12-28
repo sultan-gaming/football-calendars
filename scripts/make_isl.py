@@ -63,7 +63,6 @@ FIX = [
     ("2027-01-09", "11:30", "EBFC", "FCG", 13, "VYBK (Salt Lake), Kolkata"),
     ("2027-01-09", "14:00", "CHB", "BFC", 13, "Fatorda Stadium, Goa"),
     # Phase 1 (rest)
-    ('2027-01-10', '11:30', 'MBSG', 'KBFC', 13, 'VYBK (Salt Lake), Kolkata'),
     ('2027-01-10', '14:00', 'SCD', 'PFC', 13, 'JLN Stadium, New Delhi'),
     ('2027-01-12', '11:30', 'EBFC', 'NEUFC', 12, 'VYBK (Salt Lake), Kolkata'),  # postponed from 21 Dec 2026
     ('2027-01-12', '14:00', 'MCFC', 'OFC', 13, 'Mumbai Football Arena, Mumbai'),
@@ -79,10 +78,12 @@ FIX = [
     ('2027-01-23', '14:00', 'KBFC', 'MBSG', 15, 'JLN Stadium, Kochi'),
     ('2027-01-24', '11:30', 'EBFC', 'CFC', 15, 'VYBK (Salt Lake), Kolkata'),
     ('2027-01-24', '14:00', 'SCD', 'MCFC', 15, 'JLN Stadium, New Delhi'),
+    ('2027-01-26', '14:00', 'FCG', 'CHB', 19, 'Fatorda Stadium, Goa'),  # moved from 21 Feb (announced 28 Dec 2026)
     ('2027-01-30', '11:30', 'CFC', 'MBSG', 15, 'JLN Stadium, Chennai'),
     ('2027-01-30', '14:00', 'EBFC', 'BFC', 16, 'VYBK (Salt Lake), Kolkata'),
     ('2027-01-31', '11:30', 'OFC', 'MCFC', 16, 'Kalinga Stadium, Bhubaneswar'),
     ('2027-01-31', '14:00', 'CHB', 'IKFC', 16, 'Fatorda Stadium, Goa'),
+    ('2027-02-03', '14:00', 'MBSG', 'KBFC', 13, 'VYBK (Salt Lake), Kolkata'),  # moved from 10 Jan (announced 28 Dec 2026)
     ('2027-02-04', '14:00', 'FCG', 'OFC', 16, 'Bambolim Stadium, Goa'),
     ('2027-02-05', '11:30', 'PFC', 'EBFC', 16, 'JLN Stadium, New Delhi'),
     ('2027-02-05', '14:00', 'BFC', 'CHB', 16, 'Sree Kanteerava Stadium, Bengaluru'),
@@ -101,8 +102,7 @@ FIX = [
     ('2027-02-18', '14:00', 'EBFC', 'IKFC', 19, 'VYBK (Salt Lake), Kolkata'),
     ('2027-02-20', '11:30', 'MBSG', 'NEUFC', 19, 'VYBK (Salt Lake), Kolkata'),
     ('2027-02-20', '14:00', 'PFC', 'SCD', 19, 'JLN Stadium, New Delhi'),
-    ('2027-02-21', '11:30', 'CFC', 'BFC', 19, 'JLN Stadium, Chennai'),
-    ('2027-02-21', '14:00', 'FCG', 'CHB', 19, 'Bambolim Stadium, Goa'),
+    ('2027-02-21', '14:00', 'CFC', 'BFC', 19, 'JLN Stadium, Chennai'),
     ('2027-02-22', '14:00', 'OFC', 'IKFC', 19, 'Kalinga Stadium, Bhubaneswar'),
     ('2027-02-25', '14:00', 'MCFC', 'CHB', 20, 'Mumbai Football Arena, Mumbai'),
     ('2027-02-27', '11:30', 'OFC', 'PFC', 20, 'Kalinga Stadium, Bhubaneswar'),
