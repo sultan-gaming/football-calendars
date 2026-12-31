@@ -56,7 +56,7 @@ FIX = [
     ("2026-12-21", "14:00", "MCFC", "IKFC", 11, "Mumbai Football Arena, Mumbai"),
     ("2026-12-22", "11:30", "BFC", "PFC", 12, "Sree Kanteerava Stadium, Bengaluru"),
     ("2026-12-22", "14:00", "FCG", "MBSG", 12, "Fatorda Stadium, Goa"),
-    ("2027-01-03", "11:30", "EBFC", "OFC", 12, "VYBK (Salt Lake), Kolkata"),
+    ("2027-01-03", "11:30", "EBFC", "OFC", 12, "Kishore Bharati Krirangan, Kolkata"),  # moved from Salt Lake
     ("2027-01-03", "14:00", "BFC", "KBFC", 12, "Sree Kanteerava Stadium, Bengaluru"),
     ("2027-01-07", "14:00", "PFC", "IKFC", 12, "JLN Stadium, New Delhi"),
     ("2027-01-08", "14:00", "CFC", "OFC", 13, "JLN Stadium, Chennai"),
@@ -106,9 +106,9 @@ FIX = [
     ('2027-02-22', '14:00', 'OFC', 'IKFC', 19, 'Kalinga Stadium, Bhubaneswar'),
     ('2027-02-25', '14:00', 'MCFC', 'CHB', 20, 'Mumbai Football Arena, Mumbai'),
     ('2027-02-27', '11:30', 'OFC', 'PFC', 20, 'Kalinga Stadium, Bhubaneswar'),
-    ('2027-02-27', '14:00', 'BFC', 'FCG', 20, 'Sree Kanteerava Stadium, Bengaluru'),
+    ('2027-02-27', '14:00', 'MBSG', 'EBFC', 20, 'VYBK (Salt Lake), Kolkata'),  # moved from 28 Feb
     ('2027-02-28', '11:30', 'KBFC', 'CFC', 20, 'JLN Stadium, Kochi'),
-    ('2027-02-28', '14:00', 'MBSG', 'EBFC', 20, 'VYBK (Salt Lake), Kolkata'),
+    ('2027-02-28', '14:00', 'BFC', 'FCG', 20, 'Sree Kanteerava Stadium, Bengaluru'),  # moved from 27 Feb
     ('2027-03-01', '11:30', 'CHB', 'SCD', 20, 'Fatorda Stadium, Goa'),
     ('2027-03-01', '14:00', 'NEUFC', 'MCFC', 21, 'Indira Gandhi Athletic Stadium, Guwahati'),
     ('2027-03-03', '14:00', 'PFC', 'KBFC', 21, 'JLN Stadium, New Delhi'),
